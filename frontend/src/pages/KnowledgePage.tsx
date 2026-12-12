@@ -3,18 +3,20 @@ import { ApiError } from "../api/client";
 import { createImport, knowledgeApi, listImports, retryImport, uploadFile, waitForImport } from "../api/modules";
 import { useAuth } from "../auth/AuthContext";
 import { Busy, Empty, FieldError, Notice, Status, readableDate } from "../components/ModuleUi";
+import { documentIdFromHash } from "../lib/route";
 import type { ImportJob, KnowledgeDocument, KnowledgeDocumentDetail, KnowledgeSummary, KnowledgeText } from "../module-types";
 
 const messageOf=(error:unknown)=>error instanceof ApiError||error instanceof Error?error.message:"The Knowledge request failed.";
 
 export function KnowledgePage(){
   const {token}=useAuth();
-  const [documents,setDocuments]=useState<KnowledgeDocument[]>([]),[selectedId,setSelectedId]=useState<number|null>(null);
+  const [linkedId]=useState(()=>documentIdFromHash(window.location.hash));
+  const [documents,setDocuments]=useState<KnowledgeDocument[]>([]),[selectedId,setSelectedId]=useState<number|null>(linkedId);
   const [detail,setDetail]=useState<KnowledgeDocumentDetail|null>(null),[text,setText]=useState<KnowledgeText|null>(null),[summaries,setSummaries]=useState<KnowledgeSummary[]>([]);
   const [imports,setImports]=useState<ImportJob[]>([]),[search,setSearch]=useState(""),[loading,setLoading]=useState(true),[busy,setBusy]=useState(""),[error,setError]=useState(""),[success,setSuccess]=useState("");
   const [file,setFile]=useState<File|null>(null),[title,setTitle]=useState(""),[description,setDescription]=useState(""),[tags,setTags]=useState(""),[summaryType,setSummaryType]=useState("detailed");
 
-  const load=useCallback(async()=>{if(!token)return;setLoading(true);setError("");try{const [docs,jobs]=await Promise.all([knowledgeApi.list(token,search),listImports(token,"knowledge")]);setDocuments(docs);setImports(jobs);setSelectedId(current=>current&&docs.some(d=>d.id===current)?current:docs[0]?.id??null);}catch(e){setError(messageOf(e));}finally{setLoading(false);}},[token,search]);
+  const load=useCallback(async()=>{if(!token)return;setLoading(true);setError("");try{const [docs,jobs]=await Promise.all([knowledgeApi.list(token,search),listImports(token,"knowledge")]);setDocuments(docs);setImports(jobs);setSelectedId(current=>current&&(current===linkedId||docs.some(d=>d.id===current))?current:docs[0]?.id??null);}catch(e){setError(messageOf(e));}finally{setLoading(false);}},[token,search]);
   useEffect(()=>{void load();},[load]);
   useEffect(()=>{if(!token||!selectedId){setDetail(null);setText(null);setSummaries([]);return;}let active=true;Promise.all([knowledgeApi.detail(token,selectedId),knowledgeApi.text(token,selectedId),knowledgeApi.summaries(token,selectedId)]).then(([d,t,s])=>{if(active){setDetail(d);setText(t);setSummaries(s);}}).catch(e=>active&&setError(messageOf(e)));return()=>{active=false};},[token,selectedId]);
   const flash=(value:string)=>{setSuccess(value);window.setTimeout(()=>setSuccess(""),3500)};
@@ -26,7 +28,7 @@ export function KnowledgePage(){
   async function removeDocument(){if(!token||!detail||!window.confirm(`Delete “${detail.title}” from Knowledge? The shared file remains available.`))return;setBusy("Deleting document…");try{await knowledgeApi.remove(token,detail.id);setSelectedId(null);await load();flash("Knowledge document deleted.");}catch(e){setError(messageOf(e));}finally{setBusy("");}}
 
   return <section className="module-workspace knowledge-workspace">
-    <header className="page-heading compact"><div><p className="eyebrow">NEXUS KNOWLEDGE · DAY 17</p><h1>Your document workspace</h1><p>Upload, review extracted text, create focused summaries and keep sources organized.</p></div><span className="status-pill"><i/> {documents.length} documents</span></header>
+    <header className="page-heading compact"><div><p className="eyebrow">NEXUS KNOWLEDGE</p><h1>Your document workspace</h1><p>Upload, review extracted text, create focused summaries and keep sources organized.</p></div><span className="status-pill"><i/> {documents.length} documents</span></header>
     <FieldError message={error}/>{success&&<Notice kind="success">{success}</Notice>}{busy&&<Busy label={busy}/>}
     <div className="workspace-grid">
       <aside className="panel workspace-sidebar">

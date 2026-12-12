@@ -8,6 +8,8 @@ from uuid import uuid4
 from dotenv import load_dotenv
 from fastapi import UploadFile
 
+from .upload_limits import UploadLimitError, enforce_upload_limits
+
 
 load_dotenv()
 
@@ -306,6 +308,13 @@ async def save_upload_file(
             destination,
             extension
         )
+        enforce_upload_limits(
+            destination,
+            extension
+        )
+    except UploadLimitError as error:
+        destination.unlink(missing_ok=True)
+        raise FileValidationError(str(error)) from error
     except Exception:
         destination.unlink(missing_ok=True)
         raise

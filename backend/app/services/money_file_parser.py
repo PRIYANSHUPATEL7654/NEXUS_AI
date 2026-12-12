@@ -10,13 +10,19 @@ from openpyxl import load_workbook
 import pdfplumber
 
 from .document_extraction import DocumentExtractionError, extract_document
-from .transaction_parser import parse_transaction_text
+from .spreadsheets import MAX_COLUMNS, RowBudget, SpreadsheetLimitError
+from .transaction_parser import looks_like_income, parse_transaction_text
+from .upload_limits import enforce_upload_limits
 
 
-SUPPORTED_EXTENSIONS = {".csv", ".xlsx", ".pdf"}
+SUPPORTED_EXTENSIONS = {".csv", ".xlsx", ".pdf", ".txt"}
 ALLOWED_CATEGORIES = {
     "Food", "Transport", "Shopping", "Bills", "Health", "Education",
     "Entertainment", "Housing", "Salary", "Transfer", "Other",
+}
+TYPE_ALIASES = {
+    "income": "income", "credit": "income", "cr": "income",
+    "expense": "expense", "debit": "expense", "dr": "expense",
 }
 HEADER_ALIASES = {
     "date": {"date", "transaction date", "txn date", "value date"},
@@ -113,6 +119,13 @@ def _parse_rows(rows: list[list[object]], source_name: str) -> tuple[list[FileTr
 
     transactions: list[FileTransaction] = []
     warnings: list[str] = []
+    # A statement that contains any negative amount uses the sign for direction.
+    uses_signed_amounts = any(
+        amount is not None and amount < 0
+        for amount in (_decimal(_cell(row, columns, "amount")) for row in rows[1:])
+    )
+    if uses_signed_amounts and "type" not in columns:
+        warnings.append(f"{source_name}: negative amounts were read as expenses and positive amounts as income")
     for row_number, row in enumerate(rows[1:], start=2):
         if not any(value not in (None, "") for value in row):
             continue
@@ -122,13 +135,20 @@ def _parse_rows(rows: list[list[object]], source_name: str) -> tuple[list[FileTr
         debit = _decimal(_cell(row, columns, "debit"))
         credit = _decimal(_cell(row, columns, "credit"))
 
+        direction_assumed = False
         supplied_type = str(_cell(row, columns, "type") or "").strip().lower()
         if credit is not None and credit > 0:
             amount, transaction_type = credit, "income"
         elif debit is not None and debit > 0:
             amount, transaction_type = debit, "expense"
         elif amount is not None:
-            transaction_type = supplied_type if supplied_type in {"income", "expense"} else ("expense" if amount >= 0 else "income")
+            if supplied_type in TYPE_ALIASES:
+                transaction_type = TYPE_ALIASES[supplied_type]
+            elif uses_signed_amounts:
+                transaction_type = "expense" if amount < 0 else "income"
+            else:
+                transaction_type = "income" if looks_like_income(description) else "expense"
+                direction_assumed = True
             amount = abs(amount)
         else:
             warnings.append(f"{source_name}, row {row_number} was skipped: invalid amount")
@@ -146,9 +166,12 @@ def _parse_rows(rows: list[list[object]], source_name: str) -> tuple[list[FileTr
         )
         item_warnings: list[str] = []
         confidence = Decimal("0.95")
-        if supplied_type and supplied_type not in {"income", "expense"}:
+        if supplied_type and supplied_type not in TYPE_ALIASES:
             item_warnings.append("Unrecognized type was replaced using debit/credit or amount rules")
             confidence -= Decimal("0.10")
+        if direction_assumed:
+            item_warnings.append(f"The file does not say whether this is income or an expense; {transaction_type} was proposed")
+            confidence -= Decimal("0.15")
         if not category_recognized:
             item_warnings.append("No category matched; Other was proposed")
             confidence -= Decimal("0.15")
@@ -171,7 +194,9 @@ def _parse_rows(rows: list[list[object]], source_name: str) -> tuple[list[FileTr
 def _parse_csv(path: Path) -> FileParseResult:
     try:
         content = path.read_text(encoding="utf-8-sig")
-        rows = [list(row) for row in csv.reader(io.StringIO(content))]
+        rows = list(RowBudget().read(csv.reader(io.StringIO(content))))
+    except SpreadsheetLimitError:
+        raise
     except (OSError, UnicodeError, csv.Error) as error:
         raise ValueError("The CSV file could not be parsed") from error
     transactions, warnings = _parse_rows(rows, "CSV")
@@ -185,9 +210,11 @@ def _parse_xlsx(path: Path) -> FileParseResult:
         raise ValueError("The XLSX workbook could not be opened") from error
     transactions: list[FileTransaction] = []
     warnings: list[str] = []
+    budget = RowBudget()
     try:
         for sheet in workbook.worksheets:
-            rows = [list(row) for row in sheet.iter_rows(values_only=True)]
+            # One extra column reveals a sheet that is too wide without loading it all.
+            rows = list(budget.read(sheet.iter_rows(max_col=MAX_COLUMNS + 1, values_only=True)))
             parsed, sheet_warnings = _parse_rows(rows, f"Sheet {sheet.title}")
             transactions.extend(parsed)
             warnings.extend(sheet_warnings)
@@ -196,7 +223,33 @@ def _parse_xlsx(path: Path) -> FileParseResult:
     return FileParseResult(transactions, warnings, "openpyxl_columns_v1")
 
 
-def _parse_pdf(path: Path) -> FileParseResult:
+def _parse_extracted_text(path: Path, extension: str, source_location: str, today: date | None) -> FileParseResult:
+    try:
+        extraction = extract_document(path, extension)
+    except DocumentExtractionError as error:
+        raise ValueError(str(error)) from error
+    parsed = parse_transaction_text(extraction.text, today)
+    transactions = [
+        FileTransaction(
+            transaction_date=item.transaction_date,
+            description=item.description,
+            amount=item.amount,
+            transaction_type=item.transaction_type,
+            category=item.category,
+            confidence=item.confidence,
+            source_location=source_location,
+            warnings=item.warnings,
+        )
+        for item in parsed.transactions
+    ]
+    return FileParseResult(
+        transactions,
+        extraction.warnings + parsed.warnings,
+        extraction.extraction_method + "+transaction_rules_v1",
+    )
+
+
+def _parse_pdf(path: Path, today: date | None) -> FileParseResult:
     table_transactions: list[FileTransaction] = []
     table_warnings: list[str] = []
     try:
@@ -215,36 +268,22 @@ def _parse_pdf(path: Path) -> FileParseResult:
     if table_transactions:
         return FileParseResult(table_transactions, table_warnings, "pdfplumber_tables_v1")
 
-    try:
-        extraction = extract_document(path, ".pdf")
-    except DocumentExtractionError as error:
-        raise ValueError(str(error)) from error
-    parsed = parse_transaction_text(extraction.text)
-    transactions = [
-        FileTransaction(
-            transaction_date=item.transaction_date,
-            description=item.description,
-            amount=item.amount,
-            transaction_type=item.transaction_type,
-            category=item.category,
-            confidence=item.confidence,
-            source_location="PDF extracted text",
-            warnings=item.warnings,
-        )
-        for item in parsed.transactions
-    ]
-    return FileParseResult(
-        transactions,
-        extraction.warnings + parsed.warnings,
-        extraction.extraction_method + "+transaction_rules_v1",
-    )
+    return _parse_extracted_text(path, ".pdf", "PDF extracted text", today)
 
 
-def parse_money_file(path: Path, extension: str) -> FileParseResult:
+def parse_money_file(path: Path, extension: str, today: date | None = None) -> FileParseResult:
     normalized = extension.lower()
     if normalized not in SUPPORTED_EXTENSIONS:
-        raise ValueError("Money file imports support PDF, XLSX and CSV")
-    result = _parse_csv(path) if normalized == ".csv" else _parse_xlsx(path) if normalized == ".xlsx" else _parse_pdf(path)
+        raise ValueError("Money file imports support PDF, XLSX, CSV and TXT")
+    enforce_upload_limits(path, normalized)
+    if normalized == ".csv":
+        result = _parse_csv(path)
+    elif normalized == ".xlsx":
+        result = _parse_xlsx(path)
+    elif normalized == ".pdf":
+        result = _parse_pdf(path, today)
+    else:
+        result = _parse_extracted_text(path, ".txt", "Text file", today)
     if not result.transactions:
         details = "; ".join(result.warnings) or "No recognizable transactions were found"
         raise ValueError(details)

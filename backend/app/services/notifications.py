@@ -5,6 +5,7 @@ from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
 from ..models import ImportJob, Notification, User, WorkTask
+from .user_time import user_today
 
 
 def _preferences_allow(user: User, kind: str) -> bool:
@@ -63,7 +64,7 @@ def _candidate_notifications(db: Session, user: User, today: date) -> list[dict[
 
 
 def sync_notifications(db: Session, user: User, today: date | None = None) -> int:
-    candidates = _candidate_notifications(db, user, today or date.today())
+    candidates = _candidate_notifications(db, user, today or user_today(user))
     if not candidates:
         return 0
     keys = [item["dedupe_key"] for item in candidates]

@@ -43,6 +43,10 @@ Current summaries, quizzes, parsers, estimates, search ranking,
 recommendations and intent routing are deterministic local services. No owned
 record content is automatically sent to a paid or external model.
 
+With permission, document questions use a model on the owner's computer. It reads
+saved documents there and nowhere else. Withdrawing permission deletes the search
+vectors. The hosted site uses word search only.
+
 ## Production checks
 
 - Keep the GitHub repository private.
@@ -57,6 +61,6 @@ record content is automatically sent to a paid or external model.
 
 ## Remaining hardening
 
-Refresh-token rotation, rate limiting, account recovery, email verification,
+Refresh-token rotation, account recovery, email verification,
 malware scanning, durable object storage, managed backups, disaster recovery,
 advanced monitoring and formal security review remain post-MVP work.

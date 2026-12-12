@@ -2,11 +2,12 @@ from datetime import date, datetime
 from decimal import Decimal
 from typing import Any
 
+from pgvector.sqlalchemy import Vector
 from sqlalchemy import (
-    BigInteger, Boolean, CheckConstraint, Date, DateTime, ForeignKey, Integer,
+    BigInteger, Boolean, CheckConstraint, Computed, Date, DateTime, ForeignKey, Index, Integer,
     Numeric, String, Text, UniqueConstraint, false, func, text,
 )
-from sqlalchemy.dialects.postgresql import JSONB
+from sqlalchemy.dialects.postgresql import JSONB, TSVECTOR
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from .database import Base
@@ -41,6 +42,8 @@ class User(Base):
     work_task_drafts: Mapped[list["WorkTaskDraft"]] = relationship(back_populates="user", cascade="all, delete-orphan", passive_deletes=True)
     intelligence_runs: Mapped[list["IntelligenceRun"]] = relationship(back_populates="user", cascade="all, delete-orphan", passive_deletes=True)
     notifications: Mapped[list["Notification"]] = relationship(back_populates="user", cascade="all, delete-orphan", passive_deletes=True)
+    background_jobs: Mapped[list["BackgroundJob"]] = relationship(back_populates="user", cascade="all, delete-orphan", passive_deletes=True)
+    ai_usage_events: Mapped[list["AIUsageEvent"]] = relationship(back_populates="user", cascade="all, delete-orphan", passive_deletes=True)
 
 
 class UserProfile(Base):
@@ -55,6 +58,8 @@ class UserProfile(Base):
     ai_preferences: Mapped[dict[str, Any]] = mapped_column(JSONB, default=dict, server_default=text("'{}'::jsonb"), nullable=False)
     privacy_preferences: Mapped[dict[str, Any]] = mapped_column(JSONB, default=dict, server_default=text("'{}'::jsonb"), nullable=False)
     notification_preferences: Mapped[dict[str, Any]] = mapped_column(JSONB, default=dict, server_default=text("'{}'::jsonb"), nullable=False)
+    ai_consent_version: Mapped[str | None] = mapped_column(String(20), nullable=True)
+    ai_consented_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now(), nullable=False)
     updated_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now(), onupdate=func.now(), nullable=False)
 
@@ -137,6 +142,30 @@ class KnowledgeDocument(Base):
     import_job: Mapped[ImportJob | None] = relationship(back_populates="knowledge_document")
     summaries: Mapped[list["KnowledgeSummary"]] = relationship(back_populates="document", cascade="all, delete-orphan", passive_deletes=True)
     learning_topics: Mapped[list["LearningTopic"]] = relationship(back_populates="source_document")
+
+
+class DocumentChunk(Base):
+    """One searchable passage. The vector is empty until local AI prepares it."""
+
+    __tablename__ = "document_chunks"
+    __table_args__ = (
+        CheckConstraint("(embedding IS NULL) = (embedding_model IS NULL)", name="ck_document_chunks_embedding_model"),
+        UniqueConstraint("document_id", "position", name="uq_document_chunks_position"),
+        Index("ix_document_chunks_search_text", "search_text", postgresql_using="gin"),
+    )
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    user_id: Mapped[int] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"), nullable=False, index=True)
+    document_id: Mapped[int] = mapped_column(ForeignKey("knowledge_documents.id", ondelete="CASCADE"), nullable=False)
+    position: Mapped[int] = mapped_column(Integer, nullable=False)
+    page_number: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    section: Mapped[str | None] = mapped_column(String(255), nullable=True)
+    text: Mapped[str] = mapped_column(Text, nullable=False)
+    search_text: Mapped[str] = mapped_column(
+        TSVECTOR, Computed("to_tsvector('english'::regconfig, text)", persisted=True), nullable=False, deferred=True,
+    )
+    embedding: Mapped[list[float] | None] = mapped_column(Vector(1024), nullable=True, deferred=True)
+    embedding_model: Mapped[str | None] = mapped_column(String(100), nullable=True)
 
 
 class KnowledgeSummary(Base):
@@ -503,3 +532,75 @@ class Notification(Base):
     read_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
 
     user: Mapped[User] = relationship(back_populates="notifications")
+
+
+class BackgroundJob(Base):
+    """Work that outlives a request. A running job is owned until its lease ends."""
+
+    __tablename__ = "background_jobs"
+    __table_args__ = (
+        CheckConstraint("lane IN ('imports', 'ai')", name="ck_background_jobs_lane"),
+        CheckConstraint(
+            "status IN ('queued', 'running', 'succeeded', 'failed', 'cancelled')",
+            name="ck_background_jobs_status",
+        ),
+        Index("ix_background_jobs_claim", "lane", "status", "run_after"),
+        Index(
+            "uq_background_jobs_active_key", "dedupe_key", unique=True,
+            postgresql_where=text("status IN ('queued', 'running')"),
+        ),
+    )
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    user_id: Mapped[int] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"), nullable=False, index=True)
+    lane: Mapped[str] = mapped_column(String(20), nullable=False)
+    kind: Mapped[str] = mapped_column(String(40), nullable=False)
+    status: Mapped[str] = mapped_column(String(20), default="queued", server_default="queued", nullable=False)
+    dedupe_key: Mapped[str | None] = mapped_column(String(100), nullable=True)
+    payload: Mapped[dict[str, Any]] = mapped_column(JSONB, default=dict, server_default=text("'{}'::jsonb"), nullable=False)
+    result: Mapped[dict[str, Any] | None] = mapped_column(JSONB(none_as_null=True), nullable=True)
+    error: Mapped[str | None] = mapped_column(Text, nullable=True)
+    attempts: Mapped[int] = mapped_column(Integer, default=0, server_default="0", nullable=False)
+    max_attempts: Mapped[int] = mapped_column(Integer, default=2, server_default="2", nullable=False)
+    run_after: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now(), nullable=False)
+    lease_token: Mapped[str | None] = mapped_column(String(32), nullable=True)
+    lease_expires_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now(), nullable=False)
+    finished_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
+
+    user: Mapped[User] = relationship(back_populates="background_jobs")
+
+
+class AIUsageEvent(Base):
+    """One AI request. It never stores prompts, documents or answers."""
+
+    __tablename__ = "ai_usage_events"
+    __table_args__ = (
+        CheckConstraint("status IN ('succeeded', 'failed')", name="ck_ai_usage_events_status"),
+        Index("ix_ai_usage_events_user_created", "user_id", "created_at"),
+    )
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    user_id: Mapped[int] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"), nullable=False)
+    feature: Mapped[str] = mapped_column(String(40), nullable=False)
+    provider: Mapped[str] = mapped_column(String(20), nullable=False)
+    model: Mapped[str] = mapped_column(String(100), nullable=False)
+    status: Mapped[str] = mapped_column(String(20), nullable=False)
+    error_code: Mapped[str | None] = mapped_column(String(40), nullable=True)
+    attempts: Mapped[int] = mapped_column(Integer, nullable=False)
+    input_tokens: Mapped[int] = mapped_column(Integer, default=0, server_default="0", nullable=False)
+    output_tokens: Mapped[int] = mapped_column(Integer, default=0, server_default="0", nullable=False)
+    duration_ms: Mapped[int] = mapped_column(Integer, nullable=False)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now(), nullable=False)
+
+    user: Mapped[User] = relationship(back_populates="ai_usage_events")
+
+
+class RateLimitCounter(Base):
+    """Attempts inside one time window. Identities are stored only as keyed hashes."""
+
+    __tablename__ = "rate_limit_counters"
+
+    key: Mapped[str] = mapped_column(String(120), primary_key=True)
+    count: Mapped[int] = mapped_column(Integer, nullable=False)
+    expires_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False, index=True)

@@ -1,4 +1,4 @@
-from fastapi import APIRouter, Depends, HTTPException, status
+from fastapi import APIRouter, Depends, HTTPException, Request, status
 from fastapi.security import OAuth2PasswordRequestForm
 from sqlalchemy import select
 from sqlalchemy.exc import IntegrityError
@@ -11,7 +11,15 @@ from ..security import (
     create_access_token,
     get_current_active_user,
     hash_password,
-    verify_password,
+    verify_login,
+)
+from ..services.rate_limits import (
+    LOGIN_ACCOUNT,
+    LOGIN_ADDRESS,
+    client_address,
+    enforce,
+    forgive,
+    limit_registrations,
 )
 
 
@@ -24,7 +32,8 @@ router = APIRouter(
 @router.post(
     "/register",
     response_model=UserResponse,
-    status_code=status.HTTP_201_CREATED
+    status_code=status.HTTP_201_CREATED,
+    dependencies=[Depends(limit_registrations)]
 )
 def register_user(
     user_data: UserRegister,
@@ -52,7 +61,7 @@ def register_user(
             user_data.password
         ),
         is_active=True,
-        profile=UserProfile()
+        profile=UserProfile(timezone=user_data.timezone)
     )
 
     db.add(new_user)
@@ -75,10 +84,14 @@ def register_user(
     response_model=Token
 )
 def login_user(
+    request: Request,
     form_data: OAuth2PasswordRequestForm = Depends(),
     db: Session = Depends(get_db)
 ):
     normalized_email = form_data.username.lower()
+    address = client_address(request)
+    enforce(db, LOGIN_ADDRESS, address)
+    enforce(db, LOGIN_ACCOUNT, normalized_email)
 
     user = db.scalar(
         select(User).where(
@@ -86,19 +99,15 @@ def login_user(
         )
     )
 
-    if (
-        user is None
-        or user.hashed_password is None
-        or not verify_password(
-            form_data.password,
-            user.hashed_password
-        )
-    ):
+    if not verify_login(form_data.password, user):
         raise HTTPException(
             status_code=status.HTTP_401_UNAUTHORIZED,
             detail="Incorrect email or password",
             headers={"WWW-Authenticate": "Bearer"}
         )
+
+    forgive(db, LOGIN_ADDRESS, address)
+    forgive(db, LOGIN_ACCOUNT, normalized_email)
 
     if not user.is_active:
         raise HTTPException(

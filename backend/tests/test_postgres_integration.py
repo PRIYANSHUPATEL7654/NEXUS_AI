@@ -14,6 +14,7 @@ from app.services.intelligence import cross_module_search
 from app.services.notifications import sync_notifications, unread_count
 from app.work_schemas import WorkProjectCreate, WorkTaskCreate
 from app.routers.work import create_project, create_task
+from tests.database_case import enable_vectors
 
 
 TEST_DB_NAME = os.getenv("TEST_DB_NAME", "")
@@ -26,6 +27,7 @@ class PostgreSQLIntegrationTests(unittest.TestCase):
         if TEST_DB_NAME == DB_NAME or "test" not in TEST_DB_NAME.lower():
             raise RuntimeError("TEST_DB_NAME must differ from DB_NAME and contain the word 'test'")
         cls.engine = create_engine(DATABASE_URL.set(database=TEST_DB_NAME), echo=False)
+        enable_vectors(cls.engine)
         Base.metadata.drop_all(cls.engine)
         Base.metadata.create_all(cls.engine)
 

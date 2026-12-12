@@ -62,7 +62,6 @@ export function DashboardPage() {
     <>
       <header className="page-heading">
         <div><p className="eyebrow">{brief?.local_date} · {brief?.timezone}</p><h1>{brief?.greeting}</h1><p>{brief?.summary}</p></div>
-        <span className="status-pill"><i /> All modules connected</span>
       </header>
 
       <section className="brief-grid" aria-label="Daily brief">
@@ -98,7 +97,7 @@ export function DashboardPage() {
         </div>
 
         <div className="panel ask-panel">
-          <div className="panel-heading"><div><p className="eyebrow">LOCAL ORCHESTRATOR</p><h2>Ask Nexus</h2></div><span className="ai-dot">AI</span></div>
+          <div className="panel-heading"><div><p className="eyebrow">QUICK ANSWERS</p><h2>Ask Nexus</h2></div></div>
           <p className="muted">Ask about today, pending work, learning progress, spending or saved records.</p>
           <form onSubmit={ask}>
             <textarea value={question} onChange={(event) => setQuestion(event.target.value)} placeholder="What should I focus on today?" rows={3} maxLength={2000} />
@@ -106,7 +105,7 @@ export function DashboardPage() {
               <button type="button" onClick={() => setQuestion("What did I spend this month?")}>Monthly spending</button>
               <button type="button" onClick={() => setQuestion("What work is pending?")}>Pending work</button>
             </div>
-            <button className="primary-button full" disabled={asking || question.trim().length < 2}>{asking ? "Reasoning…" : "Ask Nexus"}</button>
+            <button className="primary-button full" disabled={asking || question.trim().length < 2}>{asking ? "Looking up…" : "Ask Nexus"}</button>
           </form>
           {answer && <div className={`answer-box ${answer.intent === "error" ? "error" : ""}`}><p>{answer.answer}</p>{answer.tools_used.length > 0 && <small>Tool: {answer.tools_used.join(", ")} · Run {answer.run_id}</small>}</div>}
         </div>

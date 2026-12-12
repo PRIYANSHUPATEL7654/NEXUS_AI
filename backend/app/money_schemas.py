@@ -4,6 +4,8 @@ from typing import Literal
 
 from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
 
+from .schema_validation import reject_null_fields
+
 
 TransactionType = Literal["expense", "income"]
 MoneyCategory = Literal[
@@ -91,6 +93,10 @@ class MoneyDraftUpdate(BaseModel):
     def reject_empty_update(self):
         if not self.model_fields_set:
             raise ValueError("Provide at least one draft field to update")
+        reject_null_fields(
+            self, "transaction_date", "description", "amount",
+            "transaction_type", "category",
+        )
         return self
 
 

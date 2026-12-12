@@ -1,15 +1,45 @@
+import logging
 import os
+from contextlib import asynccontextmanager
 
-from fastapi import FastAPI
+from fastapi import Depends, FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
+from sqlalchemy import text
+from sqlalchemy.exc import SQLAlchemyError
+from sqlalchemy.orm import Session
 
-from app.routers import auth, files, imports, intelligence, knowledge, learn, money, notifications, profile, users, work
+from app.database import SessionLocal, get_db
+from app.routers import ai, auth, files, imports, intelligence, knowledge, learn, money, notifications, profile, users, work
+from app.services.import_processing import fail_interrupted_imports
+from app.services.jobs import JobWorkers, workers_enabled
+from app.services.passages import queue_missing_passages
+
+
+logger = logging.getLogger(__name__)
+
+
+@asynccontextmanager
+async def lifespan(_: FastAPI):
+    try:
+        with SessionLocal() as db:
+            fail_interrupted_imports(db)
+            queue_missing_passages(db)
+    except SQLAlchemyError:
+        # A sleeping database must not stop the API from starting.
+        logger.exception("Could not check for unfinished work")
+    workers = JobWorkers() if workers_enabled() else None
+    if workers:
+        workers.start()
+    yield
+    if workers:
+        workers.stop()
 
 
 app = FastAPI(
     title="NEXUS AI API",
     description="Backend API for the NEXUS AI ecosystem",
-    version="0.12.0",
+    version="0.14.0",
+    lifespan=lifespan,
 )
 
 allowed_origins = [
@@ -40,6 +70,7 @@ app.include_router(money.router)
 app.include_router(work.router)
 app.include_router(intelligence.router)
 app.include_router(notifications.router)
+app.include_router(ai.router)
 
 
 @app.get("/")
@@ -50,3 +81,13 @@ def read_root():
 @app.get("/health")
 def health_check():
     return {"status": "healthy"}
+
+
+@app.get("/health/ready")
+def readiness_check(db: Session = Depends(get_db)):
+    """Report whether the API can reach its database."""
+    try:
+        db.execute(text("SELECT 1"))
+    except SQLAlchemyError as error:
+        raise HTTPException(status_code=503, detail="Database is unavailable") from error
+    return {"status": "ready"}

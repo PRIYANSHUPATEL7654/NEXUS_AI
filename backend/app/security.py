@@ -1,5 +1,7 @@
 import os
+import secrets
 from datetime import datetime, timedelta, timezone
+from functools import cache
 
 import jwt
 from dotenv import load_dotenv
@@ -46,6 +48,19 @@ def verify_password(
         plain_password,
         hashed_password
     )
+
+
+@cache
+def _unknown_user_hash() -> str:
+    return password_hash.hash(secrets.token_hex(16))
+
+
+def verify_login(plain_password: str, user: User | None) -> bool:
+    """Check a password, taking the same time when the account does not exist."""
+    if user is None or user.hashed_password is None:
+        verify_password(plain_password, _unknown_user_hash())
+        return False
+    return verify_password(plain_password, user.hashed_password)
 
 
 def create_access_token(

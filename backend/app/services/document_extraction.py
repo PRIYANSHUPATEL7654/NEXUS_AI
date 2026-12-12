@@ -5,6 +5,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 import pypdfium2 as pdfium
+import pypdfium2.raw as pdfium_raw
 import pytesseract
 from docx import Document
 from openpyxl import load_workbook
@@ -12,13 +13,22 @@ from PIL import Image
 from pypdf import PdfReader
 from pytesseract import TesseractNotFoundError
 
+from .spreadsheets import MAX_COLUMNS, MAX_FILLED_ROWS, MAX_TOTAL_ROWS
+from .upload_limits import (
+    UploadLimitError,
+    check_image_pixels,
+    check_ocr_pages,
+    enforce_upload_limits,
+)
+
 
 TESSERACT_CMD = os.getenv("TESSERACT_CMD")
 if TESSERACT_CMD:
     pytesseract.pytesseract.tesseract_cmd = TESSERACT_CMD
 
-MAX_SPREADSHEET_ROWS = 20_000
+MAX_SPREADSHEET_ROWS = MAX_FILLED_ROWS
 MIN_NATIVE_PDF_TEXT_CHARACTERS = 40
+PDF_RENDER_SCALE = 2.0
 
 
 class DocumentExtractionError(RuntimeError):
@@ -48,40 +58,53 @@ def _ocr_image(image: Image.Image) -> str:
         ) from error
 
 
+def _ocr_pdf_page(page: pdfium.PdfPage) -> str:
+    width, height = page.get_size()
+    check_image_pixels(width * PDF_RENDER_SCALE, height * PDF_RENDER_SCALE)
+    # Rendering decodes embedded images at their full size, whatever the page size.
+    for image in page.get_objects(filter=[pdfium_raw.FPDF_PAGEOBJ_IMAGE]):
+        check_image_pixels(*image.get_px_size())
+    return _ocr_image(page.render(scale=PDF_RENDER_SCALE).to_pil())
+
+
 def _extract_pdf(file_path: Path) -> ExtractionResult:
     try:
         reader = PdfReader(str(file_path))
-        rendered_pdf = pdfium.PdfDocument(str(file_path))
+        page_count = len(reader.pages)
     except Exception as error:
         raise DocumentExtractionError("The PDF could not be opened") from error
 
-    pages: list[str] = []
-    ocr_pages: list[int] = []
+    page_texts = [(page.extract_text() or "").strip() for page in reader.pages]
+    ocr_indexes = [
+        index for index, text in enumerate(page_texts)
+        if len(text) < MIN_NATIVE_PDF_TEXT_CHARACTERS
+    ]
+    # Checked before any OCR starts, so an oversized scan costs no OCR time.
+    check_ocr_pages(len(ocr_indexes))
 
-    try:
-        for index, page in enumerate(reader.pages):
-            native_text = (page.extract_text() or "").strip()
+    if ocr_indexes:
+        try:
+            rendered_pdf = pdfium.PdfDocument(str(file_path))
+        except Exception as error:
+            raise DocumentExtractionError("The PDF could not be opened") from error
+        try:
+            for index in ocr_indexes:
+                try:
+                    page_texts[index] = _ocr_pdf_page(rendered_pdf[index]) or page_texts[index]
+                except (DocumentExtractionError, UploadLimitError):
+                    raise
+                except Exception as error:
+                    raise DocumentExtractionError(
+                        f"OCR failed for PDF page {index + 1}"
+                    ) from error
+        finally:
+            rendered_pdf.close()
 
-            if len(native_text) >= MIN_NATIVE_PDF_TEXT_CHARACTERS:
-                pages.append(f"--- Page {index + 1} ---\n{native_text}")
-                continue
-
-            try:
-                bitmap = rendered_pdf[index].render(scale=2.0)
-                image = bitmap.to_pil()
-                ocr_text = _ocr_image(image)
-            except DocumentExtractionError:
-                raise
-            except Exception as error:
-                raise DocumentExtractionError(
-                    f"OCR failed for PDF page {index + 1}"
-                ) from error
-
-            ocr_pages.append(index + 1)
-            combined = ocr_text or native_text
-            pages.append(f"--- Page {index + 1} ---\n{combined}")
-    finally:
-        rendered_pdf.close()
+    ocr_pages = [index + 1 for index in ocr_indexes]
+    pages = [
+        f"--- Page {number} ---\n{text}"
+        for number, text in enumerate(page_texts, start=1)
+    ]
 
     text = _clean_text(pages)
     if not text:
@@ -98,8 +121,8 @@ def _extract_pdf(file_path: Path) -> ExtractionResult:
     return ExtractionResult(
         text=text,
         extraction_method=method,
-        item_count=len(reader.pages),
-        page_count=len(reader.pages),
+        item_count=page_count,
+        page_count=page_count,
         warnings=warnings,
     )
 
@@ -154,12 +177,19 @@ def _extract_xlsx(file_path: Path) -> ExtractionResult:
 
     lines: list[str] = []
     row_count = 0
+    scanned_rows = 0
     warnings: list[str] = []
 
     try:
         for worksheet in workbook.worksheets:
             lines.append(f"--- Sheet: {worksheet.title} ---")
-            for row in worksheet.iter_rows(values_only=True):
+            for row in worksheet.iter_rows(max_col=MAX_COLUMNS, values_only=True):
+                scanned_rows += 1
+                if scanned_rows > MAX_TOTAL_ROWS:
+                    warnings.append(
+                        f"Extraction stopped after {MAX_TOTAL_ROWS} rows, including empty ones"
+                    )
+                    break
                 if row_count >= MAX_SPREADSHEET_ROWS:
                     warnings.append(
                         f"Extraction stopped after {MAX_SPREADSHEET_ROWS} spreadsheet rows"
@@ -169,7 +199,7 @@ def _extract_xlsx(file_path: Path) -> ExtractionResult:
                 if any(value.strip() for value in values):
                     lines.append(" | ".join(values))
                     row_count += 1
-            if row_count >= MAX_SPREADSHEET_ROWS:
+            if row_count >= MAX_SPREADSHEET_ROWS or scanned_rows > MAX_TOTAL_ROWS:
                 break
     finally:
         workbook.close()
@@ -235,7 +265,14 @@ def _extract_plain_text(file_path: Path, extension: str) -> ExtractionResult:
 def extract_document(file_path: Path, extension: str) -> ExtractionResult:
     """Dispatch one already-validated upload to its format-specific extractor."""
     normalized_extension = extension.lower()
+    try:
+        enforce_upload_limits(file_path, normalized_extension)
+        return _dispatch(file_path, normalized_extension)
+    except UploadLimitError as error:
+        raise DocumentExtractionError(str(error)) from error
 
+
+def _dispatch(file_path: Path, normalized_extension: str) -> ExtractionResult:
     if normalized_extension == ".pdf":
         return _extract_pdf(file_path)
     if normalized_extension in {".png", ".jpg", ".jpeg"}:

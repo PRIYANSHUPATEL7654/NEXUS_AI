@@ -4,6 +4,8 @@ from typing import Literal
 
 from pydantic import BaseModel, ConfigDict, Field, model_validator
 
+from .schema_validation import reject_null_fields
+
 
 ProjectStatus = Literal["planned", "in_progress", "blocked", "completed", "cancelled"]
 TaskStatus = Literal["backlog", "planned", "in_progress", "blocked", "completed", "cancelled"]
@@ -28,6 +30,7 @@ class WorkProjectUpdate(BaseModel):
     def reject_empty(self):
         if not self.model_fields_set:
             raise ValueError("Provide at least one project field")
+        reject_null_fields(self, "title", "status")
         return self
 
 
@@ -82,6 +85,10 @@ class WorkTaskUpdate(BaseModel):
     def reject_empty(self):
         if not self.model_fields_set:
             raise ValueError("Provide at least one task field")
+        reject_null_fields(
+            self, "title", "status", "priority", "complexity",
+            "estimated_minutes_low", "estimated_minutes_high", "dependencies",
+        )
         if self.estimated_minutes_low is not None and self.estimated_minutes_high is not None:
             if self.estimated_minutes_high < self.estimated_minutes_low:
                 raise ValueError("estimated_minutes_high must be at least estimated_minutes_low")
@@ -144,6 +151,10 @@ class WorkTaskDraftUpdate(BaseModel):
     def reject_empty(self):
         if not self.model_fields_set:
             raise ValueError("Provide at least one draft field")
+        reject_null_fields(
+            self, "title", "priority", "complexity",
+            "estimated_minutes_low", "estimated_minutes_high",
+        )
         return self
 
 

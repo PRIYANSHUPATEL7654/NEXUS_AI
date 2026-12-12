@@ -1,4 +1,5 @@
 import type { AskResponse, DailyBrief, IntelligenceSearchResponse, Recommendation, User, UserProfile } from "../types";
+import { browserTimezone } from "../lib/dates";
 
 const API_BASE_URL = (import.meta.env.VITE_API_BASE_URL || "http://127.0.0.1:8000").replace(/\/$/, "");
 
@@ -75,7 +76,7 @@ export const api = {
     });
   },
   register: (payload: { name: string; email: string; age: number; password: string }) =>
-    request<User>("/auth/register", { method: "POST", body: JSON.stringify(payload) }),
+    request<User>("/auth/register", { method: "POST", body: JSON.stringify({ ...payload, timezone: browserTimezone() }) }),
   me: (token: string) => request<User>("/auth/me", {}, token),
   dailyBrief: (token: string) => request<DailyBrief>("/intelligence/daily-brief", {}, token),
   recommendations: (token: string) =>

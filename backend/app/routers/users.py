@@ -1,11 +1,18 @@
+import logging
+
 from fastapi import APIRouter, Depends, HTTPException, Response, status
+from sqlalchemy import select
 from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session
 
 from ..database import get_db
-from ..models import User
+from ..models import StoredFile, User
 from ..schemas import UserResponse, UserUpdate
 from ..security import get_current_active_user
+from ..services.file_storage import delete_storage_file
+
+
+logger = logging.getLogger(__name__)
 
 
 router = APIRouter(
@@ -103,8 +110,21 @@ def delete_user(
 ):
     require_own_profile(user_id, current_user)
 
+    storage_paths = list(db.scalars(
+        select(StoredFile.storage_path).where(
+            StoredFile.user_id == current_user.id
+        )
+    ).all())
+
     db.delete(current_user)
     db.commit()
+
+    # The account is already gone, so one unreadable file must not fail the request.
+    for storage_path in storage_paths:
+        try:
+            delete_storage_file(storage_path)
+        except (OSError, RuntimeError):
+            logger.exception("Could not remove a file after account deletion")
 
     return Response(
         status_code=status.HTTP_204_NO_CONTENT

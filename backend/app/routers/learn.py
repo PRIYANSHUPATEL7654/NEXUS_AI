@@ -68,7 +68,7 @@ def list_goals(goal_status: str | None = Query(default=None, alias="status"), db
         if goal_status not in {"active", "paused", "completed"}:
             raise HTTPException(status_code=422, detail="Invalid goal status")
         statement = statement.where(LearningGoal.status == goal_status)
-    return list(db.scalars(statement.order_by(LearningGoal.priority, LearningGoal.created_at.desc())).all())
+    return list(db.scalars(statement.order_by(LearningGoal.priority.desc(), LearningGoal.created_at.desc())).all())
 
 
 @router.get("/goals/{goal_id}", response_model=LearningGoalResponse)

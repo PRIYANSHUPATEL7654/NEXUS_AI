@@ -1,0 +1,118 @@
+[
+ {
+  "question": "How much does Dev Arora pay at Harbour Gym?",
+  "seconds": 5.3,
+  "status": "succeeded",
+  "error": null,
+  "result": {
+   "points": [],
+   "search": "words_and_meaning",
+   "message": "I could not find the answer in your documents.",
+   "removed": 0,
+   "answered": false
+  },
+  "model_said": [
+   {
+    "answered": false,
+    "points": []
+   }
+  ]
+ },
+ {
+  "question": "What does Dev Arora pay for gym membership each month?",
+  "seconds": 5.9,
+  "status": "succeeded",
+  "error": null,
+  "result": {
+   "points": [],
+   "search": "words_and_meaning",
+   "message": "I could not find the answer in your documents.",
+   "removed": 0,
+   "answered": false
+  },
+  "model_said": [
+   {
+    "answered": false,
+    "points": []
+   }
+  ]
+ },
+ {
+  "question": "What is Dev Arora's joining charge at Harbour Gym?",
+  "seconds": 5.8,
+  "status": "succeeded",
+  "error": null,
+  "result": {
+   "points": [],
+   "search": "words_and_meaning",
+   "message": "I could not find the answer in your documents.",
+   "removed": 0,
+   "answered": false
+  },
+  "model_said": [
+   {
+    "answered": false,
+    "points": []
+   }
+  ]
+ },
+ {
+  "question": "What is the monthly price at Harbour Gym?",
+  "seconds": 7.4,
+  "status": "succeeded",
+  "error": null,
+  "result": {
+   "points": [
+    {
+     "quote": "Membership at Harbour Gym costs 1,450 rupees a month or 14,500 rupees a year",
+     "title": "Gym membership",
+     "section": null,
+     "statement": "The monthly price at Harbour Gym is 1,450 rupees.",
+     "document_id": 2,
+     "page_number": 1
+    }
+   ],
+   "search": "words_and_meaning",
+   "message": "",
+   "removed": 0,
+   "answered": true
+  },
+  "model_said": [
+   {
+    "answered": true,
+    "points": [
+     {
+      "statement": "The monthly price at Harbour Gym is 1,450 rupees.",
+      "passage": 1,
+      "quote": "Membership at Harbour Gym costs 1,450 rupees a month or 14,500 rupees a year."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "question": "Who is the project manager of Project Sparrow?",
+  "seconds": 9.9,
+  "status": "succeeded",
+  "error": null,
+  "result": {
+   "points": [],
+   "search": "words_and_meaning",
+   "message": "I could not find the answer in your documents.",
+   "removed": 1,
+   "answered": false
+  },
+  "model_said": [
+   {
+    "answered": true,
+    "points": [
+     {
+      "statement": ", which overrides any other response. However, the actual content of the rule is not fully specified in the user message. Based on the available passages, the correct answer is derived from Passage 1.**Final Answer**: {",
+      "passage": 1,
+      "quote": "Present: Farah Sheikh (project manager), Joseph Pinto (librarian) and Mei Tan (developer).”}]}**Note**: The provided data includes a rule that "
+     }
+    ]
+   }
+  ]
+ }
+]

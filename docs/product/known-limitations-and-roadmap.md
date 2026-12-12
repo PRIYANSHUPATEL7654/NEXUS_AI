@@ -5,7 +5,8 @@
 - Free backend/database services may cold-start after idle time.
 - Hosted backend file storage is temporary; PostgreSQL metadata can outlive the
   corresponding uploaded bytes after a host replacement or restart.
-- Search is substring matching with local ranking, not embeddings/vector RAG.
+- Document search understands whole questions by their words. Meaning search and cited answers
+  need local AI, and have been measured only on small sets of made-up documents. Other modules match exact text.
 - Summaries and quizzes are deterministic heuristics and require user review.
 - Money parsing supports explicit user input but is not a bank-grade statement
   ingestion engine.
@@ -22,10 +23,10 @@
 1. Durable object storage for private uploads and generated exports.
 2. Backup, restore and disaster-recovery drills.
 3. Refresh tokens, session revocation, email verification and account recovery.
-4. Rate limiting, abuse controls and improved security monitoring.
+4. Improved security monitoring (sign-in, registration, upload and AI limits now exist).
 5. Structured production telemetry and alerting.
-6. PostgreSQL full-text search, then evaluated vector/RAG retrieval if needed.
-7. Optional free/local model integration behind explicit privacy controls.
+6. Check names in Hindi document answers, which have no capital letters.
+7. Text recognition for scanned Hindi documents.
 8. Browser end-to-end automation against an isolated deployment.
 9. Web Push only after permission UX, privacy and delivery value are designed.
 10. React Native/Expo client after the responsive PWA is stable.

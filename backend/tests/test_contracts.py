@@ -11,8 +11,8 @@ from app.models import Notification
 class ContractTests(unittest.TestCase):
     def test_models_openapi_and_migration_head(self):
         configure_mappers()
-        self.assertEqual(app.version, "0.12.0")
-        self.assertEqual(ScriptDirectory.from_config(Config("alembic.ini")).get_heads(), ["20260912_12"])
+        self.assertEqual(app.version, "0.14.0")
+        self.assertEqual(ScriptDirectory.from_config(Config("alembic.ini")).get_heads(), ["20261212_14"])
         self.assertEqual(
             {column.name for column in Notification.__table__.columns},
             {"id", "user_id", "kind", "module", "title", "message", "severity", "route", "is_read", "dedupe_key", "created_at", "read_at"},
@@ -66,6 +66,8 @@ class ContractTests(unittest.TestCase):
             ("post", "/notifications/sync"), ("get", "/notifications"), ("get", "/notifications/unread-count"),
             ("patch", "/notifications/{notification_id}/read"), ("post", "/notifications/read-all"),
             ("delete", "/notifications/{notification_id}"),
+            ("get", "/ai/status"), ("put", "/ai/consent"), ("delete", "/ai/consent"), ("post", "/ai/check"),
+            ("get", "/ai/jobs/{job_id}"), ("get", "/ai/usage"),
         }
         missing = sorted((method, path) for method, path in operations if path not in paths or method not in paths[path])
         self.assertEqual(missing, [])

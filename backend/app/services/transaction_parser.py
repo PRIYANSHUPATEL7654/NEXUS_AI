@@ -32,6 +32,22 @@ CATEGORY_KEYWORDS = {
 }
 
 
+PAGE_MARKER_PATTERN = re.compile(r"^---\s*(?:Page\s+\d+|Sheet:.*)\s*---$", re.IGNORECASE)
+
+
+def _keyword_pattern(keyword: str) -> str:
+    # Statements glue merchant names to other text (AMAZONPAY, SWIGGY8023), so
+    # longer keywords may start a word. Short ones must be the whole word.
+    ending = "" if len(keyword) >= 6 else r"(?:s|es)?(?![a-z])"
+    return rf"(?<![a-z]){re.escape(keyword)}{ending}"
+
+
+CATEGORY_PATTERNS = {
+    category: re.compile("|".join(_keyword_pattern(keyword) for keyword in sorted(keywords)))
+    for category, keywords in CATEGORY_KEYWORDS.items()
+}
+
+
 @dataclass(frozen=True)
 class ParsedTransaction:
     transaction_date: date
@@ -49,9 +65,16 @@ class ParseResult:
     warnings: list[str]
 
 
+def looks_like_income(description: str) -> bool:
+    return bool(set(re.findall(r"[a-z]+", description.lower())) & INCOME_WORDS)
+
+
 def _split_entries(text: str) -> list[str]:
     normalized = text.replace("\r", "\n")
-    parts = re.split(r"\n+|;", normalized)
+    parts = [
+        part for part in re.split(r"\n+|;", normalized)
+        if not PAGE_MARKER_PATTERN.match(part.strip())
+    ]
     return [part.strip(" -•\t") for part in parts if part.strip(" -•\t")]
 
 
@@ -72,13 +95,11 @@ def _parse_date(entry: str, today: date) -> tuple[date, bool]:
     return today, False
 
 
-def _category(entry: str, transaction_type: str) -> tuple[str, bool]:
+def _category(entry: str) -> tuple[str, bool]:
     lowered = entry.lower()
-    for category, keywords in CATEGORY_KEYWORDS.items():
-        if any(keyword in lowered for keyword in keywords):
+    for category, pattern in CATEGORY_PATTERNS.items():
+        if pattern.search(lowered):
             return category, True
-    if transaction_type == "income":
-        return "Other", False
     return "Other", False
 
 
@@ -117,9 +138,9 @@ def parse_transaction_text(text: str, today: date | None = None) -> ParseResult:
             continue
 
         lowered_words = set(re.findall(r"[a-z]+", entry.lower()))
-        transaction_type = "income" if lowered_words & INCOME_WORDS else "expense"
+        transaction_type = "income" if looks_like_income(entry) else "expense"
         transaction_date, found_date = _parse_date(entry, reference_date)
-        category, found_category = _category(entry, transaction_type)
+        category, found_category = _category(entry)
         warnings: list[str] = []
         confidence = Decimal("0.55")
         if found_date:

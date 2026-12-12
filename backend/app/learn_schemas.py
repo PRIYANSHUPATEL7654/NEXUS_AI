@@ -3,6 +3,8 @@ from typing import Literal
 
 from pydantic import BaseModel, ConfigDict, Field, model_validator
 
+from .schema_validation import reject_null_fields
+
 
 GoalStatus = Literal["active", "paused", "completed"]
 TopicStatus = Literal["not_started", "in_progress", "mastered"]
@@ -26,6 +28,7 @@ class LearningGoalUpdate(BaseModel):
     def reject_empty_update(self):
         if not self.model_fields_set:
             raise ValueError("Provide at least one field to update")
+        reject_null_fields(self, "title", "status", "priority")
         return self
 
 
@@ -62,6 +65,7 @@ class LearningTopicUpdate(BaseModel):
     def reject_empty_update(self):
         if not self.model_fields_set:
             raise ValueError("Provide at least one field to update")
+        reject_null_fields(self, "title", "status", "target_level")
         return self
 
 

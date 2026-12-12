@@ -3,12 +3,14 @@ from decimal import Decimal
 
 from fastapi import APIRouter, Depends, HTTPException, Query, Response, status
 from sqlalchemy import select
+from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session, selectinload
 
 from ..database import get_db
 from ..models import ImportJob, User, WorkPlanImport, WorkProject, WorkTask, WorkTaskDraft
 from ..security import get_current_active_user
 from ..services.work_plan_parser import parse_work_plan
+from ..services.user_time import user_today
 from ..work_schemas import (
     WorkDashboardResponse, WorkPlanApprovalResponse, WorkPlanApprove,
     WorkPlanImportCreate, WorkPlanImportDetail, WorkPlanImportResponse,
@@ -35,10 +37,13 @@ def owned_task(task_id: int, user_id: int, db: Session) -> WorkTask:
     return task
 
 
-def owned_plan(plan_id: int, user_id: int, db: Session, with_drafts: bool = False) -> WorkPlanImport:
+def owned_plan(plan_id: int, user_id: int, db: Session, with_drafts: bool = False, lock: bool = False) -> WorkPlanImport:
     statement = select(WorkPlanImport).where(WorkPlanImport.id == plan_id, WorkPlanImport.user_id == user_id)
     if with_drafts:
         statement = statement.options(selectinload(WorkPlanImport.drafts))
+    if lock:
+        # Serialize approval and cancellation so one plan cannot be applied twice.
+        statement = statement.with_for_update()
     plan = db.scalar(statement)
     if plan is None:
         raise HTTPException(status_code=404, detail="Work plan import not found")
@@ -173,6 +178,8 @@ def create_work_plan_from_job(
     if job.status != "awaiting_review" or not job.extracted_text:
         raise HTTPException(status_code=409, detail="Extracted work text must be awaiting review")
     existing = db.scalar(select(WorkPlanImport).where(WorkPlanImport.import_job_id == job.id))
+    if existing is not None and existing.status == "awaiting_review":
+        return {**WorkPlanImportResponse.model_validate(existing).model_dump(), "drafts": existing.drafts}
     if existing is not None:
         raise HTTPException(status_code=409, detail=f"Work plan already exists. Plan ID: {existing.id}")
     if payload.project_id is not None:
@@ -192,7 +199,11 @@ def create_work_plan_from_job(
         assumptions=parsed.assumptions, warnings=job.warnings + parsed.warnings,
     )
     db.add(plan)
-    db.flush()
+    try:
+        db.flush()
+    except IntegrityError as error:
+        db.rollback()
+        raise HTTPException(status_code=409, detail="This file is already being imported") from error
     drafts = [WorkTaskDraft(
         user_id=current_user.id, plan_import_id=plan.id,
         title=item.title, description=item.description, priority=item.priority,
@@ -258,7 +269,7 @@ def delete_work_draft(draft_id: int, db: Session = Depends(get_db), current_user
 
 @router.post("/imports/{plan_id}/approve", response_model=WorkPlanApprovalResponse)
 def approve_work_plan(plan_id: int, payload: WorkPlanApprove, db: Session = Depends(get_db), current_user: User = Depends(get_current_active_user)):
-    plan = owned_plan(plan_id, current_user.id, db, with_drafts=True)
+    plan = owned_plan(plan_id, current_user.id, db, with_drafts=True, lock=True)
     if plan.status != "awaiting_review":
         raise HTTPException(status_code=409, detail="Only awaiting-review work plans can be approved")
     if not plan.drafts:
@@ -301,7 +312,7 @@ def approve_work_plan(plan_id: int, payload: WorkPlanApprove, db: Session = Depe
 
 @router.post("/imports/{plan_id}/cancel", response_model=WorkPlanImportResponse)
 def cancel_work_plan(plan_id: int, db: Session = Depends(get_db), current_user: User = Depends(get_current_active_user)):
-    plan = owned_plan(plan_id, current_user.id, db, with_drafts=True)
+    plan = owned_plan(plan_id, current_user.id, db, with_drafts=True, lock=True)
     if plan.status != "awaiting_review":
         raise HTTPException(status_code=409, detail="Only awaiting-review work plans can be cancelled")
     for draft in list(plan.drafts):
@@ -341,7 +352,7 @@ def project_estimate(project_id: int, db: Session = Depends(get_db), current_use
 def work_dashboard(db: Session = Depends(get_db), current_user: User = Depends(get_current_active_user)):
     projects = list(db.scalars(select(WorkProject).where(WorkProject.user_id == current_user.id)).all())
     tasks = list(db.scalars(select(WorkTask).where(WorkTask.user_id == current_user.id)).all())
-    today = date.today()
+    today = user_today(current_user)
     pending = [task for task in tasks if task.status not in {"completed", "cancelled"}]
     return {
         "total_projects": len(projects),

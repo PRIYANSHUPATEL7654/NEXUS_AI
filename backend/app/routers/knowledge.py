@@ -4,10 +4,11 @@ from pathlib import Path
 
 from fastapi import APIRouter, Depends, HTTPException, Query, Response, status
 from fastapi.responses import StreamingResponse
-from sqlalchemy import select
+from sqlalchemy import select, update
 from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session
 
+from ..ai.documents import queue_embeddings
 from ..database import get_db
 from ..knowledge_schemas import (
     KnowledgeDocumentCreate,
@@ -17,8 +18,9 @@ from ..knowledge_schemas import (
     KnowledgeSummaryResponse,
     KnowledgeTextResponse,
 )
-from ..models import ImportJob, KnowledgeDocument, KnowledgeSummary, User
+from ..models import BackgroundJob, ImportJob, KnowledgeDocument, KnowledgeSummary, User
 from ..security import get_current_active_user
+from ..services.passages import index_document
 from ..services.pdf_export import create_summary_pdf
 from ..services.summarization import SummarizationError, summarize_text
 
@@ -93,6 +95,7 @@ def create_document_from_import(
         page_count=job.page_count,
     )
     db.add(document)
+    index_document(db, document)
     job.status = "completed"
     job.file.processing_status = "completed"
     job.file.failure_reason = None
@@ -106,6 +109,7 @@ def create_document_from_import(
             status_code=status.HTTP_409_CONFLICT,
             detail="This import has already been added to Nexus Knowledge",
         ) from error
+    queue_embeddings(db, current_user)
     return document
 
 
@@ -160,6 +164,11 @@ def delete_document(
         document.import_job.status = "awaiting_review"
         document.import_job.file.processing_status = "awaiting_review"
     db.delete(document)
+    # Saved answers may quote this document, so they go with it.
+    db.execute(update(BackgroundJob).where(
+        BackgroundJob.user_id == current_user.id, BackgroundJob.kind == "document_question",
+        BackgroundJob.finished_at.is_not(None),
+    ).values(result=None, payload={}))
     db.commit()
     return Response(status_code=status.HTTP_204_NO_CONTENT)
 

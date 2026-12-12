@@ -7,6 +7,7 @@ from decimal import Decimal
 from fastapi import APIRouter, Depends, HTTPException, Query, Response, status
 from fastapi.responses import StreamingResponse
 from sqlalchemy import select
+from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session, selectinload
 
 from ..database import get_db
@@ -22,15 +23,19 @@ from ..services.file_storage import resolve_storage_path
 from ..services.money_duplicates import find_possible_duplicate, transaction_fingerprint
 from ..services.money_file_parser import parse_money_file
 from ..services.transaction_parser import parse_transaction_text
+from ..services.user_time import user_today
 
 
 router = APIRouter(prefix="/money", tags=["Money"])
 
 
-def owned_batch(batch_id: int, user_id: int, db: Session, with_drafts: bool = False) -> MoneyImportBatch:
+def owned_batch(batch_id: int, user_id: int, db: Session, with_drafts: bool = False, lock: bool = False) -> MoneyImportBatch:
     statement = select(MoneyImportBatch).where(MoneyImportBatch.id == batch_id, MoneyImportBatch.user_id == user_id)
     if with_drafts:
         statement = statement.options(selectinload(MoneyImportBatch.drafts))
+    if lock:
+        # Serialize approval and cancellation so one batch cannot be applied twice.
+        statement = statement.with_for_update()
     batch = db.scalar(statement)
     if batch is None:
         raise HTTPException(status_code=404, detail="Money import batch not found")
@@ -161,7 +166,7 @@ def delete_transaction(transaction_id: int, db: Session = Depends(get_db), curre
 @router.post("/imports/pasted-text", response_model=MoneyBatchDetail, status_code=status.HTTP_201_CREATED)
 def import_pasted_text(payload: PastedTransactionImportCreate, db: Session = Depends(get_db), current_user: User = Depends(get_current_active_user)):
     try:
-        parsed = parse_transaction_text(payload.text)
+        parsed = parse_transaction_text(payload.text, user_today(current_user))
     except ValueError as error:
         raise HTTPException(status_code=422, detail=str(error)) from error
     batch = MoneyImportBatch(
@@ -206,13 +211,15 @@ def import_money_file(
     if job.status != "awaiting_review":
         raise HTTPException(status_code=409, detail="File extraction must be awaiting review")
     existing_batch = db.scalar(select(MoneyImportBatch).where(MoneyImportBatch.import_job_id == job.id))
+    if existing_batch is not None and existing_batch.status == "awaiting_review":
+        return batch_detail(existing_batch, list(existing_batch.drafts))
     if existing_batch is not None:
         raise HTTPException(status_code=409, detail=f"Money batch already exists. Batch ID: {existing_batch.id}")
     stored_file = db.scalar(select(StoredFile).where(StoredFile.id == job.file_id, StoredFile.user_id == current_user.id))
     if stored_file is None:
         raise HTTPException(status_code=404, detail="Source file not found")
     try:
-        parsed = parse_money_file(resolve_storage_path(stored_file.storage_path), stored_file.extension)
+        parsed = parse_money_file(resolve_storage_path(stored_file.storage_path), stored_file.extension, user_today(current_user))
     except ValueError as error:
         raise HTTPException(status_code=422, detail=str(error)) from error
 
@@ -222,7 +229,11 @@ def import_money_file(
         default_currency=payload.default_currency, warnings=job.warnings + parsed.warnings,
     )
     db.add(batch)
-    db.flush()
+    try:
+        db.flush()
+    except IntegrityError as error:
+        db.rollback()
+        raise HTTPException(status_code=409, detail="This file is already being imported") from error
     seen: set[str] = set()
     drafts: list[MoneyTransactionDraft] = []
     for item in parsed.transactions:
@@ -291,7 +302,7 @@ def delete_draft(draft_id: int, db: Session = Depends(get_db), current_user: Use
 
 @router.post("/imports/{batch_id}/approve", response_model=MoneyBatchApprovalResponse)
 def approve_batch(batch_id: int, payload: MoneyBatchApprove, db: Session = Depends(get_db), current_user: User = Depends(get_current_active_user)):
-    batch = owned_batch(batch_id, current_user.id, db, with_drafts=True)
+    batch = owned_batch(batch_id, current_user.id, db, with_drafts=True, lock=True)
     if batch.status != "awaiting_review":
         raise HTTPException(status_code=409, detail="Only awaiting-review batches can be approved")
     if not batch.drafts:
@@ -332,7 +343,7 @@ def approve_batch(batch_id: int, payload: MoneyBatchApprove, db: Session = Depen
 
 @router.post("/imports/{batch_id}/cancel", response_model=MoneyBatchResponse)
 def cancel_batch(batch_id: int, db: Session = Depends(get_db), current_user: User = Depends(get_current_active_user)):
-    batch = owned_batch(batch_id, current_user.id, db, with_drafts=True)
+    batch = owned_batch(batch_id, current_user.id, db, with_drafts=True, lock=True)
     if batch.status != "awaiting_review":
         raise HTTPException(status_code=409, detail="Only awaiting-review batches can be cancelled")
     for draft in list(batch.drafts):

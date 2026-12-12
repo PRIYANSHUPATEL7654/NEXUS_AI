@@ -2,9 +2,8 @@ import { useCallback, useEffect, useState, type FormEvent, type ReactNode } from
 
 import { notificationApi } from "../api/modules";
 import { useAuth } from "../auth/AuthContext";
+import type { RouteKey } from "../lib/route";
 import type { Notification } from "../types";
-
-export type RouteKey = "dashboard" | "knowledge" | "learn" | "money" | "work" | "intelligence" | "search" | "profile";
 
 type ModuleIcon = "today" | "knowledge" | "learn" | "money" | "work" | "intelligence";
 
@@ -90,7 +89,7 @@ export function Shell({ route, children }: { route: RouteKey; children: ReactNod
 
   return (
     <div className="app-shell">
-      <a className="skip-link" href="#main-content">Skip to main content</a>
+      <a className="skip-link" href="#main-content" onClick={(event)=>{event.preventDefault();document.getElementById("main-content")?.focus();}}>Skip to main content</a>
       <aside className="sidebar">
         <a className="brand-lockup sidebar-brand" href="#/dashboard"><span className="brand-mark">N</span><span>NEXUS AI</span></a>
         <nav className="main-nav" aria-label="Main navigation">
