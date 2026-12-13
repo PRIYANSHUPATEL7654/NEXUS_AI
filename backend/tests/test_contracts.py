@@ -11,8 +11,8 @@ from app.models import Notification
 class ContractTests(unittest.TestCase):
     def test_models_openapi_and_migration_head(self):
         configure_mappers()
-        self.assertEqual(app.version, "0.14.0")
-        self.assertEqual(ScriptDirectory.from_config(Config("alembic.ini")).get_heads(), ["20261212_14"])
+        self.assertEqual(app.version, "0.15.0")
+        self.assertEqual(ScriptDirectory.from_config(Config("alembic.ini")).get_heads(), ["20261213_15"])
         self.assertEqual(
             {column.name for column in Notification.__table__.columns},
             {"id", "user_id", "kind", "module", "title", "message", "severity", "route", "is_read", "dedupe_key", "created_at", "read_at"},
@@ -67,7 +67,18 @@ class ContractTests(unittest.TestCase):
             ("patch", "/notifications/{notification_id}/read"), ("post", "/notifications/read-all"),
             ("delete", "/notifications/{notification_id}"),
             ("get", "/ai/status"), ("put", "/ai/consent"), ("delete", "/ai/consent"), ("post", "/ai/check"),
-            ("get", "/ai/jobs/{job_id}"), ("get", "/ai/usage"),
+            ("get", "/ai/jobs/{job_id}"), ("get", "/ai/usage"), ("post", "/ai/jobs/{job_id}/cancel"),
+            ("get", "/ai/documents"), ("post", "/ai/documents/ask"), ("post", "/ai/documents/compare"),
+            ("post", "/ai/documents/{document_id}/summary"), ("post", "/ai/documents/{document_id}/details"),
+            ("patch", "/knowledge/documents/{document_id}"), ("get", "/knowledge/documents/{document_id}/parts"),
+            ("get", "/knowledge/documents/{document_id}/related"), ("get", "/knowledge/documents/{document_id}/details"),
+            ("get", "/knowledge/documents/{document_id}/compare/{other_id}"), ("patch", "/knowledge/details/{detail_id}"),
+            ("get", "/knowledge/collections"), ("post", "/knowledge/collections"),
+            ("delete", "/knowledge/collections/{collection_id}"),
+            ("put", "/knowledge/collections/{collection_id}/documents/{document_id}"),
+            ("delete", "/knowledge/collections/{collection_id}/documents/{document_id}"),
+            ("get", "/knowledge/answers"), ("post", "/knowledge/answers"), ("delete", "/knowledge/answers/{answer_id}"),
+            ("delete", "/knowledge/summaries/{summary_id}"),
         }
         missing = sorted((method, path) for method, path in operations if path not in paths or method not in paths[path])
         self.assertEqual(missing, [])

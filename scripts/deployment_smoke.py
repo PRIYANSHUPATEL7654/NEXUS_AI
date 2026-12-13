@@ -53,8 +53,8 @@ def main() -> None:
     print("PASS API health")
 
     schema = json.loads(get(f"{api}/openapi.json", "application/json"))
-    if schema.get("info", {}).get("version") != "0.14.0":
-        raise RuntimeError("Deployed API version is not 0.14.0")
+    if schema.get("info", {}).get("version") != "0.15.0":
+        raise RuntimeError("Deployed API version is not 0.15.0")
     missing = REQUIRED_PATHS - set(schema.get("paths", {}))
     if missing:
         raise RuntimeError(f"Deployed OpenAPI is missing paths: {sorted(missing)}")

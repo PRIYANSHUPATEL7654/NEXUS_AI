@@ -1,6 +1,6 @@
 # 3. Modules
 
-Everything in this chapter is **rule-based**, except "Ask your documents". That
+Everything in this chapter is **rule-based**, except where it says "local AI". That
 matters in an interview: call these features "deterministic" or "rule-based", not AI.
 
 ## Core (Knowledge)
@@ -31,7 +31,28 @@ name. Uploading it again returns the existing record with status 200 instead of 
 shows exact matches first, then documents whose passages share words with the question. "Ask
 your documents" on the Search page uses local AI; see [chapter 4](04-ai.md).
 
-**Summaries** (`summarization.py`, method `local_extractive_v1`) are *extractive*:
+**Organising** (`routers/library.py`): title, description and tags can be edited. A document can be in several
+collections, and deleting a collection keeps its documents. A useful answer can be saved. Before saving, the server finds
+each quote in the document again and works out the title and page itself, so a changed request cannot store a false
+source. Deleting a document deletes saved answers that quote it.
+
+**Opening a source:** a source link opens the document at the right page and marks the quoted words. The
+page is in the address. The quote is kept in memory, because addresses end up in browser history.
+
+**Closest documents** (`related_documents` in `passages.py`): the average of a document's passage vectors stands for the
+document, and the three nearest are shown. Without vectors, shared words are used. "Closest" is not a
+promise: the nearest of three unrelated documents is still unrelated, and the screen says so.
+
+**Comparing two documents** (`comparison.py`) needs no AI:
+1. Split both texts into sentences, joining lines that a PDF wrapped.
+2. Remove sentences that are the same in both.
+3. Pair the rest when they share at least half of their words, best pairs first.
+4. A pair with different numbers or months is a "numbers" change and comes first. Other changes are "wording", such as "allowed" and "not allowed".
+5. Sentences without a partner are listed as only in one document.
+
+Local AI can then explain the first six changes in a sentence each. It cannot add or remove a change.
+
+**Basic summaries** (`summarization.py`, method `local_extractive_v1`) are *extractive*:
 they select sentences from the document and never write new ones.
 1. Split into sentences of at least 25 characters and ignore common words.
 2. Count words. Frequent words are assumed to be important.

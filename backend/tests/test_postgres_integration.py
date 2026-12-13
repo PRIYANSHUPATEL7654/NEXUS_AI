@@ -1,6 +1,6 @@
 import os
 import unittest
-from datetime import date, timedelta
+from datetime import timedelta
 
 from fastapi import HTTPException
 from sqlalchemy import create_engine
@@ -12,6 +12,7 @@ from app.routers.notifications import delete_notification, list_notifications, m
 from app.routers.work import owned_project
 from app.services.intelligence import cross_module_search
 from app.services.notifications import sync_notifications, unread_count
+from app.services.user_time import user_today
 from app.work_schemas import WorkProjectCreate, WorkTaskCreate
 from app.routers.work import create_project, create_task
 from tests.database_case import enable_vectors
@@ -50,7 +51,7 @@ class PostgreSQLIntegrationTests(unittest.TestCase):
     def test_representative_work_notification_and_ownership_flow(self):
         project = create_project(WorkProjectCreate(title="Private launch"), db=self.db, current_user=self.user_a)
         create_task(project.id, WorkTaskCreate(
-            title="Review launch", due_date=date.today()-timedelta(days=1),
+            title="Review launch", due_date=user_today(self.user_a)-timedelta(days=1),
             estimated_minutes_low=30, estimated_minutes_high=60,
         ), db=self.db, current_user=self.user_a)
         self.assertEqual(sync_notifications(self.db, self.user_a), 1)

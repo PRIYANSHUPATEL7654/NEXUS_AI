@@ -27,7 +27,7 @@ from .provider import AIError, AIProvider
 
 
 # Raise this when what AI reads or where it runs changes, so users are asked again.
-CONSENT_VERSION = "2026-12-documents"
+CONSENT_VERSION = "2026-12-results"
 MAX_ATTEMPTS = 2
 DAY_SECONDS = 24 * 3600
 
@@ -82,11 +82,12 @@ def give_consent(db: Session, user: User) -> None:
 def withdraw_consent(db: Session, user: User) -> None:
     user.profile.ai_consent_version = None
     user.profile.ai_consented_at = None
+    # Summaries and details stay, because they are now the person's own records.
     # The profile row is changed first, so a batch being saved now cannot add vectors afterwards.
     db.flush()
     db.execute(update(DocumentChunk).where(DocumentChunk.user_id == user.id).values(embedding=None, embedding_model=None))
     db.commit()
-    jobs.cancel(db, user.id, lane="ai")
+    jobs.cancel(db, user.id, lane="ai", running=True)
 
 
 def submit(db: Session, user: User, kind: str, payload: dict[str, Any], dedupe_key: str) -> BackgroundJob:

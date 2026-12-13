@@ -7,7 +7,20 @@
   corresponding uploaded bytes after a host replacement or restart.
 - Document search understands whole questions by their words. Meaning search and cited answers
   need local AI, and have been measured only on small sets of made-up documents. Other modules match exact text.
-- Summaries and quizzes are deterministic heuristics and require user review.
+- Basic summaries and quizzes are deterministic heuristics and require user review.
+- AI summaries, key details, deadlines, tags and explained differences have been tried with a real model on 13
+  made-up documents. A second scored test met its targets on nine documents (below). They can miss important facts, and a checked quote does not
+  prove that the statement is right.
+- Code finds deadlines by common English and Hindi wording. A deadline worded in another way can still be missed.
+- Code adds a missed amount only when its currency is written next to it, and at most 30 amounts and dates per document.
+- Text planted for an AI is skipped only in common English wording. Read the source before acting on a detail.
+- With few documents, the closest documents can include unrelated ones.
+- An AI summary reads about the first 100,000 characters. It says when it read less than the whole document.
+- AI does one job at a time, so a long summary makes other AI requests wait. It can be stopped.
+- Deadlines stay in the document's details. They do not create tasks or reminders yet (Phase 6).
+- Comparison works sentence by sentence. It does not understand moved, merged or fully rewritten text,
+  and it compares only the first 500 sentences of each document.
+- PDF export has letters for English, other Latin alphabets and Hindi. Other scripts become question marks.
 - Money parsing supports explicit user input but is not a bank-grade statement
   ingestion engine.
 - Work estimates are low/high planning aids, not delivery guarantees.
@@ -43,3 +56,16 @@
 
 These items must not be pulled into the September 22, 2026 deadline build at
 the cost of deployment stability, privacy or the final test gate.
+
+### Found while checking Phase 3 with AI off
+
+- Basic quizzes still split a sentence after "Rs." or "Dr.". This is planned for Phase 4.
+- Collections that already had names differing only in capital letters are kept. Only new names and renames are checked.
+
+### Found by the scored tests of Phase 3
+
+- A planted note that does not clearly speak to an AI can still put a false deadline or amount among the suggestions.
+- A real sentence that speaks about an AI reading "this page" may be skipped. Nexus says how many sentences were skipped.
+- Cutting planted text applies to summaries and details. "Ask your documents" relies on its earlier checks.
+- Short summaries include about two thirds of the important points.
+- Numbers that are not money, places and companies are sometimes listed under the wrong kind.

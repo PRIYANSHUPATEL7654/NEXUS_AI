@@ -54,6 +54,19 @@ class ServiceTests(unittest.TestCase):
         self.assertTrue(summarize_text(text, "short").startswith("Short Summary"))
         self.assertTrue(summarize_text(text, "revision_notes").startswith("Revision Notes"))
 
+    def test_basic_summary_keeps_short_forms_in_their_sentence(self):
+        sentences = [
+            "The monthly rent is Rs. 21,500 and is due on the fifth day.",
+            "Please ask Dr. Rao about the signed medical form today.",
+            "The flat is No. 14 on the second floor of the building.",
+            "Can the tenant keep a pet here? No. Ask the owner in writing first.",
+        ]
+        notes = summarize_text(" ".join(sentences), "revision_notes")
+        for sentence in sentences[:3]:
+            self.assertIn(f"• {sentence}", notes.split("\n"))
+        for sentence in ("Can the tenant keep a pet here?", "Ask the owner in writing first."):
+            self.assertIn(f"• {sentence}", notes.split("\n"), "a plain No. still ends a sentence")
+
     def test_intelligence_intent_fixtures_and_registry(self):
         samples = json.loads((FIXTURES / "intelligence_intents.json").read_text(encoding="utf-8"))
         for sample in samples:

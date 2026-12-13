@@ -52,8 +52,9 @@ export function LocalAiPanel({ token }: { token: string }) {
       <p role="status"><strong>{status.message}</strong>{status.model && ` Model: ${status.model}.`}</p>
       <ul>
         <li>AI runs only on the computer that runs NEXUS. Nothing is sent to an outside AI company.</li>
-        <li>If you allow it, AI reads your saved documents so that you can ask questions about them. It prepares search data from each document, now and when you add more.</li>
-        <li>If you stop allowing it, that search data is deleted. Your documents stay.</li>
+        <li>If you allow it, AI reads your saved documents to answer questions, write summaries, find details such as dates and amounts, and explain differences. It prepares search data from each document, now and when you add more.</li>
+        <li>Summaries and details that you ask for are saved in your account. Answers are saved only when you choose to keep one. You can delete all of them.</li>
+        <li>If you stop allowing it, running requests stop and the search data is deleted. Your documents, summaries, details and saved answers stay until you delete them.</li>
         <li>Your text and the answers are never written to usage records.</li>
         <li>AI can be wrong. It never changes your records by itself.</li>
         <li>Everything else in NEXUS works without AI.</li>

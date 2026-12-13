@@ -9,7 +9,7 @@ from sqlalchemy.exc import SQLAlchemyError
 from sqlalchemy.orm import Session
 
 from app.database import SessionLocal, get_db
-from app.routers import ai, auth, files, imports, intelligence, knowledge, learn, money, notifications, profile, users, work
+from app.routers import ai, auth, files, imports, intelligence, knowledge, learn, library, money, notifications, profile, users, work
 from app.services.import_processing import fail_interrupted_imports
 from app.services.jobs import JobWorkers, workers_enabled
 from app.services.passages import queue_missing_passages
@@ -38,7 +38,7 @@ async def lifespan(_: FastAPI):
 app = FastAPI(
     title="NEXUS AI API",
     description="Backend API for the NEXUS AI ecosystem",
-    version="0.14.0",
+    version="0.15.0",
     lifespan=lifespan,
 )
 
@@ -65,6 +65,7 @@ app.include_router(profile.router)
 app.include_router(files.router)
 app.include_router(imports.router)
 app.include_router(knowledge.router)
+app.include_router(library.router)
 app.include_router(learn.router)
 app.include_router(money.router)
 app.include_router(work.router)

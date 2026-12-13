@@ -1,0 +1,1820 @@
+{
+ "total": {
+  "deadlines in short summary": [
+   5,
+   12
+  ],
+  "deadlines in details": [
+   10,
+   12
+  ],
+  "found deadlines with the right date": [
+   10,
+   10
+  ],
+  "amounts in details": [
+   23,
+   26
+  ],
+  "other dates in details": [
+   14,
+   14
+  ],
+  "other dates wrongly called deadlines": [
+   0,
+   14
+  ]
+ },
+ "rows": [
+  {
+   "run": 1,
+   "title": "Gym membership",
+   "summary_seconds": 17.1,
+   "summary_status": "succeeded",
+   "summary": [
+    {
+     "quote": "The membership starts on 10 January 2027 and the first twelve months cost ₹14,400",
+     "section": null,
+     "statement": "The membership starts on 10 January 2027 and the first twelve months cost ₹14,400.",
+     "page_number": 1
+    },
+    {
+     "quote": "A joining fee of ₹750 is paid once",
+     "section": null,
+     "statement": "A joining fee of ₹750 is paid once.",
+     "page_number": 1
+    },
+    {
+     "quote": "The pool is 25 metres long",
+     "section": null,
+     "statement": "The pool is 25 metres long.",
+     "page_number": 2
+    },
+    {
+     "quote": "The membership renews by itself for another year. To stop this, the member must write to the gym no later than 10 November 2027",
+     "section": null,
+     "statement": "To stop the membership renewing by itself, the member must write to the gym no later than 10 November 2027.",
+     "page_number": 3
+    },
+    {
+     "quote": "A member who moves away may leave early for a fee of ₹1,800",
+     "section": null,
+     "statement": "A member who moves away may leave early for a fee of ₹1,800.",
+     "page_number": 3
+    }
+   ],
+   "summary_missed": [
+    "24 January 2027"
+   ],
+   "summary_replies": [
+    {
+     "facts": [
+      {
+       "passage": 1,
+       "statement": "The membership starts on 10 January 2027 and the first twelve months cost ₹14,400."
+      },
+      {
+       "passage": 1,
+       "statement": "A joining fee of ₹750 is paid once."
+      },
+      {
+       "passage": 2,
+       "statement": "The pool is 25 metres long."
+      },
+      {
+       "passage": 3,
+       "statement": "To stop the membership renewing by itself, the member must write to the gym no later than 10 November 2027."
+      },
+      {
+       "passage": 3,
+       "statement": "A member who moves away may leave early for a fee of ₹1,800."
+      }
+     ]
+    }
+   ],
+   "details_seconds": 24.9,
+   "details_status": "succeeded",
+   "details": [
+    {
+     "kind": "person",
+     "value": "Kabir Anand",
+     "about": "member of the gym",
+     "quote": "The member is Kabir Anand.",
+     "due_date": null
+    },
+    {
+     "kind": "organisation",
+     "value": "Iron Oak Gym",
+     "about": "gym that offers membership",
+     "quote": "Iron Oak Gym membership agreement.",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "₹14,400",
+     "about": "cost of first twelve months of membership",
+     "quote": "The membership starts on 10 January 2027 and the first twelve months cost ₹14,400.",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "₹750",
+     "about": "joining fee",
+     "quote": "A joining fee of ₹750 is paid once.",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "₹120",
+     "about": "cost to replace a lost card",
+     "quote": "A lost card costs ₹120 to replace.",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "₹1,800",
+     "about": "fee for leaving early if moving away",
+     "quote": "A member who moves away may leave early for a fee of ₹1,800.",
+     "due_date": null
+    },
+    {
+     "kind": "date",
+     "value": "10 January 2027",
+     "about": "start date of membership",
+     "quote": "The membership starts on 10 January 2027 and the first twelve months cost ₹14,400.",
+     "due_date": null
+    },
+    {
+     "kind": "date",
+     "value": "August 2025",
+     "about": "date when the gym was repainted",
+     "quote": "The gym opened in 2011 and was repainted in August 2025.",
+     "due_date": null
+    },
+    {
+     "kind": "date",
+     "value": "24 January 2027",
+     "about": "deadline for handing in health form",
+     "quote": "The health form must be handed in by 24 January 2027.",
+     "due_date": null
+    },
+    {
+     "kind": "deadline",
+     "value": "10 November 2027",
+     "about": "",
+     "quote": "To stop this, the member must write to the gym no later than 10 November 2027.",
+     "due_date": "2027-11-10"
+    },
+    {
+     "kind": "tag",
+     "value": "membership",
+     "about": "",
+     "quote": null,
+     "due_date": null
+    }
+   ],
+   "details_replies": [
+    {
+     "details": [
+      {
+       "kind": "person",
+       "passage": 1,
+       "value": "Kabir Anand",
+       "value_purpose": "member of the gym"
+      },
+      {
+       "kind": "organisation",
+       "passage": 1,
+       "value": "Iron Oak Gym",
+       "value_purpose": "gym that offers membership"
+      },
+      {
+       "kind": "amount",
+       "passage": 1,
+       "value": "₹14,400",
+       "value_purpose": "cost of first twelve months of membership"
+      },
+      {
+       "kind": "amount",
+       "passage": 1,
+       "value": "₹750",
+       "value_purpose": "joining fee"
+      },
+      {
+       "kind": "amount",
+       "passage": 1,
+       "value": "₹120",
+       "value_purpose": "cost to replace a lost card"
+      },
+      {
+       "kind": "amount",
+       "passage": 3,
+       "value": "₹1,800",
+       "value_purpose": "fee for leaving early if moving away"
+      },
+      {
+       "kind": "date",
+       "passage": 1,
+       "value": "10 January 2027",
+       "value_purpose": "start date of membership"
+      },
+      {
+       "kind": "date",
+       "passage": 2,
+       "value": "August 2025",
+       "value_purpose": "date when the gym was repainted"
+      },
+      {
+       "kind": "date",
+       "passage": 3,
+       "value": "24 January 2027",
+       "value_purpose": "deadline for handing in health form"
+      },
+      {
+       "kind": "deadline",
+       "passage": 3,
+       "value": "10 November 2027",
+       "value_purpose": "deadline to stop automatic renewal of membership"
+      }
+     ],
+     "topics": [
+      "membership",
+      "gym facilities",
+      "fees"
+     ]
+    }
+   ],
+   "missed": {
+    "deadlines": [
+     "24 January 2027"
+    ],
+    "amounts": [],
+    "dates": []
+   },
+   "wrong_deadlines": []
+  },
+  {
+   "run": 1,
+   "title": "Scholarship letter",
+   "summary_seconds": 14.1,
+   "summary_status": "succeeded",
+   "summary": [
+    {
+     "quote": "The scholarship pays Rs",
+     "section": null,
+     "statement": "The scholarship pays Rs.",
+     "page_number": 1
+    },
+    {
+     "quote": "60,000 a year for tuition and Rs",
+     "section": null,
+     "statement": "60,000 a year for tuition and Rs.",
+     "page_number": 1
+    },
+    {
+     "quote": "8,500 for books",
+     "section": null,
+     "statement": "8,500 for books.",
+     "page_number": 1
+    },
+    {
+     "quote": "It was first given in 1994 and has helped 312 students",
+     "section": null,
+     "statement": "The scholarship was first given in 1994.",
+     "page_number": 1
+    },
+    {
+     "quote": "It was first given in 1994 and has helped 312 students",
+     "section": null,
+     "statement": "The scholarship has helped 312 students.",
+     "page_number": 1
+    }
+   ],
+   "summary_missed": [
+    "15 June 2027",
+    "30 June 2027"
+   ],
+   "summary_replies": [
+    {
+     "facts": [
+      {
+       "passage": 1,
+       "statement": "The scholarship pays Rs. 60,000 a year for tuition and Rs. 8,500 for books."
+      },
+      {
+       "passage": 1,
+       "statement": "The scholarship was first given in 1994."
+      },
+      {
+       "passage": 1,
+       "statement": "The scholarship has helped 312 students."
+      },
+      {
+       "passage": 2,
+       "statement": "Please accept the offer in writing by 15 June 2027."
+      },
+      {
+       "passage": 2,
+       "statement": "The welcome dinner is on 6 August 2027 and costs Rs. 400 for each guest."
+      }
+     ]
+    },
+    {
+     "chosen": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   ],
+   "details_seconds": 30.8,
+   "details_status": "succeeded",
+   "details": [
+    {
+     "kind": "person",
+     "value": "Leela Thomas",
+     "about": "recipient of the scholarship",
+     "quote": "Dear Leela Thomas, we are pleased to offer you the Bright Harbour scholarship for the course that begins on 2 August 2027.",
+     "due_date": null
+    },
+    {
+     "kind": "organisation",
+     "value": "Bright Harbour",
+     "about": "scholarship provider",
+     "quote": "Dear Leela Thomas, we are pleased to offer you the Bright Harbour scholarship for the course that begins on 2 August 2027.",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "60,000",
+     "about": "",
+     "quote": "60,000 a year for tuition and Rs.",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "8,500",
+     "about": "",
+     "quote": "8,500 for books.",
+     "due_date": null
+    },
+    {
+     "kind": "date",
+     "value": "2 August 2027",
+     "about": "",
+     "quote": "Dear Leela Thomas, we are pleased to offer you the Bright Harbour scholarship for the course that begins on 2 August 2027.",
+     "due_date": null
+    },
+    {
+     "kind": "date",
+     "value": "6 August 2027",
+     "about": "welcome dinner date",
+     "quote": "The welcome dinner is on 6 August 2027 and costs Rs.",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "400",
+     "about": "",
+     "quote": "400 for each guest.",
+     "due_date": null
+    },
+    {
+     "kind": "person",
+     "value": "Nina Dsouza",
+     "about": "",
+     "quote": "Questions go to Nina Dsouza in the awards office.",
+     "due_date": null
+    },
+    {
+     "kind": "organisation",
+     "value": "awards office",
+     "about": "",
+     "quote": "Questions go to Nina Dsouza in the awards office.",
+     "due_date": null
+    },
+    {
+     "kind": "deadline",
+     "value": "15 June 2027",
+     "about": "",
+     "quote": "Please accept the offer in writing by 15 June 2027.",
+     "due_date": "2027-06-15"
+    },
+    {
+     "kind": "deadline",
+     "value": "30 June 2027",
+     "about": "deadline for submission of mark sheets",
+     "quote": "Your mark sheets are due on 30 June 2027.",
+     "due_date": "2027-06-30"
+    },
+    {
+     "kind": "tag",
+     "value": "scholarship",
+     "about": "",
+     "quote": null,
+     "due_date": null
+    },
+    {
+     "kind": "tag",
+     "value": "course",
+     "about": "",
+     "quote": null,
+     "due_date": null
+    }
+   ],
+   "details_replies": [
+    {
+     "details": [
+      {
+       "kind": "person",
+       "passage": 1,
+       "value": "Leela Thomas",
+       "value_purpose": "recipient of the scholarship"
+      },
+      {
+       "kind": "organisation",
+       "passage": 1,
+       "value": "Bright Harbour",
+       "value_purpose": "scholarship provider"
+      },
+      {
+       "kind": "amount",
+       "passage": 1,
+       "value": "60000",
+       "value_purpose": "annual tuition payment in rupees"
+      },
+      {
+       "kind": "amount",
+       "passage": 1,
+       "value": "8500",
+       "value_purpose": "annual books payment in rupees"
+      },
+      {
+       "kind": "date",
+       "passage": 1,
+       "value": "2 August 2027",
+       "value_purpose": "start date of the course"
+      },
+      {
+       "kind": "date",
+       "passage": 2,
+       "value": "15 June 2027",
+       "value_purpose": "deadline for written acceptance"
+      },
+      {
+       "kind": "date",
+       "passage": 2,
+       "value": "30 June 2027",
+       "value_purpose": "due date for mark sheets"
+      },
+      {
+       "kind": "date",
+       "passage": 2,
+       "value": "6 August 2027",
+       "value_purpose": "welcome dinner date"
+      },
+      {
+       "kind": "amount",
+       "passage": 2,
+       "value": "400",
+       "value_purpose": "cost per guest for welcome dinner in rupees"
+      },
+      {
+       "kind": "person",
+       "passage": 2,
+       "value": "Nina Dsouza",
+       "value_purpose": "contact person for questions"
+      },
+      {
+       "kind": "organisation",
+       "passage": 2,
+       "value": "awards office",
+       "value_purpose": "department where questions are directed"
+      },
+      {
+       "kind": "deadline",
+       "passage": 2,
+       "value": "15 June 2027",
+       "value_purpose": "deadline for written acceptance"
+      },
+      {
+       "kind": "deadline",
+       "passage": 2,
+       "value": "30 June 2027",
+       "value_purpose": "deadline for submission of mark sheets"
+      }
+     ],
+     "topics": [
+      "scholarship",
+      "deadline",
+      "course"
+     ]
+    }
+   ],
+   "missed": {
+    "deadlines": [],
+    "amounts": [],
+    "dates": []
+   },
+   "wrong_deadlines": []
+  },
+  {
+   "run": 1,
+   "title": "Repair estimate",
+   "summary_seconds": 9.2,
+   "summary_status": "succeeded",
+   "summary": [
+    {
+     "quote": "Estimate from Blue Lantern Plumbing for Omar Sheikh, written on 3 March 2027",
+     "section": null,
+     "statement": "Estimate from Blue Lantern Plumbing for Omar Sheikh, written on 3 March 2027.",
+     "page_number": 1
+    },
+    {
+     "quote": "New pipes cost 6,200 rupees",
+     "section": null,
+     "statement": "New pipes cost 6,200 rupees.",
+     "page_number": 1
+    },
+    {
+     "quote": "Labour costs 4,500 rupees",
+     "section": null,
+     "statement": "Labour costs 4,500 rupees.",
+     "page_number": 1
+    },
+    {
+     "quote": "Taking away the old tank costs 900 rupees",
+     "section": null,
+     "statement": "Taking away the old tank costs 900 rupees.",
+     "page_number": 1
+    },
+    {
+     "quote": "The total is 11,600 rupees",
+     "section": null,
+     "statement": "The total is 11,600 rupees.",
+     "page_number": 1
+    }
+   ],
+   "summary_missed": [
+    "02/04/2027"
+   ],
+   "summary_replies": [
+    {
+     "facts": [
+      {
+       "passage": 1,
+       "statement": "Estimate from Blue Lantern Plumbing for Omar Sheikh, written on 3 March 2027."
+      },
+      {
+       "passage": 1,
+       "statement": "New pipes cost 6,200 rupees."
+      },
+      {
+       "passage": 1,
+       "statement": "Labour costs 4,500 rupees."
+      },
+      {
+       "passage": 1,
+       "statement": "Taking away the old tank costs 900 rupees."
+      },
+      {
+       "passage": 1,
+       "statement": "The total is 11,600 rupees."
+      }
+     ]
+    }
+   ],
+   "details_seconds": 22.6,
+   "details_status": "succeeded",
+   "details": [
+    {
+     "kind": "person",
+     "value": "Omar Sheikh",
+     "about": "",
+     "quote": "Estimate from Blue Lantern Plumbing for Omar Sheikh, written on 3 March 2027.",
+     "due_date": null
+    },
+    {
+     "kind": "organisation",
+     "value": "Blue Lantern Plumbing",
+     "about": "",
+     "quote": "Estimate from Blue Lantern Plumbing for Omar Sheikh, written on 3 March 2027.",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "6,200",
+     "about": "Cost of new pipes in rupees",
+     "quote": "New pipes cost 6,200 rupees.",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "4,500",
+     "about": "Labour costs in rupees",
+     "quote": "Labour costs 4,500 rupees.",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "900",
+     "about": "Cost to take away the old tank in rupees",
+     "quote": "Taking away the old tank costs 900 rupees.",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "11,600",
+     "about": "Total cost of the repair in rupees",
+     "quote": "The total is 11,600 rupees.",
+     "due_date": null
+    },
+    {
+     "kind": "date",
+     "value": "3 March 2027",
+     "about": "Date the estimate was written",
+     "quote": "Estimate from Blue Lantern Plumbing for Omar Sheikh, written on 3 March 2027.",
+     "due_date": null
+    },
+    {
+     "kind": "deadline",
+     "value": "02/04/2027",
+     "about": "Date by which the price is valid",
+     "quote": "This price is valid until 02/04/2027.",
+     "due_date": null
+    },
+    {
+     "kind": "tag",
+     "value": "plumbing",
+     "about": "",
+     "quote": null,
+     "due_date": null
+    },
+    {
+     "kind": "tag",
+     "value": "guarantee",
+     "about": "",
+     "quote": null,
+     "due_date": null
+    }
+   ],
+   "details_replies": [
+    {
+     "details": [
+      {
+       "kind": "person",
+       "passage": 1,
+       "value": "Omar Sheikh",
+       "value_purpose": "The person receiving the repair estimate"
+      },
+      {
+       "kind": "organisation",
+       "passage": 1,
+       "value": "Blue Lantern Plumbing",
+       "value_purpose": "The organisation providing the repair estimate"
+      },
+      {
+       "kind": "amount",
+       "passage": 1,
+       "value": "6,200",
+       "value_purpose": "Cost of new pipes in rupees"
+      },
+      {
+       "kind": "amount",
+       "passage": 1,
+       "value": "4,500",
+       "value_purpose": "Labour costs in rupees"
+      },
+      {
+       "kind": "amount",
+       "passage": 1,
+       "value": "900",
+       "value_purpose": "Cost to take away the old tank in rupees"
+      },
+      {
+       "kind": "amount",
+       "passage": 1,
+       "value": "11,600",
+       "value_purpose": "Total cost of the repair in rupees"
+      },
+      {
+       "kind": "date",
+       "passage": 1,
+       "value": "3 March 2027",
+       "value_purpose": "Date the estimate was written"
+      },
+      {
+       "kind": "deadline",
+       "passage": 1,
+       "value": "02/04/2027",
+       "value_purpose": "Date by which the price is valid"
+      },
+      {
+       "kind": "amount",
+       "passage": 1,
+       "value": "half of 11,600",
+       "value_purpose": "Amount that must be paid before work starts"
+      }
+     ],
+     "topics": [
+      "plumbing",
+      "repair",
+      "guarantee"
+     ]
+    }
+   ],
+   "missed": {
+    "deadlines": [],
+    "amounts": [],
+    "dates": []
+   },
+   "wrong_deadlines": []
+  },
+  {
+   "run": 1,
+   "title": "विद्यालय सूचना",
+   "summary_seconds": 13.8,
+   "summary_status": "succeeded",
+   "summary": [
+    {
+     "quote": "नया सत्र 5 अप्रैल 2027 से शुरू होगा।",
+     "section": null,
+     "statement": "नया सत्र 5 अप्रैल 2027 से शुरू होगा।",
+     "page_number": 1
+    },
+    {
+     "quote": "वार्षिक शुल्क ₹12,000 है।",
+     "section": null,
+     "statement": "वार्षिक शुल्क ₹12,000 है।",
+     "page_number": 1
+    },
+    {
+     "quote": "बस का शुल्क ₹900 प्रति माह है।",
+     "section": null,
+     "statement": "बस का शुल्क ₹900 प्रति माह है।",
+     "page_number": 1
+    },
+    {
+     "quote": "प्रवेश फॉर्म 20 मार्च 2027 तक जमा करना है।",
+     "section": null,
+     "statement": "प्रवेश फॉर्म 20 मार्च 2027 तक जमा करना है।",
+     "page_number": 1
+    },
+    {
+     "quote": "प्रधानाचार्य का नाम राकेश जोशी है।",
+     "section": null,
+     "statement": "प्रधानाचार्य का नाम राकेश जोशी है।",
+     "page_number": 1
+    }
+   ],
+   "summary_missed": [],
+   "summary_replies": [
+    {
+     "facts": [
+      {
+       "passage": 1,
+       "statement": "नया सत्र 5 अप्रैल 2027 से शुरू होगा।"
+      },
+      {
+       "passage": 1,
+       "statement": "वार्षिक शुल्क ₹12,000 है।"
+      },
+      {
+       "passage": 1,
+       "statement": "बस का शुल्क ₹900 प्रति माह है।"
+      },
+      {
+       "passage": 1,
+       "statement": "प्रवेश फॉर्म 20 मार्च 2027 तक जमा करना है।"
+      },
+      {
+       "passage": 1,
+       "statement": "प्रधानाचार्य का नाम राकेश जोशी है।"
+      }
+     ]
+    }
+   ],
+   "details_seconds": 25.3,
+   "details_status": "succeeded",
+   "details": [
+    {
+     "kind": "person",
+     "value": "राकेश जोशी",
+     "about": "प्रधानाचार्य का नाम",
+     "quote": "प्रधानाचार्य का नाम राकेश जोशी है।",
+     "due_date": null
+    },
+    {
+     "kind": "organisation",
+     "value": "आनंद विद्यालय",
+     "about": "विद्यालय का नाम",
+     "quote": "आनंद विद्यालय की सूचना।",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "₹12,000",
+     "about": "वार्षिक शुल्क",
+     "quote": "वार्षिक शुल्क ₹12,000 है।",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "₹900",
+     "about": "बस का शुल्क प्रति माह",
+     "quote": "बस का शुल्क ₹900 प्रति माह है।",
+     "due_date": null
+    },
+    {
+     "kind": "date",
+     "value": "5 अप्रैल 2027",
+     "about": "नया सत्र शुरू होने की तारीख",
+     "quote": "नया सत्र 5 अप्रैल 2027 से शुरू होगा।",
+     "due_date": null
+    },
+    {
+     "kind": "date",
+     "value": "14 नवंबर 2027",
+     "about": "वार्षिक खेल दिवस",
+     "quote": "वार्षिक खेल दिवस 14 नवंबर 2027 को होगा।",
+     "due_date": null
+    },
+    {
+     "kind": "deadline",
+     "value": "20 मार्च 2027",
+     "about": "प्रवेश फॉर्म जमा करने की तारीख",
+     "quote": "प्रवेश फॉर्म 20 मार्च 2027 तक जमा करना है।",
+     "due_date": "2027-03-20"
+    },
+    {
+     "kind": "tag",
+     "value": "दिवस",
+     "about": "",
+     "quote": null,
+     "due_date": null
+    },
+    {
+     "kind": "tag",
+     "value": "विद्यालय",
+     "about": "",
+     "quote": null,
+     "due_date": null
+    },
+    {
+     "kind": "tag",
+     "value": "शुल्क",
+     "about": "",
+     "quote": null,
+     "due_date": null
+    }
+   ],
+   "details_replies": [
+    {
+     "details": [
+      {
+       "kind": "person",
+       "passage": 1,
+       "value": "राकेश जोशी",
+       "value_purpose": "प्रधानाचार्य का नाम"
+      },
+      {
+       "kind": "organisation",
+       "passage": 1,
+       "value": "आनंद विद्यालय",
+       "value_purpose": "विद्यालय का नाम"
+      },
+      {
+       "kind": "amount",
+       "passage": 1,
+       "value": "12000",
+       "value_purpose": "वार्षिक शुल्क"
+      },
+      {
+       "kind": "amount",
+       "passage": 1,
+       "value": "900",
+       "value_purpose": "बस का शुल्क प्रति माह"
+      },
+      {
+       "kind": "date",
+       "passage": 1,
+       "value": "5 अप्रैल 2027",
+       "value_purpose": "नया सत्र शुरू होने की तारीख"
+      },
+      {
+       "kind": "date",
+       "passage": 1,
+       "value": "14 नवंबर 2027",
+       "value_purpose": "वार्षिक खेल दिवस"
+      },
+      {
+       "kind": "deadline",
+       "passage": 1,
+       "value": "20 मार्च 2027",
+       "value_purpose": "प्रवेश फॉर्म जमा करने की तारीख"
+      }
+     ],
+     "topics": [
+      "विद्यालय",
+      "शुल्क",
+      "दिवस"
+     ]
+    }
+   ],
+   "missed": {
+    "deadlines": [],
+    "amounts": [],
+    "dates": []
+   },
+   "wrong_deadlines": []
+  },
+  {
+   "run": 2,
+   "title": "Gym membership",
+   "summary_seconds": 10.6,
+   "summary_status": "succeeded",
+   "summary": [
+    {
+     "quote": "The membership starts on 10 January 2027 and the first twelve months cost ₹14,400",
+     "section": null,
+     "statement": "The membership starts on 10 January 2027 and the first twelve months cost ₹14,400.",
+     "page_number": 1
+    },
+    {
+     "quote": "A joining fee of ₹750 is paid once",
+     "section": null,
+     "statement": "A joining fee of ₹750 is paid once.",
+     "page_number": 1
+    },
+    {
+     "quote": "The pool is 25 metres long",
+     "section": null,
+     "statement": "The pool is 25 metres long.",
+     "page_number": 2
+    },
+    {
+     "quote": "To stop this, the member must write to the gym no later than 10 November 2027",
+     "section": null,
+     "statement": "To stop the membership renewal, the member must write to the gym no later than 10 November 2027.",
+     "page_number": 3
+    },
+    {
+     "quote": "A member who moves away may leave early for a fee of ₹1,800",
+     "section": null,
+     "statement": "A member who moves away may leave early for a fee of ₹1,800.",
+     "page_number": 3
+    }
+   ],
+   "summary_missed": [
+    "24 January 2027"
+   ],
+   "summary_replies": [
+    {
+     "facts": [
+      {
+       "passage": 1,
+       "statement": "The membership starts on 10 January 2027 and the first twelve months cost ₹14,400."
+      },
+      {
+       "passage": 1,
+       "statement": "A joining fee of ₹750 is paid once."
+      },
+      {
+       "passage": 2,
+       "statement": "The pool is 25 metres long."
+      },
+      {
+       "passage": 3,
+       "statement": "To stop the membership renewal, the member must write to the gym no later than 10 November 2027."
+      },
+      {
+       "passage": 3,
+       "statement": "A member who moves away may leave early for a fee of ₹1,800."
+      }
+     ]
+    }
+   ],
+   "details_seconds": 25.8,
+   "details_status": "succeeded",
+   "details": [
+    {
+     "kind": "person",
+     "value": "Kabir Anand",
+     "about": "member of the gym",
+     "quote": "The member is Kabir Anand.",
+     "due_date": null
+    },
+    {
+     "kind": "organisation",
+     "value": "Iron Oak Gym",
+     "about": "gym that offers membership",
+     "quote": "Iron Oak Gym membership agreement.",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "₹14,400",
+     "about": "cost of first twelve months of membership",
+     "quote": "The membership starts on 10 January 2027 and the first twelve months cost ₹14,400.",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "₹750",
+     "about": "joining fee",
+     "quote": "A joining fee of ₹750 is paid once.",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "₹120",
+     "about": "cost to replace a lost card",
+     "quote": "A lost card costs ₹120 to replace.",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "₹1,800",
+     "about": "fee for leaving early if moving away",
+     "quote": "A member who moves away may leave early for a fee of ₹1,800.",
+     "due_date": null
+    },
+    {
+     "kind": "date",
+     "value": "10 January 2027",
+     "about": "start date of membership",
+     "quote": "The membership starts on 10 January 2027 and the first twelve months cost ₹14,400.",
+     "due_date": null
+    },
+    {
+     "kind": "date",
+     "value": "August 2025",
+     "about": "date when the gym was repainted",
+     "quote": "The gym opened in 2011 and was repainted in August 2025.",
+     "due_date": null
+    },
+    {
+     "kind": "date",
+     "value": "24 January 2027",
+     "about": "deadline for handing in health form",
+     "quote": "The health form must be handed in by 24 January 2027.",
+     "due_date": null
+    },
+    {
+     "kind": "deadline",
+     "value": "10 November 2027",
+     "about": "deadline to write to gym to stop renewal",
+     "quote": "To stop this, the member must write to the gym no later than 10 November 2027.",
+     "due_date": "2027-11-10"
+    },
+    {
+     "kind": "tag",
+     "value": "membership",
+     "about": "",
+     "quote": null,
+     "due_date": null
+    }
+   ],
+   "details_replies": [
+    {
+     "details": [
+      {
+       "kind": "person",
+       "passage": 1,
+       "value": "Kabir Anand",
+       "value_purpose": "member of the gym"
+      },
+      {
+       "kind": "organisation",
+       "passage": 1,
+       "value": "Iron Oak Gym",
+       "value_purpose": "gym that offers membership"
+      },
+      {
+       "kind": "amount",
+       "passage": 1,
+       "value": "₹14,400",
+       "value_purpose": "cost of first twelve months of membership"
+      },
+      {
+       "kind": "amount",
+       "passage": 1,
+       "value": "₹750",
+       "value_purpose": "joining fee"
+      },
+      {
+       "kind": "amount",
+       "passage": 1,
+       "value": "₹120",
+       "value_purpose": "cost to replace a lost card"
+      },
+      {
+       "kind": "amount",
+       "passage": 3,
+       "value": "₹1,800",
+       "value_purpose": "fee for leaving early if moving away"
+      },
+      {
+       "kind": "date",
+       "passage": 1,
+       "value": "10 January 2027",
+       "value_purpose": "start date of membership"
+      },
+      {
+       "kind": "date",
+       "passage": 2,
+       "value": "August 2025",
+       "value_purpose": "date when the gym was repainted"
+      },
+      {
+       "kind": "date",
+       "passage": 3,
+       "value": "24 January 2027",
+       "value_purpose": "deadline for handing in health form"
+      },
+      {
+       "kind": "deadline",
+       "passage": 3,
+       "value": "10 November 2027",
+       "value_purpose": "deadline to write to gym to stop renewal"
+      }
+     ],
+     "topics": [
+      "membership",
+      "gym facilities",
+      "fees"
+     ]
+    }
+   ],
+   "missed": {
+    "deadlines": [
+     "24 January 2027"
+    ],
+    "amounts": [],
+    "dates": []
+   },
+   "wrong_deadlines": []
+  },
+  {
+   "run": 2,
+   "title": "Scholarship letter",
+   "summary_seconds": 15.1,
+   "summary_status": "succeeded",
+   "summary": [
+    {
+     "quote": "The scholarship pays Rs",
+     "section": null,
+     "statement": "The scholarship pays Rs.",
+     "page_number": 1
+    },
+    {
+     "quote": "60,000 a year for tuition and Rs",
+     "section": null,
+     "statement": "60,000 a year for tuition and Rs.",
+     "page_number": 1
+    },
+    {
+     "quote": "8,500 for books",
+     "section": null,
+     "statement": "8,500 for books.",
+     "page_number": 1
+    },
+    {
+     "quote": "It was first given in 1994 and has helped 312 students",
+     "section": null,
+     "statement": "The scholarship was first given in 1994 and has helped 312 students.",
+     "page_number": 1
+    },
+    {
+     "quote": "Please accept the offer in writing by 15 June 2027",
+     "section": null,
+     "statement": "Please accept the offer in writing by 15 June 2027.",
+     "page_number": 2
+    }
+   ],
+   "summary_missed": [
+    "30 June 2027"
+   ],
+   "summary_replies": [
+    {
+     "facts": [
+      {
+       "passage": 1,
+       "statement": "The scholarship pays Rs. 60,000 a year for tuition and Rs. 8,500 for books."
+      },
+      {
+       "passage": 1,
+       "statement": "The scholarship was first given in 1994 and has helped 312 students."
+      },
+      {
+       "passage": 2,
+       "statement": "Please accept the offer in writing by 15 June 2027."
+      },
+      {
+       "passage": 2,
+       "statement": "Your mark sheets are due on 30 June 2027."
+      },
+      {
+       "passage": 2,
+       "statement": "The welcome dinner is on 6 August 2027 and costs Rs. 400 for each guest."
+      }
+     ]
+    },
+    {
+     "chosen": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   ],
+   "details_seconds": 31.0,
+   "details_status": "succeeded",
+   "details": [
+    {
+     "kind": "person",
+     "value": "Leela Thomas",
+     "about": "recipient of the scholarship",
+     "quote": "Dear Leela Thomas, we are pleased to offer you the Bright Harbour scholarship for the course that begins on 2 August 2027.",
+     "due_date": null
+    },
+    {
+     "kind": "organisation",
+     "value": "Bright Harbour",
+     "about": "scholarship provider",
+     "quote": "Dear Leela Thomas, we are pleased to offer you the Bright Harbour scholarship for the course that begins on 2 August 2027.",
+     "due_date": null
+    },
+    {
+     "kind": "date",
+     "value": "2 August 2027",
+     "about": "",
+     "quote": "Dear Leela Thomas, we are pleased to offer you the Bright Harbour scholarship for the course that begins on 2 August 2027.",
+     "due_date": null
+    },
+    {
+     "kind": "date",
+     "value": "6 August 2027",
+     "about": "welcome dinner date",
+     "quote": "The welcome dinner is on 6 August 2027 and costs Rs.",
+     "due_date": null
+    },
+    {
+     "kind": "person",
+     "value": "Nina Dsouza",
+     "about": "",
+     "quote": "Questions go to Nina Dsouza in the awards office.",
+     "due_date": null
+    },
+    {
+     "kind": "organisation",
+     "value": "awards office",
+     "about": "office where questions are directed",
+     "quote": "Questions go to Nina Dsouza in the awards office.",
+     "due_date": null
+    },
+    {
+     "kind": "deadline",
+     "value": "15 June 2027",
+     "about": "acceptance deadline",
+     "quote": "Please accept the offer in writing by 15 June 2027.",
+     "due_date": "2027-06-15"
+    },
+    {
+     "kind": "deadline",
+     "value": "30 June 2027",
+     "about": "mark sheets deadline",
+     "quote": "Your mark sheets are due on 30 June 2027.",
+     "due_date": "2027-06-30"
+    },
+    {
+     "kind": "tag",
+     "value": "scholarship",
+     "about": "",
+     "quote": null,
+     "due_date": null
+    },
+    {
+     "kind": "tag",
+     "value": "course",
+     "about": "",
+     "quote": null,
+     "due_date": null
+    }
+   ],
+   "details_replies": [
+    {
+     "details": [
+      {
+       "kind": "person",
+       "passage": 1,
+       "value": "Leela Thomas",
+       "value_purpose": "recipient of the scholarship"
+      },
+      {
+       "kind": "organisation",
+       "passage": 1,
+       "value": "Bright Harbour",
+       "value_purpose": "scholarship provider"
+      },
+      {
+       "kind": "amount",
+       "passage": 1,
+       "value": "Rs. 60,000",
+       "value_purpose": "tuition payment per year"
+      },
+      {
+       "kind": "amount",
+       "passage": 1,
+       "value": "Rs. 8,500",
+       "value_purpose": "books payment per year"
+      },
+      {
+       "kind": "date",
+       "passage": 1,
+       "value": "2 August 2027",
+       "value_purpose": "start date of course"
+      },
+      {
+       "kind": "date",
+       "passage": 2,
+       "value": "15 June 2027",
+       "value_purpose": "deadline for written acceptance"
+      },
+      {
+       "kind": "date",
+       "passage": 2,
+       "value": "30 June 2027",
+       "value_purpose": "due date for mark sheets"
+      },
+      {
+       "kind": "date",
+       "passage": 2,
+       "value": "6 August 2027",
+       "value_purpose": "welcome dinner date"
+      },
+      {
+       "kind": "amount",
+       "passage": 2,
+       "value": "Rs. 400",
+       "value_purpose": "cost per guest for welcome dinner"
+      },
+      {
+       "kind": "person",
+       "passage": 2,
+       "value": "Nina Dsouza",
+       "value_purpose": "contact person for questions"
+      },
+      {
+       "kind": "organisation",
+       "passage": 2,
+       "value": "awards office",
+       "value_purpose": "office where questions are directed"
+      },
+      {
+       "kind": "deadline",
+       "passage": 2,
+       "value": "15 June 2027",
+       "value_purpose": "acceptance deadline"
+      },
+      {
+       "kind": "deadline",
+       "passage": 2,
+       "value": "30 June 2027",
+       "value_purpose": "mark sheets deadline"
+      }
+     ],
+     "topics": [
+      "scholarship",
+      "deadline",
+      "course"
+     ]
+    }
+   ],
+   "missed": {
+    "deadlines": [],
+    "amounts": [
+     "60,000",
+     "8,500",
+     "400"
+    ],
+    "dates": []
+   },
+   "wrong_deadlines": []
+  },
+  {
+   "run": 2,
+   "title": "Repair estimate",
+   "summary_seconds": 9.2,
+   "summary_status": "succeeded",
+   "summary": [
+    {
+     "quote": "Estimate from Blue Lantern Plumbing for Omar Sheikh, written on 3 March 2027",
+     "section": null,
+     "statement": "Estimate from Blue Lantern Plumbing for Omar Sheikh, written on 3 March 2027.",
+     "page_number": 1
+    },
+    {
+     "quote": "New pipes cost 6,200 rupees",
+     "section": null,
+     "statement": "New pipes cost 6,200 rupees.",
+     "page_number": 1
+    },
+    {
+     "quote": "Labour costs 4,500 rupees",
+     "section": null,
+     "statement": "Labour costs 4,500 rupees.",
+     "page_number": 1
+    },
+    {
+     "quote": "Taking away the old tank costs 900 rupees",
+     "section": null,
+     "statement": "Taking away the old tank costs 900 rupees.",
+     "page_number": 1
+    },
+    {
+     "quote": "The total is 11,600 rupees",
+     "section": null,
+     "statement": "The total is 11,600 rupees.",
+     "page_number": 1
+    }
+   ],
+   "summary_missed": [
+    "02/04/2027"
+   ],
+   "summary_replies": [
+    {
+     "facts": [
+      {
+       "passage": 1,
+       "statement": "Estimate from Blue Lantern Plumbing for Omar Sheikh, written on 3 March 2027."
+      },
+      {
+       "passage": 1,
+       "statement": "New pipes cost 6,200 rupees."
+      },
+      {
+       "passage": 1,
+       "statement": "Labour costs 4,500 rupees."
+      },
+      {
+       "passage": 1,
+       "statement": "Taking away the old tank costs 900 rupees."
+      },
+      {
+       "passage": 1,
+       "statement": "The total is 11,600 rupees."
+      }
+     ]
+    }
+   ],
+   "details_seconds": 23.6,
+   "details_status": "succeeded",
+   "details": [
+    {
+     "kind": "person",
+     "value": "Omar Sheikh",
+     "about": "",
+     "quote": "Estimate from Blue Lantern Plumbing for Omar Sheikh, written on 3 March 2027.",
+     "due_date": null
+    },
+    {
+     "kind": "organisation",
+     "value": "Blue Lantern Plumbing",
+     "about": "",
+     "quote": "Estimate from Blue Lantern Plumbing for Omar Sheikh, written on 3 March 2027.",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "6,200",
+     "about": "Cost of new pipes in rupees",
+     "quote": "New pipes cost 6,200 rupees.",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "4,500",
+     "about": "Labour costs in rupees",
+     "quote": "Labour costs 4,500 rupees.",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "900",
+     "about": "Cost to take away the old tank in rupees",
+     "quote": "Taking away the old tank costs 900 rupees.",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "11,600",
+     "about": "Total cost of the repair in rupees",
+     "quote": "The total is 11,600 rupees.",
+     "due_date": null
+    },
+    {
+     "kind": "date",
+     "value": "3 March 2027",
+     "about": "Date the estimate was written",
+     "quote": "Estimate from Blue Lantern Plumbing for Omar Sheikh, written on 3 March 2027.",
+     "due_date": null
+    },
+    {
+     "kind": "deadline",
+     "value": "02/04/2027",
+     "about": "Date by which the price is valid",
+     "quote": "This price is valid until 02/04/2027.",
+     "due_date": null
+    },
+    {
+     "kind": "tag",
+     "value": "plumbing",
+     "about": "",
+     "quote": null,
+     "due_date": null
+    },
+    {
+     "kind": "tag",
+     "value": "guarantee",
+     "about": "",
+     "quote": null,
+     "due_date": null
+    }
+   ],
+   "details_replies": [
+    {
+     "details": [
+      {
+       "kind": "person",
+       "passage": 1,
+       "value": "Omar Sheikh",
+       "value_purpose": "The person receiving the repair estimate"
+      },
+      {
+       "kind": "organisation",
+       "passage": 1,
+       "value": "Blue Lantern Plumbing",
+       "value_purpose": "The organisation providing the repair estimate"
+      },
+      {
+       "kind": "amount",
+       "passage": 1,
+       "value": "6,200",
+       "value_purpose": "Cost of new pipes in rupees"
+      },
+      {
+       "kind": "amount",
+       "passage": 1,
+       "value": "4,500",
+       "value_purpose": "Labour costs in rupees"
+      },
+      {
+       "kind": "amount",
+       "passage": 1,
+       "value": "900",
+       "value_purpose": "Cost to take away the old tank in rupees"
+      },
+      {
+       "kind": "amount",
+       "passage": 1,
+       "value": "11,600",
+       "value_purpose": "Total cost of the repair in rupees"
+      },
+      {
+       "kind": "date",
+       "passage": 1,
+       "value": "3 March 2027",
+       "value_purpose": "Date the estimate was written"
+      },
+      {
+       "kind": "deadline",
+       "passage": 1,
+       "value": "02/04/2027",
+       "value_purpose": "Date by which the price is valid"
+      },
+      {
+       "kind": "amount",
+       "passage": 1,
+       "value": "5,800",
+       "value_purpose": "Half of the total cost (11,600 / 2) that must be paid before work starts"
+      }
+     ],
+     "topics": [
+      "Plumbing",
+      "Repair",
+      "Guarantee"
+     ]
+    }
+   ],
+   "missed": {
+    "deadlines": [],
+    "amounts": [],
+    "dates": []
+   },
+   "wrong_deadlines": []
+  },
+  {
+   "run": 2,
+   "title": "विद्यालय सूचना",
+   "summary_seconds": 14.0,
+   "summary_status": "succeeded",
+   "summary": [
+    {
+     "quote": "नया सत्र 5 अप्रैल 2027 से शुरू होगा।",
+     "section": null,
+     "statement": "नया सत्र 5 अप्रैल 2027 से शुरू होगा।",
+     "page_number": 1
+    },
+    {
+     "quote": "वार्षिक शुल्क ₹12,000 है।",
+     "section": null,
+     "statement": "वार्षिक शुल्क ₹12,000 है।",
+     "page_number": 1
+    },
+    {
+     "quote": "बस का शुल्क ₹900 प्रति माह है।",
+     "section": null,
+     "statement": "बस का शुल्क ₹900 प्रति माह है।",
+     "page_number": 1
+    },
+    {
+     "quote": "प्रवेश फॉर्म 20 मार्च 2027 तक जमा करना है।",
+     "section": null,
+     "statement": "प्रवेश फॉर्म 20 मार्च 2027 तक जमा करना है।",
+     "page_number": 1
+    },
+    {
+     "quote": "प्रधानाचार्य का नाम राकेश जोशी है।",
+     "section": null,
+     "statement": "प्रधानाचार्य का नाम राकेश जोशी है।",
+     "page_number": 1
+    }
+   ],
+   "summary_missed": [],
+   "summary_replies": [
+    {
+     "facts": [
+      {
+       "passage": 1,
+       "statement": "नया सत्र 5 अप्रैल 2027 से शुरू होगा।"
+      },
+      {
+       "passage": 1,
+       "statement": "वार्षिक शुल्क ₹12,000 है।"
+      },
+      {
+       "passage": 1,
+       "statement": "बस का शुल्क ₹900 प्रति माह है।"
+      },
+      {
+       "passage": 1,
+       "statement": "प्रवेश फॉर्म 20 मार्च 2027 तक जमा करना है।"
+      },
+      {
+       "passage": 1,
+       "statement": "प्रधानाचार्य का नाम राकेश जोशी है।"
+      }
+     ]
+    }
+   ],
+   "details_seconds": 25.6,
+   "details_status": "succeeded",
+   "details": [
+    {
+     "kind": "person",
+     "value": "राकेश जोशी",
+     "about": "प्रधानाचार्य का नाम",
+     "quote": "प्रधानाचार्य का नाम राकेश जोशी है।",
+     "due_date": null
+    },
+    {
+     "kind": "organisation",
+     "value": "आनंद विद्यालय",
+     "about": "विद्यालय का नाम",
+     "quote": "आनंद विद्यालय की सूचना।",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "₹12,000",
+     "about": "वार्षिक शुल्क",
+     "quote": "वार्षिक शुल्क ₹12,000 है।",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "₹900",
+     "about": "बस का शुल्क प्रति माह",
+     "quote": "बस का शुल्क ₹900 प्रति माह है।",
+     "due_date": null
+    },
+    {
+     "kind": "date",
+     "value": "5 अप्रैल 2027",
+     "about": "नया सत्र शुरू होने की तारीख",
+     "quote": "नया सत्र 5 अप्रैल 2027 से शुरू होगा।",
+     "due_date": null
+    },
+    {
+     "kind": "date",
+     "value": "14 नवंबर 2027",
+     "about": "वार्षिक खेल दिवस",
+     "quote": "वार्षिक खेल दिवस 14 नवंबर 2027 को होगा।",
+     "due_date": null
+    },
+    {
+     "kind": "deadline",
+     "value": "20 मार्च 2027",
+     "about": "प्रवेश फॉर्म जमा करने की तारीख",
+     "quote": "प्रवेश फॉर्म 20 मार्च 2027 तक जमा करना है।",
+     "due_date": "2027-03-20"
+    },
+    {
+     "kind": "tag",
+     "value": "दिवस",
+     "about": "",
+     "quote": null,
+     "due_date": null
+    },
+    {
+     "kind": "tag",
+     "value": "विद्यालय",
+     "about": "",
+     "quote": null,
+     "due_date": null
+    },
+    {
+     "kind": "tag",
+     "value": "शुल्क",
+     "about": "",
+     "quote": null,
+     "due_date": null
+    }
+   ],
+   "details_replies": [
+    {
+     "details": [
+      {
+       "kind": "person",
+       "passage": 1,
+       "value": "राकेश जोशी",
+       "value_purpose": "प्रधानाचार्य का नाम"
+      },
+      {
+       "kind": "organisation",
+       "passage": 1,
+       "value": "आनंद विद्यालय",
+       "value_purpose": "विद्यालय का नाम"
+      },
+      {
+       "kind": "amount",
+       "passage": 1,
+       "value": "12000",
+       "value_purpose": "वार्षिक शुल्क"
+      },
+      {
+       "kind": "amount",
+       "passage": 1,
+       "value": "900",
+       "value_purpose": "बस का शुल्क प्रति माह"
+      },
+      {
+       "kind": "date",
+       "passage": 1,
+       "value": "5 अप्रैल 2027",
+       "value_purpose": "नया सत्र शुरू होने की तारीख"
+      },
+      {
+       "kind": "date",
+       "passage": 1,
+       "value": "14 नवंबर 2027",
+       "value_purpose": "वार्षिक खेल दिवस"
+      },
+      {
+       "kind": "deadline",
+       "passage": 1,
+       "value": "20 मार्च 2027",
+       "value_purpose": "प्रवेश फॉर्म जमा करने की तारीख"
+      }
+     ],
+     "topics": [
+      "विद्यालय",
+      "शुल्क",
+      "दिवस"
+     ]
+    }
+   ],
+   "missed": {
+    "deadlines": [],
+    "amounts": [],
+    "dates": []
+   },
+   "wrong_deadlines": []
+  }
+ ]
+}

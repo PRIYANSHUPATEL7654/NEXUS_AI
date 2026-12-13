@@ -16,7 +16,7 @@ from sqlalchemy.orm import Session
 from ..database import SessionLocal
 from ..models import BackgroundJob, DocumentChunk, KnowledgeDocument, User, UserProfile
 from ..services import jobs
-from ..services.passages import FoundPassage, find_passages
+from ..services.passages import LETTER, FoundPassage, find_passages
 from .config import AISettings
 from .gateway import CONSENT_VERSION, allowed_settings, embed, has_consent, run_structured
 from .provider import AIError
@@ -24,6 +24,7 @@ from .provider import AIError
 
 EMBED_BATCH = 16
 PASSAGES_PER_ANSWER = 5
+INSTRUCTION_TOKENS = 500
 MIN_QUOTE_CHARACTERS = 10
 # The query format recommended by the Qwen3 embedding models. Passages need none.
 QUESTION_FORMAT = "Instruct: Given a question, retrieve passages that answer the question\nQuery:{}"
@@ -32,7 +33,7 @@ NOT_FOUND = "I could not find the answer in your documents."
 SAME_MARKS = str.maketrans("‘’“”–— ", "''\"\"-- ")
 NUMBER = re.compile(r"\d+(?:[.,:]\d+)*")
 # Short words such as "the" and "is" say nothing about the subject.
-WORD = re.compile(r"[^\W\d_]{4,}")
+WORD = re.compile(LETTER + "{4,}")
 COMMON_WORDS = {"that", "this", "with", "from", "have", "been", "will", "must", "when", "what", "which", "your", "they", "there"}
 TOKEN = re.compile(r"[^\W_]+")
 # A small model may close its quote with a curly mark, then keep writing inside it.
@@ -148,11 +149,21 @@ def _question_vector(user_id: int, question: str) -> tuple[list[float] | None, s
         return None, None
 
 
-def _fitting(passages: list[FoundPassage], space: int) -> list[FoundPassage]:
+def _tokens(text: str) -> float:
+    """Estimate on the high side. Hindi needs about three times as many tokens per letter as English."""
+    plain = sum(letter.isascii() for letter in text)
+    return plain / 3 + (len(text) - plain)
+
+
+def fitting(passages: list[FoundPassage], settings: AISettings) -> list[FoundPassage]:
+    """Return the first passages that fit. Ollama would cut a longer text without saying so."""
+    characters = settings.max_input_characters
+    tokens = settings.context_tokens - settings.max_output_tokens - INSTRUCTION_TOKENS
     kept: list[FoundPassage] = []
     for passage in passages:
-        space -= len(passage.text) + len(passage.title) + 40
-        if space < 0:
+        characters -= len(passage.text) + len(passage.title) + 40
+        tokens -= _tokens(passage.text) + _tokens(passage.title) + 12
+        if characters < 0 or tokens < 0:
             break
         kept.append(passage)
     return kept
@@ -161,12 +172,30 @@ def _fitting(passages: list[FoundPassage], space: int) -> list[FoundPassage]:
 def source_quote(quote: str, passage: str) -> str | None:
     """Return the passage's own words when the quote really appears in it."""
     # Small models sometimes write a line break as the two characters \\ and n.
-    words = BROKEN_END.split(quote)[0].replace("\\n", " ").translate(SAME_MARKS).strip(" \t\r\n\"'.…").split()
-    if len(" ".join(words)) < MIN_QUOTE_CHARACTERS:
+    quote = BROKEN_END.split(quote)[0].replace("\\n", " ").translate(SAME_MARKS).strip(" \t\r\n\"'.…")
+    if len(" ".join(quote.split())) < MIN_QUOTE_CHARACTERS:
         return None
-    pattern = r"(?<!\w)" + r"\s+".join(re.escape(word) for word in words) + r"(?!\w)"
-    match = re.search(pattern, passage.translate(SAME_MARKS), re.IGNORECASE)
+    match = _find(quote, passage)
     return passage[match.start():match.end()] if match else None
+
+
+def _find(words: str, text: str) -> re.Match | None:
+    pattern = r"(?<!\w)" + r"\s+".join(re.escape(word) for word in words.translate(SAME_MARKS).split()) + r"(?!\w)"
+    return re.search(pattern, text.translate(SAME_MARKS), re.IGNORECASE)
+
+
+def contains(words: str, text: str) -> bool:
+    """Report whether the exact words appear in the text, ignoring capitals and spacing."""
+    return bool(words.split()) and _find(words, text) is not None
+
+
+def supported(statement: str, quote: str, question: str, source: str) -> bool:
+    """Check that the numbers, subject and names of a statement come from its source."""
+    return (
+        not _numbers(statement) - _numbers(quote) - _numbers(question)
+        and _about_the_quote(statement, quote, question)
+        and _names_are_in_source(statement, question, source)
+    )
 
 
 def _numbers(text: str) -> set[str]:
@@ -225,12 +254,8 @@ def checked_points(
             continue
         passage = passages[point.passage - 1]
         quote = source_quote(point.quote, passage.text)
-        if quote is None or _numbers(point.statement) - _numbers(quote) - _numbers(question):
-            continue
-        if not _about_the_quote(point.statement, quote, question):
-            continue
         source = (sources or {}).get(passage.document_id, passage.text)
-        if not _names_are_in_source(point.statement, question, f"{passage.title}\n{source}"):
+        if quote is None or not supported(point.statement, quote, question, f"{passage.title}\n{source}"):
             continue
         kept.append({
             "statement": point.statement.strip(), "quote": quote, "document_id": passage.document_id,
@@ -251,7 +276,7 @@ def _run_question(job: BackgroundJob) -> dict[str, Any]:
         search = "words" if vector is None else "words_and_meaning"
         with SessionLocal() as db:
             found = find_passages(db, job.user_id, question, PASSAGES_PER_ANSWER, vector, model)
-        passages = _fitting(found, settings.max_input_characters)
+        passages = fitting(found, settings)
         if not found:
             return _not_found(search)
         if not passages:

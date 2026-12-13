@@ -178,10 +178,65 @@ class KnowledgeSummary(Base):
     summary_type: Mapped[str] = mapped_column(String(30), nullable=False)
     content: Mapped[str] = mapped_column(Text, nullable=False)
     generation_method: Mapped[str] = mapped_column(String(50), default="local_extractive_v1", server_default="local_extractive_v1", nullable=False)
+    # Sources and coverage of an AI summary. Empty for basic summaries.
+    details: Mapped[dict[str, Any] | None] = mapped_column(JSONB(none_as_null=True), nullable=True)
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now(), nullable=False)
 
     user: Mapped[User] = relationship(back_populates="knowledge_summaries")
     document: Mapped[KnowledgeDocument] = relationship(back_populates="summaries")
+
+
+class DocumentDetail(Base):
+    """Something AI found in a document. It stays a suggestion until the owner accepts it."""
+
+    __tablename__ = "document_details"
+    __table_args__ = (
+        CheckConstraint("kind IN ('person', 'organisation', 'amount', 'date', 'deadline', 'tag')", name="ck_document_details_kind"),
+        CheckConstraint("status IN ('suggested', 'accepted', 'dismissed')", name="ck_document_details_status"),
+        UniqueConstraint("document_id", "kind", "value", "about", name="uq_document_details_value"),
+    )
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    user_id: Mapped[int] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"), nullable=False, index=True)
+    document_id: Mapped[int] = mapped_column(ForeignKey("knowledge_documents.id", ondelete="CASCADE"), nullable=False)
+    kind: Mapped[str] = mapped_column(String(20), nullable=False)
+    value: Mapped[str] = mapped_column(String(300), nullable=False)
+    about: Mapped[str] = mapped_column(String(300), default="", server_default="", nullable=False)
+    quote: Mapped[str | None] = mapped_column(Text, nullable=True)
+    page_number: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    section: Mapped[str | None] = mapped_column(String(255), nullable=True)
+    due_date: Mapped[date | None] = mapped_column(Date, nullable=True)
+    status: Mapped[str] = mapped_column(String(20), default="suggested", server_default="suggested", nullable=False)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now(), nullable=False)
+
+
+class DocumentCollection(Base):
+    __tablename__ = "document_collections"
+    __table_args__ = (UniqueConstraint("user_id", "name", name="uq_document_collections_name"),)
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    user_id: Mapped[int] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"), nullable=False)
+    name: Mapped[str] = mapped_column(String(100), nullable=False)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now(), nullable=False)
+
+
+class CollectionDocument(Base):
+    __tablename__ = "collection_documents"
+
+    collection_id: Mapped[int] = mapped_column(ForeignKey("document_collections.id", ondelete="CASCADE"), primary_key=True)
+    document_id: Mapped[int] = mapped_column(ForeignKey("knowledge_documents.id", ondelete="CASCADE"), primary_key=True, index=True)
+
+
+class SavedAnswer(Base):
+    """An answer its owner chose to keep. Its points carry the quotes and sources."""
+
+    __tablename__ = "saved_answers"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    user_id: Mapped[int] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"), nullable=False, index=True)
+    question: Mapped[str] = mapped_column(String(500), nullable=False)
+    points: Mapped[list[dict[str, Any]]] = mapped_column(JSONB, nullable=False)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now(), nullable=False)
 
 
 class LearningGoal(Base):

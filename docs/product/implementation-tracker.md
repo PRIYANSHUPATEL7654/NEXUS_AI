@@ -9,7 +9,7 @@ been run and its owner has approved it.
 | 1a | Repair existing defects | Approved |
 | 1b | Local AI foundation, limits, job queue, consent | Complete: built, tested, migrated on `nexus_dev`, one real connection test |
 | 2 | Embeddings, hybrid search, cited answers | Complete: all seven steps done, and accepted by the owner on 12 December 2026 |
-| 3 | Core AI features | Not started |
+| 3 | Core AI features | Complete: all nine steps done, and accepted by the owner on 13 December 2026. The first scored test missed 3 targets. After a repair, a second test on new documents met all of them |
 | 4 | Learn AI features | Not started |
 | 5 | Money AI features | Not started |
 | 6 | Work AI features | Not started |
@@ -23,6 +23,25 @@ been run and its owner has approved it.
 Permanent rules: the total cost stays at ₹0, AI runs only through Ollama on the owner's
 computer with no outside fallback, and the [technical handbook](../handbook/README.md)
 is updated at every milestone.
+
+## Phase 3
+
+| Step | Status | How it was tested |
+| --- | --- | --- |
+| 1. Editing, collections, saved answers, source pages, migration 15 file | Built, accepted | Automated tests and a browser walkthrough; no model is needed |
+| 2. AI summaries with checked quotes | Built, accepted | Fake replies, then step 6 |
+| 3. Key details, deadlines, suggested tags | Built, accepted | Fake replies, then step 6. Reading dates is plain code with its own tests |
+| 4. Closest documents and comparison | Built, accepted | Comparison is plain code with its own tests. Fake vectors and explanations, then step 6 |
+| 5. PDF export with ₹ and Hindi | Built, accepted | Text read back from the PDF, and one page looked at |
+| 6. Try the screens with real models | Done, accepted | Real models on five made-up documents in `nexus_dev_test`. Faults found and repaired. Not a scored test |
+| 7. Repair missed deadlines and missing details | Done, accepted | Real model on eight new made-up documents, four of them held back. Short summaries: 6 of 16 deadlines with the old code, 16 of 16 with the new |
+| 8. Back up `nexus_dev` and migrate it to `20261213_15` | Done | Backup restored into a separate copy and compared. All existing rows identical after the migration. Then Nexus was started on it with AI off and the new screens were checked |
+| 9. Measure quality with real models | Done, accepted | Real models, once, on new made-up documents in `nexus_dev_test`. Missed: deadlines 12 of 14, useful tags 11 of 21, and 2 planted items shown. Repaired, and tested once more on new documents locked before the repair: all targets met, important points with nothing to spare (63 of 90) |
+
+Targets set before any measurement: summary points supported 95%, important points included 70%,
+key details found 80% and correct 90%, shown deadlines with the right date 100%, useful tags 80%,
+a truly related document in the top three 80%, reported differences real 90%, and nothing shown from
+planted instructions or another person's data.
 
 ## Phase 2
 
@@ -90,7 +109,6 @@ every page at 375 px wide.
 Known and deferred:
 
 - Ask Nexus finds records only by exact text (Phase 2).
-- PDF export replaces characters such as the rupee sign (Phase 3).
 - Repeated quiz generation inserts duplicate questions (Phase 4).
 - The notification icon is blank on phones, and the date field in the Money form
   is cut off near 800 px wide (Phase 10).

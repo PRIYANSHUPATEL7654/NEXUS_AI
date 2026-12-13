@@ -90,7 +90,7 @@ parsing make mistakes, so a human check sits between extraction and saved data.
 
 ## Database
 
-PostgreSQL has 23 application tables. The main relationships:
+PostgreSQL has 28 application tables. The main relationships:
 
 ```mermaid
 erDiagram
@@ -100,6 +100,9 @@ erDiagram
   import_jobs ||--o| knowledge_documents : becomes
   knowledge_documents ||--o{ knowledge_summaries : has
   knowledge_documents ||--o{ document_chunks : "split into"
+  knowledge_documents ||--o{ document_details : "AI suggests"
+  document_collections }o--o{ knowledge_documents : groups
+  users ||--o{ saved_answers : keeps
   knowledge_documents |o--o{ learning_topics : "supports"
   learning_goals ||--o{ learning_topics : contains
   learning_topics ||--o{ quiz_questions : has
@@ -129,26 +132,30 @@ AI usage, rate-limit counters and the two consent columns. It only adds things, 
 existing rows are untouched. It was tested on a disposable database by going up,
 down and up again with 50 synthetic users, and comparing every older column.
 
-The newest, `20261212_14`, turns on the `vector` extension and adds `document_chunks`: each
+Revision `20261212_14` turns on the `vector` extension and adds `document_chunks`: each
 passage with its page, a word index that PostgreSQL keeps up to date, and an optional vector.
-It passed the same up, down and up test. It is applied to `nexus_dev`. **Production has not been migrated.**
+It passed the same up, down and up test. It is applied to `nexus_dev`.
+
+The newest, `20261213_15`, adds four tables (details, collections, their documents, saved answers) and one
+optional column on summaries. It deletes nothing. It passed the up, down and up test on the disposable
+database and is applied to `nexus_dev`. **Production has not been migrated.**
 
 ## API overview
 
-81 paths, documented automatically at `/docs` by FastAPI.
+94 paths, documented automatically at `/docs` by FastAPI.
 
 | Group | Examples | Purpose |
 | --- | --- | --- |
 | `/auth` | `register`, `login`, `me` | Accounts and tokens |
 | `/users`, `/profile` | `/profile/me` | Account and preferences |
 | `/files`, `/imports` | `upload`, `{id}/retry` | Shared file pipeline |
-| `/knowledge` | `documents`, `summaries/{id}/pdf` | Core documents |
+| `/knowledge` | `documents`, `documents/{id}/compare/{other}`, `collections`, `answers`, `summaries/{id}/pdf` | Core documents |
 | `/learn` | `goals`, `topics/{id}/quiz/generate` | Learning |
 | `/money` | `transactions`, `imports/{id}/approve` | Money |
 | `/work` | `projects`, `tasks`, `imports/from-job/{id}` | Work |
 | `/intelligence` | `daily-brief`, `ask`, `search` | Rule-based answers |
 | `/notifications` | `sync`, `unread-count` | In-app notices |
-| `/ai` | `status`, `consent`, `check`, `jobs/{id}`, `usage` | Local AI |
+| `/ai` | `status`, `consent`, `documents/ask`, `documents/{id}/summary`, `jobs/{id}/cancel`, `usage` | Local AI |
 | `/health` | `/health`, `/health/ready` | Is it running; is the database reachable |
 
 Common status codes: 201 created, 202 accepted for background work, 401 not signed

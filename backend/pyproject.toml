@@ -29,6 +29,7 @@ dependencies = [
     "reportlab>=5.0.1",
     "sqlalchemy>=2.0.52",
     "tzdata>=2026.3",
+    "uharfbuzz>=0.57.0",
     "uvicorn[standard]>=0.52.4",
 ]
 

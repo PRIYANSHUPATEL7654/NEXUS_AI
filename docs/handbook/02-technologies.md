@@ -58,10 +58,16 @@ Only things the project really uses are listed. Versions come from
 | Pillow 12.3 | Opening images |
 | pytesseract 0.3 + Tesseract | OCR: turning a picture of text into text (English only) |
 | reportlab 5.0 | Creating PDF summaries |
+| uharfbuzz 0.57 | Joining Hindi letters and vowel signs correctly in those PDFs |
 
 **How OCR works:** Tesseract cleans the image, finds lines, then a small neural network
 recognises character sequences. It is the only machine-learning model the app runs
 today. Blurred scans and handwriting give poor results.
+
+**The PDF font:** `app/assets/fonts/NotoSansDevanagari.ttf` is Google's free Noto font (642 KB, SIL Open
+Font License, kept beside it). The built-in PDF fonts have neither ₹ nor Hindi, so both used to print as `?`. One
+font covers Latin letters, ₹ and Hindi. Having the letters is not enough: Hindi vowel signs change place and shape
+beside other letters, which is called *shaping* and needs uharfbuzz.
 
 ### pgvector
 - **What:** a PostgreSQL extension that stores vectors and measures the distance between them. A small Python package of the same name connects it to SQLAlchemy and needs no other library.

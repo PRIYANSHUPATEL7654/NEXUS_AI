@@ -39,13 +39,15 @@ Imported items remain drafts until review and approval.
 
 ## AI privacy boundary
 
-Current summaries, quizzes, parsers, estimates, search ranking,
+Basic summaries, quizzes, parsers, estimates, search ranking, document comparison,
 recommendations and intent routing are deterministic local services. No owned
 record content is automatically sent to a paid or external model.
 
-With permission, document questions use a model on the owner's computer. It reads
-saved documents there and nowhere else. Withdrawing permission deletes the search
-vectors. The hosted site uses word search only.
+With permission, document questions, summaries, key details and explained differences use a
+model on the owner's computer. It reads saved documents there and nowhere else. AI results
+are shown with their source, and details stay suggestions until the owner accepts them.
+Withdrawing permission stops running AI work and deletes the search vectors. Saved summaries,
+details and answers stay until the owner deletes them. The hosted site uses no model.
 
 ## Production checks
 

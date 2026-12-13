@@ -1,6 +1,7 @@
 import { download, request } from "./client";
 import type {
-  ImportJob, KnowledgeDocument, KnowledgeDocumentDetail, KnowledgeSummary, KnowledgeText,
+  ImportJob, KnowledgeDocument, KnowledgeDocumentDetail, KnowledgeSummary,
+  Comparison, DocumentCollection, DocumentDetail, DocumentPart, RelatedDocument, SavedAnswer, SourcePoint,
   LearningGoal, LearningTopic, MoneyAnalytics, MoneyBatch, MoneyBatchDetail, MoneyDraft,
   MoneyTransaction, ProgressEntry, QuizAnswer, QuizQuestion, QuizReadiness, QuizReadyDocument,
   QuizScore, SkillGap, StoredFile, WorkDashboard, WorkDraft, WorkEstimate, WorkPlan,
@@ -34,13 +35,27 @@ export async function waitForImport(token:string,id:number,onUpdate:(job:ImportJ
 }
 
 export const knowledgeApi = {
-  list:(token:string,search="")=>request<KnowledgeDocument[]>(`/knowledge/documents${query({search:search.trim()||undefined,limit:100})}`,{},token),
+  list:(token:string,search="",collection_id:number|null=null)=>request<KnowledgeDocument[]>(`/knowledge/documents${query({search:search.trim()||undefined,collection_id:collection_id??undefined,limit:100})}`,{},token),
   detail:(token:string,id:number)=>request<KnowledgeDocumentDetail>(`/knowledge/documents/${id}`,{},token),
-  text:(token:string,id:number)=>request<KnowledgeText>(`/knowledge/documents/${id}/text`,{},token),
+  parts:(token:string,id:number)=>request<DocumentPart[]>(`/knowledge/documents/${id}/parts`,{},token),
+  update:(token:string,id:number,payload:{title?:string;description?:string|null;tags?:string[]})=>request<KnowledgeDocument>(`/knowledge/documents/${id}`,json("PATCH",payload),token),
+  related:(token:string,id:number)=>request<RelatedDocument[]>(`/knowledge/documents/${id}/related`,{},token),
+  compare:(token:string,id:number,other:number)=>request<Comparison>(`/knowledge/documents/${id}/compare/${other}`,{},token),
+  details:(token:string,id:number)=>request<DocumentDetail[]>(`/knowledge/documents/${id}/details`,{},token),
+  updateDetail:(token:string,id:number,payload:{status?:DocumentDetail["status"];due_date?:string})=>request<DocumentDetail>(`/knowledge/details/${id}`,json("PATCH",payload),token),
+  collections:(token:string)=>request<DocumentCollection[]>("/knowledge/collections",{},token),
+  createCollection:(token:string,name:string)=>request<DocumentCollection>("/knowledge/collections",json("POST",{name}),token),
+  renameCollection:(token:string,id:number,name:string)=>request<DocumentCollection>(`/knowledge/collections/${id}`,json("PATCH",{name}),token),
+  removeCollection:(token:string,id:number)=>request<void>(`/knowledge/collections/${id}`,json("DELETE"),token),
+  setInCollection:(token:string,id:number,document:number,inside:boolean)=>request<DocumentCollection>(`/knowledge/collections/${id}/documents/${document}`,json(inside?"PUT":"DELETE"),token),
+  answers:(token:string)=>request<SavedAnswer[]>("/knowledge/answers",{},token),
+  saveAnswer:(token:string,question:string,points:SourcePoint[])=>request<SavedAnswer>("/knowledge/answers",json("POST",{question,points}),token),
+  removeAnswer:(token:string,id:number)=>request<void>(`/knowledge/answers/${id}`,json("DELETE"),token),
   createFromImport:(token:string,job:number,payload:{title?:string;description?:string;tags:string[]})=>request<KnowledgeDocument>(`/knowledge/documents/from-import/${job}`,json("POST",payload),token),
   remove:(token:string,id:number)=>request<void>(`/knowledge/documents/${id}`,json("DELETE"),token),
   summaries:(token:string,id:number)=>request<KnowledgeSummary[]>(`/knowledge/documents/${id}/summaries`,{},token),
   createSummary:(token:string,id:number,summary_type:string)=>request<KnowledgeSummary>(`/knowledge/documents/${id}/summaries`,json("POST",{summary_type}),token),
+  removeSummary:(token:string,id:number)=>request<void>(`/knowledge/summaries/${id}`,json("DELETE"),token),
   downloadSummary:(token:string,id:number)=>download(`/knowledge/summaries/${id}/pdf`,token,"nexus-summary.pdf"),
 };
 

@@ -4,8 +4,16 @@ export type ImportJob = { id:number; file_id:number; target_module:"knowledge"|"
 
 export type KnowledgeDocument = { id:number; file_id:number|null; import_job_id:number|null; title:string; description:string|null; tags:string[]; extraction_method:string; page_count:number|null; created_at:string; updated_at:string };
 export type KnowledgeDocumentDetail = KnowledgeDocument & { extracted_text:string };
-export type KnowledgeText = { document_id:number; text:string; character_count:number };
-export type KnowledgeSummary = { id:number; document_id:number; summary_type:"short"|"detailed"|"revision_notes"|"key_insights"; content:string; generation_method:string; created_at:string };
+export type KnowledgeSummary = { id:number; document_id:number; summary_type:"short"|"detailed"|"revision_notes"|"key_insights"; content:string; generation_method:string; created_at:string; details:SummaryDetails|null };
+export type SourcePoint = { statement:string; quote:string; page_number:number|null; section:string|null; document_id?:number; title?:string };
+export type SummaryDetails = { points:SourcePoint[]; removed:number; more_deadlines?:number; skipped?:number; parts:number; parts_read:number; parts_failed:number; last_page:number|null };
+export type DocumentPart = { page_number:number|null; section:string|null; text:string };
+export type DocumentCollection = { id:number; name:string; document_ids:number[] };
+export type SavedAnswer = { id:number; question:string; points:SourcePoint[]; created_at:string };
+export type DocumentDetail = { id:number; document_id:number; kind:"person"|"organisation"|"amount"|"date"|"deadline"|"tag"; value:string; about:string; quote:string|null; page_number:number|null; section:string|null; due_date:string|null; status:"suggested"|"accepted"|"dismissed" };
+export type RelatedDocument = { document_id:number; title:string; method:"meaning"|"words" };
+export type ComparedText = { quote:string; page_number:number|null; section:string|null };
+export type Comparison = { first_title:string; second_title:string; differences:{ kind:"numbers"|"wording"; first:ComparedText; second:ComparedText; explanation:string|null }[]; only_in_first:ComparedText[]; only_in_second:ComparedText[]; complete:boolean };
 
 export type GoalStatus = "active"|"paused"|"completed";
 export type TopicStatus = "not_started"|"in_progress"|"mastered";

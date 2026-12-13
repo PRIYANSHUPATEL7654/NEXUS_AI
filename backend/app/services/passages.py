@@ -6,6 +6,7 @@ user inside the SQL itself.
 """
 
 import re
+from collections import Counter
 from dataclasses import dataclass
 from typing import Any
 
@@ -23,6 +24,8 @@ OVERLAP_CHARACTERS = 150
 CANDIDATES = 40
 RANK_CONSTANT = 60  # The usual value for reciprocal rank fusion.
 
+# Python does not count Hindi vowel signs as letters, so they are added here. Without them words break apart.
+LETTER = r"(?:[^\W\d_]|[\u0900-\u0963])"
 PAGE_MARKER = re.compile(r"^--- Page (\d+) ---$", re.MULTILINE)
 SHEET_MARKER = re.compile(r"^--- Sheet: (.*) ---$", re.MULTILINE)
 # Preferred places to end a passage, best first.
@@ -92,6 +95,12 @@ def split_document(text: str, page_count: int | None = None, extraction_method: 
         for part in _parts(text, page_count, extraction_method)
         for window in _windows(part.text)
     ]
+
+
+def document_parts(document: KnowledgeDocument) -> list[Passage]:
+    """Return the pages or sheets of a document, or its whole text."""
+    parts = _parts(document.extracted_text, document.page_count, document.extraction_method)
+    return [Passage(part.text.strip(), part.page_number, part.section) for part in parts if part.text.strip()]
 
 
 def index_document(db: Session, document: KnowledgeDocument) -> int:
@@ -170,6 +179,39 @@ def _by_meaning(db: Session, user_id: int, vector: list[float], model: str) -> l
         _owned(user_id).where(DocumentChunk.embedding_model == model)
         .order_by(DocumentChunk.embedding.cosine_distance(vector), DocumentChunk.id).limit(CANDIDATES)
     ).all())
+
+
+def document_passages(db: Session, user_id: int, document_id: int) -> list[FoundPassage]:
+    """Return every passage of one document, in order."""
+    rows = db.execute(_owned(user_id).where(
+        DocumentChunk.document_id == document_id,
+    ).order_by(DocumentChunk.position)).all()
+    return [_found(chunk, title) for chunk, title in rows]
+
+
+def related_documents(db: Session, document: KnowledgeDocument, limit: int = 3) -> tuple[str, list[tuple[int, str]]]:
+    """Return the closest other documents of the same owner, by stored vectors or by shared words."""
+    chunk = DocumentChunk
+    mean = func.avg(chunk.embedding, type_=chunk.embedding.type)
+    own = db.execute(select(func.min(chunk.embedding_model), mean).where(
+        chunk.document_id == document.id, chunk.user_id == document.user_id,
+    ).having(func.count(chunk.id) == func.count(chunk.embedding_model))).one_or_none()
+    if own is not None and own[1] is not None:
+        rows = db.execute(select(KnowledgeDocument.id, KnowledgeDocument.title).join(
+            chunk, chunk.document_id == KnowledgeDocument.id,
+        ).where(
+            KnowledgeDocument.user_id == document.user_id, chunk.user_id == document.user_id,
+            KnowledgeDocument.id != document.id, chunk.embedding_model == own[0],
+        ).group_by(KnowledgeDocument.id, KnowledgeDocument.title).order_by(
+            mean.cosine_distance(own[1]), KnowledgeDocument.id,
+        ).limit(limit)).all()
+        if rows:
+            return "meaning", [(row.id, row.title) for row in rows]
+
+    words = Counter(re.findall(LETTER + "{4,}", document.extracted_text.lower()))
+    query = " ".join([document.title, *document.tags, *(word for word, _ in words.most_common(12))])
+    found = find_documents(db, document.user_id, query, limit + 1)
+    return "words", [(item.document_id, item.title) for item in found if item.document_id != document.id][:limit]
 
 
 def find_documents(db: Session, user_id: int, question: str, limit: int) -> list[FoundPassage]:

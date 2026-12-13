@@ -230,6 +230,43 @@ least one test failed.
 Each half separately. Retrieval: is the right passage in the top five? Answers: are they
 supported by that passage, and does it decline when the answer is absent?
 
+**How do you summarise a document that does not fit in the model's window?**
+Map-reduce. I split it into parts, ask for short facts from each, let code find the sentence that supports each fact, and then
+choose the most important. The model chooses by number, so it cannot rewrite a checked fact. *(Scored once: 100 of 100 points were supported, and 68 of 90 important points were included.)*
+
+**What changed when you replaced the fake model with a real one?**
+My tests passed, but the real model copied whole pages as quotes and put three amounts in one item. I stopped asking it to copy.
+It now names the fact, and code finds the supporting sentence. Copying is exact work, so it belongs in code. Fake replies test my
+code; only a real run tests my assumptions about the model.
+
+**Your model missed deadlines. Why did you not just improve the prompt?**
+A prompt makes a miss less likely, not impossible. A written date is easy for code to find, so code now checks for deadlines the model
+left out. On four held-back made-up documents, read twice, short summaries went from 6 to 16 of 16 deadlines. The sets are small and I wrote them
+myself, so I call this a repair check, not an accuracy score.
+
+**Why keep some test documents back?**
+If I test on the documents I used for fixing, I only show that I fixed those. I wrote both sets first, froze the code, and then ran the second set.
+
+**Can the order of JSON fields matter?**
+Yes. A model writes from left to right, so each field can only use what came before. Ollama filled my fields in alphabetical order, so
+"about" was written before the value it should describe. Renaming it to `value_purpose` fixed the empty descriptions.
+
+**Why not let the model read dates itself?**
+Models are confident about unclear dates. The model points to the text and Python reads it. 03/04/2027 has two meanings, so
+my code stores no date and asks the person. A missed deadline costs more than one extra click.
+
+**When did you decide not to use AI?**
+For comparing two documents. Finding that ₹18,000 became ₹21,000 is an exact task, so plain code does it, the same way every time.
+AI only explains the change, and its explanation is checked.
+
+**Why do AI results start as suggestions?**
+The model can be wrong, and a wrong tag or deadline that looks like my own data is worse than none. Nothing becomes part of a
+document until the person accepts it, and later runs respect those choices.
+
+**What is text shaping?**
+Choosing and placing letter shapes by their neighbours. In Hindi, some vowel signs are drawn before the letter they follow.
+A font alone is not enough, so my PDF export uses HarfBuzz for this.
+
 ## Difficult questions
 
 **What are the weaknesses of your project?**
@@ -243,6 +280,14 @@ labelled data and calibration.
 **Why is AI unavailable on the live website?**
 The free server has too little memory for a useful model, and connecting it to my PC would
 expose my PC. So AI is refused there and everything else works.
+
+**Your summaries show a quote for every point. So they are correct?**
+No. The quote is real and about the same thing, but the point can still misread it, and the summary can miss what matters.
+Code can check the first part. Only a person comparing it with the document can judge the rest.
+
+**Tell me about a safety check that did nothing.**
+My check that a statement is about its quote worked in English. In Hindi it passed almost anything, because Python does not count
+Hindi vowel signs as letters and the words fell apart. I found it while reusing the code, not from a failing test.
 
 **How did you use AI tools to build this?**
 Answer truthfully. Claude Code helped write and test the code; you set the requirements,
@@ -265,3 +310,22 @@ means something beside the score for questions that do have answers.
 At first I did not. All 12 new questions about missing names were declined by the model itself, so my check had
 done nothing. I repeated the original question 30 times. The model made the mistake twice
 and the check hid it both times.
+
+**Did your quality test pass?**
+Not completely. Most targets were met, but three were missed: deadlines 12 of 14, useful tags 11 of 21, and two items
+from a planted instruction were shown. I had fixed the targets before the run, so I reported the misses. I locked new documents, repaired
+the code and tested once more. All targets were met, one of them exactly, so I call it a good sign and not proof.
+
+**Tell me about a fix that caused a new fault.**
+I added a rule so that deadlines are never missed. It found all 11 real ones in the scored test. It also called the day a library
+building closes a deadline, although the model had rightly called it a date. Finding more usually costs some correctness,
+so both must be measured.
+
+**How do you protect the model from instructions hidden in a document?**
+Code cuts sentences that speak to an AI before the model reads them, so it cannot obey them. It works only for wording the rules know.
+I tried new wordings afterwards and most got through. So the real protection is that the AI can only suggest: the owner sees the source
+and decides.
+
+**Did you try to let the AI detect the attack?**
+Yes. The small model changed its answer when I shuffled the sentences, and it flagged normal advice. A check that depends on the order of
+its input is not a check, so I did not use it.

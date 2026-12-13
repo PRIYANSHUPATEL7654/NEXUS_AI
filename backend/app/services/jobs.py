@@ -39,6 +39,10 @@ class JobError(RuntimeError):
     """A failure with a message for the user that trying again would not fix."""
 
 
+class JobStopped(JobError):
+    """The job was cancelled or given to another worker while it ran."""
+
+
 @dataclass(frozen=True)
 class JobHandler:
     lane: str
@@ -87,22 +91,24 @@ def wake(lane: str) -> None:
     _wake[lane].set()
 
 
-def cancel(db: Session, user_id: int, job_id: int | None = None, lane: str | None = None) -> int:
-    """Cancel jobs that have not started. A running job is allowed to finish."""
-    conditions = [BackgroundJob.user_id == user_id, BackgroundJob.status == "queued"]
+def cancel(
+    db: Session, user_id: int, job_id: int | None = None, lane: str | None = None, running: bool = False,
+) -> int:
+    """Cancel waiting jobs. With running, also stop started ones, whose result is then ignored."""
+    conditions = [BackgroundJob.user_id == user_id, BackgroundJob.status.in_(ACTIVE if running else ("queued",))]
     if job_id is not None:
         conditions.append(BackgroundJob.id == job_id)
     if lane is not None:
         conditions.append(BackgroundJob.lane == lane)
     result = db.execute(update(BackgroundJob).where(*conditions).values(
-        status="cancelled", finished_at=_now(), payload={},
+        status="cancelled", finished_at=_now(), payload={}, result=None, lease_token=None, lease_expires_at=None,
     ))
     db.commit()
     return result.rowcount
 
 
 def _fail(db: Session, job: BackgroundJob, message: str) -> None:
-    job.status, job.error, job.finished_at = "failed", message[:2000], _now()
+    job.status, job.error, job.finished_at, job.result = "failed", message[:2000], _now(), None
     job.lease_token = job.lease_expires_at = None
     handler = HANDLERS.get(job.kind)
     if handler and handler.on_failure:
@@ -141,6 +147,21 @@ def _owned(db: Session, job: BackgroundJob) -> BackgroundJob | None:
         BackgroundJob.id == job.id, BackgroundJob.status == "running",
         BackgroundJob.lease_token == job.lease_token,
     ).with_for_update())
+
+
+def hold(db: Session, job: BackgroundJob) -> BackgroundJob:
+    """Lock a running job before saving its work, or stop if it was cancelled."""
+    current = _owned(db, job)
+    if current is None:
+        raise JobStopped("This was cancelled.")
+    return current
+
+
+def report_progress(job: BackgroundJob, done: int, total: int) -> None:
+    """Show how far a long job is, and stop here if it was cancelled."""
+    with SessionLocal() as db:
+        hold(db, job).result = {"done": done, "total": total}
+        db.commit()
 
 
 def _renew_lease(job_id: int, token: str, stop: threading.Event) -> None:
@@ -185,7 +206,7 @@ def run_next(lane: str) -> bool:
                 current.status, current.result, current.finished_at = "succeeded", result, _now()
                 current.lease_token = current.lease_expires_at = None
             elif retry and current.attempts < current.max_attempts:
-                current.status, current.run_after = "queued", _now() + RETRY_DELAY
+                current.status, current.run_after, current.result = "queued", _now() + RETRY_DELAY, None
                 current.lease_token = current.lease_expires_at = None
             else:
                 _fail(db, current, failure)
