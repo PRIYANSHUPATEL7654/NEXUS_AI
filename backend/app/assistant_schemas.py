@@ -67,3 +67,35 @@ class MemoryRead(BaseModel):
     updated_at: datetime
 
     model_config = ConfigDict(from_attributes=True)
+
+
+class ToolDescriptor(BaseModel):
+    name: str
+    module: str
+    access: Literal["read", "write", "delete"]
+    description: str
+    input_schema: dict[str, Any]
+
+
+class ToolRun(BaseModel):
+    parameters: dict[str, Any] = Field(default_factory=dict)
+
+
+class ActionRead(BaseModel):
+    id: int
+    conversation_id: int | None
+    tool: str
+    access: Literal["write", "delete"]
+    summary: str
+    changes: list[str]
+    before: dict[str, Any]
+    status: Literal["proposed", "done", "rejected", "failed", "expired"]
+    result: dict[str, Any]
+    created_at: datetime
+    decided_at: datetime | None
+
+    model_config = ConfigDict(from_attributes=True)
+
+
+class ActionDecision(BaseModel):
+    confirm: str | None = Field(default=None, max_length=300)

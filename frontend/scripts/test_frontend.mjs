@@ -410,6 +410,10 @@ async function testAssistant() {
   await assistantApi.addMemory("t", "I prefer short answers");
   await assistantApi.updateMemory("t", 2, "I prefer examples");
   await assistantApi.removeMemory("t", 2);
+  await assistantApi.actions("t", 4);
+  await assistantApi.approve("t", 7);
+  await assistantApi.approve("t", 8, "Write the outline");
+  await assistantApi.reject("t", 9);
   assert.deepEqual(calls, [
     ["GET", "/assistant/conversations?q=rent%20%26%20pets", undefined],
     ["POST", "/assistant/conversations", {}],
@@ -419,6 +423,10 @@ async function testAssistant() {
     ["POST", "/assistant/memory", { text: "I prefer short answers" }],
     ["PATCH", "/assistant/memory/2", { text: "I prefer examples" }],
     ["DELETE", "/assistant/memory/2", undefined],
+    ["GET", "/assistant/actions?conversation_id=4", undefined],
+    ["POST", "/assistant/actions/7/approve", { confirm: null }],
+    ["POST", "/assistant/actions/8/approve", { confirm: "Write the outline" }],
+    ["POST", "/assistant/actions/9/reject", undefined],
   ]);
 
   const render = (component, props) => renderToStaticMarkup(React.createElement(component, props));
@@ -436,6 +444,24 @@ async function testAssistant() {
   assert.match(sources, /Lease/);
   const remembered = render(AssistantMessage, { message: message({ area: "memory", memory: { saved: true, entry_id: 1, text: "x" }, result: { answered: true, title: "", lines: ["Noted: “x”."] } }) });
   assert.match(remembered, /<p class="chat-source">Memory<\/p><p>Noted: “x”\.<\/p>/);
+  const parts = render(AssistantMessage, { message: message({ area: "work", result: { answered: true, lines: [], parts: [
+    { area: "work", question: "Today?", result: { answered: true, title: "Work for today", lines: ["Outline", "Photos"] } },
+    { area: "money", question: "Food?", result: { answered: true, title: "Spending", lines: ["₹450"] } },
+  ] } }) });
+  assert.match(parts, /Answered from your tasks · Today\?.*Answered from your money records · Food\?.*₹450/s);
+  const action = (more) => ({ id: 3, conversation_id: 1, tool: "delete_task", access: "delete", summary: "Delete", changes: [], before: { title: "Write the outline" },
+    status: "proposed", result: {}, created_at: "2027-01-01", decided_at: null, ...more });
+  const proposal = message({ area: "action", result: { answered: true, title: "Delete the task “Write the outline”", lines: ["Cannot be undone"], action_id: 3, access: "delete" } });
+  const destructive = render(AssistantMessage, { message: proposal, token: "t", action: action(), onDecided() {} });
+  assert.match(destructive, /Proposed change/);
+  assert.match(destructive, /Type “Write the outline” to delete it/);
+  assert.match(destructive, /<button class="danger-button" disabled="">Delete<\/button>/, "deleting waits for the typed title");
+  const write = render(AssistantMessage, { message: proposal, token: "t", action: action({ access: "write" }), onDecided() {} });
+  assert.match(write, /<button class="primary-button">Approve<\/button>/);
+  assert.doesNotMatch(write, /Type “/);
+  const done = render(AssistantMessage, { message: proposal, token: "t", action: action({ status: "failed", result: { error: "The task changed." } }), onDecided() {} });
+  assert.match(done, /Nothing was changed\. The task changed\./);
+  assert.doesNotMatch(done, /Approve|Delete<\/button>/);
   const mine = render(AssistantMessage, { message: { id: 1, role: "user", content: "Hi <script>", details: {}, created_at: "2027-01-01" } });
   assert.match(mine, /class="chat-turn mine"><p>Hi &lt;script&gt;<\/p>/);
 }
@@ -460,7 +486,7 @@ try {
   await testWork();
   console.log("PASS frontend work insights, AI plans and plan review");
   await testAssistant();
-  console.log("PASS frontend assistant conversations, memory and answers");
+  console.log("PASS frontend assistant conversations, memory, answers and approvals");
   console.log("10 frontend test groups passed");
 } finally {
   fs.rmSync(outputRoot, { recursive: true, force: true });

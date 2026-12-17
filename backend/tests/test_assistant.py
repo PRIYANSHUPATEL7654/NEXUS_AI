@@ -46,6 +46,7 @@ class RuleTests(unittest.TestCase):
             ("and last month?", "general", "money", "money"),
             ("Which topics am I weak in?", "learn", None, "learn"),
             ("Write me a poem", "general", "work", "general"),
+            ("Write me a poem about my bank", "learn", None, "general"),
             ("Delete my lease", "not_possible", None, "not_possible"),
             ("Give me my daily brief", "documents", None, "brief"),
             ("how much is the deposit for that?", "money", "documents", "documents"),
@@ -159,13 +160,13 @@ class ConversationTests(AssistantTestCase):
         self.assertTrue(reply["content"].startswith("Good "))
         self.assertEqual(len(self.fake.sent("/api/chat")), 1, "only the routing used the model")
 
-    def test_requests_to_change_things_are_refused_without_the_model(self):
+    def test_money_movement_and_messages_are_refused_without_the_model(self):
         conversation = self.conversation()
-        for message in ("Delete all my tasks", "Please pay my rent", "Can you create a task for tomorrow", "नया टास्क बना दो"):
+        for message in ("Please pay my rent", "Transfer 500 to my savings", "Send an email to Ravi", "Can you book a cab", "किराया भुगतान कर दो"):
             with self.subTest(message=message):
                 reply = self.say(conversation["id"], message)
                 self.assertEqual(reply["details"]["area"], "not_possible")
-                self.assertIn("cannot change, send or delete", reply["content"])
+                self.assertIn("never pay, transfer, buy, book or send", reply["content"])
                 self.assertEqual(self.fake.sent("/api/chat"), [])
 
     def test_an_unknown_area_from_the_model_fails_safely(self):

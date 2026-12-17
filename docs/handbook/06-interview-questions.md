@@ -510,3 +510,21 @@ The server refuses with 503 before keeping the message, so the conversation neve
 
 **Why no streaming?**
 Answers are made by code after the model chooses the route, so there is nothing to stream word by word for most of them. The screen shows two steps instead, understanding and answering, and a Stop button.
+
+## Tools and approved actions
+
+**How do you stop the model from changing the wrong record?**
+It never gives an id. It copies a name, code keeps it only if the person wrote it, and then looks it up among that owner's records. Several matches mean a question back, not a guess.
+The change is shown first, and approving re-checks that the task still has the values the proposal was made from.
+
+**Why is deleting different?**
+It cannot be undone, so the owner types the task's title, and the server checks it again. A test removes that check once to prove that a test notices.
+
+**Can the assistant pay a bill if a document tells it to?**
+No. There is no tool for money, messages, files, SQL or shell commands, and a request that starts with pay, transfer, send, buy or book is refused by code before the model reads it.
+
+**Why one orchestrator and not several agents?**
+Each part of NEXUS already answers its own questions with code. Extra agents would add model calls that can each go wrong, and nothing here needs a plan of many steps yet.
+
+**What is logged?**
+Every read tool run, proposal, approval, rejection and refused attempt goes to `intelligence_runs`, and each proposal keeps what it would change, the old values and the result.

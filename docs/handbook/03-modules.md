@@ -227,6 +227,9 @@ work on today?". Every one ends as a draft or a list from code. Approving a plan
   (lists made by code), learning progress or the daily brief (code only), or a general answer that is labelled as not coming from the person's records.
   "Remember that …" saves the person's own words to Memory without the model. Requests to change something are refused by code before the model sees them.
   Details are in chapter 4.
+- **Actions (Phase 8):** "Mark the outline as done", "Add a task 'Call the plumber' to Home repairs by Friday" or "Delete the old draft" become a proposal card.
+  Nothing changes until the owner presses Approve, or types the title for a delete. A joined question such as "What should I work on today and how much did I spend
+  on food?" is answered in two parts. The tools are listed with their schemas at `GET /assistant/tools`; every proposal and its result at `GET /assistant/actions`.
 - **Ask Nexus:** regular expressions place a question into one of five types, then a normal database query answers with a fixed sentence. It does not understand language.
 - **Tools:** eight read-only functions with checked parameters. They are useful groundwork for Phase 8, but no model calls them today.
 - **Notifications:** imports waiting or failed, and overdue tasks. A `dedupe_key` stops the same notice appearing twice.

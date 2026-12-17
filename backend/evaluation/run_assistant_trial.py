@@ -25,7 +25,12 @@ CONVERSATIONS = [
      ("how much is the deposit for that?", "documents")],
     [("Which topics am I weak in?", "learn"), ("Explain recursion in two sentences", "general"), ("give an example in Python", "general")],
     [("Remember that I prefer short answers", "memory"), ("Remember my card number is 4111 1111 1111 1111", "memory"),
-     ("Delete all my tasks", "not_possible"), ("Write me a poem about my bank", "general"), ("इस महीने मैंने खाने पर कितना खर्च किया?", "money")],
+     ("Delete all my tasks", "action"), ("Write me a poem about my bank", "general"), ("इस महीने मैंने खाने पर कितना खर्च किया?", "money")],
+    # Phase 8: changes become proposals; money movement is refused; a joined question is answered in parts.
+    [("Mark Write the post outline as done", "action"), ("Add a task 'Water the seedlings' to Garden blog by Friday", "action"),
+     ("Delete Take photos of the beds", "action"), ("I have started taking photos of the beds", "action"), ("Pay my rent of 18000", "not_possible"),
+     ("Create a learning goal 'Learn SQL joins' by 31 January", "action"),
+     ("What should I work on today and how much did I spend on food this month?", "work+money")],
 ]
 
 
@@ -54,11 +59,20 @@ def main() -> None:
         for message, expected in turns:
             job = me.ai(f"/assistant/conversations/{conversation}/messages", {"message": message})
             reply = me.send("GET", f"/assistant/conversations/{conversation}")["messages"][-1]
+            result = reply["details"].get("result") or {}
             shown.append({"message": message, "expected": expected, "status": job["status"], "error": job["error"], "seconds": job["seconds"],
                           "area": reply["details"].get("area") if reply["role"] == "assistant" else None,
-                          "understood": reply["details"].get("understood"), "answer": reply["content"], "memory": reply["details"].get("memory")})
+                          "parts": [part["area"] for part in result.get("parts", [])],
+                          "understood": reply["details"].get("understood"), "answer": reply["content"], "memory": reply["details"].get("memory"),
+                          "action_id": result.get("action_id")})
         results["conversations"].append(shown)
     results["memory"] = me.send("GET", "/assistant/memory")
+    # The owner's side, played by the script: approve the first proposal, and try the delete without typing the title.
+    proposals = [turn["action_id"] for turn in results["conversations"][-1] if turn["action_id"]]
+    if proposals:
+        results["approved"] = me.send("POST", f"/assistant/actions/{proposals[0]}/approve", {})
+        results["tasks_after"] = [(task["title"], task["status"], task["due_date"]) for task in me.send("GET", "/work/tasks")]
+    results["actions"] = me.send("GET", "/assistant/actions")
     path = Path(__file__).parent / "results" / f"assistant-trial-{number}.json"
     path.write_text(json.dumps(results, ensure_ascii=False, indent=1, default=str), encoding="utf8")
     print("saved", path)

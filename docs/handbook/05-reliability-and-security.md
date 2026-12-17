@@ -133,6 +133,13 @@ statement that is not about its quote, or that names someone the document never 
 - And for Money (`2026-12-money`), because AI may now read transactions, budgets, goals and questions about them. Long numbers are hidden from it first.
 - And for Work (`2026-12-work`), because AI may now read projects, tasks and the documents a person chooses to plan from.
 - And for the assistant (`2026-12-assistant`), because AI now reads the last turns of a conversation and the person's memory entries.
+- And for actions (`2026-12-actions`), because the assistant may now propose changes to projects, tasks and goals.
+- **What the assistant can change (Phase 8):** only the six write tools in `ai/tools.py`, each a proposal first. The model never gives a record id: code finds records
+  by name among the owner's own, and a name counts only when the person wrote it. Dates come from the person's words, never from the model.
+  Approval checks the owner, that the proposal is under 24 hours old, and that the task still has the values it was proposed from; deleting needs the title typed.
+  Changes run through the same functions as the Work and Learn screens, so their checks apply. There is no tool for money, messages, files, SQL or shell commands,
+  and requests that start with pay, transfer, send, buy, book or similar are refused by code before the model. Every read tool run, proposal, approval,
+  rejection and refused attempt is logged in `intelligence_runs`.
 - Memory never keeps passwords, PINs, card, account, Aadhaar or PAN numbers, phone-length numbers or email addresses. Code refuses them both in a conversation and on the Memory screen.
   This is a word and pattern check, so an unusual way of writing a secret can still get through. Every entry is shown to the owner, who can change or delete it.
 - Summaries, details, quiz questions, tutor conversations and saved answers are the person's own records. They stay after permission is withdrawn, until the person deletes them.

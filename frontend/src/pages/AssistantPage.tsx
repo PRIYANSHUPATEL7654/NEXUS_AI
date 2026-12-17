@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, type FormEvent } from "react";
 
 import { aiApi, type AiStatus } from "../api/ai";
-import { assistantApi, type Conversation, type ConversationSummary } from "../api/assistant";
+import { assistantApi, type AssistantAction, type Conversation, type ConversationSummary } from "../api/assistant";
 import { useAuth } from "../auth/AuthContext";
 import { AiProgress } from "../components/AiProgress";
 import { AssistantMessage } from "../components/assistant/AssistantMessage";
@@ -10,7 +10,7 @@ import { Empty, FieldError, Tabs } from "../components/ModuleUi";
 import { useAction } from "../lib/useAction";
 import { useAiJob } from "../lib/useAiJob";
 
-const EXAMPLES = ["Give me my daily brief", "What should I work on today?", "How much did I spend on food this month?", "Which topics am I weak in?"];
+const EXAMPLES = ["Give me my daily brief", "What should I work on today and how much did I spend on food this month?", "Which topics am I weak in?", "Add a learning goal 'Learn SQL joins' by 31 January"];
 
 function AiOff({ ai }: { ai: AiStatus | null }) {
   return <p className="muted">{!ai ? "Local AI could not be checked." : !ai.available ? ai.message : <>Local AI needs your permission first. <a href="#/profile">Open your profile to allow it</a>.</>} You can still read, search, rename and delete conversations, and manage Memory.</p>;
@@ -26,6 +26,7 @@ export function AssistantPage() {
   const [message, setMessage] = useState("");
   const [title, setTitle] = useState<string | null>(null);
   const [memoryChanged, setMemoryChanged] = useState(0);
+  const [actions, setActions] = useState<Record<number, AssistantAction>>({});
   const end = useRef<HTMLDivElement>(null);
   const { busy, error, showError, run } = useAction("The assistant could not be reached.");
   const { job, setJob, active } = useAiJob<unknown>(token ?? "", (finished, caught) => {
@@ -36,7 +37,8 @@ export function AssistantPage() {
   const loadList = (words = search) => token ? assistantApi.conversations(token, words.trim()).then(setList) : Promise.resolve();
   const reopen = async (id: number) => {
     if (!token) return;
-    const conversation = await assistantApi.read(token, id);
+    const [conversation, proposals] = await Promise.all([assistantApi.read(token, id), assistantApi.actions(token, id)]);
+    setActions(Object.fromEntries(proposals.map((item) => [item.id, item])));
     setOpen(conversation);
     if (conversation.messages.at(-1)?.details.memory?.saved) setMemoryChanged((count) => count + 1);
     await loadList();
@@ -66,7 +68,7 @@ export function AssistantPage() {
 
   return <section className="assistant-page">
     <header className="page-heading compact"><div><p className="eyebrow">NEXUS INTELLIGENCE</p><h1>Assistant</h1>
-      <p>Ask across your documents, money, work and learning. Answers come from your records; the assistant changes nothing.</p></div></header>
+      <p>Ask across your documents, money, work and learning. Answers come from your records. Changes to projects, tasks and goals happen only after you approve them.</p></div></header>
     <Tabs tabs={[["chat", "Conversations"], ["memory", "Memory"]]} selected={tab} onSelect={setTab}/>
     <FieldError message={error}/>
     {tab === "memory" ? <MemoryPanel token={token} refresh={memoryChanged}/> : <div className="assistant-layout">
@@ -92,7 +94,9 @@ export function AssistantPage() {
               <button className="primary-button" disabled={busy}>Save</button><button type="button" className="secondary-button" onClick={() => setTitle(null)}>Cancel</button></form>}
         </div>}
         <div className="chat-turns" aria-live="polite">
-          {open?.messages.length ? open.messages.map((item) => <AssistantMessage key={item.id} message={item}
+          {open?.messages.length ? open.messages.map((item) => <AssistantMessage key={item.id} message={item} token={token}
+            action={item.details.result?.action_id ? actions[item.details.result.action_id] : undefined}
+            onDecided={(decided) => setActions((current) => ({ ...current, [decided.id]: decided }))}
             previous={item.role === "assistant" ? questions.filter((question) => question.id < item.id).at(-1)?.content : undefined}/>)
             : <div className="chat-empty"><p>Start with a question, or try one of these.</p>
               <div className="action-row">{EXAMPLES.map((text) => <button type="button" className="secondary-button" key={text} disabled={!ready || busy || active} onClick={() => send(text)}>{text}</button>)}</div></div>}
@@ -108,7 +112,7 @@ export function AssistantPage() {
             onKeyDown={(event) => { if (event.key === "Enter" && !event.shiftKey && message.trim() && !active) { event.preventDefault(); send(message); } }}/>
           <button className="primary-button" disabled={busy || active || !message.trim()}>{active ? "Working…" : "Send"}</button>
         </form> : <AiOff ai={ai}/>}
-        <p className="muted chat-label">Local AI only chooses which part of NEXUS answers and reads follow-ups with the earlier turns. Numbers, dates and lists come from your records. General answers are labelled and can be wrong.</p>
+        <p className="muted chat-label">Local AI only chooses which part of NEXUS answers, reads follow-ups with the earlier turns, and names what a change is about. Numbers, dates and lists come from your records. General answers are labelled and can be wrong.</p>
       </div>
     </div>}
   </section>;

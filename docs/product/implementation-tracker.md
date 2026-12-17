@@ -14,7 +14,7 @@ been run and its owner has approved it.
 | 5 | Money AI features | Accepted by the owner under the 24-hour plan on 17 December 2026. Steps 1 to 7 done; step 8, the scored test, is postponed |
 | 6 | Work AI features | Built, tested with fakes and tried once with the real model (24-hour plan, not scored). See below |
 | 7 | Conversational assistant and memory | Built under the 24-hour plan, not scored |
-| 8 | Tool calling and approved actions | Not started |
+| 8 | Tool registry and approved actions | Built under the 24-hour plan, not scored |
 | 9 | External integrations | Not started |
 | 10 | UI/UX and dashboard | Not started |
 | 11 | Hardening and deployment | Not started |
@@ -23,6 +23,19 @@ been run and its owner has approved it.
 Permanent rules: the total cost stays at ₹0, AI runs only through Ollama on the owner's
 computer with no outside fallback, and the [technical handbook](../handbook/README.md)
 is updated at every milestone.
+
+## Phase 8
+
+Under the owner's 24-hour plan: built with fake model replies, tried with the real model, no scored test yet.
+
+| Step | Status | How it was tested |
+| --- | --- | --- |
+| Tool registry: 6 read and 6 write tools with schemas, access levels, owner checks and logs | Built | Automated tests, including another user and a write tool run without a proposal |
+| Proposals, approval, rejection, expiry, typed title for deleting, check that the task did not change | Built | Automated tests; two guards removed once each to prove a test notices |
+| Questions in two or three parts | Built | Fake replies, then the real model |
+| Migration 20 | Written, tried up, down and up on `nexus_dev_test` | Not applied to `nexus_dev` yet |
+| Approval cards on the assistant screen | Built | Frontend tests, and a delete approved in a browser with the real model |
+| Scored test | Not started | Postponed by the 24-hour plan |
 
 ## Phase 7
 

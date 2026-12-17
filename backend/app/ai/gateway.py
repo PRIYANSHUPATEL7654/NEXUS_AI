@@ -27,7 +27,7 @@ from .provider import AIError, AIProvider
 
 
 # Raise this when what AI reads or where it runs changes, so users are asked again.
-CONSENT_VERSION = "2026-12-assistant"
+CONSENT_VERSION = "2026-12-actions"
 MAX_ATTEMPTS = 2
 DAY_SECONDS = 24 * 3600
 

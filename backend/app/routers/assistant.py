@@ -3,15 +3,17 @@
 from datetime import datetime, timezone
 
 from fastapi import APIRouter, Depends, HTTPException, Query, Response, status
+from fastapi.encoders import jsonable_encoder
 from sqlalchemy import func, or_, select
 from sqlalchemy.orm import Session
 
-from ..ai import assistant, gateway
+from ..ai import assistant, gateway, tools
 from ..assistant_schemas import (
-    ConversationCreate, ConversationRead, ConversationSummary, ConversationUpdate, MemoryCreate, MemoryRead, MessageCreate,
+    ActionDecision, ActionRead, ConversationCreate, ConversationRead, ConversationSummary, ConversationUpdate, MemoryCreate, MemoryRead,
+    MessageCreate, ToolDescriptor, ToolRun,
 )
 from ..database import get_db
-from ..models import Conversation, ConversationMessage, MemoryEntry, User
+from ..models import AssistantAction, Conversation, ConversationMessage, MemoryEntry, User
 from ..security import get_current_active_user
 from .ai import AIJobResponse
 
@@ -158,3 +160,54 @@ def delete_memory(entry_id: int, db: Session = Depends(get_db), current_user: Us
     db.delete(owned_memory(entry_id, current_user.id, db))
     db.commit()
     return Response(status_code=status.HTTP_204_NO_CONTENT)
+
+
+@router.get("/tools", response_model=list[ToolDescriptor])
+def list_tools(current_user: User = Depends(get_current_active_user)):
+    """Everything the assistant may do, with its input schema and whether it reads, writes or deletes."""
+    del current_user
+    return tools.describe()
+
+
+@router.post("/tools/{tool_name}/run")
+def run_tool(tool_name: str, payload: ToolRun, db: Session = Depends(get_db), current_user: User = Depends(get_current_active_user)):
+    """Run one read tool on the owner's records. Tools that change records only run through an approved proposal."""
+    try:
+        return {"tool": tool_name, "result": jsonable_encoder(tools.run_read(db, current_user, tool_name, payload.parameters))}
+    except tools.ToolError as error:
+        raise HTTPException(status_code=422, detail=str(error)) from error
+
+
+def owned_action(action_id: int, user_id: int, db: Session) -> AssistantAction:
+    action = db.scalar(select(AssistantAction).where(AssistantAction.id == action_id, AssistantAction.user_id == user_id).with_for_update())
+    if action is None:
+        raise HTTPException(status_code=404, detail="Proposal not found")
+    return action
+
+
+@router.get("/actions", response_model=list[ActionRead])
+def list_actions(
+    conversation_id: int | None = None, limit: int = Query(default=50, ge=1, le=200),
+    db: Session = Depends(get_db), current_user: User = Depends(get_current_active_user),
+):
+    """Proposals and what became of them, newest first: the record of every change the assistant made."""
+    query = select(AssistantAction).where(AssistantAction.user_id == current_user.id)
+    if conversation_id is not None:
+        query = query.where(AssistantAction.conversation_id == conversation_id)
+    return list(db.scalars(query.order_by(AssistantAction.id.desc()).limit(limit)))
+
+
+@router.post("/actions/{action_id}/approve", response_model=ActionRead)
+def approve_action(action_id: int, payload: ActionDecision, db: Session = Depends(get_db), current_user: User = Depends(get_current_active_user)):
+    try:
+        return tools.approve(db, current_user, owned_action(action_id, current_user.id, db), payload.confirm)
+    except tools.ToolError as error:
+        raise HTTPException(status_code=409, detail=str(error)) from error
+
+
+@router.post("/actions/{action_id}/reject", response_model=ActionRead)
+def reject_action(action_id: int, db: Session = Depends(get_db), current_user: User = Depends(get_current_active_user)):
+    try:
+        return tools.reject(db, current_user, owned_action(action_id, current_user.id, db))
+    except tools.ToolError as error:
+        raise HTTPException(status_code=409, detail=str(error)) from error

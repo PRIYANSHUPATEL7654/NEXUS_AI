@@ -160,14 +160,17 @@ the earlier drafts they need, the quote they come from and where their date come
 columns with defaults, so no existing row changes. Going back is refused while AI plans or milestones exist. It was tested
 up, down and up on `nexus_dev_test`, and applied to `nexus_dev` on 17 December 2026.
 
-The newest, `20261218_19`, is for the assistant. It adds three new tables: conversations, their messages, and memory entries.
+Revision `20261218_19` is for the assistant. It adds three new tables: conversations, their messages, and memory entries.
 It changes no existing table. Going back is refused while any conversation or memory entry exists. It was tested up, down and up
 on `nexus_dev_test`. **It has not been applied to `nexus_dev`.**
+
+The newest, `20261218_20`, adds one table, `assistant_actions`: each change the assistant proposed, what it would change, the values it
+started from, and what became of it. Going back is refused while any exists. Tested up, down and up on `nexus_dev_test`. **Not applied to `nexus_dev`.**
 **Production has not been migrated.**
 
 ## API overview
 
-126 paths, documented automatically at `/docs` by FastAPI.
+131 paths, documented automatically at `/docs` by FastAPI.
 
 | Group | Examples | Purpose |
 | --- | --- | --- |

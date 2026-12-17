@@ -804,3 +804,19 @@ Also found while reading my code: when Memory was full, the reply still said "No
 
 **Not done:** no scored test; migration 19 is not applied to `nexus_dev`; the unused `pages/ModulePage.tsx` is left in place, because deleting files needs the owner's approval.
 
+## Phase 8: tool registry and approved actions (17 December 2026)
+
+**Built:**
+- `ai/tools.py`: 12 tools with schemas and access levels; proposals, approval, rejection, expiry; dates read from the person's words.
+- `ai/assistant.py`: requests become proposals; money movement, messages and bulk changes are refused by code; questions in two or three parts.
+- `routers/assistant.py`: `GET /assistant/tools`, `POST /assistant/tools/{name}/run` (read tools only), `GET /assistant/actions`, `POST /assistant/actions/{id}/approve` and `/reject`.
+- Migration `20261218_20` (one new table), API 0.20.0, permission text `2026-12-actions`.
+- Approval cards on the assistant screen, and answers in parts.
+
+**Tests:** 19 new backend tests in `tests/test_assistant_actions.py`, others updated; 434 in all pass. The frontend group covers the cards. Two trial runs with the real model and a browser check (chapter 4).
+
+**My faults, found by the trial and tests:** the first refusal rule matched any money word, so it refused "how much is the deposit for that?". I also answered a whole question before splitting it, which a test caught.
+
+**Also committed:** Phase 7 as `1d34871`, with the owner's approval.
+
+**Not done:** no scored test; migrations 19 and 20 are not applied to `nexus_dev`; nothing of Phase 8 is committed.

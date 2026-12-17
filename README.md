@@ -8,8 +8,8 @@ identity, file/import pipeline and ownership model.
 ## MVP checkpoint
 
 ```text
-API version: 0.19.0
-Alembic head: 20261218_19
+API version: 0.20.0
+Alembic head: 20261218_20
 Primary client: responsive installable React PWA
 Payment requirement: none
 ```

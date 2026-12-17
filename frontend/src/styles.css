@@ -255,3 +255,7 @@ textarea { resize: vertical; line-height: 1.5; }
 .memory-list li { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; overflow-wrap: anywhere; }
 .memory-list li form { display: flex; gap: 8px; flex: 1; flex-wrap: wrap; }.memory-list li form input { flex: 1; min-width: 160px; }
 @media (max-width: 760px) { .assistant-layout { grid-template-columns: 1fr; }.conversation-list ul { max-height: 30vh; }.chat-turn { max-width: 100%; }.chat-composer { grid-template-columns: 1fr; } }
+.chat-part + .chat-part { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--line); }
+.action-card { display: grid; gap: 8px; margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--line); }
+.action-card.destructive { border-top-color: #f3c3ca; }.action-card label { font-weight: 600; font-size: .9rem; }
+.action-outcome { margin: 8px 0 0; font-weight: 600; }.outcome-done { color: #18794e; }.outcome-failed,.outcome-expired { color: #a12d3c; }.outcome-rejected { color: var(--muted); }

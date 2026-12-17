@@ -46,6 +46,7 @@ class User(Base):
     intelligence_runs: Mapped[list["IntelligenceRun"]] = relationship(back_populates="user", cascade="all, delete-orphan", passive_deletes=True)
     conversations: Mapped[list["Conversation"]] = relationship(back_populates="user", cascade="all, delete-orphan", passive_deletes=True)
     memory_entries: Mapped[list["MemoryEntry"]] = relationship(back_populates="user", cascade="all, delete-orphan", passive_deletes=True)
+    assistant_actions: Mapped[list["AssistantAction"]] = relationship(back_populates="user", cascade="all, delete-orphan", passive_deletes=True)
     notifications: Mapped[list["Notification"]] = relationship(back_populates="user", cascade="all, delete-orphan", passive_deletes=True)
     background_jobs: Mapped[list["BackgroundJob"]] = relationship(back_populates="user", cascade="all, delete-orphan", passive_deletes=True)
     ai_usage_events: Mapped[list["AIUsageEvent"]] = relationship(back_populates="user", cascade="all, delete-orphan", passive_deletes=True)
@@ -786,6 +787,33 @@ class MemoryEntry(Base):
     updated_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now(), nullable=False)
 
     user: Mapped[User] = relationship(back_populates="memory_entries")
+
+
+class AssistantAction(Base):
+    """A change the assistant proposed. Code carries it out only after the owner approves it, and records what happened."""
+
+    __tablename__ = "assistant_actions"
+    __table_args__ = (
+        CheckConstraint("status IN ('proposed', 'done', 'rejected', 'failed', 'expired')", name="ck_assistant_actions_status"),
+        CheckConstraint("access IN ('write', 'delete')", name="ck_assistant_actions_access"),
+    )
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    user_id: Mapped[int] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"), nullable=False, index=True)
+    conversation_id: Mapped[int | None] = mapped_column(ForeignKey("conversations.id", ondelete="SET NULL"), nullable=True, index=True)
+    tool: Mapped[str] = mapped_column(String(60), nullable=False)
+    access: Mapped[str] = mapped_column(String(20), nullable=False)
+    # Ids found by code from the owner's records, never from the model, and the values the change starts from.
+    arguments: Mapped[dict[str, Any]] = mapped_column(JSONB, default=dict, server_default=text("'{}'::jsonb"), nullable=False)
+    before: Mapped[dict[str, Any]] = mapped_column(JSONB, default=dict, server_default=text("'{}'::jsonb"), nullable=False)
+    summary: Mapped[str] = mapped_column(String(300), nullable=False)
+    changes: Mapped[list[str]] = mapped_column(JSONB, default=list, server_default=text("'[]'::jsonb"), nullable=False)
+    status: Mapped[str] = mapped_column(String(20), default="proposed", server_default="proposed", nullable=False)
+    result: Mapped[dict[str, Any]] = mapped_column(JSONB, default=dict, server_default=text("'{}'::jsonb"), nullable=False)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now(), nullable=False)
+    decided_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
+
+    user: Mapped[User] = relationship(back_populates="assistant_actions")
 
 
 class Notification(Base):
