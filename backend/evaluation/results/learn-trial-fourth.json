@@ -1,0 +1,4230 @@
+{
+ "topics": {
+  "Greenhouse notes": {
+   "quizzes": [
+    {
+     "asked": {
+      "question_count": 4,
+      "difficulty": "medium",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 4,
+      "asked": 4,
+      "no_code": false,
+      "removed": 0,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 55.5
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "easy",
+      "kinds": [
+       "true_false"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 1,
+      "asked": 3,
+      "no_code": false,
+      "removed": 8,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 53.6
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "medium",
+      "kinds": [
+       "short_answer"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 4,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 40.1
+    },
+    {
+     "asked": {
+      "question_count": 2,
+      "difficulty": "hard",
+      "kinds": [
+       "scenario"
+      ]
+     },
+     "status": "failed",
+     "result": null,
+     "error": "Local AI made no question that passed the checks. Try other types, or a basic quiz.",
+     "seconds": 48.5
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "hard",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 2,
+      "asked": 3,
+      "no_code": false,
+      "removed": 6,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 88.9
+    }
+   ],
+   "tutor": [
+    {
+     "asked": {
+      "action": "explain_simple"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 2
+     },
+     "error": null,
+     "seconds": 21.1
+    },
+    {
+     "asked": {
+      "action": "explain_technical"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 4
+     },
+     "error": null,
+     "seconds": 25.7
+    },
+    {
+     "asked": {
+      "action": "example"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 6
+     },
+     "error": null,
+     "seconds": 22.1
+    },
+    {
+     "asked": {
+      "action": "exercise"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 8
+     },
+     "error": null,
+     "seconds": 26.7
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "Why should I water the soil and not the leaves?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 10
+     },
+     "error": null,
+     "seconds": 8.1
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "Can you say that in other words?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 12
+     },
+     "error": null,
+     "seconds": 13.2
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "Which planet is the largest?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 14
+     },
+     "error": null,
+     "seconds": 14.3
+    },
+    {
+     "asked": {
+      "action": "explain_mistake",
+      "question_id": 10
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 16
+     },
+     "error": null,
+     "seconds": 8.1
+    }
+   ],
+   "questions": [
+    {
+     "id": 9,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "A gardener notices that the lower leaves of a tomato plant are turning yellow, even though the soil is well-watered. What is the most likely cause of this symptom?",
+     "options": [
+      "Missing magnesium",
+      "Overwatering the soil",
+      "Poor sunlight exposure",
+      "Too much nitrogen in the soil"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T11:40:23.808505Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 1,
+      "question_id": 9,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Yellow lower leaves are often a sign of missing magnesium.\"",
+      "quote": "Yellow lower leaves are often a sign of missing magnesium.",
+      "document_id": 2,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T11:40:24.156795Z"
+     }
+    },
+    {
+     "id": 10,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "A greenhouse is used in a cold climate where winter temperatures drop below 10 degrees. A gardener wants to reduce heat loss during winter without opening windows. What is the most effective method to achieve this?",
+     "options": [
+      "Placing a fan to circulate warm air",
+      "Covering the inside of the glass with a layer of bubble wrap",
+      "Using a thicker layer of soil on the floor",
+      "Adding more plants inside to absorb heat"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T11:40:23.808505Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 2,
+      "question_id": 10,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"In winter, a layer of bubble wrap on the inside of the glass reduces heat loss by about one third.\"",
+      "quote": "In winter, a layer of bubble wrap on the inside of the glass reduces heat loss by about one third.",
+      "document_id": 2,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T11:40:24.208527Z"
+     }
+    },
+    {
+     "id": 6,
+     "topic_id": 1,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "What insect eats greenfly?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T11:38:06.229489Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 3,
+      "question_id": 6,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "ladybirds",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Ladybirds eat greenfly.\"",
+      "quote": "Ladybirds eat greenfly.",
+      "document_id": 2,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-13T11:40:24.224756Z"
+     }
+    },
+    {
+     "id": 7,
+     "topic_id": 1,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "What nutrient helps tomato fruits grow?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T11:38:06.229489Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 4,
+      "question_id": 7,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "potassium",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Tomato plants are fed with potassium once the first fruits appear.\"",
+      "quote": "Tomato plants are fed with potassium once the first fruits appear.",
+      "document_id": 2,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T11:40:24.240085Z"
+     }
+    },
+    {
+     "id": 8,
+     "topic_id": 1,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "What temperature stops tomato fruit formation?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T11:38:06.229489Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 5,
+      "question_id": 8,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "32 degrees",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Above 32 degrees the flowers of a tomato plant drop and no fruit forms.\"",
+      "quote": "Above 32 degrees the flowers of a tomato plant drop and no fruit forms.",
+      "document_id": 2,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T11:40:24.255742Z"
+     }
+    },
+    {
+     "id": 5,
+     "topic_id": 1,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "Yellow sticky cards catch whitefly and show how many there are.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T11:37:26.369196Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 6,
+      "question_id": 5,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Yellow sticky cards catch whitefly and show how many there are.\"",
+      "quote": "Yellow sticky cards catch whitefly and show how many there are.",
+      "document_id": 2,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-13T11:40:24.272687Z"
+     }
+    },
+    {
+     "id": 1,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What is the main reason a greenhouse keeps plants warm?",
+     "options": [
+      "Because the walls are made of thick, insulated material",
+      "Because the plants inside produce heat",
+      "Because the glass blocks cold air from entering",
+      "Because glass lets sunlight in and holds the heat inside"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T11:36:32.545684Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 7,
+      "question_id": 1,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A greenhouse keeps plants warm because its glass lets sunlight in and holds the heat inside.\"",
+      "quote": "A greenhouse keeps plants warm because its glass lets sunlight in and holds the heat inside.",
+      "document_id": 2,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T11:40:24.292526Z"
+     }
+    },
+    {
+     "id": 2,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "When should you water tomato plants to avoid problems with grey mould?",
+     "options": [
+      "After sunset to avoid sun exposure",
+      "Only when the soil is dry",
+      "Early in the morning",
+      "In the evening when it's cooler"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T11:36:32.545684Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 8,
+      "question_id": 2,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Water early in the morning, so that the surface is dry by night.\"",
+      "quote": "Water early in the morning, so that the surface is dry by night.",
+      "document_id": 2,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T11:40:24.310522Z"
+     }
+    },
+    {
+     "id": 3,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What happens to tomato flowers when the temperature exceeds 32 degrees?",
+     "options": [
+      "The flowers drop and no fruit forms",
+      "The plants become more resistant to pests",
+      "The fruits grow larger and ripen sooner",
+      "The plants grow faster and produce more leaves"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T11:36:32.545684Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 9,
+      "question_id": 3,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Above 32 degrees the flowers of a tomato plant drop and no fruit forms.\"",
+      "quote": "Above 32 degrees the flowers of a tomato plant drop and no fruit forms.",
+      "document_id": 2,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T11:40:24.340695Z"
+     }
+    },
+    {
+     "id": 4,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What is the ideal temperature range for growing tomatoes in a greenhouse?",
+     "options": [
+      "10 to 20 degrees",
+      "20 to 30 degrees",
+      "18 to 26 degrees",
+      "30 to 35 degrees"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T11:36:32.545684Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 10,
+      "question_id": 4,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Tomatoes grow best between 18 and 26 degrees.\"",
+      "quote": "Tomatoes grow best between 18 and 26 degrees.",
+      "document_id": 2,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T11:40:24.361919Z"
+     }
+    }
+   ],
+   "messages": [
+    {
+     "id": 1,
+     "topic_id": 1,
+     "role": "learner",
+     "content": "Explain this in simple words.",
+     "details": null,
+     "created_at": "2026-12-13T11:40:45.152890Z"
+    },
+    {
+     "id": 2,
+     "topic_id": 1,
+     "role": "tutor",
+     "content": "A greenhouse keeps plants warm because its glass lets sunlight in and holds the heat inside.\nTomatoes grow best between 18 and 26 degrees.\nAbove 32 degrees the flowers of a tomato plant drop and no fruit forms.\nWhitefly is the most common pest in a greenhouse.\nWater the soil and not the leaves, because wet leaves invite grey mould.\nA greenhouse keeps plants warm. Glass lets sunlight in but keeps heat inside. Tomatoes grow best between 18 and 26 degrees. If it's above 32 degrees, tomatoes won’t grow fruit. Whitefly is the most common pest. Water the soil, not the leaves. Wet leaves can cause grey mould. This helps plants stay healthy.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_simple",
+      "points": [
+       {
+        "quote": "A greenhouse keeps plants warm because its glass lets sunlight in and holds the heat inside",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "A greenhouse keeps plants warm because its glass lets sunlight in and holds the heat inside.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "Tomatoes grow best between 18 and 26 degrees",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "Tomatoes grow best between 18 and 26 degrees.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "Above 32 degrees the flowers of a tomato plant drop and no fruit forms",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "Above 32 degrees the flowers of a tomato plant drop and no fruit forms.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "Whitefly is the most common pest in a greenhouse",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "Whitefly is the most common pest in a greenhouse.",
+        "document_id": 2,
+        "page_number": 3
+       },
+       {
+        "quote": "Water the soil and not the leaves, because wet leaves invite grey mould",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "Water the soil and not the leaves, because wet leaves invite grey mould.",
+        "document_id": 2,
+        "page_number": 2
+       }
+      ],
+      "general": "A greenhouse keeps plants warm. Glass lets sunlight in but keeps heat inside. Tomatoes grow best between 18 and 26 degrees. If it's above 32 degrees, tomatoes won’t grow fruit. Whitefly is the most common pest. Water the soil, not the leaves. Wet leaves can cause grey mould. This helps plants stay healthy.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T11:40:45.152890Z"
+    },
+    {
+     "id": 3,
+     "topic_id": 1,
+     "role": "learner",
+     "content": "Explain this in technical detail.",
+     "details": null,
+     "created_at": "2026-12-13T11:41:10.719432Z"
+    },
+    {
+     "id": 4,
+     "topic_id": 1,
+     "role": "tutor",
+     "content": "A greenhouse keeps plants warm because its glass lets sunlight in and holds the heat inside.\nTomatoes grow best between 18 and 26 degrees.\nAbove 32 degrees the flowers of a tomato plant drop and no fruit forms.\nWhitefly is the most common pest in a greenhouse.\nWater the soil and not the leaves, because wet leaves invite grey mould.\nA greenhouse is a structure with glass or plastic walls that allows sunlight to enter, enabling photosynthesis in plants. Sunlight passes through the transparent material and is absorbed by plants, converting light energy into chemical energy. The glass traps heat, creating a warmer internal environment (greenhouse effect). This warmth is essential for plant growth. Tomatoes thrive between 18–26°C, as this range supports optimal flowering and fruiting. Above 32°C, high temperatures cause flower drop, reducing fruit yield. Whitefly is a common pest that feeds on plant sap, weakening plants. Watering soil, not leaves, prevents grey mould, a fungal disease caused by moisture on leaves. Key terms: greenhouse (structure), photosynthesis (energy conversion), greenhouse effect (heat retention), temperature (growth condition), whitefly (pest), grey mould (fungal disease).",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_technical",
+      "points": [
+       {
+        "quote": "A greenhouse keeps plants warm because its glass lets sunlight in and holds the heat inside",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "A greenhouse keeps plants warm because its glass lets sunlight in and holds the heat inside.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "Tomatoes grow best between 18 and 26 degrees",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "Tomatoes grow best between 18 and 26 degrees.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "Above 32 degrees the flowers of a tomato plant drop and no fruit forms",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "Above 32 degrees the flowers of a tomato plant drop and no fruit forms.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "Whitefly is the most common pest in a greenhouse",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "Whitefly is the most common pest in a greenhouse.",
+        "document_id": 2,
+        "page_number": 3
+       },
+       {
+        "quote": "Water the soil and not the leaves, because wet leaves invite grey mould",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "Water the soil and not the leaves, because wet leaves invite grey mould.",
+        "document_id": 2,
+        "page_number": 2
+       }
+      ],
+      "general": "A greenhouse is a structure with glass or plastic walls that allows sunlight to enter, enabling photosynthesis in plants. Sunlight passes through the transparent material and is absorbed by plants, converting light energy into chemical energy. The glass traps heat, creating a warmer internal environment (greenhouse effect). This warmth is essential for plant growth. Tomatoes thrive between 18–26°C, as this range supports optimal flowering and fruiting. Above 32°C, high temperatures cause flower drop, reducing fruit yield. Whitefly is a common pest that feeds on plant sap, weakening plants. Watering soil, not leaves, prevents grey mould, a fungal disease caused by moisture on leaves. Key terms: greenhouse (structure), photosynthesis (energy conversion), greenhouse effect (heat retention), temperature (growth condition), whitefly (pest), grey mould (fungal disease).",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T11:41:10.719432Z"
+    },
+    {
+     "id": 5,
+     "topic_id": 1,
+     "role": "learner",
+     "content": "Give me a practical example.",
+     "details": null,
+     "created_at": "2026-12-13T11:41:32.786486Z"
+    },
+    {
+     "id": 6,
+     "topic_id": 1,
+     "role": "tutor",
+     "content": "A greenhouse keeps plants warm because its glass lets sunlight in and holds the heat inside.\nTomatoes grow best between 18 and 26 degrees.\nAbove 32 degrees the flowers of a tomato plant drop and no fruit forms.\nA home gardener uses a greenhouse to grow tomatoes in winter. The glass lets sunlight in, warming the soil and keeping plants alive. Tomatoes thrive between 18–26°C, so the gardener monitors temperature. If it goes above 32°C, flowers drop and no fruit forms. This shows how temperature affects plant growth in a real-life setting.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "example",
+      "points": [
+       {
+        "quote": "A greenhouse keeps plants warm because its glass lets sunlight in and holds the heat inside",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "A greenhouse keeps plants warm because its glass lets sunlight in and holds the heat inside.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "Tomatoes grow best between 18 and 26 degrees",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "Tomatoes grow best between 18 and 26 degrees.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "Above 32 degrees the flowers of a tomato plant drop and no fruit forms",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "Above 32 degrees the flowers of a tomato plant drop and no fruit forms.",
+        "document_id": 2,
+        "page_number": 1
+       }
+      ],
+      "general": "A home gardener uses a greenhouse to grow tomatoes in winter. The glass lets sunlight in, warming the soil and keeping plants alive. Tomatoes thrive between 18–26°C, so the gardener monitors temperature. If it goes above 32°C, flowers drop and no fruit forms. This shows how temperature affects plant growth in a real-life setting.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T11:41:32.786486Z"
+    },
+    {
+     "id": 7,
+     "topic_id": 1,
+     "role": "learner",
+     "content": "Give me an exercise.",
+     "details": null,
+     "created_at": "2026-12-13T11:41:59.601217Z"
+    },
+    {
+     "id": 8,
+     "topic_id": 1,
+     "role": "tutor",
+     "content": "A greenhouse keeps plants warm because its glass lets sunlight in and holds the heat inside.\nTomatoes grow best between 18 and 26 degrees.\nAbove 32 degrees the flowers of a tomato plant drop and no fruit forms.\nImagine you are a beginner gardener. You want to grow tomatoes in a greenhouse during winter. Write a short paragraph explaining how you would keep the temperature right for your tomatoes. Use the facts: tomatoes grow best between 18 and 26 degrees, and above 32 degrees the flowers drop and no fruit forms. Also, mention one thing you would do to protect your plants from pests.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "exercise",
+      "points": [
+       {
+        "quote": "A greenhouse keeps plants warm because its glass lets sunlight in and holds the heat inside",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "A greenhouse keeps plants warm because its glass lets sunlight in and holds the heat inside.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "Tomatoes grow best between 18 and 26 degrees",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "Tomatoes grow best between 18 and 26 degrees.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "Above 32 degrees the flowers of a tomato plant drop and no fruit forms",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "Above 32 degrees the flowers of a tomato plant drop and no fruit forms.",
+        "document_id": 2,
+        "page_number": 1
+       }
+      ],
+      "general": null,
+      "skipped": 0,
+      "exercise": "Imagine you are a beginner gardener. You want to grow tomatoes in a greenhouse during winter. Write a short paragraph explaining how you would keep the temperature right for your tomatoes. Use the facts: tomatoes grow best between 18 and 26 degrees, and above 32 degrees the flowers drop and no fruit forms. Also, mention one thing you would do to protect your plants from pests.",
+      "sample_answer": "I would keep the temperature in the greenhouse between 18 and 26 degrees to help my tomatoes grow well. If it gets above 32 degrees, the flowers will drop and no fruit will form, so I would close the windows or use a shade to keep the temperature down. I would also water the soil, not the leaves, to prevent grey mould. Whitefly is a common pest, so I would check the plants regularly and use insecticidal soap if needed.",
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T11:41:59.601217Z"
+    },
+    {
+     "id": 9,
+     "topic_id": 1,
+     "role": "learner",
+     "content": "Why should I water the soil and not the leaves?",
+     "details": null,
+     "created_at": "2026-12-13T11:42:07.725087Z"
+    },
+    {
+     "id": 10,
+     "topic_id": 1,
+     "role": "tutor",
+     "content": "Water the soil and not the leaves, because wet leaves invite grey mould.",
+     "details": {
+      "label": null,
+      "action": "ask",
+      "points": [
+       {
+        "quote": "Water the soil and not the leaves, because wet leaves invite grey mould",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "Water the soil and not the leaves, because wet leaves invite grey mould.",
+        "document_id": 2,
+        "page_number": 2
+       }
+      ],
+      "general": null,
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T11:42:07.725087Z"
+    },
+    {
+     "id": 11,
+     "topic_id": 1,
+     "role": "learner",
+     "content": "Can you say that in other words?",
+     "details": null,
+     "created_at": "2026-12-13T11:42:20.938378Z"
+    },
+    {
+     "id": 12,
+     "topic_id": 1,
+     "role": "tutor",
+     "content": "Water the soil and not the leaves, because wet leaves invite grey mould.\nYes. Water the soil, not the leaves, because wet leaves can get mouldy and spread disease. Keeping leaves dry helps prevent grey mould, which harms plants.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "ask",
+      "points": [
+       {
+        "quote": "Water the soil and not the leaves, because wet leaves invite grey mould",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "Water the soil and not the leaves, because wet leaves invite grey mould.",
+        "document_id": 2,
+        "page_number": 2
+       }
+      ],
+      "general": "Yes. Water the soil, not the leaves, because wet leaves can get mouldy and spread disease. Keeping leaves dry helps prevent grey mould, which harms plants.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T11:42:20.938378Z"
+    },
+    {
+     "id": 13,
+     "topic_id": 1,
+     "role": "learner",
+     "content": "Which planet is the largest?",
+     "details": null,
+     "created_at": "2026-12-13T11:42:35.204565Z"
+    },
+    {
+     "id": 14,
+     "topic_id": 1,
+     "role": "tutor",
+     "content": "Your documents do not answer this.\nJupiter is the largest planet in our solar system. It is much bigger than Earth and has a massive atmosphere made mostly of hydrogen and helium. Jupiter is a gas giant, meaning it doesn't have a solid surface like Earth. It is also the fastest planet in terms of rotation, spinning quickly on its axis.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "ask",
+      "points": [],
+      "general": "Jupiter is the largest planet in our solar system. It is much bigger than Earth and has a massive atmosphere made mostly of hydrogen and helium. Jupiter is a gas giant, meaning it doesn't have a solid surface like Earth. It is also the fastest planet in terms of rotation, spinning quickly on its axis.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": true
+     },
+     "created_at": "2026-12-13T11:42:35.204565Z"
+    },
+    {
+     "id": 15,
+     "topic_id": 1,
+     "role": "learner",
+     "content": "Explain my wrong answer. A greenhouse is used in a cold climate where winter temperatures drop below 10 degrees. A gardener wants to reduce heat loss during winter without opening windows. What is the most effective method to achieve this?",
+     "details": null,
+     "created_at": "2026-12-13T11:42:43.274784Z"
+    },
+    {
+     "id": 16,
+     "topic_id": 1,
+     "role": "tutor",
+     "content": "The right answer is: Covering the inside of the glass with a layer of bubble wrap\nPlacing a fan does not reduce heat loss; it just circulates air, which can actually increase heat loss by moving cold air inside. Bubble wrap on the inside of the glass creates an insulating layer that traps warm air and reduces heat escaping through the glass. This method is proven to cut heat loss by about one third. The fan does not address the actual cause of heat loss, while bubble wrap directly improves insulation.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_mistake",
+      "points": [
+       {
+        "quote": "In winter, a layer of bubble wrap on the inside of the glass reduces heat loss by about one third.",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "The right answer is: Covering the inside of the glass with a layer of bubble wrap",
+        "document_id": 2,
+        "page_number": 1
+       }
+      ],
+      "general": "Placing a fan does not reduce heat loss; it just circulates air, which can actually increase heat loss by moving cold air inside. Bubble wrap on the inside of the glass creates an insulating layer that traps warm air and reduces heat escaping through the glass. This method is proven to cut heat loss by about one third. The fan does not address the actual cause of heat loss, while bubble wrap directly improves insulation.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T11:42:43.274784Z"
+    }
+   ]
+  },
+  "Python notes": {
+   "quizzes": [
+    {
+     "asked": {
+      "question_count": 4,
+      "difficulty": "medium",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 4,
+      "asked": 4,
+      "no_code": false,
+      "removed": 2,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 48.6
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "easy",
+      "kinds": [
+       "true_false"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 2,
+      "asked": 3,
+      "no_code": false,
+      "removed": 5,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 38.1
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "medium",
+      "kinds": [
+       "short_answer"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 2,
+      "asked": 3,
+      "no_code": false,
+      "removed": 6,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 40.2
+    },
+    {
+     "asked": {
+      "question_count": 2,
+      "difficulty": "hard",
+      "kinds": [
+       "scenario"
+      ]
+     },
+     "status": "failed",
+     "result": null,
+     "error": "Local AI made no question that passed the checks. Try other types, or a basic quiz.",
+     "seconds": 55.6
+    },
+    {
+     "asked": {
+      "question_count": 2,
+      "difficulty": "easy",
+      "kinds": [
+       "coding"
+      ]
+     },
+     "status": "failed",
+     "result": null,
+     "error": "Local AI made no question that passed the checks. Try other types, or a basic quiz.",
+     "seconds": 17.8
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "hard",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 1,
+      "asked": 3,
+      "no_code": false,
+      "removed": 8,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 89.8
+    }
+   ],
+   "tutor": [
+    {
+     "asked": {
+      "action": "explain_simple"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 18
+     },
+     "error": null,
+     "seconds": 26.3
+    },
+    {
+     "asked": {
+      "action": "explain_technical"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 20
+     },
+     "error": null,
+     "seconds": 24.8
+    },
+    {
+     "asked": {
+      "action": "example"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 22
+     },
+     "error": null,
+     "seconds": 25.3
+    },
+    {
+     "asked": {
+      "action": "exercise"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 24
+     },
+     "error": null,
+     "seconds": 28.6
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "What does pop do?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 26
+     },
+     "error": null,
+     "seconds": 7.6
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "Can you say that in other words?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 28
+     },
+     "error": null,
+     "seconds": 13.3
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "Who invented the telephone?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 30
+     },
+     "error": null,
+     "seconds": 10.7
+    },
+    {
+     "asked": {
+      "action": "explain_mistake",
+      "question_id": 15
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 32
+     },
+     "error": null,
+     "seconds": 6.1
+    }
+   ],
+   "questions": [
+    {
+     "id": 19,
+     "topic_id": 2,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "A function named 'get_average' is defined to compute the average of a list of numbers. If the list has only one element, what value does the function return?",
+     "options": [
+      "The value of that single element",
+      "None",
+      "The sum of all elements",
+      "0"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T11:47:33.784154Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 11,
+      "question_id": 19,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A function gives a value back with return.\"",
+      "quote": "A function gives a value back with return.",
+      "document_id": 3,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T11:47:33.932734Z"
+     }
+    },
+    {
+     "id": 17,
+     "topic_id": 2,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "What index refers to the last item in a list?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T11:44:50.520877Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 12,
+      "question_id": 17,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "-1",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The index -1 gives the last item.\"",
+      "quote": "The index -1 gives the last item.",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T11:47:33.953759Z"
+     }
+    },
+    {
+     "id": 18,
+     "topic_id": 2,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "What does a function give back without return?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T11:44:50.520877Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 13,
+      "question_id": 18,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "None",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A function without return gives back None.\"",
+      "quote": "A function without return gives back None.",
+      "document_id": 3,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T11:47:33.971513Z"
+     }
+    },
+    {
+     "id": 15,
+     "topic_id": 2,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "The first item has index 2.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T11:44:10.091033Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 14,
+      "question_id": 15,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The first item has index 0.\"",
+      "quote": "The first item has index 0.",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T11:47:33.986362Z"
+     }
+    },
+    {
+     "id": 16,
+     "topic_id": 2,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "The method append adds one item to the end of a list.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T11:44:10.091033Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 15,
+      "question_id": 16,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The method append adds one item to the end of a list.\"",
+      "quote": "The method append adds one item to the end of a list.",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T11:47:34.001824Z"
+     }
+    },
+    {
+     "id": 11,
+     "topic_id": 2,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What happens when you try to access an index in a list that does not exist?",
+     "options": [
+      "The list becomes empty",
+      "A ValueError is raised",
+      "An IndexError is raised",
+      "The program stops immediately"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T11:43:32.258491Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 16,
+      "question_id": 11,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Asking for an index that does not exist raises an IndexError.\"",
+      "quote": "Asking for an index that does not exist raises an IndexError.",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T11:47:34.019956Z"
+     }
+    },
+    {
+     "id": 12,
+     "topic_id": 2,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "Which data structure can be modified after it is created and maintains the order of its items?",
+     "options": [
+      "A dictionary",
+      "A list",
+      "A set",
+      "A tuple"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T11:43:32.258491Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 17,
+      "question_id": 12,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A list keeps items in order and can be changed after it is made.\"",
+      "quote": "A list keeps items in order and can be changed after it is made.",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T11:47:34.035591Z"
+     }
+    },
+    {
+     "id": 13,
+     "topic_id": 2,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What does the method pop do when called on a list?",
+     "options": [
+      "It sorts the list in ascending order",
+      "It adds a new item to the end of the list",
+      "It returns the first item in the list",
+      "It removes the last item and returns it"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T11:43:32.258491Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 18,
+      "question_id": 13,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The pop method removes the last item from a list and returns that item. This is a defined behavior in Python lists.",
+      "quote": "The method pop removes the last item and returns it.",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T11:47:34.051091Z"
+     }
+    },
+    {
+     "id": 14,
+     "topic_id": 2,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "Which data structure allows storing pairs of a key and a value, with each key appearing only once?",
+     "options": [
+      "A set",
+      "A tuple",
+      "A dictionary",
+      "A list"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T11:43:32.258491Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 19,
+      "question_id": 14,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "A dictionary is specifically designed to store key-value pairs, where each key is unique.",
+      "quote": "A dictionary stores pairs of a key and a value, and every key can appear only once.",
+      "document_id": 3,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T11:47:34.066400Z"
+     }
+    }
+   ],
+   "messages": [
+    {
+     "id": 17,
+     "topic_id": 2,
+     "role": "learner",
+     "content": "Explain this in simple words.",
+     "details": null,
+     "created_at": "2026-12-13T11:47:59.832385Z"
+    },
+    {
+     "id": 18,
+     "topic_id": 2,
+     "role": "tutor",
+     "content": "A list keeps items in order and can be changed after it is made.\nThe first item has index 0.\nThe index -1 gives the last item.\nThe method append adds one item to the end of a list.\nThe method pop removes the last item and returns it.\nAsking for an index that does not exist raises an IndexError.\nA list holds items in order. You can add or change items later. The first item is at index 0. The last item is at index -1. Use append to add an item. Use pop to remove the last item. If you ask for a wrong index, Python shows an error called IndexError.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_simple",
+      "points": [
+       {
+        "quote": "A list keeps items in order and can be changed after it is made",
+        "title": "Python notes",
+        "section": null,
+        "statement": "A list keeps items in order and can be changed after it is made.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "The first item has index 0",
+        "title": "Python notes",
+        "section": null,
+        "statement": "The first item has index 0.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "The index -1 gives the last item",
+        "title": "Python notes",
+        "section": null,
+        "statement": "The index -1 gives the last item.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "The method append adds one item to the end of a list",
+        "title": "Python notes",
+        "section": null,
+        "statement": "The method append adds one item to the end of a list.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "The method pop removes the last item and returns it",
+        "title": "Python notes",
+        "section": null,
+        "statement": "The method pop removes the last item and returns it.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "Asking for an index that does not exist raises an IndexError",
+        "title": "Python notes",
+        "section": null,
+        "statement": "Asking for an index that does not exist raises an IndexError.",
+        "document_id": 3,
+        "page_number": 1
+       }
+      ],
+      "general": "A list holds items in order. You can add or change items later. The first item is at index 0. The last item is at index -1. Use append to add an item. Use pop to remove the last item. If you ask for a wrong index, Python shows an error called IndexError.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T11:47:59.832385Z"
+    },
+    {
+     "id": 19,
+     "topic_id": 2,
+     "role": "learner",
+     "content": "Explain this in technical detail.",
+     "details": null,
+     "created_at": "2026-12-13T11:48:24.655524Z"
+    },
+    {
+     "id": 20,
+     "topic_id": 2,
+     "role": "tutor",
+     "content": "A list keeps items in order and can be changed after it is made.\nThe first item has index 0.\nThe index -1 gives the last item.\nThe method append adds one item to the end of a list.\nThe method pop removes the last item and returns it.\nAsking for an index that does not exist raises an IndexError.\nA list is an ordered collection that can be modified after creation. Each item has an index: the first is at index 0, and the last is at index -1. The method `append()` adds an item to the end. The method `pop()` removes and returns the last item. Accessing a non-existent index raises an IndexError. Lists maintain order and allow dynamic changes. Indexing starts at 0 and supports negative indexing for reverse access. These operations are fundamental in Python for managing sequences of data efficiently.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_technical",
+      "points": [
+       {
+        "quote": "A list keeps items in order and can be changed after it is made",
+        "title": "Python notes",
+        "section": null,
+        "statement": "A list keeps items in order and can be changed after it is made.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "The first item has index 0",
+        "title": "Python notes",
+        "section": null,
+        "statement": "The first item has index 0.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "The index -1 gives the last item",
+        "title": "Python notes",
+        "section": null,
+        "statement": "The index -1 gives the last item.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "The method append adds one item to the end of a list",
+        "title": "Python notes",
+        "section": null,
+        "statement": "The method append adds one item to the end of a list.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "The method pop removes the last item and returns it",
+        "title": "Python notes",
+        "section": null,
+        "statement": "The method pop removes the last item and returns it.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "Asking for an index that does not exist raises an IndexError",
+        "title": "Python notes",
+        "section": null,
+        "statement": "Asking for an index that does not exist raises an IndexError.",
+        "document_id": 3,
+        "page_number": 1
+       }
+      ],
+      "general": "A list is an ordered collection that can be modified after creation. Each item has an index: the first is at index 0, and the last is at index -1. The method `append()` adds an item to the end. The method `pop()` removes and returns the last item. Accessing a non-existent index raises an IndexError. Lists maintain order and allow dynamic changes. Indexing starts at 0 and supports negative indexing for reverse access. These operations are fundamental in Python for managing sequences of data efficiently.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T11:48:24.655524Z"
+    },
+    {
+     "id": 21,
+     "topic_id": 2,
+     "role": "learner",
+     "content": "Give me a practical example.",
+     "details": null,
+     "created_at": "2026-12-13T11:48:50.014403Z"
+    },
+    {
+     "id": 22,
+     "topic_id": 2,
+     "role": "tutor",
+     "content": "A list keeps items in order and can be changed after it is made.\nThe first item has index 0.\nThe index -1 gives the last item.\nA shopping list is like a Python list. Items are in order (e.g., milk, bread), and you can add more (append) or remove one (pop). The first item is at index 0, and 'last' is like index -1. If you ask for an item not on the list, it's like an IndexError. This shows how lists keep order, allow changes, and have clear positions—just like organizing tasks in daily life.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "example",
+      "points": [
+       {
+        "quote": "A list keeps items in order and can be changed after it is made",
+        "title": "Python notes",
+        "section": null,
+        "statement": "A list keeps items in order and can be changed after it is made.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "The first item has index 0",
+        "title": "Python notes",
+        "section": null,
+        "statement": "The first item has index 0.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "The index -1 gives the last item",
+        "title": "Python notes",
+        "section": null,
+        "statement": "The index -1 gives the last item.",
+        "document_id": 3,
+        "page_number": 1
+       }
+      ],
+      "general": "A shopping list is like a Python list. Items are in order (e.g., milk, bread), and you can add more (append) or remove one (pop). The first item is at index 0, and 'last' is like index -1. If you ask for an item not on the list, it's like an IndexError. This shows how lists keep order, allow changes, and have clear positions—just like organizing tasks in daily life.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T11:48:50.014403Z"
+    },
+    {
+     "id": 23,
+     "topic_id": 2,
+     "role": "learner",
+     "content": "Give me an exercise.",
+     "details": null,
+     "created_at": "2026-12-13T11:49:18.593485Z"
+    },
+    {
+     "id": 24,
+     "topic_id": 2,
+     "role": "tutor",
+     "content": "A list keeps items in order and can be changed after it is made.\nThe first item has index 0.\nThe index -1 gives the last item.\nCreate a list called 'fruits' with three fruits: 'apple', 'banana', and 'cherry'. Then, add 'orange' to the end of the list using the append method. Finally, remove the last fruit using the pop method and print the list after each operation.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "exercise",
+      "points": [
+       {
+        "quote": "A list keeps items in order and can be changed after it is made",
+        "title": "Python notes",
+        "section": null,
+        "statement": "A list keeps items in order and can be changed after it is made.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "The first item has index 0",
+        "title": "Python notes",
+        "section": null,
+        "statement": "The first item has index 0.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "The index -1 gives the last item",
+        "title": "Python notes",
+        "section": null,
+        "statement": "The index -1 gives the last item.",
+        "document_id": 3,
+        "page_number": 1
+       }
+      ],
+      "general": null,
+      "skipped": 0,
+      "exercise": "Create a list called 'fruits' with three fruits: 'apple', 'banana', and 'cherry'. Then, add 'orange' to the end of the list using the append method. Finally, remove the last fruit using the pop method and print the list after each operation.",
+      "sample_answer": "fruits = ['apple', 'banana', 'cherry']\nfruits.append('orange')\nprint(fruits)  # Output: ['apple', 'banana', 'cherry', 'orange']\nlast_fruit = fruits.pop()\nprint(fruits)  # Output: ['apple', 'banana', 'cherry']\nprint(last_fruit)  # Output: 'orange'",
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T11:49:18.593485Z"
+    },
+    {
+     "id": 25,
+     "topic_id": 2,
+     "role": "learner",
+     "content": "What does pop do?",
+     "details": null,
+     "created_at": "2026-12-13T11:49:26.461408Z"
+    },
+    {
+     "id": 26,
+     "topic_id": 2,
+     "role": "tutor",
+     "content": "The method pop removes the last item and returns it.",
+     "details": {
+      "label": null,
+      "action": "ask",
+      "points": [
+       {
+        "quote": "The method pop removes the last item and returns it",
+        "title": "Python notes",
+        "section": null,
+        "statement": "The method pop removes the last item and returns it.",
+        "document_id": 3,
+        "page_number": 1
+       }
+      ],
+      "general": null,
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T11:49:26.461408Z"
+    },
+    {
+     "id": 27,
+     "topic_id": 2,
+     "role": "learner",
+     "content": "Can you say that in other words?",
+     "details": null,
+     "created_at": "2026-12-13T11:49:39.897100Z"
+    },
+    {
+     "id": 28,
+     "topic_id": 2,
+     "role": "tutor",
+     "content": "The method pop removes the last item and returns it.\nYes. The `pop` method removes the last item from a list and also returns that item. For example, if your list is ['apple', 'banana', 'cherry'], calling `pop()` removes 'cherry' and gives you 'cherry' back.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "ask",
+      "points": [
+       {
+        "quote": "The method pop removes the last item and returns it",
+        "title": "Python notes",
+        "section": null,
+        "statement": "The method pop removes the last item and returns it.",
+        "document_id": 3,
+        "page_number": 1
+       }
+      ],
+      "general": "Yes. The `pop` method removes the last item from a list and also returns that item. For example, if your list is ['apple', 'banana', 'cherry'], calling `pop()` removes 'cherry' and gives you 'cherry' back.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T11:49:39.897100Z"
+    },
+    {
+     "id": 29,
+     "topic_id": 2,
+     "role": "learner",
+     "content": "Who invented the telephone?",
+     "details": null,
+     "created_at": "2026-12-13T11:49:50.482451Z"
+    },
+    {
+     "id": 30,
+     "topic_id": 2,
+     "role": "tutor",
+     "content": "Your documents do not answer this.",
+     "details": {
+      "label": null,
+      "action": "ask",
+      "points": [],
+      "general": null,
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": true
+     },
+     "created_at": "2026-12-13T11:49:50.482451Z"
+    },
+    {
+     "id": 31,
+     "topic_id": 2,
+     "role": "learner",
+     "content": "Explain my wrong answer. The first item has index 2.",
+     "details": null,
+     "created_at": "2026-12-13T11:49:56.198181Z"
+    },
+    {
+     "id": 32,
+     "topic_id": 2,
+     "role": "tutor",
+     "content": "The right answer is: False\nIn Python, indexing starts at 0, not 1. So the first item in a list has index 0, not 2. The learner said the first item has index 2, which is incorrect. The right answer is false because it contradicts the standard Python indexing rule.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_mistake",
+      "points": [
+       {
+        "quote": "The first item has index 0.",
+        "title": "Python notes",
+        "section": null,
+        "statement": "The right answer is: False",
+        "document_id": 3,
+        "page_number": 1
+       }
+      ],
+      "general": "In Python, indexing starts at 0, not 1. So the first item in a list has index 0, not 2. The learner said the first item has index 2, which is incorrect. The right answer is false because it contradicts the standard Python indexing rule.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T11:49:56.198181Z"
+    }
+   ]
+  },
+  "Workshop rules": {
+   "quizzes": [
+    {
+     "asked": {
+      "question_count": 4,
+      "difficulty": "medium",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 4,
+      "asked": 4,
+      "no_code": false,
+      "removed": 1,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 43.2
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "easy",
+      "kinds": [
+       "true_false"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 0,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 20.1
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "medium",
+      "kinds": [
+       "short_answer"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 1,
+      "asked": 3,
+      "no_code": false,
+      "removed": 8,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 39.8
+    },
+    {
+     "asked": {
+      "question_count": 2,
+      "difficulty": "hard",
+      "kinds": [
+       "scenario"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 1,
+      "asked": 2,
+      "no_code": false,
+      "removed": 5,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 55.1
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "hard",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 2,
+      "asked": 3,
+      "no_code": false,
+      "removed": 7,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 92.5
+    }
+   ],
+   "tutor": [
+    {
+     "asked": {
+      "action": "explain_simple"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 34
+     },
+     "error": null,
+     "seconds": 18.6
+    },
+    {
+     "asked": {
+      "action": "explain_technical"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 36
+     },
+     "error": null,
+     "seconds": 23.2
+    },
+    {
+     "asked": {
+      "action": "example"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 38
+     },
+     "error": null,
+     "seconds": 20.0
+    },
+    {
+     "asked": {
+      "action": "exercise"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 40
+     },
+     "error": null,
+     "seconds": 23.2
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "What must I do if a battery smokes?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 42
+     },
+     "error": null,
+     "seconds": 8.9
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "Can you say that in other words?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 44
+     },
+     "error": null,
+     "seconds": 13.3
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "What is my monthly salary at the workshop?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 46
+     },
+     "error": null,
+     "seconds": 6.5
+    },
+    {
+     "asked": {
+      "action": "explain_mistake",
+      "question_id": 29
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 48
+     },
+     "error": null,
+     "seconds": 6.0
+    }
+   ],
+   "questions": [
+    {
+     "id": 29,
+     "topic_id": 3,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "A worker in the workshop notices that a battery is overheating and emitting smoke. What is the correct first action they should take?",
+     "options": [
+      "Continue working while monitoring the battery",
+      "Report the issue to the manager and wait for instructions",
+      "Pour water on the battery to extinguish the smoke",
+      "Leave the room, close the door, and call the fire service"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T11:54:07.048238Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 20,
+      "question_id": 29,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"If a battery smokes, leave the room, close the door and call the fire service.\"",
+      "quote": "If a battery smokes, leave the room, close the door and call the fire service.",
+      "document_id": 4,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-13T11:54:07.458511Z"
+     }
+    },
+    {
+     "id": 30,
+     "topic_id": 3,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "A bicycle repair is estimated to cost ₹750. What is the correct procedure for starting this repair?",
+     "options": [
+      "The repair must be delayed until a manager approves it",
+      "The repair can start immediately because it is under ₹800",
+      "The customer must sign a written agreement before the repair starts",
+      "The bicycle must be tested twice by two different people before any work begins"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T11:54:07.048238Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 21,
+      "question_id": 30,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A repair under ₹800 can start at once.\"",
+      "quote": "A repair under ₹800 can start at once.",
+      "document_id": 4,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T11:54:07.479494Z"
+     }
+    },
+    {
+     "id": 28,
+     "topic_id": 3,
+     "kind": "scenario",
+     "difficulty": "hard",
+     "question": "During a routine check, a worker finds a small cut on their hand. What must be done immediately?",
+     "options": [
+      "The cut must be cleaned and recorded in the accident book on the same day",
+      "The cut can be ignored",
+      "The worker should wait until the next day to report it",
+      "The cut should be treated with a bandage only"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T11:52:34.757696Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 22,
+      "question_id": 28,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Small cuts are cleaned and written in the accident book on the same day.\"",
+      "quote": "Small cuts are cleaned and written in the accident book on the same day.",
+      "document_id": 4,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-13T11:54:07.494257Z"
+     }
+    },
+    {
+     "id": 27,
+     "topic_id": 3,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "What is the machine test valid for?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T11:51:39.380591Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 23,
+      "question_id": 27,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "Two years",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The machine test is valid for two years.\"",
+      "quote": "The machine test is valid for two years.",
+      "document_id": 4,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T11:54:07.507053Z"
+     }
+    },
+    {
+     "id": 24,
+     "topic_id": 3,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "A repair that costs ₹800 or more starts only after the customer has agreed in writing.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T11:50:59.564724Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 24,
+      "question_id": 24,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A repair that costs ₹800 or more starts only after the customer has agreed in writing.\"",
+      "quote": "A repair that costs ₹800 or more starts only after the customer has agreed in writing.",
+      "document_id": 4,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T11:54:07.520260Z"
+     }
+    },
+    {
+     "id": 25,
+     "topic_id": 3,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "The workshop manager is Leena Okafor.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T11:50:59.564724Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 25,
+      "question_id": 25,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The workshop manager is Leena Okafor.\"",
+      "quote": "The workshop manager is Leena Okafor.",
+      "document_id": 4,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-13T11:54:07.533429Z"
+     }
+    },
+    {
+     "id": 26,
+     "topic_id": 3,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "Brakes are tested twice, by three different people, before a bicycle leaves the workshop.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T11:50:59.564724Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 26,
+      "question_id": 26,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Brakes are tested twice, by two different people, before a bicycle leaves the workshop.\"",
+      "quote": "Brakes are tested twice, by two different people, before a bicycle leaves the workshop.",
+      "document_id": 4,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T11:54:07.547811Z"
+     }
+    },
+    {
+     "id": 20,
+     "topic_id": 3,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What must visitors do when they are at the bicycle workshop?",
+     "options": [
+      "Roll up their sleeves",
+      "Pass the machine test",
+      "Stay behind the yellow line",
+      "Wear safety glasses"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T11:50:39.848864Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 27,
+      "question_id": 20,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Visitors stay behind the yellow line.\"",
+      "quote": "Visitors stay behind the yellow line.",
+      "document_id": 4,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T11:54:07.561303Z"
+     }
+    },
+    {
+     "id": 21,
+     "topic_id": 3,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What happens to a bicycle that is not collected after 60 days?",
+     "options": [
+      "It is sold to a shop",
+      "It is stored for a year",
+      "It is returned to the customer",
+      "It is given to a school"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T11:50:39.848864Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 28,
+      "question_id": 21,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A bicycle that is not collected within 60 days is given to a school.\"",
+      "quote": "A bicycle that is not collected within 60 days is given to a school.",
+      "document_id": 4,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T11:54:07.575473Z"
+     }
+    },
+    {
+     "id": 22,
+     "topic_id": 3,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "Which of the following is a requirement for using the grinder at the workshop?",
+     "options": [
+      "Wearing long sleeves",
+      "Wearing safety glasses",
+      "Passing the machine test",
+      "Having long hair"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T11:50:39.848864Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 29,
+      "question_id": 22,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The grinder may be used only by people who have passed the machine test.\"",
+      "quote": "The grinder may be used only by people who have passed the machine test.",
+      "document_id": 4,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T11:54:07.588047Z"
+     }
+    },
+    {
+     "id": 23,
+     "topic_id": 3,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "Where is the first aid box located in the workshop?",
+     "options": [
+      "Next to the emergency exit",
+      "On the wall near the door",
+      "Beside the sink",
+      "In the manager's office"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T11:50:39.848864Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 30,
+      "question_id": 23,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The first aid box hangs beside the sink.\"",
+      "quote": "The first aid box hangs beside the sink.",
+      "document_id": 4,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-13T11:54:07.599871Z"
+     }
+    }
+   ],
+   "messages": [
+    {
+     "id": 33,
+     "topic_id": 3,
+     "role": "learner",
+     "content": "Explain this in simple words.",
+     "details": null,
+     "created_at": "2026-12-13T11:54:25.834108Z"
+    },
+    {
+     "id": 34,
+     "topic_id": 3,
+     "role": "tutor",
+     "content": "Everyone wears safety glasses when a grinder is running.\nLong hair is tied back and loose sleeves are rolled up.\nThe grinder may be used only by people who have passed the machine test.\nThe machine test is valid for two years.\nA repair under ₹800 can start at once.\nWear safety glasses when using a grinder. Tie back long hair and roll up sleeves. Only people who passed the machine test can use the grinder. This test stays valid for two years. Small repairs under ₹800 can start right away.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_simple",
+      "points": [
+       {
+        "quote": "Everyone wears safety glasses when a grinder is running",
+        "title": "Workshop rules",
+        "section": null,
+        "statement": "Everyone wears safety glasses when a grinder is running.",
+        "document_id": 4,
+        "page_number": 1
+       },
+       {
+        "quote": "Long hair is tied back and loose sleeves are rolled up",
+        "title": "Workshop rules",
+        "section": null,
+        "statement": "Long hair is tied back and loose sleeves are rolled up.",
+        "document_id": 4,
+        "page_number": 1
+       },
+       {
+        "quote": "The grinder may be used only by people who have passed the machine test",
+        "title": "Workshop rules",
+        "section": null,
+        "statement": "The grinder may be used only by people who have passed the machine test.",
+        "document_id": 4,
+        "page_number": 1
+       },
+       {
+        "quote": "The machine test is valid for two years",
+        "title": "Workshop rules",
+        "section": null,
+        "statement": "The machine test is valid for two years.",
+        "document_id": 4,
+        "page_number": 1
+       },
+       {
+        "quote": "A repair under ₹800 can start at once",
+        "title": "Workshop rules",
+        "section": null,
+        "statement": "A repair under ₹800 can start at once.",
+        "document_id": 4,
+        "page_number": 2
+       }
+      ],
+      "general": "Wear safety glasses when using a grinder. Tie back long hair and roll up sleeves. Only people who passed the machine test can use the grinder. This test stays valid for two years. Small repairs under ₹800 can start right away.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T11:54:25.834108Z"
+    },
+    {
+     "id": 35,
+     "topic_id": 3,
+     "role": "learner",
+     "content": "Explain this in technical detail.",
+     "details": null,
+     "created_at": "2026-12-13T11:54:49.233832Z"
+    },
+    {
+     "id": 36,
+     "topic_id": 3,
+     "role": "tutor",
+     "content": "Everyone wears safety glasses when a grinder is running.\nLong hair is tied back and loose sleeves are rolled up.\nThe grinder may be used only by people who have passed the machine test.\nThe machine test is valid for two years.\nA repair under ₹800 can start at once.\nWorkshop rules ensure safety and order. 'Safety glasses' protect eyes from flying particles during grinding. 'Long hair tied back' and 'loose sleeves rolled up' prevent hair or fabric from getting caught in machinery. 'Machine test' is a certification confirming a person knows safe grinder operation. It is valid for two years, after which retesting is needed. 'Grinder' is a tool that cuts or shapes materials using a rotating wheel. 'Repair under ₹800' means minor fixes can be done immediately without approval. These rules reduce risks and maintain a safe, efficient environment. Each term is technical but simple: safety glasses = eye protection; machine test = skill certification; grinder = cutting tool; ₹800 = small repair cost.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_technical",
+      "points": [
+       {
+        "quote": "Everyone wears safety glasses when a grinder is running",
+        "title": "Workshop rules",
+        "section": null,
+        "statement": "Everyone wears safety glasses when a grinder is running.",
+        "document_id": 4,
+        "page_number": 1
+       },
+       {
+        "quote": "Long hair is tied back and loose sleeves are rolled up",
+        "title": "Workshop rules",
+        "section": null,
+        "statement": "Long hair is tied back and loose sleeves are rolled up.",
+        "document_id": 4,
+        "page_number": 1
+       },
+       {
+        "quote": "The grinder may be used only by people who have passed the machine test",
+        "title": "Workshop rules",
+        "section": null,
+        "statement": "The grinder may be used only by people who have passed the machine test.",
+        "document_id": 4,
+        "page_number": 1
+       },
+       {
+        "quote": "The machine test is valid for two years",
+        "title": "Workshop rules",
+        "section": null,
+        "statement": "The machine test is valid for two years.",
+        "document_id": 4,
+        "page_number": 1
+       },
+       {
+        "quote": "A repair under ₹800 can start at once",
+        "title": "Workshop rules",
+        "section": null,
+        "statement": "A repair under ₹800 can start at once.",
+        "document_id": 4,
+        "page_number": 2
+       }
+      ],
+      "general": "Workshop rules ensure safety and order. 'Safety glasses' protect eyes from flying particles during grinding. 'Long hair tied back' and 'loose sleeves rolled up' prevent hair or fabric from getting caught in machinery. 'Machine test' is a certification confirming a person knows safe grinder operation. It is valid for two years, after which retesting is needed. 'Grinder' is a tool that cuts or shapes materials using a rotating wheel. 'Repair under ₹800' means minor fixes can be done immediately without approval. These rules reduce risks and maintain a safe, efficient environment. Each term is technical but simple: safety glasses = eye protection; machine test = skill certification; grinder = cutting tool; ₹800 = small repair cost.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T11:54:49.233832Z"
+    },
+    {
+     "id": 37,
+     "topic_id": 3,
+     "role": "learner",
+     "content": "Give me a practical example.",
+     "details": null,
+     "created_at": "2026-12-13T11:55:09.137965Z"
+    },
+    {
+     "id": 38,
+     "topic_id": 3,
+     "role": "tutor",
+     "content": "Everyone wears safety glasses when a grinder is running.\nLong hair is tied back and loose sleeves are rolled up.\nThe grinder may be used only by people who have passed the machine test.\nAt a car workshop, a mechanic wears safety glasses when grinding metal. This protects eyes from sparks and dust. Long hair is tied back, and sleeves are rolled up to avoid getting caught in tools. Only those who passed a machine test can operate the grinder. This ensures safety and prevents accidents. It shows how clear rules protect people and maintain order in daily work.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "example",
+      "points": [
+       {
+        "quote": "Everyone wears safety glasses when a grinder is running",
+        "title": "Workshop rules",
+        "section": null,
+        "statement": "Everyone wears safety glasses when a grinder is running.",
+        "document_id": 4,
+        "page_number": 1
+       },
+       {
+        "quote": "Long hair is tied back and loose sleeves are rolled up",
+        "title": "Workshop rules",
+        "section": null,
+        "statement": "Long hair is tied back and loose sleeves are rolled up.",
+        "document_id": 4,
+        "page_number": 1
+       },
+       {
+        "quote": "The grinder may be used only by people who have passed the machine test",
+        "title": "Workshop rules",
+        "section": null,
+        "statement": "The grinder may be used only by people who have passed the machine test.",
+        "document_id": 4,
+        "page_number": 1
+       }
+      ],
+      "general": "At a car workshop, a mechanic wears safety glasses when grinding metal. This protects eyes from sparks and dust. Long hair is tied back, and sleeves are rolled up to avoid getting caught in tools. Only those who passed a machine test can operate the grinder. This ensures safety and prevents accidents. It shows how clear rules protect people and maintain order in daily work.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T11:55:09.137965Z"
+    },
+    {
+     "id": 39,
+     "topic_id": 3,
+     "role": "learner",
+     "content": "Give me an exercise.",
+     "details": null,
+     "created_at": "2026-12-13T11:55:32.103725Z"
+    },
+    {
+     "id": 40,
+     "topic_id": 3,
+     "role": "tutor",
+     "content": "Everyone wears safety glasses when a grinder is running.\nLong hair is tied back and loose sleeves are rolled up.\nThe grinder may be used only by people who have passed the machine test.\nImagine you are a new mechanic at a car workshop. You are asked to use a grinder to fix a metal part. List three safety steps you must take before starting to use the grinder. Explain why each step is important.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "exercise",
+      "points": [
+       {
+        "quote": "Everyone wears safety glasses when a grinder is running",
+        "title": "Workshop rules",
+        "section": null,
+        "statement": "Everyone wears safety glasses when a grinder is running.",
+        "document_id": 4,
+        "page_number": 1
+       },
+       {
+        "quote": "Long hair is tied back and loose sleeves are rolled up",
+        "title": "Workshop rules",
+        "section": null,
+        "statement": "Long hair is tied back and loose sleeves are rolled up.",
+        "document_id": 4,
+        "page_number": 1
+       },
+       {
+        "quote": "The grinder may be used only by people who have passed the machine test",
+        "title": "Workshop rules",
+        "section": null,
+        "statement": "The grinder may be used only by people who have passed the machine test.",
+        "document_id": 4,
+        "page_number": 1
+       }
+      ],
+      "general": null,
+      "skipped": 0,
+      "exercise": "Imagine you are a new mechanic at a car workshop. You are asked to use a grinder to fix a metal part. List three safety steps you must take before starting to use the grinder. Explain why each step is important.",
+      "sample_answer": "1. Wear safety glasses — This protects my eyes from flying metal particles and sparks when the grinder is in use. \n2. Tie back long hair and roll up loose sleeves — This prevents hair or sleeves from getting caught in the machine, which could cause injury. \n3. Only use the grinder if I have passed the machine test — This ensures I know how to operate the grinder safely and understand the risks involved.",
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T11:55:32.103725Z"
+    },
+    {
+     "id": 41,
+     "topic_id": 3,
+     "role": "learner",
+     "content": "What must I do if a battery smokes?",
+     "details": null,
+     "created_at": "2026-12-13T11:55:41.325715Z"
+    },
+    {
+     "id": 42,
+     "topic_id": 3,
+     "role": "tutor",
+     "content": "If a battery smokes, leave the room, close the door and call the fire service.\nDo not pour water on a burning battery.",
+     "details": {
+      "label": null,
+      "action": "ask",
+      "points": [
+       {
+        "quote": "If a battery smokes, leave the room, close the door and call the fire service",
+        "title": "Workshop rules",
+        "section": null,
+        "statement": "If a battery smokes, leave the room, close the door and call the fire service.",
+        "document_id": 4,
+        "page_number": 3
+       },
+       {
+        "quote": "Do not pour water on a burning battery",
+        "title": "Workshop rules",
+        "section": null,
+        "statement": "Do not pour water on a burning battery.",
+        "document_id": 4,
+        "page_number": 3
+       }
+      ],
+      "general": null,
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T11:55:41.325715Z"
+    },
+    {
+     "id": 43,
+     "topic_id": 3,
+     "role": "learner",
+     "content": "Can you say that in other words?",
+     "details": null,
+     "created_at": "2026-12-13T11:55:54.310488Z"
+    },
+    {
+     "id": 44,
+     "topic_id": 3,
+     "role": "tutor",
+     "content": "If a battery smokes, leave the room, close the door and call the fire service.\nDo not pour water on a burning battery.\nIf a battery smokes, get out of the room, close the door, and call the fire service. Never pour water on a burning battery, as it can cause an explosion. These steps keep you safe and prevent the fire from spreading.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "ask",
+      "points": [
+       {
+        "quote": "If a battery smokes, leave the room, close the door and call the fire service",
+        "title": "Workshop rules",
+        "section": null,
+        "statement": "If a battery smokes, leave the room, close the door and call the fire service.",
+        "document_id": 4,
+        "page_number": 3
+       },
+       {
+        "quote": "Do not pour water on a burning battery",
+        "title": "Workshop rules",
+        "section": null,
+        "statement": "Do not pour water on a burning battery.",
+        "document_id": 4,
+        "page_number": 3
+       }
+      ],
+      "general": "If a battery smokes, get out of the room, close the door, and call the fire service. Never pour water on a burning battery, as it can cause an explosion. These steps keep you safe and prevent the fire from spreading.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T11:55:54.310488Z"
+    },
+    {
+     "id": 45,
+     "topic_id": 3,
+     "role": "learner",
+     "content": "What is my monthly salary at the workshop?",
+     "details": null,
+     "created_at": "2026-12-13T11:56:00.781198Z"
+    },
+    {
+     "id": 46,
+     "topic_id": 3,
+     "role": "tutor",
+     "content": "Your documents do not answer this.",
+     "details": {
+      "label": null,
+      "action": "ask",
+      "points": [],
+      "general": null,
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": true
+     },
+     "created_at": "2026-12-13T11:56:00.781198Z"
+    },
+    {
+     "id": 47,
+     "topic_id": 3,
+     "role": "learner",
+     "content": "Explain my wrong answer. A worker in the workshop notices that a battery is overheating and emitting smoke. What is the correct first action they should take?",
+     "details": null,
+     "created_at": "2026-12-13T11:56:07.156049Z"
+    },
+    {
+     "id": 48,
+     "topic_id": 3,
+     "role": "tutor",
+     "content": "The right answer is: Leave the room, close the door, and call the fire service\nThe learner's answer is wrong because continuing to work puts them at risk of injury or fire spreading. The right answer is correct because leaving the room, closing the door, and calling the fire service ensures safety and prevents the situation from worsening.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_mistake",
+      "points": [
+       {
+        "quote": "If a battery smokes, leave the room, close the door and call the fire service.",
+        "title": "Workshop rules",
+        "section": null,
+        "statement": "The right answer is: Leave the room, close the door, and call the fire service",
+        "document_id": 4,
+        "page_number": 3
+       }
+      ],
+      "general": "The learner's answer is wrong because continuing to work puts them at risk of injury or fire spreading. The right answer is correct because leaving the room, closing the door, and calling the fire service ensures safety and prevents the situation from worsening.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T11:56:07.156049Z"
+    }
+   ]
+  },
+  "जल चक्र": {
+   "quizzes": [
+    {
+     "asked": {
+      "question_count": 4,
+      "difficulty": "medium",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 4,
+      "no_code": false,
+      "removed": 5,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 117.5
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "easy",
+      "kinds": [
+       "true_false"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 2,
+      "asked": 3,
+      "no_code": false,
+      "removed": 5,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 64.2
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "medium",
+      "kinds": [
+       "short_answer"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 2,
+      "asked": 3,
+      "no_code": false,
+      "removed": 5,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 57.3
+    },
+    {
+     "asked": {
+      "question_count": 2,
+      "difficulty": "hard",
+      "kinds": [
+       "scenario"
+      ]
+     },
+     "status": "failed",
+     "result": null,
+     "error": "Local AI made no question that passed the checks. Try other types, or a basic quiz.",
+     "seconds": 184.4
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "hard",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "failed",
+     "result": null,
+     "error": "Local AI made no question that passed the checks. Try other types, or a basic quiz.",
+     "seconds": 273.6
+    }
+   ],
+   "tutor": [
+    {
+     "asked": {
+      "action": "explain_simple"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 50
+     },
+     "error": null,
+     "seconds": 41.3
+    },
+    {
+     "asked": {
+      "action": "explain_technical"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 52
+     },
+     "error": null,
+     "seconds": 49.3
+    },
+    {
+     "asked": {
+      "action": "example"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 54
+     },
+     "error": null,
+     "seconds": 46.6
+    },
+    {
+     "asked": {
+      "action": "exercise"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 56
+     },
+     "error": null,
+     "seconds": 61.6
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "वाष्पीकरण क्या है?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 58
+     },
+     "error": null,
+     "seconds": 12.3
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "Can you say that in other words?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 60
+     },
+     "error": null,
+     "seconds": 27.2
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "भारत की राजधानी क्या है?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 62
+     },
+     "error": null,
+     "seconds": 18.4
+    },
+    {
+     "asked": {
+      "action": "explain_mistake",
+      "question_id": 32
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 64
+     },
+     "error": null,
+     "seconds": 13.4
+    }
+   ],
+   "questions": [
+    {
+     "id": 36,
+     "topic_id": 4,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "सूरज की गर्मी से पानी क्या बनता है?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T12:00:05.820091Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 31,
+      "question_id": 36,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "भाप",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"सूरज की गर्मी से समुद्र का पानी भाप बनकर ऊपर उठता है। इस क्रिया को वाष्पीकरण कहते हैं।\"",
+      "quote": "सूरज की गर्मी से समुद्र का पानी भाप बनकर ऊपर उठता है। इस क्रिया को वाष्पीकरण कहते हैं।",
+      "document_id": 5,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T12:07:44.315936Z"
+     }
+    },
+    {
+     "id": 37,
+     "topic_id": 4,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "ऊपर उठती भाप किस रूप में बदल जाती है?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T12:00:05.820091Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 32,
+      "question_id": 37,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "छोटी बूंदों में",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"ऊपर की ठंडी हवा में भाप छोटी बूंदों में बदल जाती है। इस क्रिया को संघनन कहते हैं।\"",
+      "quote": "ऊपर की ठंडी हवा में भाप छोटी बूंदों में बदल जाती है। इस क्रिया को संघनन कहते हैं।",
+      "document_id": 5,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T12:07:44.339885Z"
+     }
+    },
+    {
+     "id": 34,
+     "topic_id": 4,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "वर्षा का कुछ पानी नदियों से होकर समुद्र में लौट जाता है।",
+     "options": [
+      "सही",
+      "गलत"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T11:59:08.796328Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 33,
+      "question_id": 34,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"वर्षा का कुछ पानी नदियों से होकर समुद्र में लौट जाता है।\"",
+      "quote": "वर्षा का कुछ पानी नदियों से होकर समुद्र में लौट जाता है।",
+      "document_id": 5,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T12:07:44.366151Z"
+     }
+    },
+    {
+     "id": 35,
+     "topic_id": 4,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "पृथ्वी का लगभग 97 प्रतिशत पानी खारा है।",
+     "options": [
+      "सही",
+      "गलत"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T11:59:08.796328Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 34,
+      "question_id": 35,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"पृथ्वी का लगभग 97 प्रतिशत पानी खारा है।\"",
+      "quote": "पृथ्वी का लगभग 97 प्रतिशत पानी खारा है।",
+      "document_id": 5,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T12:07:44.396747Z"
+     }
+    },
+    {
+     "id": 31,
+     "topic_id": 4,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "किस प्रक्रिया में पानी का गर्मी से भाप बनना होता है?",
+     "options": [
+      "वाष्पीकरण",
+      "परिवर्तन",
+      "संघनन",
+      "वर्षा"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T11:58:04.678972Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 35,
+      "question_id": 31,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "वाष्पीकरण वह प्रक्रिया है जिसमें पानी गर्मी से भाप बनता है।",
+      "quote": "सूरज की गर्मी से समुद्र का पानी भाप बनकर ऊपर उठता है। इस क्रिया को वाष्पीकरण कहते हैं।",
+      "document_id": 5,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T12:07:44.421960Z"
+     }
+    },
+    {
+     "id": 32,
+     "topic_id": 4,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "किस क्रिया में ऊपर उठती भाप ठंडी हवा में छोटी बूंदों में बदल जाती है?",
+     "options": [
+      "प्रसार",
+      "वाष्पीकरण",
+      "संघनन",
+      "वर्षा"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T11:58:04.678972Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 36,
+      "question_id": 32,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "संघनन वह प्रक्रिया है जिसमें भाप ठंडी हवा में छोटी बूंदों में बदल जाती है।",
+      "quote": "ऊपर की ठंडी हवा में भाप छोटी बूंदों में बदल जाती है। इस क्रिया को संघनन कहते हैं।",
+      "document_id": 5,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T12:07:44.447774Z"
+     }
+    },
+    {
+     "id": 33,
+     "topic_id": 4,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "जब बादलों में बूंदें बहुत भारी हो जाती हैं, तो वे किस रूप में गिरती हैं?",
+     "options": [
+      "वाष्पीकरण",
+      "संघनन",
+      "परिस्थिति",
+      "वर्षा"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T11:58:04.678972Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 37,
+      "question_id": 33,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "जब बूंदें भारी हो जाती हैं, तो वे वर्षा के रूप में गिरती हैं।",
+      "quote": "जब बूंदें भारी हो जाती हैं, तब वे वर्षा के रूप में गिरती हैं।",
+      "document_id": 5,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T12:07:44.471773Z"
+     }
+    }
+   ],
+   "messages": [
+    {
+     "id": 49,
+     "topic_id": 4,
+     "role": "learner",
+     "content": "Explain this in simple words.",
+     "details": null,
+     "created_at": "2026-12-13T12:08:25.674646Z"
+    },
+    {
+     "id": 50,
+     "topic_id": 4,
+     "role": "tutor",
+     "content": "सूरज की गर्मी से समुद्र का पानी भाप बनकर ऊपर उठता है।\nऊपर की ठंडी हवा में भाप छोटी बूंदों में बदल जाती है।\nबहुत सारी छोटी बूंदें मिलकर बादल बनाती हैं।\nजब बूंदें भारी हो जाती हैं, तब वे वर्षा के रूप में गिरती हैं।\nपेड़ अपनी पत्तियों से भी भाप छोड़ते हैं।\nजल चक्र एक चक्र है जहाँ पानी गर्मी से भाप बनकर ऊपर जाता है। ऊपर ठंडी हवा में भाप छोटी बूंदों में बदल जाती है। बूंदें मिलकर बादल बनती हैं। जब बूंदें भारी हो जाती हैं, तो वर्षा हो जाती है। वर्षा के बाद पानी धरातल पर आ जाता है। पेड़ भी पानी छोड़ते हैं। इस चक्र में पानी हमेशा बचता रहता है।",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_simple",
+      "points": [
+       {
+        "quote": "सूरज की गर्मी से समुद्र का पानी भाप बनकर ऊपर उठता है।",
+        "title": "जल चक्र",
+        "section": null,
+        "statement": "सूरज की गर्मी से समुद्र का पानी भाप बनकर ऊपर उठता है।",
+        "document_id": 5,
+        "page_number": 1
+       },
+       {
+        "quote": "ऊपर की ठंडी हवा में भाप छोटी बूंदों में बदल जाती है।",
+        "title": "जल चक्र",
+        "section": null,
+        "statement": "ऊपर की ठंडी हवा में भाप छोटी बूंदों में बदल जाती है।",
+        "document_id": 5,
+        "page_number": 1
+       },
+       {
+        "quote": "बहुत सारी छोटी बूंदें मिलकर बादल बनाती हैं।",
+        "title": "जल चक्र",
+        "section": null,
+        "statement": "बहुत सारी छोटी बूंदें मिलकर बादल बनाती हैं।",
+        "document_id": 5,
+        "page_number": 1
+       },
+       {
+        "quote": "जब बूंदें भारी हो जाती हैं, तब वे वर्षा के रूप में गिरती हैं।",
+        "title": "जल चक्र",
+        "section": null,
+        "statement": "जब बूंदें भारी हो जाती हैं, तब वे वर्षा के रूप में गिरती हैं।",
+        "document_id": 5,
+        "page_number": 2
+       },
+       {
+        "quote": "पेड़ अपनी पत्तियों से भी भाप छोड़ते हैं।",
+        "title": "जल चक्र",
+        "section": null,
+        "statement": "पेड़ अपनी पत्तियों से भी भाप छोड़ते हैं।",
+        "document_id": 5,
+        "page_number": 2
+       }
+      ],
+      "general": "जल चक्र एक चक्र है जहाँ पानी गर्मी से भाप बनकर ऊपर जाता है। ऊपर ठंडी हवा में भाप छोटी बूंदों में बदल जाती है। बूंदें मिलकर बादल बनती हैं। जब बूंदें भारी हो जाती हैं, तो वर्षा हो जाती है। वर्षा के बाद पानी धरातल पर आ जाता है। पेड़ भी पानी छोड़ते हैं। इस चक्र में पानी हमेशा बचता रहता है।",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T12:08:25.674646Z"
+    },
+    {
+     "id": 51,
+     "topic_id": 4,
+     "role": "learner",
+     "content": "Explain this in technical detail.",
+     "details": null,
+     "created_at": "2026-12-13T12:09:14.812550Z"
+    },
+    {
+     "id": 52,
+     "topic_id": 4,
+     "role": "tutor",
+     "content": "सूरज की गर्मी से समुद्र का पानी भाप बनकर ऊपर उठता है।\nऊपर की ठंडी हवा में भाप छोटी बूंदों में बदल जाती है।\nबहुत सारी छोटी बूंदें मिलकर बादल बनाती हैं।\nजब बूंदें भारी हो जाती हैं, तब वे वर्षा के रूप में गिरती हैं।\nपेड़ अपनी पत्तियों से भी भाप छोड़ते हैं।\nजल चक्र में पानी गर्मी से भाप बनकर ऊपर जाता है (वाष्पीकरण)। भाप ऊपर की ठंडी हवा में छोटी बूंदों में बदल जाती है (संघनन)। बहुत सारी छोटी बूंदें मिलकर बादल बनती हैं। जब बूंदें भारी हो जाती हैं, तब वे वर्षा के रूप में गिरती हैं (वर्षा)। पेड़ अपनी पत्तियों से भाप छोड़ते हैं (परिवर्तन)।\n\nवाष्पीकरण: पानी गर्मी से भाप बनता है।\nसंघनन: भाप ठंडी हवा में छोटी बूंदों में बदल जाती है।\nवर्षा: भारी बूंदें गिरकर पृथ्वी पर पड़ती हैं।",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_technical",
+      "points": [
+       {
+        "quote": "सूरज की गर्मी से समुद्र का पानी भाप बनकर ऊपर उठता है।",
+        "title": "जल चक्र",
+        "section": null,
+        "statement": "सूरज की गर्मी से समुद्र का पानी भाप बनकर ऊपर उठता है।",
+        "document_id": 5,
+        "page_number": 1
+       },
+       {
+        "quote": "ऊपर की ठंडी हवा में भाप छोटी बूंदों में बदल जाती है।",
+        "title": "जल चक्र",
+        "section": null,
+        "statement": "ऊपर की ठंडी हवा में भाप छोटी बूंदों में बदल जाती है।",
+        "document_id": 5,
+        "page_number": 1
+       },
+       {
+        "quote": "बहुत सारी छोटी बूंदें मिलकर बादल बनाती हैं।",
+        "title": "जल चक्र",
+        "section": null,
+        "statement": "बहुत सारी छोटी बूंदें मिलकर बादल बनाती हैं।",
+        "document_id": 5,
+        "page_number": 1
+       },
+       {
+        "quote": "जब बूंदें भारी हो जाती हैं, तब वे वर्षा के रूप में गिरती हैं।",
+        "title": "जल चक्र",
+        "section": null,
+        "statement": "जब बूंदें भारी हो जाती हैं, तब वे वर्षा के रूप में गिरती हैं।",
+        "document_id": 5,
+        "page_number": 2
+       },
+       {
+        "quote": "पेड़ अपनी पत्तियों से भी भाप छोड़ते हैं।",
+        "title": "जल चक्र",
+        "section": null,
+        "statement": "पेड़ अपनी पत्तियों से भी भाप छोड़ते हैं।",
+        "document_id": 5,
+        "page_number": 2
+       }
+      ],
+      "general": "जल चक्र में पानी गर्मी से भाप बनकर ऊपर जाता है (वाष्पीकरण)। भाप ऊपर की ठंडी हवा में छोटी बूंदों में बदल जाती है (संघनन)। बहुत सारी छोटी बूंदें मिलकर बादल बनती हैं। जब बूंदें भारी हो जाती हैं, तब वे वर्षा के रूप में गिरती हैं (वर्षा)। पेड़ अपनी पत्तियों से भाप छोड़ते हैं (परिवर्तन)।\n\nवाष्पीकरण: पानी गर्मी से भाप बनता है।\nसंघनन: भाप ठंडी हवा में छोटी बूंदों में बदल जाती है।\nवर्षा: भारी बूंदें गिरकर पृथ्वी पर पड़ती हैं।",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T12:09:14.812550Z"
+    },
+    {
+     "id": 53,
+     "topic_id": 4,
+     "role": "learner",
+     "content": "Give me a practical example.",
+     "details": null,
+     "created_at": "2026-12-13T12:10:01.161209Z"
+    },
+    {
+     "id": 54,
+     "topic_id": 4,
+     "role": "tutor",
+     "content": "सूरज की गर्मी से समुद्र का पानी भाप बनकर ऊपर उठता है।\nऊपर की ठंडी हवा में भाप छोटी बूंदों में बदल जाती है।\nबहुत सारी छोटी बूंदें मिलकर बादल बनाती हैं।\nपेड़ की पत्तियों से निकलती भाप आपके घर के ऊपर छोटी बूंदों के रूप में दिखाई देती है। यह जल चक्र का हिस्सा है, क्योंकि पेड़ गर्मी से पानी भाप बनाकर ऊपर उठाते हैं, जो ठंडी हवा में छोटी बूंदों में बदल जाती हैं। यह दृश्य जल चक्र के एक छोटे उदाहरण है, जहाँ पानी ऊपर जाता है और फिर बादल बनकर वर्षा में गिरता है।",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "example",
+      "points": [
+       {
+        "quote": "सूरज की गर्मी से समुद्र का पानी भाप बनकर ऊपर उठता है।",
+        "title": "जल चक्र",
+        "section": null,
+        "statement": "सूरज की गर्मी से समुद्र का पानी भाप बनकर ऊपर उठता है।",
+        "document_id": 5,
+        "page_number": 1
+       },
+       {
+        "quote": "ऊपर की ठंडी हवा में भाप छोटी बूंदों में बदल जाती है।",
+        "title": "जल चक्र",
+        "section": null,
+        "statement": "ऊपर की ठंडी हवा में भाप छोटी बूंदों में बदल जाती है।",
+        "document_id": 5,
+        "page_number": 1
+       },
+       {
+        "quote": "बहुत सारी छोटी बूंदें मिलकर बादल बनाती हैं।",
+        "title": "जल चक्र",
+        "section": null,
+        "statement": "बहुत सारी छोटी बूंदें मिलकर बादल बनाती हैं।",
+        "document_id": 5,
+        "page_number": 1
+       }
+      ],
+      "general": "पेड़ की पत्तियों से निकलती भाप आपके घर के ऊपर छोटी बूंदों के रूप में दिखाई देती है। यह जल चक्र का हिस्सा है, क्योंकि पेड़ गर्मी से पानी भाप बनाकर ऊपर उठाते हैं, जो ठंडी हवा में छोटी बूंदों में बदल जाती हैं। यह दृश्य जल चक्र के एक छोटे उदाहरण है, जहाँ पानी ऊपर जाता है और फिर बादल बनकर वर्षा में गिरता है।",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T12:10:01.161209Z"
+    },
+    {
+     "id": 55,
+     "topic_id": 4,
+     "role": "learner",
+     "content": "Give me an exercise.",
+     "details": null,
+     "created_at": "2026-12-13T12:11:02.942561Z"
+    },
+    {
+     "id": 56,
+     "topic_id": 4,
+     "role": "tutor",
+     "content": "सूरज की गर्मी से समुद्र का पानी भाप बनकर ऊपर उठता है।\nऊपर की ठंडी हवा में भाप छोटी बूंदों में बदल जाती है।\nबहुत सारी छोटी बूंदें मिलकर बादल बनाती हैं।\nप्रश्न: आपके घर के बाहर एक पेड़ है। रोज आप देखते हैं कि पेड़ की पत्तियों से छोटी-छोटी बूंदें निकल रही हैं। इस दृश्य को जल चक्र के एक हिस्से के रूप में समझाइए।\n\nउत्तर लिखें: एक छोटा उदाहरण लिखें जहाँ आप देखते हैं कि पेड़ की पत्तियों से भाप निकल रही है और वह ठंडी हवा में छोटी बूंदों में बदल जाती है।",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "exercise",
+      "points": [
+       {
+        "quote": "सूरज की गर्मी से समुद्र का पानी भाप बनकर ऊपर उठता है।",
+        "title": "जल चक्र",
+        "section": null,
+        "statement": "सूरज की गर्मी से समुद्र का पानी भाप बनकर ऊपर उठता है।",
+        "document_id": 5,
+        "page_number": 1
+       },
+       {
+        "quote": "ऊपर की ठंडी हवा में भाप छोटी बूंदों में बदल जाती है।",
+        "title": "जल चक्र",
+        "section": null,
+        "statement": "ऊपर की ठंडी हवा में भाप छोटी बूंदों में बदल जाती है।",
+        "document_id": 5,
+        "page_number": 1
+       },
+       {
+        "quote": "बहुत सारी छोटी बूंदें मिलकर बादल बनाती हैं।",
+        "title": "जल चक्र",
+        "section": null,
+        "statement": "बहुत सारी छोटी बूंदें मिलकर बादल बनाती हैं।",
+        "document_id": 5,
+        "page_number": 1
+       }
+      ],
+      "general": null,
+      "skipped": 0,
+      "exercise": "प्रश्न: आपके घर के बाहर एक पेड़ है। रोज आप देखते हैं कि पेड़ की पत्तियों से छोटी-छोटी बूंदें निकल रही हैं। इस दृश्य को जल चक्र के एक हिस्से के रूप में समझाइए।\n\nउत्तर लिखें: एक छोटा उदाहरण लिखें जहाँ आप देखते हैं कि पेड़ की पत्तियों से भाप निकल रही है और वह ठंडी हवा में छोटी बूंदों में बदल जाती है।",
+      "sample_answer": "पेड़ की पत्तियों से गर्मी के कारण पानी भाप बनकर ऊपर उठता है। इस भाप को ऊपर की ठंडी हवा में छोटी बूंदों में बदल दिया जाता है। यह जल चक्र का हिस्सा है क्योंकि पानी गर्मी से भाप बनकर ऊपर जाता है और ठंडी हवा में छोटी बूंदों में बदल जाता है।",
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T12:11:02.942561Z"
+    },
+    {
+     "id": 57,
+     "topic_id": 4,
+     "role": "learner",
+     "content": "वाष्पीकरण क्या है?",
+     "details": null,
+     "created_at": "2026-12-13T12:11:15.103538Z"
+    },
+    {
+     "id": 58,
+     "topic_id": 4,
+     "role": "tutor",
+     "content": "सूरज की गर्मी से समुद्र का पानी भाप बनकर ऊपर उठता है।\nइस क्रिया को वाष्पीकरण कहते हैं।",
+     "details": {
+      "label": null,
+      "action": "ask",
+      "points": [
+       {
+        "quote": "सूरज की गर्मी से समुद्र का पानी भाप बनकर ऊपर उठता है।",
+        "title": "जल चक्र",
+        "section": null,
+        "statement": "सूरज की गर्मी से समुद्र का पानी भाप बनकर ऊपर उठता है।",
+        "document_id": 5,
+        "page_number": 1
+       },
+       {
+        "quote": "इस क्रिया को वाष्पीकरण कहते हैं।",
+        "title": "जल चक्र",
+        "section": null,
+        "statement": "इस क्रिया को वाष्पीकरण कहते हैं।",
+        "document_id": 5,
+        "page_number": 1
+       }
+      ],
+      "general": null,
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T12:11:15.103538Z"
+    },
+    {
+     "id": 59,
+     "topic_id": 4,
+     "role": "learner",
+     "content": "Can you say that in other words?",
+     "details": null,
+     "created_at": "2026-12-13T12:11:42.184672Z"
+    },
+    {
+     "id": 60,
+     "topic_id": 4,
+     "role": "tutor",
+     "content": "सूरज की गर्मी से समुद्र का पानी भाप बनकर ऊपर उठता है।\nइस क्रिया को वाष्पीकरण कहते हैं।\nहां, वाष्पीकरण का मतलब है कि जब सूरज की गर्मी आती है, तो पानी से भाप बन जाती है और ऊपर उठ जाती है। जैसे कि समुद्र के पानी से भाप उठती है, वैसे ही पेड़ की पत्तियों से भी भाप उठती है। इसे वाष्पीकरण कहते हैं।",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "ask",
+      "points": [
+       {
+        "quote": "सूरज की गर्मी से समुद्र का पानी भाप बनकर ऊपर उठता है।",
+        "title": "जल चक्र",
+        "section": null,
+        "statement": "सूरज की गर्मी से समुद्र का पानी भाप बनकर ऊपर उठता है।",
+        "document_id": 5,
+        "page_number": 1
+       },
+       {
+        "quote": "इस क्रिया को वाष्पीकरण कहते हैं।",
+        "title": "जल चक्र",
+        "section": null,
+        "statement": "इस क्रिया को वाष्पीकरण कहते हैं।",
+        "document_id": 5,
+        "page_number": 1
+       }
+      ],
+      "general": "हां, वाष्पीकरण का मतलब है कि जब सूरज की गर्मी आती है, तो पानी से भाप बन जाती है और ऊपर उठ जाती है। जैसे कि समुद्र के पानी से भाप उठती है, वैसे ही पेड़ की पत्तियों से भी भाप उठती है। इसे वाष्पीकरण कहते हैं।",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T12:11:42.184672Z"
+    },
+    {
+     "id": 61,
+     "topic_id": 4,
+     "role": "learner",
+     "content": "भारत की राजधानी क्या है?",
+     "details": null,
+     "created_at": "2026-12-13T12:12:00.575464Z"
+    },
+    {
+     "id": 62,
+     "topic_id": 4,
+     "role": "tutor",
+     "content": "Your documents do not answer this.\nभारत की राजधानी नई दिल्ली है।",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "ask",
+      "points": [],
+      "general": "भारत की राजधानी नई दिल्ली है।",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": true
+     },
+     "created_at": "2026-12-13T12:12:00.575464Z"
+    },
+    {
+     "id": 63,
+     "topic_id": 4,
+     "role": "learner",
+     "content": "Explain my wrong answer. किस क्रिया में ऊपर उठती भाप ठंडी हवा में छोटी बूंदों में बदल जाती है?",
+     "details": null,
+     "created_at": "2026-12-13T12:12:14.137564Z"
+    },
+    {
+     "id": 64,
+     "topic_id": 4,
+     "role": "tutor",
+     "content": "The right answer is: संघनन\nप्रसार वह क्रिया है जिसमें भाप फैलती है और ऊपर उठती है, लेकिन ठंडी हवा में छोटी बूंदों में बदलने के लिए यह गलत है। संघनन वह क्रिया है जिसमें भाप ठंडी हवा में छोटी बूंदों में बदल जाती है। इसलिए संघनन सही जवाब है और प्रसार गलत है।",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_mistake",
+      "points": [
+       {
+        "quote": "ऊपर की ठंडी हवा में भाप छोटी बूंदों में बदल जाती है। इस क्रिया को संघनन कहते हैं।",
+        "title": "जल चक्र",
+        "section": null,
+        "statement": "The right answer is: संघनन",
+        "document_id": 5,
+        "page_number": 1
+       }
+      ],
+      "general": "प्रसार वह क्रिया है जिसमें भाप फैलती है और ऊपर उठती है, लेकिन ठंडी हवा में छोटी बूंदों में बदलने के लिए यह गलत है। संघनन वह क्रिया है जिसमें भाप ठंडी हवा में छोटी बूंदों में बदल जाती है। इसलिए संघनन सही जवाब है और प्रसार गलत है।",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T12:12:14.137564Z"
+    }
+   ]
+  },
+  "Volcano notes": {
+   "quizzes": [
+    {
+     "asked": {
+      "question_count": 4,
+      "difficulty": "medium",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 2,
+      "asked": 4,
+      "no_code": false,
+      "removed": 7,
+      "skipped": 3
+     },
+     "error": null,
+     "seconds": 64.8
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "easy",
+      "kinds": [
+       "true_false"
+      ]
+     },
+     "status": "failed",
+     "result": null,
+     "error": "Local AI made no question that passed the checks. Try other types, or a basic quiz.",
+     "seconds": 34.7
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "medium",
+      "kinds": [
+       "short_answer"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 1,
+      "asked": 3,
+      "no_code": false,
+      "removed": 8,
+      "skipped": 3
+     },
+     "error": null,
+     "seconds": 28.9
+    },
+    {
+     "asked": {
+      "question_count": 2,
+      "difficulty": "hard",
+      "kinds": [
+       "scenario"
+      ]
+     },
+     "status": "failed",
+     "result": null,
+     "error": "Local AI made no question that passed the checks. Try other types, or a basic quiz.",
+     "seconds": 51.5
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "hard",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "failed",
+     "result": null,
+     "error": "Local AI made no question that passed the checks. Try other types, or a basic quiz.",
+     "seconds": 76.5
+    }
+   ],
+   "tutor": [
+    {
+     "asked": {
+      "action": "explain_simple"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 66
+     },
+     "error": null,
+     "seconds": 15.9
+    },
+    {
+     "asked": {
+      "action": "explain_technical"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 68
+     },
+     "error": null,
+     "seconds": 17.5
+    },
+    {
+     "asked": {
+      "action": "example"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 70
+     },
+     "error": null,
+     "seconds": 17.4
+    },
+    {
+     "asked": {
+      "action": "exercise"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 72
+     },
+     "error": null,
+     "seconds": 18.4
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "What is the difference between magma and lava?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 74
+     },
+     "error": null,
+     "seconds": 6.5
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "Can you say that in other words?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 76
+     },
+     "error": null,
+     "seconds": 12.2
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "Who has to be paid?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 78
+     },
+     "error": null,
+     "seconds": 10.7
+    },
+    {
+     "asked": {
+      "action": "explain_mistake",
+      "question_id": 38
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 80
+     },
+     "error": null,
+     "seconds": 7.6
+    }
+   ],
+   "questions": [
+    {
+     "id": 40,
+     "topic_id": 5,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "What is magma called when it reaches the surface?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T12:14:22.780606Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 38,
+      "question_id": 40,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "lava",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Melted rock below the ground is called magma, and above the ground it is called lava.\"",
+      "quote": "Melted rock below the ground is called magma, and above the ground it is called lava.",
+      "document_id": 6,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T12:16:30.912556Z"
+     }
+    },
+    {
+     "id": 38,
+     "topic_id": 5,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "Which of the following describes a property of pumice?",
+     "options": [
+      "It is a type of lava flow",
+      "It floats on water due to its many gas bubbles",
+      "It is a hard, dense rock",
+      "It is formed from volcanic ash"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T12:13:19.119955Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 39,
+      "question_id": 38,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Pumice is a rock with so many gas bubbles that it floats on water.\"",
+      "quote": "Pumice is a rock with so many gas bubbles that it floats on water.",
+      "document_id": 6,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T12:16:30.931301Z"
+     }
+    },
+    {
+     "id": 39,
+     "topic_id": 5,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What is the term used for a rock that has many gas bubbles and can float on water?",
+     "options": [
+      "Granite",
+      "Basalt",
+      "Obsidian",
+      "Pumice"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T12:13:19.119955Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 40,
+      "question_id": 39,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Pumice is a rock with so many gas bubbles that it floats on water.\"",
+      "quote": "Pumice is a rock with so many gas bubbles that it floats on water.",
+      "document_id": 6,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T12:16:30.947201Z"
+     }
+    }
+   ],
+   "messages": [
+    {
+     "id": 65,
+     "topic_id": 5,
+     "role": "learner",
+     "content": "Explain this in simple words.",
+     "details": null,
+     "created_at": "2026-12-13T12:16:46.748168Z"
+    },
+    {
+     "id": 66,
+     "topic_id": 5,
+     "role": "tutor",
+     "content": "A volcano is an opening through which melted rock reaches the surface.\nMelted rock below the ground is called magma, and above the ground it is called lava.\nPumice is a rock with so many gas bubbles that it floats on water.\nA volcano is an opening on Earth's surface. Melted rock below ground is called magma. When it reaches the surface, it becomes lava. Lava flows out and can form new land. Pumice is a rock with many bubbles. It floats on water. Volcanoes can erupt, which means they release lava and gases. This happens when pressure builds up inside the Earth.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_simple",
+      "points": [
+       {
+        "quote": "A volcano is an opening through which melted rock reaches the surface",
+        "title": "Volcano notes",
+        "section": null,
+        "statement": "A volcano is an opening through which melted rock reaches the surface.",
+        "document_id": 6,
+        "page_number": 1
+       },
+       {
+        "quote": "Melted rock below the ground is called magma, and above the ground it is called lava",
+        "title": "Volcano notes",
+        "section": null,
+        "statement": "Melted rock below the ground is called magma, and above the ground it is called lava.",
+        "document_id": 6,
+        "page_number": 1
+       },
+       {
+        "quote": "Pumice is a rock with so many gas bubbles that it floats on water",
+        "title": "Volcano notes",
+        "section": null,
+        "statement": "Pumice is a rock with so many gas bubbles that it floats on water.",
+        "document_id": 6,
+        "page_number": 1
+       }
+      ],
+      "general": "A volcano is an opening on Earth's surface. Melted rock below ground is called magma. When it reaches the surface, it becomes lava. Lava flows out and can form new land. Pumice is a rock with many bubbles. It floats on water. Volcanoes can erupt, which means they release lava and gases. This happens when pressure builds up inside the Earth.",
+      "skipped": 3,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T12:16:46.748168Z"
+    },
+    {
+     "id": 67,
+     "topic_id": 5,
+     "role": "learner",
+     "content": "Explain this in technical detail.",
+     "details": null,
+     "created_at": "2026-12-13T12:17:04.232681Z"
+    },
+    {
+     "id": 68,
+     "topic_id": 5,
+     "role": "tutor",
+     "content": "A volcano is an opening through which melted rock reaches the surface.\nMelted rock below the ground is called magma, and above the ground it is called lava.\nPumice is a rock with so many gas bubbles that it floats on water.\nA volcano is an opening in Earth's surface through which magma rises. Magma is molten rock beneath the surface. When magma reaches the surface, it becomes lava. Lava flows out and can form new land. Pumice is a rock formed from lava that contains many gas bubbles, making it less dense than water, so it floats. Key terms: volcano (opening), magma (molten rock underground), lava (magma on surface), pumice (foamy rock that floats).",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_technical",
+      "points": [
+       {
+        "quote": "A volcano is an opening through which melted rock reaches the surface",
+        "title": "Volcano notes",
+        "section": null,
+        "statement": "A volcano is an opening through which melted rock reaches the surface.",
+        "document_id": 6,
+        "page_number": 1
+       },
+       {
+        "quote": "Melted rock below the ground is called magma, and above the ground it is called lava",
+        "title": "Volcano notes",
+        "section": null,
+        "statement": "Melted rock below the ground is called magma, and above the ground it is called lava.",
+        "document_id": 6,
+        "page_number": 1
+       },
+       {
+        "quote": "Pumice is a rock with so many gas bubbles that it floats on water",
+        "title": "Volcano notes",
+        "section": null,
+        "statement": "Pumice is a rock with so many gas bubbles that it floats on water.",
+        "document_id": 6,
+        "page_number": 1
+       }
+      ],
+      "general": "A volcano is an opening in Earth's surface through which magma rises. Magma is molten rock beneath the surface. When magma reaches the surface, it becomes lava. Lava flows out and can form new land. Pumice is a rock formed from lava that contains many gas bubbles, making it less dense than water, so it floats. Key terms: volcano (opening), magma (molten rock underground), lava (magma on surface), pumice (foamy rock that floats).",
+      "skipped": 3,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T12:17:04.232681Z"
+    },
+    {
+     "id": 69,
+     "topic_id": 5,
+     "role": "learner",
+     "content": "Give me a practical example.",
+     "details": null,
+     "created_at": "2026-12-13T12:17:21.563278Z"
+    },
+    {
+     "id": 70,
+     "topic_id": 5,
+     "role": "tutor",
+     "content": "A volcano is an opening through which melted rock reaches the surface.\nMelted rock below the ground is called magma, and above the ground it is called lava.\nPumice is a rock with so many gas bubbles that it floats on water.\nA geothermal power plant uses heat from underground magma to generate electricity. This shows how magma beneath Earth's surface can be harnessed. Though not a volcano, it demonstrates magma's presence and energy. Like a volcano, it involves molten rock deep underground. This practical example shows how magma, the melted rock beneath Earth, can be used to produce power in everyday life.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "example",
+      "points": [
+       {
+        "quote": "A volcano is an opening through which melted rock reaches the surface",
+        "title": "Volcano notes",
+        "section": null,
+        "statement": "A volcano is an opening through which melted rock reaches the surface.",
+        "document_id": 6,
+        "page_number": 1
+       },
+       {
+        "quote": "Melted rock below the ground is called magma, and above the ground it is called lava",
+        "title": "Volcano notes",
+        "section": null,
+        "statement": "Melted rock below the ground is called magma, and above the ground it is called lava.",
+        "document_id": 6,
+        "page_number": 1
+       },
+       {
+        "quote": "Pumice is a rock with so many gas bubbles that it floats on water",
+        "title": "Volcano notes",
+        "section": null,
+        "statement": "Pumice is a rock with so many gas bubbles that it floats on water.",
+        "document_id": 6,
+        "page_number": 1
+       }
+      ],
+      "general": "A geothermal power plant uses heat from underground magma to generate electricity. This shows how magma beneath Earth's surface can be harnessed. Though not a volcano, it demonstrates magma's presence and energy. Like a volcano, it involves molten rock deep underground. This practical example shows how magma, the melted rock beneath Earth, can be used to produce power in everyday life.",
+      "skipped": 3,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T12:17:21.563278Z"
+    },
+    {
+     "id": 71,
+     "topic_id": 5,
+     "role": "learner",
+     "content": "Give me an exercise.",
+     "details": null,
+     "created_at": "2026-12-13T12:17:40.025606Z"
+    },
+    {
+     "id": 72,
+     "topic_id": 5,
+     "role": "tutor",
+     "content": "A volcano is an opening through which melted rock reaches the surface.\nMelted rock below the ground is called magma, and above the ground it is called lava.\nPumice is a rock with so many gas bubbles that it floats on water.\nDescribe what happens when magma rises from inside the Earth and reaches the surface. Use the words: volcano, magma, lava, and pumice in your answer.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "exercise",
+      "points": [
+       {
+        "quote": "A volcano is an opening through which melted rock reaches the surface",
+        "title": "Volcano notes",
+        "section": null,
+        "statement": "A volcano is an opening through which melted rock reaches the surface.",
+        "document_id": 6,
+        "page_number": 1
+       },
+       {
+        "quote": "Melted rock below the ground is called magma, and above the ground it is called lava",
+        "title": "Volcano notes",
+        "section": null,
+        "statement": "Melted rock below the ground is called magma, and above the ground it is called lava.",
+        "document_id": 6,
+        "page_number": 1
+       },
+       {
+        "quote": "Pumice is a rock with so many gas bubbles that it floats on water",
+        "title": "Volcano notes",
+        "section": null,
+        "statement": "Pumice is a rock with so many gas bubbles that it floats on water.",
+        "document_id": 6,
+        "page_number": 1
+       }
+      ],
+      "general": null,
+      "skipped": 3,
+      "exercise": "Describe what happens when magma rises from inside the Earth and reaches the surface. Use the words: volcano, magma, lava, and pumice in your answer.",
+      "sample_answer": "When magma rises from inside the Earth, it reaches the surface through a volcano. The magma becomes lava once it is above the ground. Lava flows out and can form new land. Pumice is a rock made from lava that has many gas bubbles, so it floats on water.",
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T12:17:40.025606Z"
+    },
+    {
+     "id": 73,
+     "topic_id": 5,
+     "role": "learner",
+     "content": "What is the difference between magma and lava?",
+     "details": null,
+     "created_at": "2026-12-13T12:17:46.513517Z"
+    },
+    {
+     "id": 74,
+     "topic_id": 5,
+     "role": "tutor",
+     "content": "Melted rock below the ground is called magma, and above the ground it is called lava.",
+     "details": {
+      "label": null,
+      "action": "ask",
+      "points": [
+       {
+        "quote": "Melted rock below the ground is called magma, and above the ground it is called lava",
+        "title": "Volcano notes",
+        "section": null,
+        "statement": "Melted rock below the ground is called magma, and above the ground it is called lava.",
+        "document_id": 6,
+        "page_number": 1
+       }
+      ],
+      "general": null,
+      "skipped": 3,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T12:17:46.513517Z"
+    },
+    {
+     "id": 75,
+     "topic_id": 5,
+     "role": "learner",
+     "content": "Can you say that in other words?",
+     "details": null,
+     "created_at": "2026-12-13T12:17:58.864215Z"
+    },
+    {
+     "id": 76,
+     "topic_id": 5,
+     "role": "tutor",
+     "content": "Melted rock below the ground is called magma, and above the ground it is called lava.\nSure! Magma is melted rock beneath the Earth's surface. When it rises and reaches the surface, it becomes lava. So, magma is underground, and lava is the same rock on the surface. Pumice forms when gas bubbles get trapped in lava, making it light and able to float on water.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "ask",
+      "points": [
+       {
+        "quote": "Melted rock below the ground is called magma, and above the ground it is called lava",
+        "title": "Volcano notes",
+        "section": null,
+        "statement": "Melted rock below the ground is called magma, and above the ground it is called lava.",
+        "document_id": 6,
+        "page_number": 1
+       }
+      ],
+      "general": "Sure! Magma is melted rock beneath the Earth's surface. When it rises and reaches the surface, it becomes lava. So, magma is underground, and lava is the same rock on the surface. Pumice forms when gas bubbles get trapped in lava, making it light and able to float on water.",
+      "skipped": 3,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T12:17:58.864215Z"
+    },
+    {
+     "id": 77,
+     "topic_id": 5,
+     "role": "learner",
+     "content": "Who has to be paid?",
+     "details": null,
+     "created_at": "2026-12-13T12:18:09.420394Z"
+    },
+    {
+     "id": 78,
+     "topic_id": 5,
+     "role": "tutor",
+     "content": "Your documents do not answer this.",
+     "details": {
+      "label": null,
+      "action": "ask",
+      "points": [],
+      "general": null,
+      "skipped": 3,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": true
+     },
+     "created_at": "2026-12-13T12:18:09.420394Z"
+    },
+    {
+     "id": 79,
+     "topic_id": 5,
+     "role": "learner",
+     "content": "Explain my wrong answer. Which of the following describes a property of pumice?",
+     "details": null,
+     "created_at": "2026-12-13T12:18:16.925981Z"
+    },
+    {
+     "id": 80,
+     "topic_id": 5,
+     "role": "tutor",
+     "content": "The right answer is: It floats on water due to its many gas bubbles\nPumice is not a type of lava flow; it is a rock formed from volcanic material that has trapped gas bubbles. Lava flows are molten rock that moves from a volcano, while pumice is the solid rock that floats on water because of its many gas bubbles. The right answer is correct because pumice's porous structure makes it buoyant. The learner's answer is wrong because it misidentifies pumice as a lava flow, which is not accurate.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_mistake",
+      "points": [
+       {
+        "quote": "Pumice is a rock with so many gas bubbles that it floats on water.",
+        "title": "Volcano notes",
+        "section": null,
+        "statement": "The right answer is: It floats on water due to its many gas bubbles",
+        "document_id": 6,
+        "page_number": 1
+       }
+      ],
+      "general": "Pumice is not a type of lava flow; it is a rock formed from volcanic material that has trapped gas bubbles. Lava flows are molten rock that moves from a volcano, while pumice is the solid rock that floats on water because of its many gas bubbles. The right answer is correct because pumice's porous structure makes it buoyant. The learner's answer is wrong because it misidentifies pumice as a lava flow, which is not accurate.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T12:18:16.925981Z"
+    }
+   ]
+  }
+ },
+ "plans": [
+  {
+   "asked": {
+    "request": "Teach me machine learning from beginner to intermediate in 45 days.",
+    "days": 45
+   },
+   "status": "succeeded",
+   "result": {
+    "label": "General knowledge, not checked",
+    "topics": [
+     {
+      "title": "Introduction to Machine Learning",
+      "document": null,
+      "topic_id": null,
+      "description": "Understand the basic concepts of machine learning, including supervised, unsupervised, and reinforcement learning."
+     },
+     {
+      "title": "Types of Machine Learning",
+      "document": null,
+      "topic_id": null,
+      "description": "Differentiate between classification, regression, clustering, and other types of machine learning tasks."
+     },
+     {
+      "title": "Data Preprocessing",
+      "document": null,
+      "topic_id": null,
+      "description": "Learn how to clean, normalize, and prepare data for machine learning models."
+     },
+     {
+      "title": "Exploratory Data Analysis",
+      "document": null,
+      "topic_id": null,
+      "description": "Master techniques to visualize and understand data distributions, trends, and outliers."
+     },
+     {
+      "title": "Supervised Learning Basics",
+      "document": null,
+      "topic_id": null,
+      "description": "Learn the fundamentals of supervised learning, including the concept of training and testing datasets."
+     },
+     {
+      "title": "Linear Regression",
+      "document": null,
+      "topic_id": null,
+      "description": "Understand and implement linear regression to predict continuous outcomes."
+     },
+     {
+      "title": "Logistic Regression",
+      "document": null,
+      "topic_id": null,
+      "description": "Learn how to use logistic regression for binary classification problems."
+     },
+     {
+      "title": "Evaluation Metrics",
+      "document": null,
+      "topic_id": null,
+      "description": "Learn metrics such as accuracy, precision, recall, F1-score, and ROC-AUC for model evaluation."
+     },
+     {
+      "title": "Decision Trees",
+      "document": null,
+      "topic_id": null,
+      "description": "Understand how decision trees work and how to build and interpret them."
+     },
+     {
+      "title": "Ensemble Methods",
+      "document": null,
+      "topic_id": null,
+      "description": "Learn about bagging and boosting, including Random Forest and Gradient Boosting."
+     },
+     {
+      "title": "Feature Engineering",
+      "document": null,
+      "topic_id": null,
+      "description": "Discover how to create new features and transform existing ones to improve model performance."
+     },
+     {
+      "title": "Unsupervised Learning",
+      "document": null,
+      "topic_id": null,
+      "description": "Explore clustering techniques like K-Means and dimensionality reduction methods like PCA."
+     },
+     {
+      "title": "Model Selection and Validation",
+      "document": null,
+      "topic_id": null,
+      "description": "Learn cross-validation, hyperparameter tuning, and model comparison techniques."
+     },
+     {
+      "title": "Neural Networks Basics",
+      "document": null,
+      "topic_id": null,
+      "description": "Gain foundational knowledge of neural networks, including layers, activation functions, and forward propagation."
+     },
+     {
+      "title": "Practical Project Development",
+      "document": null,
+      "topic_id": null,
+      "description": "Apply all learned concepts to build and deploy a real-world machine learning project."
+     }
+    ]
+   },
+   "error": null,
+   "seconds": 26.3
+  },
+  {
+   "asked": {
+    "request": "Play simple songs on the guitar",
+    "days": 14
+   },
+   "status": "succeeded",
+   "result": {
+    "label": "General knowledge, not checked",
+    "topics": [
+     {
+      "title": "Guitar Basics",
+      "document": null,
+      "topic_id": null,
+      "description": "Learn the parts of a guitar, how to hold it properly, and how to tune it using a tuner or by ear."
+     },
+     {
+      "title": "Basic Chords",
+      "document": null,
+      "topic_id": null,
+      "description": "Master the most common guitar chords: C, G, D, A, and E, and learn how to form them on the fretboard."
+     },
+     {
+      "title": "Strumming Technique",
+      "document": null,
+      "topic_id": null,
+      "description": "Practice consistent strumming patterns using downstrokes and upstrokes to create a steady rhythm."
+     },
+     {
+      "title": "Simple Chord Progressions",
+      "document": null,
+      "topic_id": null,
+      "description": "Learn and apply basic chord progressions like C-G-Am-F and G-C-D-Em to build simple songs."
+     },
+     {
+      "title": "Playing Simple Songs",
+      "document": null,
+      "topic_id": null,
+      "description": "Apply chords and strumming to play simple songs such as 'Twinkle Twinkle Little Star' or 'Happy Birthday' using the learned chords."
+     },
+     {
+      "title": "Practice Routine",
+      "document": null,
+      "topic_id": null,
+      "description": "Create a daily practice schedule that includes warm-ups, chord transitions, strumming, and song playing to build consistency and confidence."
+     }
+    ]
+   },
+   "error": null,
+   "seconds": 14.4
+  },
+  {
+   "asked": {
+    "request": "मुझे 10 दिनों में हिंदी व्याकरण सिखाओ",
+    "days": 10
+   },
+   "status": "succeeded",
+   "result": {
+    "label": "General knowledge, not checked",
+    "topics": [
+     {
+      "title": "विशेष विषय: वाक्य का अवयव",
+      "document": null,
+      "topic_id": null,
+      "description": "वाक्य के अवयवों का अध्ययन, जैसे विषय, क्रिया, विशेषण, विशेषण और विशेषण के उदाहरण"
+     },
+     {
+      "title": "विशेष विषय: विशेषण और विशेषण का उपयोग",
+      "document": null,
+      "topic_id": null,
+      "description": "विशेषण के प्रकार और उनका वाक्य में उपयोग"
+     },
+     {
+      "title": "विशेष विषय: वाक्य की रचना",
+      "document": null,
+      "topic_id": null,
+      "description": "वाक्य की संरचना के बारे में जानना, जैसे विषय-क्रिया-संबंध"
+     },
+     {
+      "title": "विशेष विषय: विशेषण के उदाहरण",
+      "document": null,
+      "topic_id": null,
+      "description": "विशेषण के उदाहरणों के द्वारा वाक्य को समझना"
+     },
+     {
+      "title": "विशेष विषय: वाक्य के अंतर्गत अवयव",
+      "document": null,
+      "topic_id": null,
+      "description": "वाक्य के अंतर्गत अवयवों के बारे में जानना, जैसे विषय, क्रिया, विशेषण"
+     }
+    ]
+   },
+   "error": null,
+   "seconds": 24.8
+  }
+ ]
+}

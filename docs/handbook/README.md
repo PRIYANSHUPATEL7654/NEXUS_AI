@@ -28,18 +28,24 @@ Every feature carries one of these. A planned feature is never described as done
 | **Planned** | Agreed for a later phase; no code exists |
 | **Not implemented** | No code exists and no phase has started it |
 
-## Where the project stands (13 December 2026)
+## Where the project stands (17 December 2026)
 
 | Area | Status |
 | --- | --- |
 | Sign-up, sign-in, profile, per-user data | Tested |
 | Uploads, text extraction, OCR, review before saving | Tested |
-| Learn, Money, Work and the rule-based Ask Nexus | Partly tested: main paths and past bugs have tests, not every route |
+| Money without AI: imports, editing, learned categories, budgets, goals, repeated and unusual payments, estimates | Tested, checked in a browser on made-up data, and on `nexus_dev` (revision 17) with AI off |
+| Money with AI: suggested categories, questions, explained months | Tested with fakes and tried with the real model on made-up records. Not scored |
+| Work without AI: projects, tasks, subtasks, today's plan, risks, blockers, week, progress | Tested, checked in a browser on made-up data |
+| Work with AI: plans from a goal or document, steps, questions | Tested with fakes and tried once with the real model. Not scored |
+| Rule-based Ask Nexus | Partly tested: main paths and past bugs have tests, not every route |
+| Learn without AI: goals, subtopics, basic quizzes, results, weak topics, study calendar | Tested, and checked by hand on `nexus_dev` (revision 16) with AI off |
+| Learn with AI: checked quizzes, tutor, suggested study topics | Tested with fakes and scored twice with the real model on locked made-up documents. The first test missed 6 of 12 targets. After a repair, **the second one on new documents missed 4**: 94 of 98 marked answers were right (target 98%), and one planted sentence became a quiz question (chapter 4) |
 | Background job queue, rate limits | Tested |
 | Local AI connection, consent, usage records | Partly tested: mocked replies, plus real runs on this computer |
 | AI summaries, key details, deadlines, suggested tags, explained differences | Tested with fakes, and tried with a real local model on 13 made-up documents. The first scored test missed three targets. After a repair, a second one on new documents met all of them, one exactly (chapter 4) |
 | Collections, saved answers, opening a source page, related documents, comparing text, PDF with ₹ and Hindi | Tested. These need no answering model |
-| AI quizzes, AI categories, assistant | Planned |
+| Assistant across modules | Planned |
 | Document passages and word search for whole questions | Tested, and run on `nexus_dev` with AI off |
 | Meaning search, answers with quotes | Tested, and measured with real local models on made-up documents. Not yet used on a person's own documents |
 | Agent, tool calling by a model, memory | Planned (Phases 7 and 8) |

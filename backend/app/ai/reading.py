@@ -59,6 +59,7 @@ EMPTY_TAGS = {
     "सूचना", "जानकारी", "दस्तावेज़", "दस्तावेज",
 }
 MAX_LABELS = 3
+EAST_ASIAN = re.compile(r"[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]")
 HINDI_LETTER = re.compile(r"[\u0900-\u097f]")
 WRITTEN_AMOUNT = re.compile(r"(?:(?:[₹$€£]|\b[Rr]s\.?)\s?)?(?<![\d.,])(\d[\d,]*\d|\d)(?![\d]|[.,]\d)")
 # An amount that code can recognise without AI, because its currency is written.
@@ -108,7 +109,16 @@ class Explanations(BaseModel):
     explanations: list[Explanation] = Field(max_length=MAX_EXPLANATIONS)
 
 
-def _settings() -> AISettings:
+def mostly_hindi(text: str) -> bool:
+    return len(HINDI_LETTER.findall(text)) > len(text) / 3
+
+
+def foreign(text: str, source: str = "") -> bool:
+    """Report Chinese, Japanese or Korean letters that the source does not use. The local model sometimes slips into them."""
+    return bool(EAST_ASIAN.search(text)) and not EAST_ASIAN.search(source)
+
+
+def job_settings() -> AISettings:
     try:
         return allowed_settings()
     except AIError as error:
@@ -126,9 +136,9 @@ def _parts(passages: list[FoundPassage], settings: AISettings) -> list[list[Foun
     return parts
 
 
-def _load(job: BackgroundJob) -> tuple[AISettings, list[list[FoundPassage]], str, int]:
+def load_document(job: BackgroundJob) -> tuple[AISettings, list[list[FoundPassage]], str, int]:
     """Return the parts to read and the text, both without sentences written for an AI."""
-    settings = _settings()
+    settings = job_settings()
     document_id = int(job.payload["document_id"])
     with SessionLocal() as db:
         text = db.scalar(select(KnowledgeDocument.extracted_text).where(
@@ -143,7 +153,7 @@ def _load(job: BackgroundJob) -> tuple[AISettings, list[list[FoundPassage]], str
     return settings, _parts(passages, settings), text, skipped
 
 
-def _ask_part(job: BackgroundJob, feature: str, instructions: str, part: list[FoundPassage], schema, task: str):
+def ask_part(job: BackgroundJob, feature: str, instructions: str, part: list[FoundPassage], schema, task: str):
     """Return the reply for one part, or nothing when only this part failed."""
     content = "\n\n".join(f"[Passage {number}] {item.title}\n{item.text}" for number, item in enumerate(part, start=1))
     try:
@@ -177,7 +187,7 @@ def _lock_document(db: Session, job: BackgroundJob) -> KnowledgeDocument:
 
 
 def _run_summary(job: BackgroundJob) -> dict[str, Any]:
-    settings, parts, text, skipped = _load(job)
+    settings, parts, text, skipped = load_document(job)
     kind = str(job.payload["summary_type"])
     target = SUMMARY_POINTS[kind]
     read = parts[:MAX_PARTS]
@@ -186,7 +196,7 @@ def _run_summary(job: BackgroundJob) -> dict[str, Any]:
     removed = failed = supported_facts = 0
     for number, part in enumerate(read):
         jobs.report_progress(job, number, len(read))
-        reply = _ask_part(
+        reply = ask_part(
             job, "summary",
             "Pick facts from the numbered passages of one document. Use only the passages. "
             "Each item holds one fact in one short sentence, with the number of its passage. "
@@ -197,7 +207,7 @@ def _run_summary(job: BackgroundJob) -> dict[str, Any]:
             failed += 1
             continue
         offered = [single for fact in reply.facts[:per_part] for single in _single_facts(fact)]
-        kept = [point for fact in offered if (point := _with_source(fact, part, text))]
+        kept = [point for fact in offered if (point := with_source(fact, part, text))]
         removed += len(offered) - len(kept)
         supported_facts += len(kept)
         points += kept + _missed_deadlines(kept, part)
@@ -242,7 +252,7 @@ def _single_facts(fact: Fact) -> list[Fact]:
     return [Fact.model_construct(passage=fact.passage, statement=sentence) for sentence in sentences]
 
 
-def _sentences(text: str) -> list[str]:
+def split_sentences(text: str) -> list[str]:
     """Return the sentences of a passage. One that starts with "it" keeps the sentence before it."""
     found, start = [], 0
     for match in [*SENTENCE.finditer(text), None]:
@@ -268,7 +278,7 @@ def _missed_deadlines(points: list[dict[str, Any]], part: list[FoundPassage]) ->
     known = {value for point in points for value in _deadlines_of(point)}
     added = []
     for passage in part:
-        for sentence in _sentences(passage.text):
+        for sentence in split_sentences(passage.text):
             values = [value for value in deadlines_in(sentence) if " ".join(value.lower().split()) not in known]
             if not values:
                 continue
@@ -286,15 +296,15 @@ def _missed_deadlines(points: list[dict[str, Any]], part: list[FoundPassage]) ->
     return added
 
 
-def _with_source(fact: Fact, part: list[FoundPassage], text: str) -> dict[str, Any] | None:
+def with_source(fact: Fact, part: list[FoundPassage], text: str) -> dict[str, Any] | None:
     """Find the sentences that support a fact, first in the passage the model named."""
-    for passage in _nearest_first(part, fact.passage):
+    for passage in nearest_first(part, fact.passage):
         if point := _best_quote(fact, passage, text):
             return point
     return None
 
 
-def _nearest_first(part: list[FoundPassage], number: int) -> list[FoundPassage]:
+def nearest_first(part: list[FoundPassage], number: int) -> list[FoundPassage]:
     """A small model is sometimes one passage off. The text decides, not the number."""
     return [item for _, item in sorted(enumerate(part, start=1), key=lambda pair: abs(pair[0] - number))]
 
@@ -302,20 +312,20 @@ def _nearest_first(part: list[FoundPassage], number: int) -> list[FoundPassage]:
 def _best_quote(fact: Fact, passage: FoundPassage, text: str) -> dict[str, Any] | None:
     """Return the one to three neighbouring sentences that support a fact best."""
     ends = [0, *(match.end() for match in SENTENCE.finditer(passage.text)), len(passage.text)]
-    words, best = _stems(fact.statement), None
+    words, best = stems(fact.statement), None
     for size in (1, 2, 3):
         for first in range(len(ends) - size):
             quote = passage.text[ends[first]:ends[first + size]].strip()[:QUOTE_LIMIT]
             point = Point.model_construct(statement=fact.statement, passage=1, quote=quote)
             kept = checked_points([point], [passage], "", {passage.document_id: text})
             # A longer quote must support clearly more, so most facts keep one sentence.
-            score = len(words & _stems(quote)) - size
+            score = len(words & stems(quote)) - size
             if kept and GAP not in quote and (best is None or score > best[0]):
                 best = score, kept[0]
     return best[1] if best else None
 
 
-def _stems(text: str) -> set[str]:
+def stems(text: str) -> set[str]:
     return {word[:5] for word in LETTERS.findall(text.lower())} | set(re.findall(r"\d+", text))
 
 
@@ -363,10 +373,10 @@ def _most_important(job: BackgroundJob, points: list[dict[str, Any]], target: in
 
 def _sentence_with(value: str, about: str, text: str) -> str | None:
     """Return the sentence that holds the value. If several do, take the one closest to what it is about."""
-    words = _stems(about)
+    words = stems(about)
     # The second check compares whole numbers, so ₹18 is not found in ₹18,000.
     found = [item for item in SENTENCE.split(text) if contains(value, item) and supported(value, item, "", item)]
-    return max(found, key=lambda item: len(words & _stems(item)), default=None)
+    return max(found, key=lambda item: len(words & stems(item)), default=None)
 
 
 def _as_written(amount: str, text: str) -> str:
@@ -381,7 +391,7 @@ def _as_written(amount: str, text: str) -> str:
 
 def _checked_detail(item: Detail, part: list[FoundPassage], text: str) -> dict[str, Any] | None:
     about = " ".join(item.value_purpose.split())
-    for passage in _nearest_first(part, item.passage):
+    for passage in nearest_first(part, item.passage):
         value = " ".join(item.value.split()).strip(" .,;:")
         if item.kind == "amount":
             value = _as_written(value, passage.text)
@@ -397,7 +407,7 @@ def _checked_detail(item: Detail, part: list[FoundPassage], text: str) -> dict[s
     # "The last Friday of the month" is a real deadline. The owner chooses its date.
     if item.kind == "date" and not any(letter.isdigit() for letter in value):
         return None
-    if not _stems(about) - _stems(value) - {item.kind[:5]} or not supported(about, quote, "", f"{passage.title}\n{text}"):
+    if not stems(about) - stems(value) - {item.kind[:5]} or not supported(about, quote, "", f"{passage.title}\n{text}"):
         about = ""
     kind = item.kind
     # The model often finds a deadline but lists it as an ordinary date.
@@ -426,7 +436,7 @@ def _missed_details(found: list[dict[str, Any]], part: list[FoundPassage]) -> li
     deadlines = {" ".join(item["value"].lower().split()) for item in found if item["kind"] == "deadline"}
     added = []
     for passage in part:
-        for sentence in _sentences(passage.text):
+        for sentence in split_sentences(passage.text):
             limits = {" ".join(value.lower().split()) for value in deadlines_in(sentence)}
             values = [("amount", match.group()) for match in MONEY.finditer(sentence)]
             values += [("date", match.group()) for match in WRITTEN_DATE.finditer(sentence)]
@@ -456,16 +466,16 @@ def _detail_key(kind: str, value: str, about: str) -> tuple[str, str, str]:
 def _tags(job: BackgroundJob, parts: list[list[FoundPassage]], text: str, settings: AISettings) -> list[str]:
     """Ask once about the whole document, because one part does not show what matters in all of it."""
     starts = [
-        replace(item, text=" ".join(_sentences(item.text)[:2])[:FACT_LIMIT]) for part in parts for item in part
+        replace(item, text=" ".join(split_sentences(item.text)[:2])[:FACT_LIMIT]) for part in parts for item in part
     ]
-    reply = _ask_part(
+    reply = ask_part(
         job, "details",
         "You label documents so that their owner can find them again. The passages show how each section of one document starts. "
         "Use only the passages.",
         fitting(starts, settings), Labels,
         f"Give 2 or {MAX_LABELS} labels for the whole document, each one or two words, best first: what kind of document it is, such "
         "as lease, recipe or minutes, and what it is mainly about. Leave out small side subjects and words that fit any document."
-        + (" Write the labels in Hindi." if len(HINDI_LETTER.findall(text)) > len(text) / 3 else ""),
+        + (" Write the labels in Hindi." if mostly_hindi(text) else ""),
     )
     title = parts[0][0].title
     words = {word[:4] for word in LETTERS.findall(f"{title}\n{text}".lower())}
@@ -480,13 +490,13 @@ def _tags(job: BackgroundJob, parts: list[list[FoundPassage]], text: str, settin
 
 
 def _run_details(job: BackgroundJob) -> dict[str, Any]:
-    settings, parts, text, skipped = _load(job)
+    settings, parts, text, skipped = load_document(job)
     read = parts[:MAX_PARTS]
     found: dict[tuple[str, str, str], dict[str, Any]] = {}
     removed = failed = added = left_out = 0
     for number, part in enumerate(read):
         jobs.report_progress(job, number, len(read) + 1)
-        reply = _ask_part(
+        reply = ask_part(
             job, "details",
             "Find details in the numbered passages of one document. Use only the passages. Copy every value exactly. "
             "Each item holds one value only, so three amounts are three items. Say what each value is. "
@@ -614,7 +624,7 @@ def _explain(job: BackgroundJob, changes: list[Change], settings: AISettings) ->
 
 
 def _run_compare(job: BackgroundJob) -> dict[str, Any]:
-    settings = _settings()
+    settings = job_settings()
     first_id, second_id = int(job.payload["first_id"]), int(job.payload["second_id"])
     with SessionLocal() as db:
         try:

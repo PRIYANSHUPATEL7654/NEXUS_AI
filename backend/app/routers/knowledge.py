@@ -19,7 +19,7 @@ from ..knowledge_schemas import (
     KnowledgeTextResponse,
 )
 from ..models import (
-    BackgroundJob, CollectionDocument, DocumentCollection, ImportJob, KnowledgeDocument, KnowledgeSummary, SavedAnswer, User,
+    BackgroundJob, CollectionDocument, DocumentCollection, ImportJob, KnowledgeDocument, KnowledgeSummary, SavedAnswer, TutorMessage, User,
 )
 from ..security import get_current_active_user
 from ..services.passages import document_parts, index_document
@@ -171,13 +171,16 @@ def delete_document(
         document.import_job.status = "awaiting_review"
         document.import_job.file.processing_status = "awaiting_review"
     db.delete(document)
-    # Saved answers may quote this document, so they go with it.
+    # Saved answers and tutor replies may quote this document, so they go with it.
     db.execute(update(BackgroundJob).where(
         BackgroundJob.user_id == current_user.id, BackgroundJob.kind.in_(["document_question", "document_compare"]),
         BackgroundJob.finished_at.is_not(None),
     ).values(result=None, payload={}))
     db.execute(delete(SavedAnswer).where(
         SavedAnswer.user_id == current_user.id, SavedAnswer.points.contains([{"document_id": document_id}]),
+    ))
+    db.execute(delete(TutorMessage).where(
+        TutorMessage.user_id == current_user.id, TutorMessage.details.contains({"points": [{"document_id": document_id}]}),
     ))
     db.commit()
     return Response(status_code=status.HTTP_204_NO_CONTENT)

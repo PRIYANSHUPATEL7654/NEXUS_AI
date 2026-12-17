@@ -4,6 +4,7 @@ from datetime import date
 from pathlib import Path
 
 from app.services.intelligence import TOOL_REGISTRY, infer_intent
+from app.services.passages import Passage
 from app.services.quiz_generation import generate_quiz, quiz_readiness
 from app.services.summarization import summarize_text
 from app.services.transaction_parser import parse_transaction_text
@@ -47,8 +48,8 @@ class ServiceTests(unittest.TestCase):
             "Alembic records ordered database schema migrations. "
             "React renders component state into accessible user interfaces."
         )
-        self.assertTrue(quiz_readiness(text).ready)
-        questions = generate_quiz(text, 3)
+        self.assertTrue(quiz_readiness([Passage(text)]).ready)
+        questions = generate_quiz([Passage(text)], 3)
         self.assertGreaterEqual(len(questions), 1)
         self.assertTrue(all(len(item.options) == 4 for item in questions))
         self.assertTrue(summarize_text(text, "short").startswith("Short Summary"))

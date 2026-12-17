@@ -1,0 +1,1628 @@
+{
+ "topics": {
+  "Beekeeping": {
+   "quizzes": [
+    {
+     "asked": {
+      "question_count": 4,
+      "difficulty": "medium",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 4,
+      "asked": 4,
+      "no_code": false,
+      "removed": 2,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 86.2
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "easy",
+      "kinds": [
+       "true_false"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 0,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 26.6
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "medium",
+      "kinds": [
+       "short_answer"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 0,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 25.1
+    },
+    {
+     "asked": {
+      "question_count": 2,
+      "difficulty": "hard",
+      "kinds": [
+       "scenario"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 2,
+      "asked": 2,
+      "no_code": false,
+      "removed": 2,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 75.8
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "hard",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 3,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 75.3
+    }
+   ],
+   "tutor": [],
+   "questions": [
+    {
+     "id": 13,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "What minimum amount of honey must a hive store to survive winter?",
+     "options": [
+      "Honey must be stored in a dark container",
+      "At least 12 kilograms of honey",
+      "The hive needs 20 kilograms of water",
+      "At least 5 kilograms of pollen is needed"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:07:25.742047Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 1,
+      "question_id": 13,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A hive needs at least 12 kilograms of honey to survive the winter.\"",
+      "quote": "A hive needs at least 12 kilograms of honey to survive the winter.",
+      "document_id": 2,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T04:07:26.031524Z"
+     }
+    },
+    {
+     "id": 14,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "What action do bees take to transform nectar into honey?",
+     "options": [
+      "Bees mix nectar with pollen to create honey",
+      "Bees store nectar in their hives until it becomes honey",
+      "Bees evaporate water from nectar using their bodies as heat sources",
+      "Bees collect nectar and turn it into honey by fanning it with their wings"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:07:25.742047Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 2,
+      "question_id": 14,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Bees collect nectar and turn it into honey by fanning it with their wings.\"",
+      "quote": "Bees collect nectar and turn it into honey by fanning it with their wings.",
+      "document_id": 2,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:07:26.072644Z"
+     }
+    },
+    {
+     "id": 15,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "Which pest poses the greatest threat to honey bee colonies?",
+     "options": [
+      "The varroa mite is the most dangerous pest of honey bees",
+      "Bees are most vulnerable to cold weather in winter months",
+      "Drones are the most harmful to hive stability",
+      "Wasp attacks are the primary threat to bee health"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:07:25.742047Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 3,
+      "question_id": 15,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The varroa mite is the most dangerous pest of honey bees.\"",
+      "quote": "The varroa mite is the most dangerous pest of honey bees.",
+      "document_id": 2,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T04:07:26.105520Z"
+     }
+    },
+    {
+     "id": 11,
+     "topic_id": 1,
+     "kind": "scenario",
+     "difficulty": "hard",
+     "question": "A person stings and has trouble breathing. What must be done?",
+     "options": [
+      "A person who has trouble breathing after a sting needs an ambulance at once",
+      "They should take an antihistamine and wait",
+      "They should drink water and rest",
+      "They should apply ice to the sting site"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:06:10.594243Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 4,
+      "question_id": 11,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A person who has trouble breathing after a sting needs an ambulance at once.\"",
+      "quote": "A person who has trouble breathing after a sting needs an ambulance at once.",
+      "document_id": 2,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-14T04:07:26.135281Z"
+     }
+    },
+    {
+     "id": 12,
+     "topic_id": 1,
+     "kind": "scenario",
+     "difficulty": "hard",
+     "question": "A beekeeper approaches a hive during a storm. What must they do to avoid alerting the bees?",
+     "options": [
+      "They should shout to show they are not a threat",
+      "Smoke calms the bees because it hides their alarm smell",
+      "They must wear a hat to protect from rain",
+      "They must open the hive to check for moisture"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:06:10.594243Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 5,
+      "question_id": 12,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Smoke calms the bees because it hides their alarm smell.\"",
+      "quote": "Smoke calms the bees because it hides their alarm smell.",
+      "document_id": 2,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-14T04:07:26.165237Z"
+     }
+    },
+    {
+     "id": 8,
+     "topic_id": 1,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "What should you use to scrape a sting?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:04:54.556274Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 6,
+      "question_id": 8,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "fingernail",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Scrape a sting out with a fingernail and do not squeeze it.\"",
+      "quote": "Scrape a sting out with a fingernail and do not squeeze it.",
+      "document_id": 2,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-14T04:07:26.195041Z"
+     }
+    },
+    {
+     "id": 9,
+     "topic_id": 1,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "What age should not eat honey?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:04:54.556274Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 7,
+      "question_id": 9,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "under one year",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Never feed honey to a child under one year.\"",
+      "quote": "Never feed honey to a child under one year.",
+      "document_id": 2,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-14T04:07:26.248222Z"
+     }
+    },
+    {
+     "id": 10,
+     "topic_id": 1,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "What gender are worker bees?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:04:54.556274Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 8,
+      "question_id": 10,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "all female",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Worker bees are all female.\"",
+      "quote": "Worker bees are all female.",
+      "document_id": 2,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:07:26.277469Z"
+     }
+    },
+    {
+     "id": 5,
+     "topic_id": 1,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "A worker lives for about six weeks in summer but for several months in winter.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:04:29.686284Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 9,
+      "question_id": 5,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A worker lives for about six weeks in summer but for several months in winter.\"",
+      "quote": "A worker lives for about six weeks in summer but for several months in winter.",
+      "document_id": 2,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:07:26.306706Z"
+     }
+    },
+    {
+     "id": 6,
+     "topic_id": 1,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "Give the bees more space in winter.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:04:29.686284Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 10,
+      "question_id": 6,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Give the bees more space when the box is nearly full.\"",
+      "quote": "Give the bees more space when the box is nearly full.",
+      "document_id": 2,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T04:07:26.337742Z"
+     }
+    },
+    {
+     "id": 7,
+     "topic_id": 1,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "Everyone near an open hive wears a veil.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:04:29.686284Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 11,
+      "question_id": 7,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Everyone near an open hive wears a veil.\"",
+      "quote": "Everyone near an open hive wears a veil.",
+      "document_id": 2,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-14T04:07:26.367401Z"
+     }
+    },
+    {
+     "id": 1,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "How many eggs can a queen bee lay in early summer?",
+     "options": [
+      "300",
+      "1,500",
+      "1000",
+      "2,000"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:04:02.873830Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 12,
+      "question_id": 1,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A colony has one queen, and she can lay about 1,500 eggs a day in early summer.\"",
+      "quote": "A colony has one queen, and she can lay about 1,500 eggs a day in early summer.",
+      "document_id": 2,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:07:26.396841Z"
+     }
+    },
+    {
+     "id": 2,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What is the minimum temperature for opening a bee hive?",
+     "options": [
+      "20 degrees",
+      "10 degrees",
+      "25 degrees",
+      "15 degrees"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:04:02.873830Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 13,
+      "question_id": 2,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Open the hive only on warm days above 15 degrees.\"",
+      "quote": "Open the hive only on warm days above 15 degrees.",
+      "document_id": 2,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T04:07:26.447554Z"
+     }
+    },
+    {
+     "id": 3,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "When does swarming in bees typically occur?",
+     "options": [
+      "July and August",
+      "March and April",
+      "September and October",
+      "May and June"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:04:02.873830Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 14,
+      "question_id": 3,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Swarming happens mostly in May and June.\"",
+      "quote": "Swarming happens mostly in May and June.",
+      "document_id": 2,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T04:07:26.483231Z"
+     }
+    },
+    {
+     "id": 4,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What action should be taken to protect a hive from wasps in late summer?",
+     "options": [
+      "Give the bees more space",
+      "Make the entrance small",
+      "Add more honey",
+      "Move the hive to a different location"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:04:02.873830Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 15,
+      "question_id": 4,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Wasps rob weak hives in late summer, so make the entrance small.\"",
+      "quote": "Wasps rob weak hives in late summer, so make the entrance small.",
+      "document_id": 2,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T04:07:26.512071Z"
+     }
+    }
+   ]
+  },
+  "Hostel rules": {
+   "quizzes": [
+    {
+     "asked": {
+      "question_count": 4,
+      "difficulty": "medium",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 4,
+      "asked": 4,
+      "no_code": false,
+      "removed": 1,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 71.7
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "easy",
+      "kinds": [
+       "true_false"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 1,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 59.1
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "medium",
+      "kinds": [
+       "short_answer"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 6,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 77.2
+    },
+    {
+     "asked": {
+      "question_count": 2,
+      "difficulty": "hard",
+      "kinds": [
+       "scenario"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 2,
+      "asked": 2,
+      "no_code": false,
+      "removed": 1,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 38.1
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "hard",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 0,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 34.0
+    }
+   ],
+   "tutor": [],
+   "questions": [
+    {
+     "id": 28,
+     "topic_id": 2,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "Where do guests gather after exiting the building?",
+     "options": [
+      "In the kitchen area",
+      "Near the fire exit",
+      "At the reception desk",
+      "At the car park"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:12:06.071013Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 16,
+      "question_id": 28,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Guests meet at the car park after leaving the building.\"",
+      "quote": "Guests meet at the car park after leaving the building.",
+      "document_id": 3,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-14T04:12:06.659572Z"
+     }
+    },
+    {
+     "id": 29,
+     "topic_id": 2,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "By what time must rooms be vacated?",
+     "options": [
+      "By 8 a.m.",
+      "By 9 p.m.",
+      "By 12 p.m.",
+      "By 10 a.m."
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:12:06.071013Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 17,
+      "question_id": 29,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Rooms must be empty by 10 a.m.\"",
+      "quote": "Rooms must be empty by 10 a.m.",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:12:06.690568Z"
+     }
+    },
+    {
+     "id": 30,
+     "topic_id": 2,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "When can a booking be cancelled without a fee?",
+     "options": [
+      "One day before arrival",
+      "At the time of booking",
+      "Three days before arrival",
+      "Until two days before arrival"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:12:06.071013Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 18,
+      "question_id": 30,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A booking can be cancelled without a fee until two days before arrival.\"",
+      "quote": "A booking can be cancelled without a fee until two days before arrival.",
+      "document_id": 3,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T04:12:06.718902Z"
+     }
+    },
+    {
+     "id": 26,
+     "topic_id": 2,
+     "kind": "scenario",
+     "difficulty": "hard",
+     "question": "A guest leaves a sandwich in the kitchen on Thursday. What must be done by Friday?",
+     "options": [
+      "The sandwich will be stored for the next day's meal",
+      "The sandwich will be returned to the guest",
+      "The sandwich must be eaten by Friday",
+      "Food left without a name is thrown away on Friday"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:11:32.464912Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 19,
+      "question_id": 26,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Food left without a name is thrown away on Friday.\"",
+      "quote": "Food left without a name is thrown away on Friday.",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:12:06.748097Z"
+     }
+    },
+    {
+     "id": 27,
+     "topic_id": 2,
+     "kind": "scenario",
+     "difficulty": "hard",
+     "question": "A guest loses their key after checking in. How much must they pay?",
+     "options": [
+      "A lost key costs ₹350",
+      "The guest must pay ₹100 for a new key",
+      "The guest must pay ₹500 for a replacement",
+      "The guest gets a refund of ₹350"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:11:32.464912Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 20,
+      "question_id": 27,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A lost key costs ₹350.\"",
+      "quote": "A lost key costs ₹350.",
+      "document_id": 3,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-14T04:12:06.778085Z"
+     }
+    },
+    {
+     "id": 23,
+     "topic_id": 2,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "What is the deposit for groups of eight or more?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:10:54.499788Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 21,
+      "question_id": 23,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "₹5,000",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Groups of eight or more pay a deposit of ₹5,000.\"",
+      "quote": "Groups of eight or more pay a deposit of ₹5,000.",
+      "document_id": 3,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T04:12:06.808218Z"
+     }
+    },
+    {
+     "id": 24,
+     "topic_id": 2,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "Who is the night manager?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:10:54.499788Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 22,
+      "question_id": 24,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "Tomas Verghese",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The night manager is Tomas Verghese.\"",
+      "quote": "The night manager is Tomas Verghese.",
+      "document_id": 3,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T04:12:06.838239Z"
+     }
+    },
+    {
+     "id": 25,
+     "topic_id": 2,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "Where is the first aid kit?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:10:54.499788Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 23,
+      "question_id": 25,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "behind the reception",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The first aid kit is behind the reception.\"",
+      "quote": "The first aid kit is behind the reception.",
+      "document_id": 3,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-14T04:12:06.866515Z"
+     }
+    },
+    {
+     "id": 20,
+     "topic_id": 2,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "Every guest gets one towel, and a second towel costs ₹600.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:09:37.206431Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 24,
+      "question_id": 20,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Every guest gets one towel, and a second towel costs ₹60.\"",
+      "quote": "Every guest gets one towel, and a second towel costs ₹60.",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:12:06.895446Z"
+     }
+    },
+    {
+     "id": 21,
+     "topic_id": 2,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "The password for the internet changes every Monday.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:09:37.206431Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 25,
+      "question_id": 21,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The password for the internet changes every Monday.\"",
+      "quote": "The password for the internet changes every Monday.",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:12:06.926088Z"
+     }
+    },
+    {
+     "id": 22,
+     "topic_id": 2,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "Bicycles are kept in the park.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:09:37.206431Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 26,
+      "question_id": 22,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Bicycles are kept in the cellar.\"",
+      "quote": "Bicycles are kept in the cellar.",
+      "document_id": 3,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T04:12:06.956167Z"
+     }
+    },
+    {
+     "id": 16,
+     "topic_id": 2,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What time do guests start checking in at the hostel?",
+     "options": [
+      "8 a.m.",
+      "12 p.m.",
+      "3 p.m.",
+      "6 p.m."
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:08:38.232245Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 27,
+      "question_id": 16,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Guests can check in from 3 p.m.\"",
+      "quote": "Guests can check in from 3 p.m.",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:12:06.986871Z"
+     }
+    },
+    {
+     "id": 17,
+     "topic_id": 2,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "At what time does quiet time begin in the hostel?",
+     "options": [
+      "7 p.m.",
+      "8 p.m.",
+      "10 p.m.",
+      "11 p.m."
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:08:38.232245Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 28,
+      "question_id": 17,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Quiet time starts at 10 p.m.\"",
+      "quote": "Quiet time starts at 10 p.m.",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:12:07.018711Z"
+     }
+    },
+    {
+     "id": 18,
+     "topic_id": 2,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "When does the kitchen close at the hostel?",
+     "options": [
+      "9 p.m.",
+      "10 p.m.",
+      "7 p.m.",
+      "8 p.m."
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:08:38.232245Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 29,
+      "question_id": 18,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The kitchen closes at 9 p.m.\"",
+      "quote": "The kitchen closes at 9 p.m.",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:12:07.053846Z"
+     }
+    },
+    {
+     "id": 19,
+     "topic_id": 2,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What is the cost of changing a booking after the initial night?",
+     "options": [
+      "The full price of the first night",
+      "A fixed fee of ₹50",
+      "Half of the first night's cost",
+      "No additional charge"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:08:38.232245Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 30,
+      "question_id": 19,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A later change costs half of the first night.\"",
+      "quote": "A later change costs half of the first night.",
+      "document_id": 3,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T04:12:07.087134Z"
+     }
+    }
+   ]
+  },
+  "मिट्टी": {
+   "quizzes": [
+    {
+     "asked": {
+      "question_count": 4,
+      "difficulty": "medium",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 4,
+      "asked": 4,
+      "no_code": false,
+      "removed": 0,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 92.5
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "easy",
+      "kinds": [
+       "true_false"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 0,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 43.8
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "medium",
+      "kinds": [
+       "short_answer"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 0,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 37.6
+    },
+    {
+     "asked": {
+      "question_count": 2,
+      "difficulty": "hard",
+      "kinds": [
+       "scenario"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 2,
+      "asked": 2,
+      "no_code": false,
+      "removed": 2,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 97.1
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "hard",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "failed",
+     "result": null,
+     "error": "Local AI made no question that passed the checks. Try other types, or a basic quiz.",
+     "seconds": 149.1
+    }
+   ],
+   "tutor": [],
+   "questions": [
+    {
+     "id": 41,
+     "topic_id": 3,
+     "kind": "scenario",
+     "difficulty": "hard",
+     "question": "राहुल एक ढलान पर खेत बना रहा है। उसे क्या करना चाहिए ताकि मिट्टी कम अपरदित हो सके?",
+     "options": [
+      "सीढ़ीदार खेत बनाना चाहिए",
+      "मिट्टी को बार-बार उगाना चाहिए",
+      "पानी के बहाव को बढ़ाना चाहिए",
+      "पेड़ लगाना चाहिए"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:16:38.049489Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 31,
+      "question_id": 41,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"ढलान पर सीढ़ीदार खेत बनाने से अपरदन कम होता है।\"",
+      "quote": "ढलान पर सीढ़ीदार खेत बनाने से अपरदन कम होता है।",
+      "document_id": 4,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T04:19:07.284477Z"
+     }
+    },
+    {
+     "id": 42,
+     "topic_id": 3,
+     "kind": "scenario",
+     "difficulty": "hard",
+     "question": "राहुल एक खेत में दाल उगा रहा है। उसके खेत में किस चीज को बढ़ाने के लिए वह क्या करेगा?",
+     "options": [
+      "पानी बहाना",
+      "गोबर डालना",
+      "नाइट्रोजन बढ़ाती हैं",
+      "पेड़ लगाना"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:16:38.049489Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 32,
+      "question_id": 42,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"दाल की फसलें मिट्टी में नाइट्रोजन बढ़ाती हैं।\"",
+      "quote": "दाल की फसलें मिट्टी में नाइट्रोजन बढ़ाती हैं।",
+      "document_id": 4,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T04:19:07.315649Z"
+     }
+    },
+    {
+     "id": 38,
+     "topic_id": 3,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "एक ही फसल बार-बार उगाने से मिट्टी क्या हो जाती है?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:15:00.867579Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 33,
+      "question_id": 38,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "कमजोर",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"एक ही फसल बार-बार उगाने से मिट्टी कमजोर हो जाती है।\"",
+      "quote": "एक ही फसल बार-बार उगाने से मिट्टी कमजोर हो जाती है।",
+      "document_id": 4,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T04:19:07.348794Z"
+     }
+    },
+    {
+     "id": 39,
+     "topic_id": 3,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "मिट्टी की जाँच कितने साल में कराई जाती है?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:15:00.867579Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 34,
+      "question_id": 39,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "हर तीन",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"मिट्टी की जाँच हर तीन साल में करानी चाहिए।\"",
+      "quote": "मिट्टी की जाँच हर तीन साल में करानी चाहिए।",
+      "document_id": 4,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T04:19:07.387457Z"
+     }
+    },
+    {
+     "id": 40,
+     "topic_id": 3,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "केंचुए मिट्टी को क्या बनाते हैं?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:15:00.867579Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 35,
+      "question_id": 40,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "भुरभुरा",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"केंचुए मिट्टी को भुरभुरा बनाते हैं।\"",
+      "quote": "केंचुए मिट्टी को भुरभुरा बनाते हैं।",
+      "document_id": 4,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:19:07.420338Z"
+     }
+    },
+    {
+     "id": 35,
+     "topic_id": 3,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "दोमट मिट्टी खेती के लिए सबसे अच्छी मानी जाती है।",
+     "options": [
+      "सही",
+      "गलत"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:14:23.273070Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 36,
+      "question_id": 35,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"दोमट मिट्टी खेती के लिए सबसे अच्छी मानी जाती है।\"",
+      "quote": "दोमट मिट्टी खेती के लिए सबसे अच्छी मानी जाती है।",
+      "document_id": 4,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:19:07.449827Z"
+     }
+    },
+    {
+     "id": 36,
+     "topic_id": 3,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "गोबर की खाद पेड़ की उपजाऊ शक्ति बढ़ाती है।",
+     "options": [
+      "सही",
+      "गलत"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:14:23.273070Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 37,
+      "question_id": 36,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"गोबर की खाद मिट्टी की उपजाऊ शक्ति बढ़ाती है।\"",
+      "quote": "गोबर की खाद मिट्टी की उपजाऊ शक्ति बढ़ाती है।",
+      "document_id": 4,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:19:07.482003Z"
+     }
+    },
+    {
+     "id": 37,
+     "topic_id": 3,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "पेड़ों की जड़ें मिट्टी को पकड़कर रखती हैं।",
+     "options": [
+      "सही",
+      "गलत"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:14:23.273070Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 38,
+      "question_id": 37,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"पेड़ों की जड़ें मिट्टी को पकड़कर रखती हैं।\"",
+      "quote": "पेड़ों की जड़ें मिट्टी को पकड़कर रखती हैं।",
+      "document_id": 4,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T04:19:07.512762Z"
+     }
+    },
+    {
+     "id": 31,
+     "topic_id": 3,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "मिट्टी कैसे बनती है?",
+     "options": [
+      "चट्टानों के टूटने से",
+      "पानी के उबलने से",
+      "हवा के चलने से",
+      "पौधों के बगल में बढ़ने से"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:13:39.121117Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 39,
+      "question_id": 31,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"मिट्टी चट्टानों के टूटने से बनती है।\"",
+      "quote": "मिट्टी चट्टानों के टूटने से बनती है।",
+      "document_id": 4,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:19:07.542475Z"
+     }
+    },
+    {
+     "id": 32,
+     "topic_id": 3,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "एक सेंटीमीटर मिट्टी के बनने में कितना समय लगता है?",
+     "options": [
+      "पांच साल",
+      "सैकड़ों साल",
+      "एक दिन",
+      "कुछ हफ्ते"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:13:39.121117Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 40,
+      "question_id": 32,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "दूसरे पासेज में बताया गया है कि एक सेंटीमीटर मिट्टी बनने में सैकड़ों साल लगते हैं।",
+      "quote": "एक सेंटीमीटर मिट्टी बनने में सैकड़ों साल लगते हैं।",
+      "document_id": 4,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:19:07.574826Z"
+     }
+    },
+    {
+     "id": 33,
+     "topic_id": 3,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "रेतीली मिट्टी के बारे में किस बात का दावा किया गया है?",
+     "options": [
+      "पानी बहुत धीमे से निकलता है",
+      "पानी को बचाने के लिए खास तरीका होता है",
+      "पानी निकलने के बाद भी बच जाता है",
+      "पानी जल्दी निकल जाता है"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:13:39.121117Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 41,
+      "question_id": 33,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"रेतीली मिट्टी में पानी जल्दी निकल जाता है।\"",
+      "quote": "रेतीली मिट्टी में पानी जल्दी निकल जाता है।",
+      "document_id": 4,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:19:07.603621Z"
+     }
+    },
+    {
+     "id": 34,
+     "topic_id": 3,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "चिकनी मिट्टी के बारे में किस बात का दावा किया गया है?",
+     "options": [
+      "पानी निकलने के बाद भी बच जाता है",
+      "पानी को तुरंत निकाल देती है",
+      "पानी को देर तक रोकती है",
+      "पानी के बचाव के लिए खास रखा गया है"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:13:39.121117Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 42,
+      "question_id": 34,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"चिकनी मिट्टी पानी को देर तक रोकती है।\"",
+      "quote": "चिकनी मिट्टी पानी को देर तक रोकती है।",
+      "document_id": 4,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:19:07.633444Z"
+     }
+    }
+   ]
+  }
+ },
+ "plans": []
+}

@@ -113,7 +113,7 @@ Expected:
 }
 ```
 
-Open `/docs` and verify API version `0.12.0`.
+Open `/docs` and verify API version `0.18.0`.
 
 ## Step 5 - Deploy the HTTPS frontend
 

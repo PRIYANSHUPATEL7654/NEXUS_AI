@@ -149,11 +149,12 @@ def _run_index(job: BackgroundJob) -> dict[str, Any]:
 jobs.HANDLERS["index_documents"] = jobs.JobHandler("imports", _run_index)
 
 
-def _owned(user_id: int):
+def _owned(user_id: int, document_id: int | None = None):
     # Both owners are checked, so a wrong owner on either row returns nothing.
-    return select(DocumentChunk, KnowledgeDocument.title).join(
+    statement = select(DocumentChunk, KnowledgeDocument.title).join(
         KnowledgeDocument, KnowledgeDocument.id == DocumentChunk.document_id,
     ).where(DocumentChunk.user_id == user_id, KnowledgeDocument.user_id == user_id)
+    return statement if document_id is None else statement.where(DocumentChunk.document_id == document_id)
 
 
 def _word_match(question: str) -> tuple[Any, Any]:
@@ -165,18 +166,18 @@ def _word_match(question: str) -> tuple[Any, Any]:
     return DocumentChunk.search_text.op("@@")(any_word), func.ts_rank(DocumentChunk.search_text, any_word)
 
 
-def _by_words(db: Session, user_id: int, question: str) -> list[Any]:
+def _by_words(db: Session, user_id: int, question: str, document_id: int | None) -> list[Any]:
     matches, rank = _word_match(question)
     return list(db.execute(
-        _owned(user_id).where(matches)
+        _owned(user_id, document_id).where(matches)
         .order_by(rank.desc(), DocumentChunk.id).limit(CANDIDATES)
     ).all())
 
 
-def _by_meaning(db: Session, user_id: int, vector: list[float], model: str) -> list[Any]:
+def _by_meaning(db: Session, user_id: int, vector: list[float], model: str, document_id: int | None) -> list[Any]:
     # Exact search. One person's passages are few enough that no index is needed.
     return list(db.execute(
-        _owned(user_id).where(DocumentChunk.embedding_model == model)
+        _owned(user_id, document_id).where(DocumentChunk.embedding_model == model)
         .order_by(DocumentChunk.embedding.cosine_distance(vector), DocumentChunk.id).limit(CANDIDATES)
     ).all())
 
@@ -232,12 +233,12 @@ def _found(chunk: DocumentChunk, title: str) -> FoundPassage:
 
 def find_passages(
     db: Session, user_id: int, question: str, limit: int = 5,
-    vector: list[float] | None = None, model: str | None = None,
+    vector: list[float] | None = None, model: str | None = None, document_id: int | None = None,
 ) -> list[FoundPassage]:
-    """Return the best passages for an answer, combining word and meaning search when possible."""
-    rankings = [_by_words(db, user_id, question)]
+    """Return the best passages for an answer, from all documents or one, combining word and meaning search when possible."""
+    rankings = [_by_words(db, user_id, question, document_id)]
     if vector is not None and model:
-        rankings.append(_by_meaning(db, user_id, vector, model))
+        rankings.append(_by_meaning(db, user_id, vector, model, document_id))
 
     scores: dict[int, float] = {}
     rows: dict[int, Any] = {}

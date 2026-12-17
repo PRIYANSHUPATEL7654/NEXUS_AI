@@ -1,0 +1,3977 @@
+{
+ "topics": {
+  "Pottery notes": {
+   "quizzes": [
+    {
+     "asked": {
+      "question_count": 4,
+      "difficulty": "medium",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 4,
+      "asked": 4,
+      "no_code": false,
+      "removed": 2,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 80.4
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "easy",
+      "kinds": [
+       "true_false"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 2,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 50.8
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "medium",
+      "kinds": [
+       "short_answer"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 3,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 49.0
+    },
+    {
+     "asked": {
+      "question_count": 2,
+      "difficulty": "hard",
+      "kinds": [
+       "scenario"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 1,
+      "asked": 2,
+      "no_code": false,
+      "removed": 8,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 94.0
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "hard",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 1,
+      "asked": 3,
+      "no_code": false,
+      "removed": 11,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 121.7
+    }
+   ],
+   "tutor": [],
+   "questions": [
+    {
+     "id": 12,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "A kiln must be cooler than 100 degrees before opening. What follows from this rule in a real-world scenario?",
+     "options": [
+      "The kiln must be heated to 100 degrees before opening",
+      "The kiln should be opened immediately after firing",
+      "The kiln must be opened only when it is cooler than 100 degrees",
+      "The kiln must be left closed for at least 24 hours"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T09:56:07.986913Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 1,
+      "question_id": 12,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Open the kiln only when it is cooler than 100 degrees.\"",
+      "quote": "Open the kiln only when it is cooler than 100 degrees.",
+      "document_id": 2,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-14T09:56:08.493155Z"
+     }
+    },
+    {
+     "id": 11,
+     "topic_id": 1,
+     "kind": "scenario",
+     "difficulty": "hard",
+     "question": "After shaping, Maya places her pot in a drying area. What is the correct method to prevent cracking?",
+     "options": [
+      "Dry a new pot slowly under a loose plastic sheet",
+      "Carve the wall after the pot is leather hard",
+      "Use a fan to speed up the drying process",
+      "Apply cobalt to achieve a deep blue color"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T09:54:06.476112Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 2,
+      "question_id": 11,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "Slow drying under plastic prevents cracks from forming.",
+      "quote": "Dry a new pot slowly under a loose plastic sheet, because fast drying causes cracks.",
+      "document_id": 2,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-14T09:56:08.547011Z"
+     }
+    },
+    {
+     "id": 8,
+     "topic_id": 1,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "What becomes hard when fired?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T09:52:32.472832Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 3,
+      "question_id": 8,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "clay",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Clay is a soft earth that becomes hard when it is fired.\"",
+      "quote": "Clay is a soft earth that becomes hard when it is fired.",
+      "document_id": 2,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T09:56:08.577826Z"
+     }
+    },
+    {
+     "id": 9,
+     "topic_id": 1,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "How thick should walls be?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T09:52:32.472832Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 4,
+      "question_id": 9,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "6 millimetres",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Walls should be about 6 millimetres thick.\"",
+      "quote": "Walls should be about 6 millimetres thick.",
+      "document_id": 2,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T09:56:08.608899Z"
+     }
+    },
+    {
+     "id": 10,
+     "topic_id": 1,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "What can a leather hard pot be done?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T09:52:32.472832Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 5,
+      "question_id": 10,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "still be carved",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A pot that is leather hard can still be carved.\"",
+      "quote": "A pot that is leather hard can still be carved.",
+      "document_id": 2,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T09:56:08.639095Z"
+     }
+    },
+    {
+     "id": 5,
+     "topic_id": 1,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "According to your document: A kiln is an oven for pots.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T09:51:43.568779Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 6,
+      "question_id": 5,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A kiln is an oven for pots.\"",
+      "quote": "A kiln is an oven for pots.",
+      "document_id": 2,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T09:56:08.684828Z"
+     }
+    },
+    {
+     "id": 6,
+     "topic_id": 1,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "According to your document: A coil pot is built from a wheel.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T09:51:43.568779Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 7,
+      "question_id": 6,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A coil pot is built from long rolls of clay.\"",
+      "quote": "A coil pot is built from long rolls of clay.",
+      "document_id": 2,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T09:56:08.725337Z"
+     }
+    },
+    {
+     "id": 7,
+     "topic_id": 1,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "According to your document: The first firing is called the bisque firing.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T09:51:43.568779Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 8,
+      "question_id": 7,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The first firing is called the bisque firing.\"",
+      "quote": "The first firing is called the bisque firing.",
+      "document_id": 2,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-14T09:56:08.758651Z"
+     }
+    },
+    {
+     "id": 1,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What can cause a pottery piece to burst during firing?",
+     "options": [
+      "Trapped moisture",
+      "An uneven shape",
+      "A lack of oxygen",
+      "Too high a temperature"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T09:50:52.395337Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 9,
+      "question_id": 1,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Trapped moisture can make a pot burst in the kiln.\"",
+      "quote": "Trapped moisture can make a pot burst in the kiln.",
+      "document_id": 2,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T09:56:08.789980Z"
+     }
+    },
+    {
+     "id": 2,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "At what temperature is earthenware typically fired?",
+     "options": [
+      "About 1,300 degrees",
+      "About 1,100 degrees",
+      "About 900 degrees",
+      "About 1,500 degrees"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T09:50:52.395337Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 10,
+      "question_id": 2,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Earthenware is fired at about 1,100 degrees.\"",
+      "quote": "Earthenware is fired at about 1,100 degrees.",
+      "document_id": 2,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T09:56:08.823420Z"
+     }
+    },
+    {
+     "id": 3,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What is the primary reason porcelain appears white?",
+     "options": [
+      "It contains a clay called kaolin",
+      "It is naturally formed from volcanic rock",
+      "It is made from sand and water mixed together",
+      "It is painted with a white pigment during firing"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T09:50:52.395337Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 11,
+      "question_id": 3,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Porcelain is white because it contains a clay called kaolin.\"",
+      "quote": "Porcelain is white because it contains a clay called kaolin.",
+      "document_id": 2,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T09:56:08.854693Z"
+     }
+    },
+    {
+     "id": 4,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What is the purpose of slip in pottery?",
+     "options": [
+      "It is used to smooth the surface of a pot after firing",
+      "It is added to the kiln to regulate temperature",
+      "It glues two pieces of clay together",
+      "It helps to shape the clay into a ball or coil"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T09:50:52.395337Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 12,
+      "question_id": 4,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Slip is a thin mix of clay and water that glues two pieces together.\"",
+      "quote": "Slip is a thin mix of clay and water that glues two pieces together.",
+      "document_id": 2,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T09:56:08.884786Z"
+     }
+    }
+   ]
+  },
+  "Campsite rules": {
+   "quizzes": [
+    {
+     "asked": {
+      "question_count": 4,
+      "difficulty": "medium",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 4,
+      "asked": 4,
+      "no_code": false,
+      "removed": 4,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 98.1
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "easy",
+      "kinds": [
+       "true_false"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 0,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 25.6
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "medium",
+      "kinds": [
+       "short_answer"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 3,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 44.1
+    },
+    {
+     "asked": {
+      "question_count": 2,
+      "difficulty": "hard",
+      "kinds": [
+       "scenario"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 2,
+      "asked": 2,
+      "no_code": false,
+      "removed": 1,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 40.2
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "hard",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 2,
+      "asked": 3,
+      "no_code": false,
+      "removed": 10,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 118.8
+    }
+   ],
+   "tutor": [],
+   "questions": [
+    {
+     "id": 25,
+     "topic_id": 2,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "A camper sets up two tents 3 metres apart. What must they do to follow the rule?",
+     "options": [
+      "They must pay an extra fee for extra space",
+      "They must build a barrier between the tents",
+      "They must increase the distance between tents to at least 4 metres",
+      "They must place a flag between the tents"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:01:35.349415Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 13,
+      "question_id": 25,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The rule requires tents to stand at least 4 metres apart.",
+      "quote": "Tents must stand at least 4 metres apart.",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T10:01:35.914530Z"
+     }
+    },
+    {
+     "id": 26,
+     "topic_id": 2,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "A guest leaves a fire unattended after dark. What must they do?",
+     "options": [
+      "They must put out every fire with water before they go to sleep",
+      "They must leave the fire to burn out naturally",
+      "They must report the fire to the office",
+      "They must call the ranger station immediately"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:01:35.349415Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 14,
+      "question_id": 26,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Put out every fire with water before you go to sleep.\"",
+      "quote": "Put out every fire with water before you go to sleep.",
+      "document_id": 3,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T10:01:35.953201Z"
+     }
+    },
+    {
+     "id": 23,
+     "topic_id": 2,
+     "kind": "scenario",
+     "difficulty": "hard",
+     "question": "Lena brings a glass bottle to the beach to show her friend. What must she do?",
+     "options": [
+      "She must not leave the glass bottle on the beach",
+      "She must pay a fine for bringing a bottle",
+      "She must return it to the store",
+      "She must keep it in her backpack until she leaves the campsite"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T09:59:36.444401Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 15,
+      "question_id": 23,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Glass bottles are not allowed on the beach.\"",
+      "quote": "Glass bottles are not allowed on the beach.",
+      "document_id": 3,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-14T10:01:35.982169Z"
+     }
+    },
+    {
+     "id": 24,
+     "topic_id": 2,
+     "kind": "scenario",
+     "difficulty": "hard",
+     "question": "A group of four people rents a boat for one hour. What is true about the boat?",
+     "options": [
+      "The life jacket is provided by the lake",
+      "Every person in it wears a life jacket",
+      "The boat is only available at night",
+      "Only one person wears a life jacket"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T09:59:36.444401Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 16,
+      "question_id": 24,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The rule states every person in the boat wears a life jacket.",
+      "quote": "A boat can be rented for ₹300 an hour, and every person in it wears a life jacket.",
+      "document_id": 3,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-14T10:01:36.020144Z"
+     }
+    },
+    {
+     "id": 20,
+     "topic_id": 2,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "Who must swim with an adult?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T09:58:56.703501Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 17,
+      "question_id": 20,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "Anyone under twelve",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Anyone under twelve swims only with an adult.\"",
+      "quote": "Anyone under twelve swims only with an adult.",
+      "document_id": 3,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-14T10:01:36.053322Z"
+     }
+    },
+    {
+     "id": 21,
+     "topic_id": 2,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "Who is the warden?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T09:58:56.703501Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 18,
+      "question_id": 21,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "Ilse Brandvik",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The warden is Ilse Brandvik.\"",
+      "quote": "The warden is Ilse Brandvik.",
+      "document_id": 3,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-14T10:01:36.085276Z"
+     }
+    },
+    {
+     "id": 22,
+     "topic_id": 2,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "Where can open fires be lit?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T09:58:56.703501Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 19,
+      "question_id": 22,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "stone rings",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Open fires are allowed only in the stone rings.\"",
+      "quote": "Open fires are allowed only in the stone rings.",
+      "document_id": 3,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T10:01:36.118912Z"
+     }
+    },
+    {
+     "id": 17,
+     "topic_id": 2,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "According to your document: Children under five stay for free.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T09:58:12.312923Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 20,
+      "question_id": 17,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Children under five stay for free.\"",
+      "quote": "Children under five stay for free.",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T10:01:36.150510Z"
+     }
+    },
+    {
+     "id": 18,
+     "topic_id": 2,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "According to your document: Guests who come later park near the lake.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T09:58:12.312923Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 21,
+      "question_id": 18,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Guests who come later park outside the gate.\"",
+      "quote": "Guests who come later park outside the gate.",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T10:01:36.182592Z"
+     }
+    },
+    {
+     "id": 19,
+     "topic_id": 2,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "According to your document: No fire may be lit when the red flag is up.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T09:58:12.312923Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 22,
+      "question_id": 19,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"No fire may be lit when the red flag is up.\"",
+      "quote": "No fire may be lit when the red flag is up.",
+      "document_id": 3,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T10:01:36.220338Z"
+     }
+    },
+    {
+     "id": 13,
+     "topic_id": 2,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What is the latest time a person can arrive at the campsite to be considered on time?",
+     "options": [
+      "9 p.m.",
+      "12 p.m.",
+      "8 p.m.",
+      "6 p.m."
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T09:57:46.907987Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 23,
+      "question_id": 13,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Arrive between 2 p.m. and 8 p.m.\"",
+      "quote": "Arrive between 2 p.m. and 8 p.m.",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T10:01:36.256665Z"
+     }
+    },
+    {
+     "id": 14,
+     "topic_id": 2,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What must be true about dogs at the campsite near the lake?",
+     "options": [
+      "They must be kept in a cage",
+      "They must be at least 4 metres from the lake",
+      "They must be fed before sunset",
+      "They must be on a lead"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T09:57:46.907987Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 24,
+      "question_id": 14,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The rule clearly states that dogs must be on a lead near the lake.",
+      "quote": "Dogs must be on a lead near the lake.",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T10:01:36.291638Z"
+     }
+    },
+    {
+     "id": 15,
+     "topic_id": 2,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "Why is food stored in closed boxes at the campsite?",
+     "options": [
+      "To prevent insects from entering",
+      "Because children are not allowed to touch food",
+      "To avoid contamination by rain",
+      "Foxes visit the site at night"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T09:57:46.907987Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 25,
+      "question_id": 15,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Food is kept in closed boxes, because foxes visit the site at night.\"",
+      "quote": "Food is kept in closed boxes, because foxes visit the site at night.",
+      "document_id": 3,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T10:01:36.326926Z"
+     }
+    },
+    {
+     "id": 16,
+     "topic_id": 2,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "During which months is swimming allowed in the lake at the campsite?",
+     "options": [
+      "April and October",
+      "May to September",
+      "January to March",
+      "October to December"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T09:57:46.907987Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 26,
+      "question_id": 16,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The lake is specifically permitted for swimming during those months.",
+      "quote": "The lake may be used for swimming from May to September.",
+      "document_id": 3,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-14T10:01:36.362176Z"
+     }
+    }
+   ]
+  },
+  "Web page notes": {
+   "quizzes": [
+    {
+     "asked": {
+      "question_count": 4,
+      "difficulty": "medium",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 4,
+      "asked": 4,
+      "no_code": false,
+      "removed": 2,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 60.2
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "easy",
+      "kinds": [
+       "true_false"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 0,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 25.1
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "medium",
+      "kinds": [
+       "short_answer"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 2,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 40.0
+    },
+    {
+     "asked": {
+      "question_count": 2,
+      "difficulty": "hard",
+      "kinds": [
+       "scenario"
+      ]
+     },
+     "status": "failed",
+     "result": null,
+     "error": "Local AI made no question that passed the checks. Try other types, or a basic quiz.",
+     "seconds": 66.1
+    },
+    {
+     "asked": {
+      "question_count": 2,
+      "difficulty": "easy",
+      "kinds": [
+       "coding"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 2,
+      "asked": 2,
+      "no_code": false,
+      "removed": 0,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 12.0
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "hard",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 2,
+      "asked": 3,
+      "no_code": false,
+      "removed": 4,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 96.8
+    }
+   ],
+   "tutor": [],
+   "questions": [
+    {
+     "id": 39,
+     "topic_id": 3,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "What happens when an HTML comment is included in a page?",
+     "options": [
+      "It becomes part of the page content",
+      "It is displayed in bold text",
+      "It is not shown on the page",
+      "It triggers a JavaScript error"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:06:36.403384Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 27,
+      "question_id": 39,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A comment in HTML is not shown on the page.\"",
+      "quote": "A comment in HTML is not shown on the page.",
+      "document_id": 4,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T10:06:36.697782Z"
+     }
+    },
+    {
+     "id": 40,
+     "topic_id": 3,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "Two CSS rules have equal specificity. What determines which one applies?",
+     "options": [
+      "The rule with the longer value applies",
+      "The later rule wins",
+      "The rule with more properties applies",
+      "The rule with fewer properties applies"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:06:36.403384Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 28,
+      "question_id": 40,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The rule explicitly states that the later rule wins when weights are equal.",
+      "quote": "When two rules have the same weight, the later rule wins.",
+      "document_id": 4,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T10:06:36.747377Z"
+     }
+    },
+    {
+     "id": 37,
+     "topic_id": 3,
+     "kind": "coding",
+     "difficulty": "easy",
+     "question": "Create a simple HTML paragraph that says 'Hello, world!' using the correct opening and closing tags.",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:04:59.713088Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 29,
+      "question_id": 37,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "<p>Hello, world!</p>",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "This sample answer was written by local AI. It was not run or checked.",
+      "quote": null,
+      "document_id": 4,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T10:06:36.789793Z"
+     }
+    },
+    {
+     "id": 38,
+     "topic_id": 3,
+     "kind": "coding",
+     "difficulty": "easy",
+     "question": "Write an HTML link that points to a file named 'contact.html' and displays the text 'Contact Us'.",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:04:59.713088Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 30,
+      "question_id": 38,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "<a href=\"contact.html\">Contact Us</a>",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "This sample answer was written by local AI. It was not run or checked.",
+      "quote": null,
+      "document_id": 4,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T10:06:36.830486Z"
+     }
+    },
+    {
+     "id": 34,
+     "topic_id": 3,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "Where is form data placed in GET?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:03:41.344269Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 31,
+      "question_id": 34,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "address",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The method GET puts the form data into the address.\"",
+      "quote": "The method GET puts the form data into the address.",
+      "document_id": 4,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-14T10:06:36.870216Z"
+     }
+    },
+    {
+     "id": 35,
+     "topic_id": 3,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "Which button type sends a form?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:03:41.344269Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 32,
+      "question_id": 35,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "type submit",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The tag button with the type submit sends the form.\"",
+      "quote": "The tag button with the type submit sends the form.",
+      "document_id": 4,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-14T10:06:36.905767Z"
+     }
+    },
+    {
+     "id": 36,
+     "topic_id": 3,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "What starts an HTML element?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:03:41.344269Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 33,
+      "question_id": 36,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "opening tag",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"An HTML element starts with an opening tag and usually ends with a closing tag.\"",
+      "quote": "An HTML element starts with an opening tag and usually ends with a closing tag.",
+      "document_id": 4,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T10:06:36.952234Z"
+     }
+    },
+    {
+     "id": 31,
+     "topic_id": 3,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "According to your document: The tag h2 marks the most important heading.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:03:01.447454Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 34,
+      "question_id": 31,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The tag h1 marks the most important heading.\"",
+      "quote": "The tag h1 marks the most important heading.",
+      "document_id": 4,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T10:06:36.990922Z"
+     }
+    },
+    {
+     "id": 32,
+     "topic_id": 3,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "According to your document: In CSS a class is selected with a dot and an id with a hash sign.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:03:01.447454Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 35,
+      "question_id": 32,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"In CSS a class is selected with a dot and an id with a hash sign.\"",
+      "quote": "In CSS a class is selected with a dot and an id with a hash sign.",
+      "document_id": 4,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T10:06:37.028122Z"
+     }
+    },
+    {
+     "id": 33,
+     "topic_id": 3,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "According to your document: The unit px follows the font size of the root element.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:03:01.447454Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 36,
+      "question_id": 33,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The unit rem follows the font size of the root element.\"",
+      "quote": "The unit rem follows the font size of the root element.",
+      "document_id": 4,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T10:06:37.067004Z"
+     }
+    },
+    {
+     "id": 27,
+     "topic_id": 3,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What does HTML primarily define in a web page?",
+     "options": [
+      "The color of the page background",
+      "How the page appears on screen",
+      "The content of the page",
+      "The speed at which the page loads"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:02:36.401408Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 37,
+      "question_id": 27,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"HTML describes the content of a page, and CSS describes how it looks.\"",
+      "quote": "HTML describes the content of a page, and CSS describes how it looks.",
+      "document_id": 4,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T10:06:37.107590Z"
+     }
+    },
+    {
+     "id": 28,
+     "topic_id": 3,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "Which HTML tag is used to mark a paragraph?",
+     "options": [
+      "img",
+      "h1",
+      "p",
+      "ul"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:02:36.401408Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 38,
+      "question_id": 28,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The 'p' tag is specifically used to define a paragraph in HTML.",
+      "quote": "The tag p marks a paragraph.",
+      "document_id": 4,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T10:06:37.143265Z"
+     }
+    },
+    {
+     "id": 29,
+     "topic_id": 3,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "Which attribute is used to specify the address of a link in HTML?",
+     "options": [
+      "href",
+      "src",
+      "target",
+      "title"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:02:36.401408Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 39,
+      "question_id": 29,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A link is made with the tag a, and its address stands in the attribute href.\"",
+      "quote": "A link is made with the tag a, and its address stands in the attribute href.",
+      "document_id": 4,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T10:06:37.179636Z"
+     }
+    },
+    {
+     "id": 30,
+     "topic_id": 3,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "Which HTML tag creates a numbered list?",
+     "options": [
+      "li",
+      "ol",
+      "header",
+      "div"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:02:36.401408Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 40,
+      "question_id": 30,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The tag 'ol' is specifically used to create a numbered list in HTML.",
+      "quote": "The tag ul makes a list with bullets, and ol makes a numbered list.",
+      "document_id": 4,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T10:06:37.222633Z"
+     }
+    }
+   ]
+  },
+  "Bridge notes": {
+   "quizzes": [
+    {
+     "asked": {
+      "question_count": 4,
+      "difficulty": "medium",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 4,
+      "asked": 4,
+      "no_code": false,
+      "removed": 2,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 106.6
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "easy",
+      "kinds": [
+       "true_false"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 2,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 73.5
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "medium",
+      "kinds": [
+       "short_answer"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 3,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 74.1
+    },
+    {
+     "asked": {
+      "question_count": 2,
+      "difficulty": "hard",
+      "kinds": [
+       "scenario"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 1,
+      "asked": 2,
+      "no_code": false,
+      "removed": 2,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 122.4
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "hard",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 2,
+      "asked": 3,
+      "no_code": false,
+      "removed": 6,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 110.3
+    }
+   ],
+   "tutor": [],
+   "questions": [
+    {
+     "id": 52,
+     "topic_id": 4,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "Why do soldiers marching in step cause a light bridge to swing?",
+     "options": [
+      "Soldiers are too heavy for the bridge to hold",
+      "Marching in time can make it swing",
+      "The bridge has a design flaw in its foundation",
+      "The bridge is made of wood that bends easily"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:14:43.768103Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 41,
+      "question_id": 52,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Soldiers break step on a light bridge, because marching in time can make it swing.\"",
+      "quote": "Soldiers break step on a light bridge, because marching in time can make it swing.",
+      "document_id": 5,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-14T10:14:44.180921Z"
+     }
+    },
+    {
+     "id": 53,
+     "topic_id": 4,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "What happens when soldiers march in step on a light bridge?",
+     "options": [
+      "Soldiers are asked to stop marching immediately",
+      "The bridge becomes stronger and more stable",
+      "The bridge turns into a tunnel",
+      "It causes the bridge to swing"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:14:43.768103Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 42,
+      "question_id": 53,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Soldiers break step on a light bridge, because marching in time can make it swing.\"",
+      "quote": "Soldiers break step on a light bridge, because marching in time can make it swing.",
+      "document_id": 5,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-14T10:14:44.224737Z"
+     }
+    },
+    {
+     "id": 51,
+     "topic_id": 4,
+     "kind": "scenario",
+     "difficulty": "hard",
+     "question": "A bridge is designed to carry a certain weight. What is the limit of this design?",
+     "options": [
+      "Wind speed tolerance",
+      "Load limit",
+      "Material strength",
+      "Bridge height"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:12:53.639871Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 43,
+      "question_id": 51,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "Every bridge has a load limit by design.",
+      "quote": "Every bridge has a load limit.",
+      "document_id": 5,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-14T10:14:44.266812Z"
+     }
+    },
+    {
+     "id": 48,
+     "topic_id": 4,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "What goes from tower to deck?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:10:51.007042Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 44,
+      "question_id": 48,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "cables",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A cable-stayed bridge has cables that go straight from the tower to the deck.\"",
+      "quote": "A cable-stayed bridge has cables that go straight from the tower to the deck.",
+      "document_id": 5,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T10:14:44.305765Z"
+     }
+    },
+    {
+     "id": 49,
+     "topic_id": 4,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "What can make a bridge swing?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:10:51.007042Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 45,
+      "question_id": 49,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "wind",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Wind can make a light bridge swing.\"",
+      "quote": "Wind can make a light bridge swing.",
+      "document_id": 5,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-14T10:14:44.345525Z"
+     }
+    },
+    {
+     "id": 50,
+     "topic_id": 4,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "What is stone strong in?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:10:51.007042Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 46,
+      "question_id": 50,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "compression",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Stone is strong in compression but weak in tension.\"",
+      "quote": "Stone is strong in compression but weak in tension.",
+      "document_id": 5,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T10:14:44.384235Z"
+     }
+    },
+    {
+     "id": 45,
+     "topic_id": 4,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "According to your document: Compression squeezes a material, and tension pulls it apart.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:09:37.075113Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 47,
+      "question_id": 45,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Compression squeezes a material, and tension pulls it apart.\"",
+      "quote": "Compression squeezes a material, and tension pulls it apart.",
+      "document_id": 5,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T10:14:44.426135Z"
+     }
+    },
+    {
+     "id": 46,
+     "topic_id": 4,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "According to your document: Cables are put into concrete because concrete cracks easily under tension.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:09:37.075113Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 48,
+      "question_id": 46,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Steel bars are put into concrete because concrete cracks easily under tension.\"",
+      "quote": "Steel bars are put into concrete because concrete cracks easily under tension.",
+      "document_id": 5,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T10:14:44.465298Z"
+     }
+    },
+    {
+     "id": 47,
+     "topic_id": 4,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "According to your document: Water protects steel from rust.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:09:37.075113Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 49,
+      "question_id": 47,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Paint protects steel from rust.\"",
+      "quote": "Paint protects steel from rust.",
+      "document_id": 5,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T10:14:44.501758Z"
+     }
+    },
+    {
+     "id": 41,
+     "topic_id": 4,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What is a key feature of a beam bridge in terms of its structure?",
+     "options": [
+      "It is built with a central tower and multiple cables",
+      "It rests on two supports",
+      "It uses arches to transfer weight to the ground",
+      "It has a deck that spans a large distance without supports"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:08:23.399548Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 50,
+      "question_id": 41,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A beam bridge is the simplest kind of bridge and rests on two supports.\"",
+      "quote": "A beam bridge is the simplest kind of bridge and rests on two supports.",
+      "document_id": 5,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T10:14:44.541253Z"
+     }
+    },
+    {
+     "id": 42,
+     "topic_id": 4,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "How does a suspension bridge support its deck?",
+     "options": [
+      "It uses vertical columns to hold up the deck",
+      "It has cables that go directly from the tower to the deck",
+      "It hangs from cables that run over tall towers",
+      "It relies on arches to push weight outward"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:08:23.399548Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 51,
+      "question_id": 42,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A suspension bridge hangs from cables that run over tall towers.\"",
+      "quote": "A suspension bridge hangs from cables that run over tall towers.",
+      "document_id": 5,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T10:14:44.582030Z"
+     }
+    },
+    {
+     "id": 43,
+     "topic_id": 4,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "Which part of a bridge is responsible for carrying traffic?",
+     "options": [
+      "The deck",
+      "The towers that support the structure",
+      "The cables that hold the bridge up",
+      "The foundation beneath the bridge"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:08:23.399548Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 52,
+      "question_id": 43,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The deck is the part that carries the traffic.\"",
+      "quote": "The deck is the part that carries the traffic.",
+      "document_id": 5,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T10:14:44.644995Z"
+     }
+    },
+    {
+     "id": 44,
+     "topic_id": 4,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "Why are triangles used in a truss structure?",
+     "options": [
+      "Triangles are the lightest shape available",
+      "Triangles are easy to paint",
+      "A triangle keeps its shape under pressure",
+      "Triangles are the most expensive to build"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:08:23.399548Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 53,
+      "question_id": 44,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A truss is made of triangles, because a triangle keeps its shape.\"",
+      "quote": "A truss is made of triangles, because a triangle keeps its shape.",
+      "document_id": 5,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T10:14:44.691915Z"
+     }
+    }
+   ]
+  },
+  "हृदय": {
+   "quizzes": [
+    {
+     "asked": {
+      "question_count": 4,
+      "difficulty": "medium",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 4,
+      "asked": 4,
+      "no_code": false,
+      "removed": 0,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 124.7
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "easy",
+      "kinds": [
+       "true_false"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 0,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 53.8
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "medium",
+      "kinds": [
+       "short_answer"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 3,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 107.2
+    },
+    {
+     "asked": {
+      "question_count": 2,
+      "difficulty": "hard",
+      "kinds": [
+       "scenario"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 2,
+      "asked": 2,
+      "no_code": false,
+      "removed": 0,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 66.2
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "hard",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "failed",
+     "result": null,
+     "error": "Local AI made no question that passed the checks. Try other types, or a basic quiz.",
+     "seconds": 150.8
+    }
+   ],
+   "tutor": [],
+   "questions": [
+    {
+     "id": 64,
+     "topic_id": 5,
+     "kind": "scenario",
+     "difficulty": "hard",
+     "question": "राहुल दौड़ रहा है, उसके हृदय की धड़कन क्यों तेज हो जाती है?",
+     "options": [
+      "उसका दिमाग तेज चलने लगता है",
+      "उसका शरीर गर्म हो जाता है",
+      "पेशियों को अधिक ऑक्सीजन चाहिए",
+      "उसका रक्तचाप बढ़ जाता है"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:20:36.673804Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 54,
+      "question_id": 64,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"दौड़ते समय धड़कन तेज हो जाती है, क्योंकि पेशियों को अधिक ऑक्सीजन चाहिए।\"",
+      "quote": "दौड़ते समय धड़कन तेज हो जाती है, क्योंकि पेशियों को अधिक ऑक्सीजन चाहिए।",
+      "document_id": 6,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-14T10:23:07.673080Z"
+     }
+    },
+    {
+     "id": 65,
+     "topic_id": 5,
+     "kind": "scenario",
+     "difficulty": "hard",
+     "question": "अगर रितिका अधिक नमक खाती है, तो उसका रक्तचाप क्या होगा?",
+     "options": [
+      "बढ़ सकता है",
+      "स्थिर रहेगा",
+      "कम हो जाएगा",
+      "उसका शरीर तेज चलेगा"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:20:36.673804Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 55,
+      "question_id": 65,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"अधिक नमक खाने से रक्तचाप बढ़ सकता है।\"",
+      "quote": "अधिक नमक खाने से रक्तचाप बढ़ सकता है।",
+      "document_id": 6,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-14T10:23:07.712977Z"
+     }
+    },
+    {
+     "id": 61,
+     "topic_id": 5,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "धूम्रपान किसको नुकसान पहुँचाता है?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:19:30.217179Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 56,
+      "question_id": 61,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "धमनियों को",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"धूम्रपान धमनियों को नुकसान पहुँचाता है।\"",
+      "quote": "धूम्रपान धमनियों को नुकसान पहुँचाता है।",
+      "document_id": 6,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-14T10:23:07.748341Z"
+     }
+    },
+    {
+     "id": 62,
+     "topic_id": 5,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "मनुष्य के हृदय में कितने कक्ष होते हैं?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:19:30.217179Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 57,
+      "question_id": 62,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "चार कक्ष",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"मनुष्य के हृदय में चार कक्ष होते हैं।\"",
+      "quote": "मनुष्य के हृदय में चार कक्ष होते हैं।",
+      "document_id": 6,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T10:23:07.784001Z"
+     }
+    },
+    {
+     "id": 63,
+     "topic_id": 5,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "रक्त को कहाँ से ले जाता है?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:19:30.217179Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 58,
+      "question_id": 63,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "हृदय से",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"धमनियाँ रक्त को हृदय से दूर ले जाती हैं।\"",
+      "quote": "धमनियाँ रक्त को हृदय से दूर ले जाती हैं।",
+      "document_id": 6,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T10:23:07.817866Z"
+     }
+    },
+    {
+     "id": 58,
+     "topic_id": 5,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "आपके दस्तावेज़ के अनुसार: नीचे के दो कक्षों को निलय कहते हैं।",
+     "options": [
+      "सही",
+      "गलत"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:17:42.965531Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 59,
+      "question_id": 58,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"नीचे के दो कक्षों को निलय कहते हैं।\"",
+      "quote": "नीचे के दो कक्षों को निलय कहते हैं।",
+      "document_id": 6,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T10:23:07.854689Z"
+     }
+    },
+    {
+     "id": 59,
+     "topic_id": 5,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "आपके दस्तावेज़ के अनुसार: सबसे बड़ी धमनी को शिरा कहते हैं।",
+     "options": [
+      "सही",
+      "गलत"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:17:42.965531Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 60,
+      "question_id": 59,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"सबसे बड़ी धमनी को महाधमनी कहते हैं।\"",
+      "quote": "सबसे बड़ी धमनी को महाधमनी कहते हैं।",
+      "document_id": 6,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T10:23:07.891510Z"
+     }
+    },
+    {
+     "id": 60,
+     "topic_id": 5,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "आपके दस्तावेज़ के अनुसार: सफेद रक्त कोशिकाएँ रोगों से लड़ती हैं।",
+     "options": [
+      "सही",
+      "गलत"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:17:42.965531Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 61,
+      "question_id": 60,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"सफेद रक्त कोशिकाएँ रोगों से लड़ती हैं।\"",
+      "quote": "सफेद रक्त कोशिकाएँ रोगों से लड़ती हैं।",
+      "document_id": 6,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T10:23:07.925223Z"
+     }
+    },
+    {
+     "id": 54,
+     "topic_id": 5,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "हृदय का मुख्य कार्य क्या है?",
+     "options": [
+      "रक्त को फेफड़ों में भेजना",
+      "पूरे शरीर में रक्त भेजना",
+      "गर्मी को शरीर में बचाना",
+      "शरीर के लिए ऊर्जा उत्पन्न करना"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:16:49.139585Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 62,
+      "question_id": 54,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "हृदय शरीर के सभी भागों में रक्त को भेजने वाली एक पेशी है।",
+      "quote": "हृदय एक पेशी है जो पूरे शरीर में रक्त भेजती है।",
+      "document_id": 6,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T10:23:07.959970Z"
+     }
+    },
+    {
+     "id": 55,
+     "topic_id": 5,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "हृदय के ऊपरी दो कक्ष किस नाम से जाते हैं?",
+     "options": [
+      "आलिंद",
+      "पेशी",
+      "निलय",
+      "वाल्व"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:16:49.139585Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 63,
+      "question_id": 55,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "ऊपर के दो कक्ष हृदय के आलिंद कहलाते हैं।",
+      "quote": "ऊपर के दो कक्षों को आलिंद कहते हैं।",
+      "document_id": 6,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T10:23:07.999377Z"
+     }
+    },
+    {
+     "id": 56,
+     "topic_id": 5,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "हृदय के किस भाग रक्त को फेफड़ों में भेजता है?",
+     "options": [
+      "नीचे के कक्ष का भाग",
+      "ऊपरी कक्ष",
+      "दायाँ भाग",
+      "पूरे हृदय का बीच"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:16:49.139585Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 64,
+      "question_id": 56,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "दायाँ भाग हृदय का भाग है जो फेफड़ों में रक्त भेजता है।",
+      "quote": "हृदय का दायाँ भाग रक्त को फेफड़ों में भेजता है।",
+      "document_id": 6,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T10:23:08.038065Z"
+     }
+    },
+    {
+     "id": 57,
+     "topic_id": 5,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "हृदय के वाल्व किसके लिए ज़रूरी हैं?",
+     "options": [
+      "रक्त को तेज़ बहाने के लिए",
+      "हृदय की गति बढ़ाने के लिए",
+      "रक्त को उल्टी दिशा में बहने से रोकने के लिए",
+      "रक्त के तापमान को बढ़ाने के लिए"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:16:49.139585Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 65,
+      "question_id": 57,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"हृदय के वाल्व रक्त को उल्टी दिशा में बहने से रोकते हैं।\"",
+      "quote": "हृदय के वाल्व रक्त को उल्टी दिशा में बहने से रोकते हैं।",
+      "document_id": 6,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T10:23:08.074177Z"
+     }
+    }
+   ]
+  },
+  "खिलौना रेल": {
+   "quizzes": [
+    {
+     "asked": {
+      "question_count": 4,
+      "difficulty": "medium",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 4,
+      "no_code": false,
+      "removed": 3,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 136.0
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "easy",
+      "kinds": [
+       "true_false"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 0,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 31.6
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "medium",
+      "kinds": [
+       "short_answer"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 0,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 29.5
+    },
+    {
+     "asked": {
+      "question_count": 2,
+      "difficulty": "hard",
+      "kinds": [
+       "scenario"
+      ]
+     },
+     "status": "failed",
+     "result": null,
+     "error": "Local AI made no question that passed the checks. Try other types, or a basic quiz.",
+     "seconds": 111.5
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "hard",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 1,
+      "asked": 3,
+      "no_code": false,
+      "removed": 7,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 147.7
+    }
+   ],
+   "tutor": [],
+   "questions": [
+    {
+     "id": 75,
+     "topic_id": 6,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "रेल आपात में हो जाती है। यात्री क्या करेगा?",
+     "options": [
+      "लाल चेन खींचें",
+      "खोया हुआ सामान स्टेशन मास्टर के पास रखेंगे",
+      "सामान लॉकर में रखेंगे",
+      "रेल के बाहर निकलकर बाहर निकलेंगे"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:30:44.288743Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 66,
+      "question_id": 75,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "आपात स्थिति में लाल चेन खींचना आवश्यक है।",
+      "quote": "आपात स्थिति में लाल चेन खींचें।",
+      "document_id": 7,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-14T10:30:44.589019Z"
+     }
+    },
+    {
+     "id": 72,
+     "topic_id": 6,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "खोया हुआ सामान कहाँ रखा जाता है?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:26:24.997890Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 67,
+      "question_id": 72,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "स्टेशन मास्टर के पास",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"खोया हुआ सामान स्टेशन मास्टर के पास रखा जाता है।\"",
+      "quote": "खोया हुआ सामान स्टेशन मास्टर के पास रखा जाता है।",
+      "document_id": 7,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T10:30:44.606048Z"
+     }
+    },
+    {
+     "id": 73,
+     "topic_id": 6,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "रेल कितने सुरंगों से गुजरती है?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:26:24.997890Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 68,
+      "question_id": 73,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "दो",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"रेल रास्ते में दो सुरंगों से गुजरती है।\"",
+      "quote": "रेल रास्ते में दो सुरंगों से गुजरती है।",
+      "document_id": 7,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-14T10:30:44.621077Z"
+     }
+    },
+    {
+     "id": 74,
+     "topic_id": 6,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "तेज बारिश में रेल क्या होती है?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:26:24.997890Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 69,
+      "question_id": 74,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "बंद रहती है",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"तेज बारिश में रेल बंद रहती है।\"",
+      "quote": "तेज बारिश में रेल बंद रहती है।",
+      "document_id": 7,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-14T10:30:44.634936Z"
+     }
+    },
+    {
+     "id": 69,
+     "topic_id": 6,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "आपके दस्तावेज़ के अनुसार: रेल मंगलवार को नहीं चलती।",
+     "options": [
+      "सही",
+      "गलत"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:25:55.391603Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 70,
+      "question_id": 69,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"रेल सोमवार को नहीं चलती।\"",
+      "quote": "रेल सोमवार को नहीं चलती।",
+      "document_id": 7,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T10:30:44.649139Z"
+     }
+    },
+    {
+     "id": 70,
+     "topic_id": 6,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "आपके दस्तावेज़ के अनुसार: वयस्क का टिकट ₹90 का है।",
+     "options": [
+      "सही",
+      "गलत"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:25:55.391603Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 71,
+      "question_id": 70,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"वयस्क का टिकट ₹90 का है।\"",
+      "quote": "वयस्क का टिकट ₹90 का है।",
+      "document_id": 7,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T10:30:44.662882Z"
+     }
+    },
+    {
+     "id": 71,
+     "topic_id": 6,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "आपके दस्तावेज़ के अनुसार: बड़ा सामान स्टेशन पर गाड़ी में रखा जाता है।",
+     "options": [
+      "सही",
+      "गलत"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:25:55.391603Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 72,
+      "question_id": 71,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"बड़ा सामान स्टेशन पर लॉकर में रखा जाता है।\"",
+      "quote": "बड़ा सामान स्टेशन पर लॉकर में रखा जाता है।",
+      "document_id": 7,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T10:30:44.678160Z"
+     }
+    },
+    {
+     "id": 66,
+     "topic_id": 6,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "आखिरी रेल कब चलती है?",
+     "options": [
+      "शाम 5 बजे",
+      "शाम 7 बजे",
+      "रात 10 बजे",
+      "सुबह 6 बजे"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:25:23.922980Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 73,
+      "question_id": 66,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"आखिरी रेल शाम 5 बजे चलती है।\"",
+      "quote": "आखिरी रेल शाम 5 बजे चलती है।",
+      "document_id": 7,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T10:30:44.691720Z"
+     }
+    },
+    {
+     "id": 67,
+     "topic_id": 6,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "एक बच्चे के लिए खिलौना रेल पर टिकट कितना होता है?",
+     "options": [
+      "₹50",
+      "₹30",
+      "₹40",
+      "₹100"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:25:23.922980Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 74,
+      "question_id": 67,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"बच्चों का टिकट ₹40 का है।\"",
+      "quote": "बच्चों का टिकट ₹40 का है।",
+      "document_id": 7,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T10:30:44.705337Z"
+     }
+    },
+    {
+     "id": 68,
+     "topic_id": 6,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "खिलौना रेल का टिकट कहाँ मिलता है?",
+     "options": [
+      "मुख्य दरवाजे के पास",
+      "पीछे के दरवाजे के पास",
+      "उत्तरी दरवाजे के पास",
+      "खिड़की स्टेशन के पूर्वी दरवाजे के पास"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:25:23.922980Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 75,
+      "question_id": 68,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"टिकट खिड़की स्टेशन के पूर्वी दरवाजे के पास है।\"",
+      "quote": "टिकट खिड़की स्टेशन के पूर्वी दरवाजे के पास है।",
+      "document_id": 7,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T10:30:44.719979Z"
+     }
+    }
+   ]
+  },
+  "Cheese notes": {
+   "quizzes": [
+    {
+     "asked": {
+      "question_count": 4,
+      "difficulty": "medium",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 4,
+      "asked": 4,
+      "no_code": false,
+      "removed": 0,
+      "skipped": 1
+     },
+     "error": null,
+     "seconds": 49.2
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "easy",
+      "kinds": [
+       "true_false"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 0,
+      "skipped": 1
+     },
+     "error": null,
+     "seconds": 20.9
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "medium",
+      "kinds": [
+       "short_answer"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 2,
+      "skipped": 1
+     },
+     "error": null,
+     "seconds": 38.7
+    },
+    {
+     "asked": {
+      "question_count": 2,
+      "difficulty": "hard",
+      "kinds": [
+       "scenario"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 2,
+      "asked": 2,
+      "no_code": false,
+      "removed": 0,
+      "skipped": 1
+     },
+     "error": null,
+     "seconds": 33.5
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "hard",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 1,
+      "asked": 3,
+      "no_code": false,
+      "removed": 9,
+      "skipped": 1
+     },
+     "error": null,
+     "seconds": 89.7
+    }
+   ],
+   "tutor": [],
+   "questions": [
+    {
+     "id": 88,
+     "topic_id": 7,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "A young cheese has a mild taste. What does an old cheese taste like?",
+     "options": [
+      "It tastes milder and smoother",
+      "It tastes stronger than a young one",
+      "It tastes like a fruit",
+      "It tastes like water"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:34:36.360162Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 76,
+      "question_id": 88,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"An old cheese tastes stronger than a young one.\"",
+      "quote": "An old cheese tastes stronger than a young one.",
+      "document_id": 8,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-14T10:34:36.705474Z"
+     }
+    },
+    {
+     "id": 86,
+     "topic_id": 7,
+     "kind": "scenario",
+     "difficulty": "hard",
+     "question": "Lena buys a fresh batch of cheese from a market. What must she do with it within days?",
+     "options": [
+      "She must eat it within a few days",
+      "She must store it in the fridge for a week",
+      "She must wrap it in plastic to keep it fresh",
+      "She can keep it for months without spoilage"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:33:06.679993Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 77,
+      "question_id": 86,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Fresh cheese must be eaten within a few days.\"",
+      "quote": "Fresh cheese must be eaten within a few days.",
+      "document_id": 8,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-14T10:34:36.725024Z"
+     }
+    },
+    {
+     "id": 87,
+     "topic_id": 7,
+     "kind": "scenario",
+     "difficulty": "hard",
+     "question": "A cheese maker rotates a hard cheese weekly. Why does this happen?",
+     "options": [
+      "To make it taste sweeter",
+      "To prevent mold from growing",
+      "So that it dries evenly",
+      "To reduce the cost of production"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:33:06.679993Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 78,
+      "question_id": 87,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Hard cheese is turned every week, so that it dries evenly.\"",
+      "quote": "Hard cheese is turned every week, so that it dries evenly.",
+      "document_id": 8,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-14T10:34:36.743609Z"
+     }
+    },
+    {
+     "id": 83,
+     "topic_id": 7,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "What should cheese be wrapped in?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:32:33.443954Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 79,
+      "question_id": 83,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "paper",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Wrap cheese in paper and not in plastic, so that it can breathe.\"",
+      "quote": "Wrap cheese in paper and not in plastic, so that it can breathe.",
+      "document_id": 8,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-14T10:34:36.760650Z"
+     }
+    },
+    {
+     "id": 84,
+     "topic_id": 7,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "What do bacteria turn milk sugar into?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:32:33.443954Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 80,
+      "question_id": 84,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "acid",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The bacteria turn milk sugar into acid.\"",
+      "quote": "The bacteria turn milk sugar into acid.",
+      "document_id": 8,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T10:34:36.779417Z"
+     }
+    },
+    {
+     "id": 85,
+     "topic_id": 7,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "What part is solid in cheese?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:32:33.443954Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 81,
+      "question_id": 85,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "curds",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Curds are the solid part, and whey is the liquid part.\"",
+      "quote": "Curds are the solid part, and whey is the liquid part.",
+      "document_id": 8,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T10:34:36.796989Z"
+     }
+    },
+    {
+     "id": 80,
+     "topic_id": 7,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "According to your document: Pressing removes more whey and gives the cheese its shape.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:31:54.208951Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 82,
+      "question_id": 80,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Pressing removes more whey and gives the cheese its shape.\"",
+      "quote": "Pressing removes more whey and gives the cheese its shape.",
+      "document_id": 8,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T10:34:36.815010Z"
+     }
+    },
+    {
+     "id": 81,
+     "topic_id": 7,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "According to your document: A ripening room is warm and dry.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:31:54.208951Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 83,
+      "question_id": 81,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A ripening room is cool and damp.\"",
+      "quote": "A ripening room is cool and damp.",
+      "document_id": 8,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-14T10:34:36.836362Z"
+     }
+    },
+    {
+     "id": 82,
+     "topic_id": 7,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "According to your document: Blue cheese is pierced with needles, because its mould needs air.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:31:54.208951Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 84,
+      "question_id": 82,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Blue cheese is pierced with needles, because its mould needs air.\"",
+      "quote": "Blue cheese is pierced with needles, because its mould needs air.",
+      "document_id": 8,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-14T10:34:36.857156Z"
+     }
+    },
+    {
+     "id": 76,
+     "topic_id": 7,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What is one of the main ingredients used in making cheese?",
+     "options": [
+      "water",
+      "milk",
+      "sugar",
+      "oil"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:31:33.740037Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 85,
+      "question_id": 76,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Cheese is made from milk, salt, rennet and useful bacteria.\"",
+      "quote": "Cheese is made from milk, salt, rennet and useful bacteria.",
+      "document_id": 8,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T10:34:36.876769Z"
+     }
+    },
+    {
+     "id": 77,
+     "topic_id": 7,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What happens to milk when rennet is added?",
+     "options": [
+      "It becomes completely liquid",
+      "It turns into butter",
+      "It evaporates completely",
+      "It becomes thick and splits into curds and whey"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:31:33.740037Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 86,
+      "question_id": 77,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Rennet makes the milk thick, so that it splits into curds and whey.\"",
+      "quote": "Rennet makes the milk thick, so that it splits into curds and whey.",
+      "document_id": 8,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T10:34:36.892728Z"
+     }
+    },
+    {
+     "id": 78,
+     "topic_id": 7,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "How much milk is needed to produce one kilogram of hard cheese?",
+     "options": [
+      "twenty litres",
+      "ten litres",
+      "fifteen litres",
+      "five litres"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:31:33.740037Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 87,
+      "question_id": 78,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"About ten litres of milk give one kilogram of hard cheese.\"",
+      "quote": "About ten litres of milk give one kilogram of hard cheese.",
+      "document_id": 8,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T10:34:36.910644Z"
+     }
+    },
+    {
+     "id": 79,
+     "topic_id": 7,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What temperature is typically used to cook the curds of a hard cheese?",
+     "options": [
+      "60 degrees",
+      "30 degrees",
+      "52 degrees",
+      "45 degrees"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:31:33.740037Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 88,
+      "question_id": 79,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The curds of a hard cheese are cooked at about 52 degrees.\"",
+      "quote": "The curds of a hard cheese are cooked at about 52 degrees.",
+      "document_id": 8,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T10:34:36.929698Z"
+     }
+    }
+   ]
+  },
+  "Cave notes": {
+   "quizzes": [
+    {
+     "asked": {
+      "question_count": 4,
+      "difficulty": "medium",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 4,
+      "asked": 4,
+      "no_code": false,
+      "removed": 8,
+      "skipped": 1
+     },
+     "error": null,
+     "seconds": 100.7
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "easy",
+      "kinds": [
+       "true_false"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 0,
+      "skipped": 1
+     },
+     "error": null,
+     "seconds": 20.7
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "medium",
+      "kinds": [
+       "short_answer"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 3,
+      "skipped": 1
+     },
+     "error": null,
+     "seconds": 31.1
+    },
+    {
+     "asked": {
+      "question_count": 2,
+      "difficulty": "hard",
+      "kinds": [
+       "scenario"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 2,
+      "asked": 2,
+      "no_code": false,
+      "removed": 7,
+      "skipped": 1
+     },
+     "error": null,
+     "seconds": 82.8
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "hard",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 1,
+      "asked": 3,
+      "no_code": false,
+      "removed": 11,
+      "skipped": 1
+     },
+     "error": null,
+     "seconds": 93.9
+    }
+   ],
+   "tutor": [],
+   "questions": [
+    {
+     "id": 101,
+     "topic_id": 8,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "Why should you never touch a stalactite in a cave?",
+     "options": [
+      "Stalactites are fragile and break easily when touched",
+      "The oil of your skin stops its growth",
+      "They are made of limestone that dissolves in water vapor",
+      "Touching them causes them to fall into the water below"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:40:05.810741Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 89,
+      "question_id": 101,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Never touch a stalactite, because the oil of your skin stops its growth.\"",
+      "quote": "Never touch a stalactite, because the oil of your skin stops its growth.",
+      "document_id": 9,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-14T10:40:06.257334Z"
+     }
+    },
+    {
+     "id": 99,
+     "topic_id": 8,
+     "kind": "scenario",
+     "difficulty": "hard",
+     "question": "Two cave formations meet and form a structure—what is it?",
+     "options": [
+      "They grow into a wall",
+      "They form a bridge",
+      "They form a column",
+      "They create a tunnel"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:38:31.828945Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 90,
+      "question_id": 99,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The rule explicitly states that two formations form a column when they meet.",
+      "quote": "When the two meet, they form a column.",
+      "document_id": 9,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T10:40:06.273960Z"
+     }
+    },
+    {
+     "id": 100,
+     "topic_id": 8,
+     "kind": "scenario",
+     "difficulty": "hard",
+     "question": "A cave tour group notices the water level rising rapidly. What must they do next?",
+     "options": [
+      "Wait for the water to stop rising before leaving",
+      "Signal for help from outside the cave",
+      "Move to a higher section of the cave to avoid it",
+      "Leave the cave at once"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:38:31.828945Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 91,
+      "question_id": 100,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Leave the cave at once if the water rises.\"",
+      "quote": "Leave the cave at once if the water rises.",
+      "document_id": 9,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-14T10:40:06.288327Z"
+     }
+    },
+    {
+     "id": 96,
+     "topic_id": 8,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "Why take three lamps?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:37:09.376411Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 92,
+      "question_id": 96,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "one can fail",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Take three lamps, because one can fail.\"",
+      "quote": "Take three lamps, because one can fail.",
+      "document_id": 9,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-14T10:40:06.302390Z"
+     }
+    },
+    {
+     "id": 97,
+     "topic_id": 8,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "What stays the same in deep caves?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:37:09.376411Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 93,
+      "question_id": 97,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "almost the same temperature",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Deep caves have almost the same temperature all year.\"",
+      "quote": "Deep caves have almost the same temperature all year.",
+      "document_id": 9,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T10:40:06.316021Z"
+     }
+    },
+    {
+     "id": 98,
+     "topic_id": 8,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "When should you leave the cave?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:37:09.376411Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 94,
+      "question_id": 98,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "if the water rises",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Leave the cave at once if the water rises.\"",
+      "quote": "Leave the cave at once if the water rises.",
+      "document_id": 9,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-14T10:40:06.330181Z"
+     }
+    },
+    {
+     "id": 93,
+     "topic_id": 8,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "According to your document: A stalagmite hangs from the roof of a cave.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:36:38.112515Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 95,
+      "question_id": 93,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A stalactite hangs from the roof of a cave.\"",
+      "quote": "A stalactite hangs from the roof of a cave.",
+      "document_id": 9,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T10:40:06.344849Z"
+     }
+    },
+    {
+     "id": 94,
+     "topic_id": 8,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "According to your document: Stalactites often grow less than one millimetre a year.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:36:38.112515Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 96,
+      "question_id": 94,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Stalactites often grow less than one millimetre a year.\"",
+      "quote": "Stalactites often grow less than one millimetre a year.",
+      "document_id": 9,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T10:40:06.358869Z"
+     }
+    },
+    {
+     "id": 95,
+     "topic_id": 8,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "According to your document: Bats sleep in caves by day and fly at night.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:36:38.112515Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 97,
+      "question_id": 95,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Bats sleep in caves by day and hunt at night.\"",
+      "quote": "Bats sleep in caves by day and hunt at night.",
+      "document_id": 9,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T10:40:06.373290Z"
+     }
+    },
+    {
+     "id": 89,
+     "topic_id": 8,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What type of rock is most commonly found in caves?",
+     "options": [
+      "Limestone",
+      "Sandstone",
+      "Granite",
+      "Shale"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:36:17.628238Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 98,
+      "question_id": 89,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Most caves form in limestone.\"",
+      "quote": "Most caves form in limestone.",
+      "document_id": 9,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T10:40:06.388908Z"
+     }
+    },
+    {
+     "id": 90,
+     "topic_id": 8,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What structure grows upward from the floor of a cave?",
+     "options": [
+      "A stalactite",
+      "A dripstone",
+      "A stalagmite",
+      "A cave ceiling"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:36:17.628238Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 99,
+      "question_id": 90,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A stalagmite grows up from the floor.\"",
+      "quote": "A stalagmite grows up from the floor.",
+      "document_id": 9,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T10:40:06.403989Z"
+     }
+    },
+    {
+     "id": 91,
+     "topic_id": 8,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "Why are some cave fish blind?",
+     "options": [
+      "Eyes are useless in the dark",
+      "They are too small to have eyes",
+      "They lack food",
+      "They evolved to have no eyes"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:36:17.628238Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 100,
+      "question_id": 91,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Some cave fish are blind, because eyes are useless in the dark.\"",
+      "quote": "Some cave fish are blind, because eyes are useless in the dark.",
+      "document_id": 9,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T10:40:06.418361Z"
+     }
+    },
+    {
+     "id": 92,
+     "topic_id": 8,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What happens when rain absorbs carbon dioxide from the air and soil?",
+     "options": [
+      "It becomes a weak acid",
+      "It turns into pure water",
+      "It evaporates quickly in sunlight",
+      "It reacts with oxygen to form ozone"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T10:36:17.628238Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 101,
+      "question_id": 92,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Rain takes up carbon dioxide from the air and the soil and becomes a weak acid.\"",
+      "quote": "Rain takes up carbon dioxide from the air and the soil and becomes a weak acid.",
+      "document_id": 9,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T10:40:06.432774Z"
+     }
+    }
+   ]
+  }
+ },
+ "plans": []
+}

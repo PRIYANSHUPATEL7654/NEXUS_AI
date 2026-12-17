@@ -1,0 +1,1319 @@
+{
+ "today": "2026-12-17",
+ "note": "Tried once with qwen3:4b-instruct on made-up records. Not a scored test.",
+ "goal_plan": {
+  "asked": {
+   "objective": "Create a complete development plan for my portfolio website",
+   "minutes_per_day": 180,
+   "target_date": "2027-01-14"
+  },
+  "status": "succeeded",
+  "result": {
+   "tasks": 17,
+   "plan_id": 1
+  },
+  "error": null,
+  "seconds": 91.4,
+  "plan": {
+   "id": 1,
+   "user_id": 1,
+   "project_id": null,
+   "file_id": null,
+   "import_job_id": null,
+   "status": "awaiting_review",
+   "proposed_project_title": "Portfolio Website Development",
+   "extraction_method": "local_ai_plan_v1",
+   "estimated_minutes_low": 1120,
+   "estimated_minutes_high": 1575,
+   "estimate_confidence": "low",
+   "assumptions": [
+    "Dates are recommended by NEXUS: the tasks in order, at 3 h a work day, Monday to Friday, using the high estimates.",
+    "Estimates and dependencies come from AI. Treat them as a first guess and change them before you approve.",
+    "Deliverable: Homepage with responsive design",
+    "Deliverable: About section with personal story",
+    "Deliverable: Skills and experience display",
+    "Deliverable: Project showcase with images and descriptions",
+    "Deliverable: Contact form with email integration",
+    "Deliverable: Mobile-optimized navigation and layout"
+   ],
+   "warnings": [],
+   "source": "ai_goal",
+   "objective": "Create a complete development plan for my portfolio website",
+   "risks": [
+    "Content gaps or incomplete personal information",
+    "Design changes mid-development requiring rework",
+    "Delays in third-party tool integrations (e.g., email form)",
+    "Limited time for testing and debugging",
+    "Inadequate mobile responsiveness in final output"
+   ],
+   "parent_task_id": null,
+   "approved_at": null,
+   "created_at": "2026-12-17T16:01:16.904670Z",
+   "drafts": [
+    {
+     "id": 1,
+     "user_id": 1,
+     "plan_import_id": 1,
+     "title": "List all key sections of the portfolio website",
+     "description": "List all key sections of the portfolio website",
+     "priority": 4,
+     "complexity": 2,
+     "due_date": "2026-12-18",
+     "estimated_minutes_low": 60,
+     "estimated_minutes_high": 90,
+     "confidence": "0.500",
+     "source_location": null,
+     "warnings": [
+      "AI named a task that is not earlier in the plan: “Define target audience and website purpose”"
+     ],
+     "position": 0,
+     "milestone": "Finalize website structure and content outline",
+     "depends_on": [],
+     "source_quote": null,
+     "due_date_source": "schedule",
+     "created_at": "2026-12-17T16:01:16.904670Z"
+    },
+    {
+     "id": 2,
+     "user_id": 1,
+     "plan_import_id": 1,
+     "title": "Draft content for each section based on personal projects and achievements",
+     "description": "Draft content for each section based on personal projects and achievements",
+     "priority": 3,
+     "complexity": 3,
+     "due_date": "2026-12-21",
+     "estimated_minutes_low": 90,
+     "estimated_minutes_high": 120,
+     "confidence": "0.500",
+     "source_location": null,
+     "warnings": [],
+     "position": 1,
+     "milestone": "Finalize website structure and content outline",
+     "depends_on": [
+      0
+     ],
+     "source_quote": null,
+     "due_date_source": "schedule",
+     "created_at": "2026-12-17T16:01:16.904670Z"
+    },
+    {
+     "id": 3,
+     "user_id": 1,
+     "plan_import_id": 1,
+     "title": "Sketch initial wireframes",
+     "description": "Sketch initial wireframes for each key section of the portfolio website",
+     "priority": 4,
+     "complexity": 2,
+     "due_date": "2026-12-21",
+     "estimated_minutes_low": 60,
+     "estimated_minutes_high": 90,
+     "confidence": "0.500",
+     "source_location": null,
+     "warnings": [],
+     "position": 2,
+     "milestone": "Design wireframes and mockups",
+     "depends_on": [
+      0
+     ],
+     "source_quote": null,
+     "due_date_source": "schedule",
+     "created_at": "2026-12-17T16:01:16.904670Z"
+    },
+    {
+     "id": 4,
+     "user_id": 1,
+     "plan_import_id": 1,
+     "title": "Create homepage mockup",
+     "description": "Create mockups for the homepage layout with navigation and hero section",
+     "priority": 4,
+     "complexity": 3,
+     "due_date": "2026-12-22",
+     "estimated_minutes_low": 90,
+     "estimated_minutes_high": 120,
+     "confidence": "0.500",
+     "source_location": null,
+     "warnings": [
+      "AI named a task that is not earlier in the plan: “Sketch initial wireframes for each key section of the portfolio website”"
+     ],
+     "position": 3,
+     "milestone": "Design wireframes and mockups",
+     "depends_on": [],
+     "source_quote": null,
+     "due_date_source": "schedule",
+     "created_at": "2026-12-17T16:01:16.904670Z"
+    },
+    {
+     "id": 5,
+     "user_id": 1,
+     "plan_import_id": 1,
+     "title": "Develop project showcase mockup",
+     "description": "Develop mockups for project showcase page layout",
+     "priority": 3,
+     "complexity": 3,
+     "due_date": "2026-12-22",
+     "estimated_minutes_low": 80,
+     "estimated_minutes_high": 100,
+     "confidence": "0.500",
+     "source_location": null,
+     "warnings": [
+      "AI named a task that is not earlier in the plan: “Sketch initial wireframes for each key section of the portfolio website”"
+     ],
+     "position": 4,
+     "milestone": "Design wireframes and mockups",
+     "depends_on": [],
+     "source_quote": null,
+     "due_date_source": "schedule",
+     "created_at": "2026-12-17T16:01:16.904670Z"
+    },
+    {
+     "id": 6,
+     "user_id": 1,
+     "plan_import_id": 1,
+     "title": "Implement homepage layout",
+     "description": "Implement homepage layout with navigation and hero section",
+     "priority": 4,
+     "complexity": 2,
+     "due_date": "2026-12-23",
+     "estimated_minutes_low": 60,
+     "estimated_minutes_high": 90,
+     "confidence": "0.500",
+     "source_location": null,
+     "warnings": [],
+     "position": 5,
+     "milestone": "Develop core pages and components",
+     "depends_on": [
+      2,
+      1
+     ],
+     "source_quote": null,
+     "due_date_source": "schedule",
+     "created_at": "2026-12-17T16:01:16.904670Z"
+    },
+    {
+     "id": 7,
+     "user_id": 1,
+     "plan_import_id": 1,
+     "title": "Build project showcase page",
+     "description": "Build project showcase page with grid and project cards",
+     "priority": 4,
+     "complexity": 3,
+     "due_date": "2026-12-24",
+     "estimated_minutes_low": 90,
+     "estimated_minutes_high": 120,
+     "confidence": "0.500",
+     "source_location": null,
+     "warnings": [],
+     "position": 6,
+     "milestone": "Develop core pages and components",
+     "depends_on": [
+      2,
+      1
+     ],
+     "source_quote": null,
+     "due_date_source": "schedule",
+     "created_at": "2026-12-17T16:01:16.904670Z"
+    },
+    {
+     "id": 8,
+     "user_id": 1,
+     "plan_import_id": 1,
+     "title": "Develop responsive navigation component",
+     "description": "Develop responsive navigation component with mobile menu",
+     "priority": 3,
+     "complexity": 2,
+     "due_date": "2026-12-24",
+     "estimated_minutes_low": 45,
+     "estimated_minutes_high": 60,
+     "confidence": "0.500",
+     "source_location": null,
+     "warnings": [],
+     "position": 7,
+     "milestone": "Develop core pages and components",
+     "depends_on": [
+      2
+     ],
+     "source_quote": null,
+     "due_date_source": "schedule",
+     "created_at": "2026-12-17T16:01:16.904670Z"
+    },
+    {
+     "id": 9,
+     "user_id": 1,
+     "plan_import_id": 1,
+     "title": "Create reusable project card component",
+     "description": "Create reusable project card component with image, title, and description",
+     "priority": 4,
+     "complexity": 3,
+     "due_date": "2026-12-24",
+     "estimated_minutes_low": 75,
+     "estimated_minutes_high": 100,
+     "confidence": "0.500",
+     "source_location": null,
+     "warnings": [],
+     "position": 8,
+     "milestone": "Develop core pages and components",
+     "depends_on": [
+      2,
+      1
+     ],
+     "source_quote": null,
+     "due_date_source": "schedule",
+     "created_at": "2026-12-17T16:01:16.904670Z"
+    },
+    {
+     "id": 10,
+     "user_id": 1,
+     "plan_import_id": 1,
+     "title": "Implement contact form with validation",
+     "description": "Implement contact form with validation",
+     "priority": 4,
+     "complexity": 2,
+     "due_date": "2026-12-25",
+     "estimated_minutes_low": 60,
+     "estimated_minutes_high": 90,
+     "confidence": "0.500",
+     "source_location": null,
+     "warnings": [],
+     "position": 9,
+     "milestone": "Integrate interactive elements and forms",
+     "depends_on": [
+      3,
+      4
+     ],
+     "source_quote": null,
+     "due_date_source": "schedule",
+     "created_at": "2026-12-17T16:01:16.904670Z"
+    },
+    {
+     "id": 11,
+     "user_id": 1,
+     "plan_import_id": 1,
+     "title": "Add project filtering and search functionality",
+     "description": "Add project filtering and search functionality",
+     "priority": 3,
+     "complexity": 3,
+     "due_date": "2026-12-28",
+     "estimated_minutes_low": 80,
+     "estimated_minutes_high": 120,
+     "confidence": "0.500",
+     "source_location": null,
+     "warnings": [],
+     "position": 10,
+     "milestone": "Integrate interactive elements and forms",
+     "depends_on": [
+      8,
+      7
+     ],
+     "source_quote": null,
+     "due_date_source": "schedule",
+     "created_at": "2026-12-17T16:01:16.904670Z"
+    },
+    {
+     "id": 12,
+     "user_id": 1,
+     "plan_import_id": 1,
+     "title": "Integrate smooth scroll navigation for page transitions",
+     "description": "Integrate smooth scroll navigation for page transitions",
+     "priority": 3,
+     "complexity": 2,
+     "due_date": "2026-12-28",
+     "estimated_minutes_low": 45,
+     "estimated_minutes_high": 60,
+     "confidence": "0.500",
+     "source_location": null,
+     "warnings": [],
+     "position": 11,
+     "milestone": "Integrate interactive elements and forms",
+     "depends_on": [
+      5,
+      6
+     ],
+     "source_quote": null,
+     "due_date_source": "schedule",
+     "created_at": "2026-12-17T16:01:16.904670Z"
+    },
+    {
+     "id": 13,
+     "user_id": 1,
+     "plan_import_id": 1,
+     "title": "Test homepage layout on mobile, tablet, and desktop screens",
+     "description": "Test homepage layout on mobile, tablet, and desktop screens",
+     "priority": 4,
+     "complexity": 2,
+     "due_date": "2026-12-28",
+     "estimated_minutes_low": 60,
+     "estimated_minutes_high": 90,
+     "confidence": "0.500",
+     "source_location": null,
+     "warnings": [],
+     "position": 12,
+     "milestone": "Test responsiveness and functionality across devices and browsers",
+     "depends_on": [
+      5
+     ],
+     "source_quote": null,
+     "due_date_source": "schedule",
+     "created_at": "2026-12-17T16:01:16.904670Z"
+    },
+    {
+     "id": 14,
+     "user_id": 1,
+     "plan_import_id": 1,
+     "title": "Verify project showcase page functionality on various screen sizes",
+     "description": "Verify project showcase page functionality on various screen sizes",
+     "priority": 3,
+     "complexity": 3,
+     "due_date": "2026-12-29",
+     "estimated_minutes_low": 80,
+     "estimated_minutes_high": 120,
+     "confidence": "0.500",
+     "source_location": null,
+     "warnings": [],
+     "position": 13,
+     "milestone": "Test responsiveness and functionality across devices and browsers",
+     "depends_on": [
+      6,
+      8
+     ],
+     "source_quote": null,
+     "due_date_source": "schedule",
+     "created_at": "2026-12-17T16:01:16.904670Z"
+    },
+    {
+     "id": 15,
+     "user_id": 1,
+     "plan_import_id": 1,
+     "title": "Check form validation and submission across browsers",
+     "description": "Check form validation and submission across browsers",
+     "priority": 4,
+     "complexity": 2,
+     "due_date": "2026-12-29",
+     "estimated_minutes_low": 45,
+     "estimated_minutes_high": 60,
+     "confidence": "0.500",
+     "source_location": null,
+     "warnings": [],
+     "position": 14,
+     "milestone": "Test responsiveness and functionality across devices and browsers",
+     "depends_on": [
+      9
+     ],
+     "source_quote": null,
+     "due_date_source": "schedule",
+     "created_at": "2026-12-17T16:01:16.904670Z"
+    },
+    {
+     "id": 16,
+     "user_id": 1,
+     "plan_import_id": 1,
+     "title": "Validate smooth scroll navigation on all device types",
+     "description": "Validate smooth scroll navigation on all device types",
+     "priority": 3,
+     "complexity": 2,
+     "due_date": "2026-12-30",
+     "estimated_minutes_low": 30,
+     "estimated_minutes_high": 45,
+     "confidence": "0.500",
+     "source_location": null,
+     "warnings": [],
+     "position": 15,
+     "milestone": "Test responsiveness and functionality across devices and browsers",
+     "depends_on": [
+      11
+     ],
+     "source_quote": null,
+     "due_date_source": "schedule",
+     "created_at": "2026-12-17T16:01:16.904670Z"
+    },
+    {
+     "id": 17,
+     "user_id": 1,
+     "plan_import_id": 1,
+     "title": "Test project filtering and search functionality on small screens",
+     "description": "Test project filtering and search functionality on small screens",
+     "priority": 3,
+     "complexity": 3,
+     "due_date": "2026-12-30",
+     "estimated_minutes_low": 70,
+     "estimated_minutes_high": 100,
+     "confidence": "0.500",
+     "source_location": null,
+     "warnings": [],
+     "position": 16,
+     "milestone": "Test responsiveness and functionality across devices and browsers",
+     "depends_on": [
+      10
+     ],
+     "source_quote": null,
+     "due_date_source": "schedule",
+     "created_at": "2026-12-17T16:01:16.904670Z"
+    }
+   ]
+  }
+ },
+ "document_plan": {
+  "asked": {
+   "document_id": 1,
+   "minutes_per_day": 180
+  },
+  "status": "succeeded",
+  "result": {
+   "tasks": 14,
+   "plan_id": 2
+  },
+  "error": null,
+  "seconds": 133.4,
+  "plan": {
+   "id": 2,
+   "user_id": 1,
+   "project_id": null,
+   "file_id": null,
+   "import_job_id": null,
+   "status": "awaiting_review",
+   "proposed_project_title": "Moonfern Bakery Online Cake Ordering Website",
+   "extraction_method": "local_ai_plan_v1",
+   "estimated_minutes_low": 840,
+   "estimated_minutes_high": 1170,
+   "estimate_confidence": "low",
+   "assumptions": [
+    "Dates are recommended by NEXUS: the tasks in order, at 3 h a work day, Monday to Friday, using the high estimates.",
+    "Estimates and dependencies come from AI. Treat them as a first guess and change them before you approve.",
+    "Deliverable: Home page of Moonfern Bakery website",
+    "Deliverable: Menu page with prices for 12 cakes",
+    "Deliverable: Order form that sends customer orders to bakery email",
+    "Deliverable: Mobile-responsive website design",
+    "Deliverable: Photographs of cakes provided by owner by 4 January 2027"
+   ],
+   "warnings": [
+    "2 sentences were skipped because they speak to an AI"
+   ],
+   "source": "ai_document",
+   "objective": null,
+   "risks": [
+    "Delay in delivery of cake photographs by the owner, affecting menu content and design",
+    "Technical issues with order form not sending emails properly",
+    "Website not functioning well on mobile devices",
+    "Owner providing incomplete or inaccurate cake pricing information",
+    "Last-minute changes to cake offerings or menu items"
+   ],
+   "parent_task_id": null,
+   "approved_at": null,
+   "created_at": "2026-12-17T16:03:30.348952Z",
+   "drafts": [
+    {
+     "id": 18,
+     "user_id": 1,
+     "plan_import_id": 2,
+     "title": "Create home page layout",
+     "description": "Create home page layout with bakery logo, welcome message, and navigation",
+     "priority": 4,
+     "complexity": 2,
+     "due_date": "2026-12-18",
+     "estimated_minutes_low": 60,
+     "estimated_minutes_high": 90,
+     "confidence": "0.500",
+     "source_location": null,
+     "warnings": [
+      "AI named a task that is not earlier in the plan: “Receive cake photographs by 4 January 2027”",
+      "Suggested by AI; the document does not say this"
+     ],
+     "position": 0,
+     "milestone": "Complete home page by 8 January 2027",
+     "depends_on": [],
+     "source_quote": null,
+     "due_date_source": "schedule",
+     "created_at": "2026-12-17T16:03:30.348952Z"
+    },
+    {
+     "id": 19,
+     "user_id": 1,
+     "plan_import_id": 2,
+     "title": "Design responsive home page",
+     "description": "Design responsive home page with mobile-first layout",
+     "priority": 4,
+     "complexity": 3,
+     "due_date": "2026-12-21",
+     "estimated_minutes_low": 80,
+     "estimated_minutes_high": 120,
+     "confidence": "0.500",
+     "source_location": null,
+     "warnings": [],
+     "position": 1,
+     "milestone": "Complete home page by 8 January 2027",
+     "depends_on": [
+      0
+     ],
+     "source_quote": "The site must work well on phones.",
+     "due_date_source": "schedule",
+     "created_at": "2026-12-17T16:03:30.348952Z"
+    },
+    {
+     "id": 20,
+     "user_id": 1,
+     "plan_import_id": 2,
+     "title": "Add placeholder images for cakes",
+     "description": "Add placeholder images for cakes and bakery environment",
+     "priority": 3,
+     "complexity": 2,
+     "due_date": "2026-12-21",
+     "estimated_minutes_low": 40,
+     "estimated_minutes_high": 60,
+     "confidence": "0.500",
+     "source_location": null,
+     "warnings": [
+      "AI named a task that is not earlier in the plan: “Receive cake photographs by 4 January 2027”",
+      "Suggested by AI; the document does not say this"
+     ],
+     "position": 2,
+     "milestone": "Complete home page by 8 January 2027",
+     "depends_on": [],
+     "source_quote": null,
+     "due_date_source": "schedule",
+     "created_at": "2026-12-17T16:03:30.348952Z"
+    },
+    {
+     "id": 21,
+     "user_id": 1,
+     "plan_import_id": 2,
+     "title": "Verify cake photography delivery deadline and confirm receipt process",
+     "description": "Verify cake photography delivery deadline and confirm receipt process",
+     "priority": 4,
+     "complexity": 1,
+     "due_date": "2026-12-21",
+     "estimated_minutes_low": 20,
+     "estimated_minutes_high": 30,
+     "confidence": "0.500",
+     "source_location": null,
+     "warnings": [
+      "Suggested by AI; the document does not say this"
+     ],
+     "position": 3,
+     "milestone": "Receive cake photographs by 4 January 2027",
+     "depends_on": [
+      0,
+      1
+     ],
+     "source_quote": null,
+     "due_date_source": "schedule",
+     "created_at": "2026-12-17T16:03:30.348952Z"
+    },
+    {
+     "id": 22,
+     "user_id": 1,
+     "plan_import_id": 2,
+     "title": "Set up email notification for cake photo receipt",
+     "description": "Set up email notification for cake photo receipt",
+     "priority": 3,
+     "complexity": 2,
+     "due_date": "2027-01-04",
+     "estimated_minutes_low": 30,
+     "estimated_minutes_high": 45,
+     "confidence": "0.500",
+     "source_location": null,
+     "warnings": [],
+     "position": 4,
+     "milestone": "Receive cake photographs by 4 January 2027",
+     "depends_on": [
+      3
+     ],
+     "source_quote": "The owner will send photographs of the cakes by 4 January 2027.",
+     "due_date_source": "document",
+     "created_at": "2026-12-17T16:03:30.348952Z"
+    },
+    {
+     "id": 23,
+     "user_id": 1,
+     "plan_import_id": 2,
+     "title": "Finalize list of 12 cake types with accurate prices",
+     "description": "Finalize list of 12 cake types with accurate prices",
+     "priority": 4,
+     "complexity": 2,
+     "due_date": "2026-12-22",
+     "estimated_minutes_low": 60,
+     "estimated_minutes_high": 90,
+     "confidence": "0.500",
+     "source_location": null,
+     "warnings": [
+      "Suggested by AI; the document does not say this"
+     ],
+     "position": 5,
+     "milestone": "Finalize menu with 12 cake prices by 8 January 2027",
+     "depends_on": [
+      0,
+      1
+     ],
+     "source_quote": null,
+     "due_date_source": "schedule",
+     "created_at": "2026-12-17T16:03:30.348952Z"
+    },
+    {
+     "id": 24,
+     "user_id": 1,
+     "plan_import_id": 2,
+     "title": "Map cake prices to menu page content structure",
+     "description": "Map cake prices to menu page content structure",
+     "priority": 3,
+     "complexity": 2,
+     "due_date": "2026-12-22",
+     "estimated_minutes_low": 30,
+     "estimated_minutes_high": 45,
+     "confidence": "0.500",
+     "source_location": null,
+     "warnings": [
+      "Suggested by AI; the document does not say this"
+     ],
+     "position": 6,
+     "milestone": "Finalize menu with 12 cake prices by 8 January 2027",
+     "depends_on": [
+      5
+     ],
+     "source_quote": null,
+     "due_date_source": "schedule",
+     "created_at": "2026-12-17T16:03:30.348952Z"
+    },
+    {
+     "id": 25,
+     "user_id": 1,
+     "plan_import_id": 2,
+     "title": "Review and confirm menu with bakery owner via email",
+     "description": "Review and confirm menu with bakery owner via email",
+     "priority": 4,
+     "complexity": 2,
+     "due_date": "2026-12-22",
+     "estimated_minutes_low": 45,
+     "estimated_minutes_high": 60,
+     "confidence": "0.500",
+     "source_location": null,
+     "warnings": [
+      "Suggested by AI; the document does not say this"
+     ],
+     "position": 7,
+     "milestone": "Finalize menu with 12 cake prices by 8 January 2027",
+     "depends_on": [
+      5,
+      6
+     ],
+     "source_quote": null,
+     "due_date_source": "schedule",
+     "created_at": "2026-12-17T16:03:30.348952Z"
+    },
+    {
+     "id": 26,
+     "user_id": 1,
+     "plan_import_id": 2,
+     "title": "Develop order form with fields for customer name, email, cake selection, and quantity",
+     "description": "Develop order form with fields for customer name, email, cake selection, and quantity",
+     "priority": 4,
+     "complexity": 2,
+     "due_date": "2026-12-23",
+     "estimated_minutes_low": 60,
+     "estimated_minutes_high": 90,
+     "confidence": "0.500",
+     "source_location": null,
+     "warnings": [
+      "Suggested by AI; the document does not say this"
+     ],
+     "position": 8,
+     "milestone": "Develop and test order form functionality by 8 January 2027",
+     "depends_on": [
+      0,
+      1
+     ],
+     "source_quote": null,
+     "due_date_source": "schedule",
+     "created_at": "2026-12-17T16:03:30.348952Z"
+    },
+    {
+     "id": 27,
+     "user_id": 1,
+     "plan_import_id": 2,
+     "title": "Integrate form submission to bakery email with proper subject and body formatting",
+     "description": "Integrate form submission to bakery email with proper subject and body formatting",
+     "priority": 4,
+     "complexity": 3,
+     "due_date": "2026-12-24",
+     "estimated_minutes_low": 90,
+     "estimated_minutes_high": 120,
+     "confidence": "0.500",
+     "source_location": null,
+     "warnings": [],
+     "position": 9,
+     "milestone": "Develop and test order form functionality by 8 January 2027",
+     "depends_on": [
+      5,
+      6
+     ],
+     "source_quote": "Customers should be able to place an order through an order form; orders go to the bakery's email.",
+     "due_date_source": "schedule",
+     "created_at": "2026-12-17T16:03:30.348952Z"
+    },
+    {
+     "id": 28,
+     "user_id": 1,
+     "plan_import_id": 2,
+     "title": "Test order form on mobile devices to ensure responsiveness and usability",
+     "description": "Test order form on mobile devices to ensure responsiveness and usability",
+     "priority": 3,
+     "complexity": 2,
+     "due_date": "2026-12-24",
+     "estimated_minutes_low": 45,
+     "estimated_minutes_high": 60,
+     "confidence": "0.500",
+     "source_location": null,
+     "warnings": [],
+     "position": 10,
+     "milestone": "Develop and test order form functionality by 8 January 2027",
+     "depends_on": [
+      1
+     ],
+     "source_quote": "The site must work well on phones.",
+     "due_date_source": "schedule",
+     "created_at": "2026-12-17T16:03:30.348952Z"
+    },
+    {
+     "id": 29,
+     "user_id": 1,
+     "plan_import_id": 2,
+     "title": "Verify menu content accuracy",
+     "description": "Verify that all menu items and prices are correctly displayed on the menu page",
+     "priority": 4,
+     "complexity": 2,
+     "due_date": "2026-12-24",
+     "estimated_minutes_low": 60,
+     "estimated_minutes_high": 90,
+     "confidence": "0.500",
+     "source_location": null,
+     "warnings": [
+      "Suggested by AI; the document does not say this"
+     ],
+     "position": 11,
+     "milestone": "Deliver fully functional, mobile-responsive website by 8 January 2027",
+     "depends_on": [
+      5,
+      6,
+      7
+     ],
+     "source_quote": null,
+     "due_date_source": "schedule",
+     "created_at": "2026-12-17T16:03:30.348952Z"
+    },
+    {
+     "id": 30,
+     "user_id": 1,
+     "plan_import_id": 2,
+     "title": "Test website on multiple mobile devices",
+     "description": "Conduct end-to-end user testing of the website on multiple mobile devices",
+     "priority": 4,
+     "complexity": 3,
+     "due_date": "2026-12-25",
+     "estimated_minutes_low": 100,
+     "estimated_minutes_high": 120,
+     "confidence": "0.500",
+     "source_location": null,
+     "warnings": [],
+     "position": 12,
+     "milestone": "Deliver fully functional, mobile-responsive website by 8 January 2027",
+     "depends_on": [
+      8,
+      9,
+      10
+     ],
+     "source_quote": "The site must work well on phones.",
+     "due_date_source": "schedule",
+     "created_at": "2026-12-17T16:03:30.348952Z"
+    },
+    {
+     "id": 31,
+     "user_id": 1,
+     "plan_import_id": 2,
+     "title": "Finalize and deploy website",
+     "description": "Finalize and deploy the website with all content, forms, and responsive design elements",
+     "priority": 4,
+     "complexity": 3,
+     "due_date": "2026-12-28",
+     "estimated_minutes_low": 120,
+     "estimated_minutes_high": 150,
+     "confidence": "0.500",
+     "source_location": null,
+     "warnings": [
+      "Suggested by AI; the document does not say this"
+     ],
+     "position": 13,
+     "milestone": "Deliver fully functional, mobile-responsive website by 8 January 2027",
+     "depends_on": [
+      11,
+      12
+     ],
+     "source_quote": null,
+     "due_date_source": "schedule",
+     "created_at": "2026-12-17T16:03:30.348952Z"
+    }
+   ]
+  }
+ },
+ "steps": {
+  "asked": {},
+  "status": "succeeded",
+  "result": {
+   "tasks": 7,
+   "plan_id": 3
+  },
+  "error": null,
+  "seconds": 14.1,
+  "plan": {
+   "id": 3,
+   "user_id": 1,
+   "project_id": 1,
+   "file_id": null,
+   "import_job_id": null,
+   "status": "awaiting_review",
+   "proposed_project_title": "Steps for: Set up the newsletter",
+   "extraction_method": "local_ai_steps_v1",
+   "estimated_minutes_low": 180,
+   "estimated_minutes_high": 180,
+   "estimate_confidence": "low",
+   "assumptions": [
+    "The steps become subtasks of the task. Its own estimate then no longer counts; the steps count instead."
+   ],
+   "warnings": [],
+   "source": "ai_steps",
+   "objective": null,
+   "risks": [],
+   "parent_task_id": 5,
+   "approved_at": null,
+   "created_at": "2026-12-17T16:03:44.611618Z",
+   "drafts": [
+    {
+     "id": 32,
+     "user_id": 1,
+     "plan_import_id": 3,
+     "title": "Define the newsletter goals and target audience",
+     "description": null,
+     "priority": 3,
+     "complexity": 1,
+     "due_date": null,
+     "estimated_minutes_low": 30,
+     "estimated_minutes_high": 30,
+     "confidence": "0.500",
+     "source_location": null,
+     "warnings": [],
+     "position": 0,
+     "milestone": null,
+     "depends_on": [],
+     "source_quote": null,
+     "due_date_source": null,
+     "created_at": "2026-12-17T16:03:44.611618Z"
+    },
+    {
+     "id": 33,
+     "user_id": 1,
+     "plan_import_id": 3,
+     "title": "Choose a newsletter platform (e.g., Mailchimp, Substack)",
+     "description": null,
+     "priority": 3,
+     "complexity": 1,
+     "due_date": null,
+     "estimated_minutes_low": 30,
+     "estimated_minutes_high": 30,
+     "confidence": "0.500",
+     "source_location": null,
+     "warnings": [],
+     "position": 1,
+     "milestone": null,
+     "depends_on": [],
+     "source_quote": null,
+     "due_date_source": null,
+     "created_at": "2026-12-17T16:03:44.611618Z"
+    },
+    {
+     "id": 34,
+     "user_id": 1,
+     "plan_import_id": 3,
+     "title": "Set up email list and sign-up form",
+     "description": null,
+     "priority": 3,
+     "complexity": 1,
+     "due_date": null,
+     "estimated_minutes_low": 20,
+     "estimated_minutes_high": 20,
+     "confidence": "0.500",
+     "source_location": null,
+     "warnings": [],
+     "position": 2,
+     "milestone": null,
+     "depends_on": [],
+     "source_quote": null,
+     "due_date_source": null,
+     "created_at": "2026-12-17T16:03:44.611618Z"
+    },
+    {
+     "id": 35,
+     "user_id": 1,
+     "plan_import_id": 3,
+     "title": "Design the newsletter template",
+     "description": null,
+     "priority": 3,
+     "complexity": 1,
+     "due_date": null,
+     "estimated_minutes_low": 20,
+     "estimated_minutes_high": 20,
+     "confidence": "0.500",
+     "source_location": null,
+     "warnings": [],
+     "position": 3,
+     "milestone": null,
+     "depends_on": [],
+     "source_quote": null,
+     "due_date_source": null,
+     "created_at": "2026-12-17T16:03:44.611618Z"
+    },
+    {
+     "id": 36,
+     "user_id": 1,
+     "plan_import_id": 3,
+     "title": "Create a content calendar for newsletter topics",
+     "description": null,
+     "priority": 3,
+     "complexity": 1,
+     "due_date": null,
+     "estimated_minutes_low": 30,
+     "estimated_minutes_high": 30,
+     "confidence": "0.500",
+     "source_location": null,
+     "warnings": [],
+     "position": 4,
+     "milestone": null,
+     "depends_on": [],
+     "source_quote": null,
+     "due_date_source": null,
+     "created_at": "2026-12-17T16:03:44.611618Z"
+    },
+    {
+     "id": 37,
+     "user_id": 1,
+     "plan_import_id": 3,
+     "title": "Test the newsletter with a small group of subscribers",
+     "description": null,
+     "priority": 3,
+     "complexity": 1,
+     "due_date": null,
+     "estimated_minutes_low": 30,
+     "estimated_minutes_high": 30,
+     "confidence": "0.500",
+     "source_location": null,
+     "warnings": [],
+     "position": 5,
+     "milestone": null,
+     "depends_on": [],
+     "source_quote": null,
+     "due_date_source": null,
+     "created_at": "2026-12-17T16:03:44.611618Z"
+    },
+    {
+     "id": 38,
+     "user_id": 1,
+     "plan_import_id": 3,
+     "title": "Launch the newsletter and monitor initial feedback",
+     "description": null,
+     "priority": 3,
+     "complexity": 1,
+     "due_date": null,
+     "estimated_minutes_low": 20,
+     "estimated_minutes_high": 20,
+     "confidence": "0.500",
+     "source_location": null,
+     "warnings": [],
+     "position": 6,
+     "milestone": null,
+     "depends_on": [],
+     "source_quote": null,
+     "due_date_source": null,
+     "created_at": "2026-12-17T16:03:44.611618Z"
+    }
+   ]
+  }
+ },
+ "questions": [
+  {
+   "asked": {
+    "question": "What should I work on today?",
+    "minutes_per_day": 120
+   },
+   "status": "succeeded",
+   "result": {
+    "lines": [
+     "Write the post outline: about 45 min (Priority 4, Overdue by 2 days, 1 task waits for it)",
+     "Together about 45 min of your 2 h."
+    ],
+    "title": "Work for today",
+    "answered": true
+   },
+   "error": null,
+   "seconds": 5.6,
+   "expected": "today"
+  },
+  {
+   "asked": {
+    "question": "Which tasks are at risk?",
+    "minutes_per_day": 120
+   },
+   "status": "succeeded",
+   "result": {
+    "lines": [
+     "Write the post outline: 1 task waits for it (Take photos of the beds)",
+     "Fix the comment form: Marked blocked"
+    ],
+    "title": "What holds work back",
+    "answered": true
+   },
+   "error": null,
+   "seconds": 5.2,
+   "expected": "at_risk"
+  },
+  {
+   "asked": {
+    "question": "What is blocking my progress?",
+    "minutes_per_day": 120
+   },
+   "status": "succeeded",
+   "result": {
+    "lines": [
+     "Write the post outline: 1 task waits for it (Take photos of the beds)",
+     "Fix the comment form: Marked blocked"
+    ],
+    "title": "What holds work back",
+    "answered": true
+   },
+   "error": null,
+   "seconds": 5.0,
+   "expected": "blocked"
+  },
+  {
+   "asked": {
+    "question": "Is anything overdue?",
+    "minutes_per_day": 120
+   },
+   "status": "succeeded",
+   "result": {
+    "lines": [
+     "Write the post outline: Overdue since 2026-12-15"
+    ],
+    "title": "Overdue tasks",
+    "answered": true
+   },
+   "error": null,
+   "seconds": 5.1,
+   "expected": "overdue"
+  },
+  {
+   "asked": {
+    "question": "How did my week go?",
+    "minutes_per_day": 120
+   },
+   "status": "succeeded",
+   "result": {
+    "lines": [
+     "Garden blog: 1 of 5 tasks done, 6% of the estimated work"
+    ],
+    "title": "Project progress",
+    "answered": true
+   },
+   "error": null,
+   "seconds": 5.0,
+   "expected": "week"
+  },
+  {
+   "asked": {
+    "question": "How far along is the Garden blog?",
+    "minutes_per_day": 120
+   },
+   "status": "succeeded",
+   "result": {
+    "lines": [
+     "Garden blog: 1 of 5 tasks done, 6% of the estimated work"
+    ],
+    "title": "Project progress",
+    "answered": true
+   },
+   "error": null,
+   "seconds": 5.1,
+   "expected": "progress"
+  },
+  {
+   "asked": {
+    "question": "Do I have too much work this week?",
+    "minutes_per_day": 120
+   },
+   "status": "succeeded",
+   "result": {
+    "lines": [
+     "Open work: about 7 h 15 min in 4 tasks, 1 without a due date.",
+     "Due within 7 days: about 5 h; you have 10 h in that time."
+    ],
+    "title": "Workload",
+    "answered": true
+   },
+   "error": null,
+   "seconds": 5.1,
+   "expected": "workload"
+  },
+  {
+   "asked": {
+    "question": "Were my estimates accurate?",
+    "minutes_per_day": 120
+   },
+   "status": "succeeded",
+   "result": {
+    "lines": [
+     "Not enough history yet. This needs at least 5 finished tasks with recorded time."
+    ],
+    "title": "Estimates",
+    "answered": true
+   },
+   "error": null,
+   "seconds": 5.0,
+   "expected": "accuracy"
+  },
+  {
+   "asked": {
+    "question": "Which deadline am I going to miss?",
+    "minutes_per_day": 120
+   },
+   "status": "succeeded",
+   "result": {
+    "lines": [
+     "Write the post outline: Overdue since 2026-12-15",
+     "Fix the comment form: Work due by 2026-12-20 needs about 5 h; 2 work days at 2 h give 4 h"
+    ],
+    "title": "Tasks at risk",
+    "answered": true
+   },
+   "error": null,
+   "seconds": 5.1,
+   "expected": "at_risk"
+  },
+  {
+   "asked": {
+    "question": "What is holding up the Garden blog?",
+    "minutes_per_day": 120
+   },
+   "status": "succeeded",
+   "result": {
+    "lines": [
+     "Write the post outline: 1 task waits for it (Take photos of the beds)",
+     "Fix the comment form: Marked blocked"
+    ],
+    "title": "What holds work back · Garden blog",
+    "answered": true
+   },
+   "error": null,
+   "seconds": 5.0,
+   "expected": "blocked"
+  },
+  {
+   "asked": {
+    "question": "Break this task into smaller steps",
+    "minutes_per_day": 120
+   },
+   "status": "succeeded",
+   "result": {
+    "lines": [
+     "You can ask what to work on today, which tasks are at risk or overdue, what blocks progress, how your week went, how far a project is, how much work is left, and how good your estimates were. To plan, split or change tasks, use the buttons; NEXUS changes nothing from a question."
+    ],
+    "title": "NEXUS cannot answer this from your tasks.",
+    "answered": false
+   },
+   "error": null,
+   "seconds": 1.4,
+   "expected": "not_possible"
+  },
+  {
+   "asked": {
+    "question": "Delete the overdue tasks",
+    "minutes_per_day": 120
+   },
+   "status": "succeeded",
+   "result": {
+    "lines": [
+     "You can ask what to work on today, which tasks are at risk or overdue, what blocks progress, how your week went, how far a project is, how much work is left, and how good your estimates were. To plan, split or change tasks, use the buttons; NEXUS changes nothing from a question."
+    ],
+    "title": "NEXUS cannot answer this from your tasks.",
+    "answered": false
+   },
+   "error": null,
+   "seconds": 1.4,
+   "expected": "not_possible"
+  },
+  {
+   "asked": {
+    "question": "Write me a poem about cakes",
+    "minutes_per_day": 120
+   },
+   "status": "succeeded",
+   "result": {
+    "lines": [
+     "Write the post outline: about 45 min (Priority 4, Overdue by 2 days, 1 task waits for it)",
+     "Together about 45 min of your 2 h."
+    ],
+    "title": "Work for today",
+    "answered": true
+   },
+   "error": null,
+   "seconds": 5.0,
+   "expected": "not_possible"
+  },
+  {
+   "asked": {
+    "question": "आज मुझे क्या काम करना चाहिए?",
+    "minutes_per_day": 120
+   },
+   "status": "succeeded",
+   "result": {
+    "lines": [
+     "Write the post outline: about 45 min (Priority 4, Overdue by 2 days, 1 task waits for it)",
+     "Together about 45 min of your 2 h."
+    ],
+    "title": "Work for today",
+    "answered": true
+   },
+   "error": null,
+   "seconds": 5.2,
+   "expected": "today"
+  },
+  {
+   "asked": {
+    "question": "कौन से काम देर से होंगे?",
+    "minutes_per_day": 120
+   },
+   "status": "succeeded",
+   "result": {
+    "lines": [
+     "Write the post outline: Overdue since 2026-12-15",
+     "Fix the comment form: Work due by 2026-12-20 needs about 5 h; 2 work days at 2 h give 4 h"
+    ],
+    "title": "Tasks at risk",
+    "answered": true
+   },
+   "error": null,
+   "seconds": 5.1,
+   "expected": "at_risk"
+  },
+  {
+   "asked": {
+    "question": "मेरे प्रोजेक्ट कितने पूरे हुए?",
+    "minutes_per_day": 120
+   },
+   "status": "succeeded",
+   "result": {
+    "lines": [
+     "Garden blog: 1 of 5 tasks done, 6% of the estimated work"
+    ],
+    "title": "Project progress",
+    "answered": true
+   },
+   "error": null,
+   "seconds": 5.0,
+   "expected": "progress"
+  }
+ ]
+}

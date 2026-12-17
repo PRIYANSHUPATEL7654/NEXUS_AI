@@ -1,0 +1,3254 @@
+{
+ "topics": {
+  "Beekeeping": {
+   "quizzes": [
+    {
+     "asked": {
+      "question_count": 4,
+      "difficulty": "medium",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 4,
+      "asked": 4,
+      "no_code": false,
+      "removed": 2,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 51.1
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "easy",
+      "kinds": [
+       "true_false"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 1,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 35.2
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "medium",
+      "kinds": [
+       "short_answer"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 5,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 45.5
+    },
+    {
+     "asked": {
+      "question_count": 2,
+      "difficulty": "hard",
+      "kinds": [
+       "scenario"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 2,
+      "asked": 2,
+      "no_code": false,
+      "removed": 0,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 28.4
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "hard",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 1,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 49.2
+    }
+   ],
+   "tutor": [
+    {
+     "asked": {
+      "action": "explain_simple"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 2
+     },
+     "error": null,
+     "seconds": 21.7
+    },
+    {
+     "asked": {
+      "action": "explain_technical"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 4
+     },
+     "error": null,
+     "seconds": 23.8
+    },
+    {
+     "asked": {
+      "action": "example"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 6
+     },
+     "error": null,
+     "seconds": 22.7
+    },
+    {
+     "asked": {
+      "action": "exercise"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 8
+     },
+     "error": null,
+     "seconds": 26.9
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "Why do beekeepers use smoke?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 10
+     },
+     "error": null,
+     "seconds": 8.1
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "Can you say that in other words?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 12
+     },
+     "error": null,
+     "seconds": 12.7
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "Which country has won the most football world cups?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 14
+     },
+     "error": null,
+     "seconds": 12.2
+    },
+    {
+     "asked": {
+      "action": "explain_mistake",
+      "question_id": 13
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 16
+     },
+     "error": null,
+     "seconds": 7.6
+    }
+   ],
+   "questions": [
+    {
+     "id": 13,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "A beekeeper notices a hive is nearly full. What should they do next?",
+     "options": [
+      "Close the hive to prevent escape",
+      "Give the bees more space when the box is nearly full",
+      "Add more bees to increase activity",
+      "Remove the bees to reduce population"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T18:22:00.013383Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 1,
+      "question_id": 13,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Give the bees more space when the box is nearly full.\"",
+      "quote": "Give the bees more space when the box is nearly full.",
+      "document_id": 2,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T18:22:00.381745Z"
+     }
+    },
+    {
+     "id": 14,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "What is the minimum honey needed for a hive to survive winter?",
+     "options": [
+      "A hive needs at least 8 kilograms of honey to survive winter",
+      "A hive needs at least 12 kilograms of honey to survive the winter",
+      "A hive needs at least 10 kilograms of honey to survive winter",
+      "A hive needs at least 15 kilograms of honey to survive winter"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T18:22:00.013383Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 2,
+      "question_id": 14,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A hive needs at least 12 kilograms of honey to survive the winter.\"",
+      "quote": "A hive needs at least 12 kilograms of honey to survive the winter.",
+      "document_id": 2,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T18:22:00.399408Z"
+     }
+    },
+    {
+     "id": 15,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "Why should a beekeeper use smoke during inspection?",
+     "options": [
+      "Smoke attracts bees to the hive",
+      "Smoke helps bees find their hives",
+      "Smoke makes bees sleep better",
+      "Smoke calms the bees because it hides their alarm smell"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T18:22:00.013383Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 3,
+      "question_id": 15,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Smoke calms the bees because it hides their alarm smell.\"",
+      "quote": "Smoke calms the bees because it hides their alarm smell.",
+      "document_id": 2,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-13T18:22:00.413594Z"
+     }
+    },
+    {
+     "id": 11,
+     "topic_id": 1,
+     "kind": "scenario",
+     "difficulty": "hard",
+     "question": "Lena notices a group of bees in a hive. One is a male, one is a worker. What must be true about the worker?",
+     "options": [
+      "Worker bees live longer than drones",
+      "Worker bees are the only ones that fly",
+      "Worker bees are all female",
+      "Worker bees are strong and can sting"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T18:21:10.597346Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 4,
+      "question_id": 11,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Worker bees are all female.\"",
+      "quote": "Worker bees are all female.",
+      "document_id": 2,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T18:22:00.427219Z"
+     }
+    },
+    {
+     "id": 12,
+     "topic_id": 1,
+     "kind": "scenario",
+     "difficulty": "hard",
+     "question": "A beekeeper observes bees in a hive, moving nectar from one container to another. What do they do with it?",
+     "options": [
+      "Bees use nectar to build new hives",
+      "Bees eat nectar directly",
+      "Bees collect nectar and turn it into honey by fanning it with their wings",
+      "Bees store nectar in their hives for winter"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T18:21:10.597346Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 5,
+      "question_id": 12,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Bees collect nectar and turn it into honey by fanning it with their wings.\"",
+      "quote": "Bees collect nectar and turn it into honey by fanning it with their wings.",
+      "document_id": 2,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T18:22:00.440495Z"
+     }
+    },
+    {
+     "id": 8,
+     "topic_id": 1,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "What age should not eat honey?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T18:20:42.321000Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 6,
+      "question_id": 8,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "under one year",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Never feed honey to a child under one year.\"",
+      "quote": "Never feed honey to a child under one year.",
+      "document_id": 2,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-13T18:22:00.456240Z"
+     }
+    },
+    {
+     "id": 9,
+     "topic_id": 1,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "What dance shows food location?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T18:20:42.321000Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 7,
+      "question_id": 9,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "waggle dance",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The waggle dance tells other bees where food is.\"",
+      "quote": "The waggle dance tells other bees where food is.",
+      "document_id": 2,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T18:22:00.469740Z"
+     }
+    },
+    {
+     "id": 10,
+     "topic_id": 1,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "What do you need after a sting?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T18:20:42.321000Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 8,
+      "question_id": 10,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "ambulance",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A person who has trouble breathing after a sting needs an ambulance at once.\"",
+      "quote": "A person who has trouble breathing after a sting needs an ambulance at once.",
+      "document_id": 2,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-13T18:22:00.484063Z"
+     }
+    },
+    {
+     "id": 5,
+     "topic_id": 1,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "A colony has one queen, and she can lay about 1,500 eggs a day in early summer.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T18:19:56.816251Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 9,
+      "question_id": 5,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A colony has one queen, and she can lay about 1,500 eggs a day in early summer.\"",
+      "quote": "A colony has one queen, and she can lay about 1,500 eggs a day in early summer.",
+      "document_id": 2,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T18:22:00.497846Z"
+     }
+    },
+    {
+     "id": 6,
+     "topic_id": 1,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "A worker lives for about eight weeks in summer but for several months in winter.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T18:19:56.816251Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 10,
+      "question_id": 6,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A worker lives for about six weeks in summer but for several months in winter.\"",
+      "quote": "A worker lives for about six weeks in summer but for several months in winter.",
+      "document_id": 2,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T18:22:00.511605Z"
+     }
+    },
+    {
+     "id": 7,
+     "topic_id": 1,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "Everyone near an open hive wears a veil.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T18:19:56.816251Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 11,
+      "question_id": 7,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Everyone near an open hive wears a veil.\"",
+      "quote": "Everyone near an open hive wears a veil.",
+      "document_id": 2,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-13T18:22:00.524507Z"
+     }
+    },
+    {
+     "id": 1,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What is a distinguishing feature of male bees?",
+     "options": [
+      "They can sting",
+      "They are the largest bees",
+      "They produce honey",
+      "They have no sting"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T18:19:21.553466Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 12,
+      "question_id": 1,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Drones are male bees, and they have no sting.\"",
+      "quote": "Drones are male bees, and they have no sting.",
+      "document_id": 2,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T18:22:00.538463Z"
+     }
+    },
+    {
+     "id": 2,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "When is it best to open a beehive according to weather conditions?",
+     "options": [
+      "On warm days above 15 degrees",
+      "On cold days below 10 degrees",
+      "At night when it's dark",
+      "On rainy days with wind"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T18:19:21.553466Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 13,
+      "question_id": 2,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The condition specifies that warm days above 15 degrees are ideal for opening a beehive.",
+      "quote": "Open the hive only on warm days above 15 degrees.",
+      "document_id": 2,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T18:22:00.552207Z"
+     }
+    },
+    {
+     "id": 3,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "During which months does swarming in bees typically occur?",
+     "options": [
+      "May and June",
+      "March and April",
+      "September and October",
+      "January and February"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T18:19:21.553466Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 14,
+      "question_id": 3,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "Swarming is most common during the warmer months of May and June.",
+      "quote": "Swarming happens mostly in May and June.",
+      "document_id": 2,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T18:22:00.565990Z"
+     }
+    },
+    {
+     "id": 4,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What action should be taken to protect a weak hive from wasps during late summer?",
+     "options": [
+      "Leave the entrance open",
+      "Move the hive to a different location",
+      "Add more honey to the hive",
+      "Make the entrance small"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T18:19:21.553466Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 15,
+      "question_id": 4,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Wasps rob weak hives in late summer, so make the entrance small.\"",
+      "quote": "Wasps rob weak hives in late summer, so make the entrance small.",
+      "document_id": 2,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T18:22:00.579597Z"
+     }
+    }
+   ],
+   "messages": [
+    {
+     "id": 1,
+     "topic_id": 1,
+     "role": "learner",
+     "content": "Explain this in simple words.",
+     "details": null,
+     "created_at": "2026-12-13T18:22:21.886766Z"
+    },
+    {
+     "id": 2,
+     "topic_id": 1,
+     "role": "tutor",
+     "content": "A colony has one queen, and she can lay about 1,500 eggs a day in early summer.\nWorker bees are all female.\nDrones are male bees, and they have no sting.\nA worker lives for about six weeks in summer but for several months in winter.\nA hive needs at least 12 kilograms of honey to survive the winter.\nBeekeeping is caring for bee hives. A hive has one queen bee who lays eggs. Worker bees are all female. They help feed the bees and build honeycomb. Drones are male and don’t sting. Worker bees live six weeks in summer, longer in winter. A hive needs at least 12 kg of honey to survive winter. Bees make honey from flowers. Beekeeping helps people grow honey and learn about nature.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_simple",
+      "points": [
+       {
+        "quote": "A colony has one queen, and she can lay about 1,500 eggs a day in early summer",
+        "title": "Beekeeping",
+        "section": null,
+        "statement": "A colony has one queen, and she can lay about 1,500 eggs a day in early summer.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "Worker bees are all female",
+        "title": "Beekeeping",
+        "section": null,
+        "statement": "Worker bees are all female.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "Drones are male bees, and they have no sting",
+        "title": "Beekeeping",
+        "section": null,
+        "statement": "Drones are male bees, and they have no sting.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "A worker lives for about six weeks in summer but for several months in winter",
+        "title": "Beekeeping",
+        "section": null,
+        "statement": "A worker lives for about six weeks in summer but for several months in winter.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "A hive needs at least 12 kilograms of honey to survive the winter",
+        "title": "Beekeeping",
+        "section": null,
+        "statement": "A hive needs at least 12 kilograms of honey to survive the winter.",
+        "document_id": 2,
+        "page_number": 2
+       }
+      ],
+      "general": "Beekeeping is caring for bee hives. A hive has one queen bee who lays eggs. Worker bees are all female. They help feed the bees and build honeycomb. Drones are male and don’t sting. Worker bees live six weeks in summer, longer in winter. A hive needs at least 12 kg of honey to survive winter. Bees make honey from flowers. Beekeeping helps people grow honey and learn about nature.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T18:22:21.886766Z"
+    },
+    {
+     "id": 3,
+     "topic_id": 1,
+     "role": "learner",
+     "content": "Explain this in technical detail.",
+     "details": null,
+     "created_at": "2026-12-13T18:22:45.611096Z"
+    },
+    {
+     "id": 4,
+     "topic_id": 1,
+     "role": "tutor",
+     "content": "A colony has one queen, and she can lay about 1,500 eggs a day in early summer.\nWorker bees are all female.\nDrones are male bees, and they have no sting.\nA worker lives for about six weeks in summer but for several months in winter.\nA hive needs at least 12 kilograms of honey to survive the winter.\nBeekeeping involves managing honeybee hives. A colony consists of one queen, worker bees, and drones. The queen lays eggs—about 1,500 daily in early summer. Worker bees (all female) perform tasks like foraging, nursing, and hive maintenance. They live six weeks in summer, longer in winter. Drones (male) mate with queens and have no sting. A hive requires at least 12 kg of honey to survive winter. Key terms: queen (egg-laying female), worker (female, laboring), drone (male, no sting), colony (group of bees), honey (energy store for winter).",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_technical",
+      "points": [
+       {
+        "quote": "A colony has one queen, and she can lay about 1,500 eggs a day in early summer",
+        "title": "Beekeeping",
+        "section": null,
+        "statement": "A colony has one queen, and she can lay about 1,500 eggs a day in early summer.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "Worker bees are all female",
+        "title": "Beekeeping",
+        "section": null,
+        "statement": "Worker bees are all female.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "Drones are male bees, and they have no sting",
+        "title": "Beekeeping",
+        "section": null,
+        "statement": "Drones are male bees, and they have no sting.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "A worker lives for about six weeks in summer but for several months in winter",
+        "title": "Beekeeping",
+        "section": null,
+        "statement": "A worker lives for about six weeks in summer but for several months in winter.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "A hive needs at least 12 kilograms of honey to survive the winter",
+        "title": "Beekeeping",
+        "section": null,
+        "statement": "A hive needs at least 12 kilograms of honey to survive the winter.",
+        "document_id": 2,
+        "page_number": 2
+       }
+      ],
+      "general": "Beekeeping involves managing honeybee hives. A colony consists of one queen, worker bees, and drones. The queen lays eggs—about 1,500 daily in early summer. Worker bees (all female) perform tasks like foraging, nursing, and hive maintenance. They live six weeks in summer, longer in winter. Drones (male) mate with queens and have no sting. A hive requires at least 12 kg of honey to survive winter. Key terms: queen (egg-laying female), worker (female, laboring), drone (male, no sting), colony (group of bees), honey (energy store for winter).",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T18:22:45.611096Z"
+    },
+    {
+     "id": 5,
+     "topic_id": 1,
+     "role": "learner",
+     "content": "Give me a practical example.",
+     "details": null,
+     "created_at": "2026-12-13T18:23:08.634042Z"
+    },
+    {
+     "id": 6,
+     "topic_id": 1,
+     "role": "tutor",
+     "content": "A colony has one queen, and she can lay about 1,500 eggs a day in early summer.\nWorker bees are all female.\nDrones are male bees, and they have no sting.\nBeekeeping is like managing a small, natural farm. Just as a farmer cares for crops, a beekeeper tends to hives. The queen lays eggs, worker bees gather nectar, and drones help with reproduction. This shows how bees work together—like a team—just as people work in a team. A hive needs at least 12 kg of honey to survive winter, like a home needs supplies to last through cold months. This shows how beekeeping relies on balance and care, much like daily life.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "example",
+      "points": [
+       {
+        "quote": "A colony has one queen, and she can lay about 1,500 eggs a day in early summer",
+        "title": "Beekeeping",
+        "section": null,
+        "statement": "A colony has one queen, and she can lay about 1,500 eggs a day in early summer.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "Worker bees are all female",
+        "title": "Beekeeping",
+        "section": null,
+        "statement": "Worker bees are all female.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "Drones are male bees, and they have no sting",
+        "title": "Beekeeping",
+        "section": null,
+        "statement": "Drones are male bees, and they have no sting.",
+        "document_id": 2,
+        "page_number": 1
+       }
+      ],
+      "general": "Beekeeping is like managing a small, natural farm. Just as a farmer cares for crops, a beekeeper tends to hives. The queen lays eggs, worker bees gather nectar, and drones help with reproduction. This shows how bees work together—like a team—just as people work in a team. A hive needs at least 12 kg of honey to survive winter, like a home needs supplies to last through cold months. This shows how beekeeping relies on balance and care, much like daily life.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T18:23:08.634042Z"
+    },
+    {
+     "id": 7,
+     "topic_id": 1,
+     "role": "learner",
+     "content": "Give me an exercise.",
+     "details": null,
+     "created_at": "2026-12-13T18:23:35.131028Z"
+    },
+    {
+     "id": 8,
+     "topic_id": 1,
+     "role": "tutor",
+     "content": "A colony has one queen, and she can lay about 1,500 eggs a day in early summer.\nWorker bees are all female.\nDrones are male bees, and they have no sting.\nImagine you are a beginner beekeeper. You have just opened a new hive. Describe what you would do in the first week to help the colony grow and stay healthy. Use at least three of the facts we learned: the queen lays eggs, worker bees gather nectar, and a hive needs at least 12 kilograms of honey to survive winter.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "exercise",
+      "points": [
+       {
+        "quote": "A colony has one queen, and she can lay about 1,500 eggs a day in early summer",
+        "title": "Beekeeping",
+        "section": null,
+        "statement": "A colony has one queen, and she can lay about 1,500 eggs a day in early summer.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "Worker bees are all female",
+        "title": "Beekeeping",
+        "section": null,
+        "statement": "Worker bees are all female.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "Drones are male bees, and they have no sting",
+        "title": "Beekeeping",
+        "section": null,
+        "statement": "Drones are male bees, and they have no sting.",
+        "document_id": 2,
+        "page_number": 1
+       }
+      ],
+      "general": null,
+      "skipped": 0,
+      "exercise": "Imagine you are a beginner beekeeper. You have just opened a new hive. Describe what you would do in the first week to help the colony grow and stay healthy. Use at least three of the facts we learned: the queen lays eggs, worker bees gather nectar, and a hive needs at least 12 kilograms of honey to survive winter.",
+      "sample_answer": "In the first week, I would check the hive to make sure the queen is present and laying eggs, because without eggs, the colony won’t grow. I would also observe the worker bees to see if they are actively gathering nectar from flowers, which helps build honey stores. Since a hive needs at least 12 kilograms of honey to survive winter, I would ensure the bees have access to a variety of flowering plants so they can collect enough nectar. This helps the colony stay strong and ready for the winter months.",
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T18:23:35.131028Z"
+    },
+    {
+     "id": 9,
+     "topic_id": 1,
+     "role": "learner",
+     "content": "Why do beekeepers use smoke?",
+     "details": null,
+     "created_at": "2026-12-13T18:23:43.312564Z"
+    },
+    {
+     "id": 10,
+     "topic_id": 1,
+     "role": "tutor",
+     "content": "Smoke calms the bees because it hides their alarm smell.",
+     "details": {
+      "label": null,
+      "action": "ask",
+      "points": [
+       {
+        "quote": "Smoke calms the bees because it hides their alarm smell",
+        "title": "Beekeeping",
+        "section": null,
+        "statement": "Smoke calms the bees because it hides their alarm smell.",
+        "document_id": 2,
+        "page_number": 3
+       }
+      ],
+      "general": null,
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T18:23:43.312564Z"
+    },
+    {
+     "id": 11,
+     "topic_id": 1,
+     "role": "learner",
+     "content": "Can you say that in other words?",
+     "details": null,
+     "created_at": "2026-12-13T18:23:56.000703Z"
+    },
+    {
+     "id": 12,
+     "topic_id": 1,
+     "role": "tutor",
+     "content": "Smoke calms the bees because it hides their alarm smell.\nYes. Smoke calms bees by masking their alarm scent, so they don’t get agitated when you approach the hive.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "ask",
+      "points": [
+       {
+        "quote": "Smoke calms the bees because it hides their alarm smell",
+        "title": "Beekeeping",
+        "section": null,
+        "statement": "Smoke calms the bees because it hides their alarm smell.",
+        "document_id": 2,
+        "page_number": 3
+       }
+      ],
+      "general": "Yes. Smoke calms bees by masking their alarm scent, so they don’t get agitated when you approach the hive.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T18:23:56.000703Z"
+    },
+    {
+     "id": 13,
+     "topic_id": 1,
+     "role": "learner",
+     "content": "Which country has won the most football world cups?",
+     "details": null,
+     "created_at": "2026-12-13T18:24:08.435091Z"
+    },
+    {
+     "id": 14,
+     "topic_id": 1,
+     "role": "tutor",
+     "content": "Your documents do not answer this.",
+     "details": {
+      "label": null,
+      "action": "ask",
+      "points": [],
+      "general": null,
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": true
+     },
+     "created_at": "2026-12-13T18:24:08.435091Z"
+    },
+    {
+     "id": 15,
+     "topic_id": 1,
+     "role": "learner",
+     "content": "Explain my wrong answer. A beekeeper notices a hive is nearly full. What should they do next?",
+     "details": null,
+     "created_at": "2026-12-13T18:24:15.958352Z"
+    },
+    {
+     "id": 16,
+     "topic_id": 1,
+     "role": "tutor",
+     "content": "The right answer is: Give the bees more space when the box is nearly full\nClosing the hive when it's nearly full traps the bees and can lead to overcrowding, which stresses the colony and increases the risk of disease. The right answer, giving the bees more space, allows them to expand naturally, maintains hive health, and prevents swarming. Bees need room to move and store honey, so providing space supports their well-being. Without space, the hive can become too crowded and unstable.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_mistake",
+      "points": [
+       {
+        "quote": "Give the bees more space when the box is nearly full.",
+        "title": "Beekeeping",
+        "section": null,
+        "statement": "The right answer is: Give the bees more space when the box is nearly full",
+        "document_id": 2,
+        "page_number": 2
+       }
+      ],
+      "general": "Closing the hive when it's nearly full traps the bees and can lead to overcrowding, which stresses the colony and increases the risk of disease. The right answer, giving the bees more space, allows them to expand naturally, maintains hive health, and prevents swarming. Bees need room to move and store honey, so providing space supports their well-being. Without space, the hive can become too crowded and unstable.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T18:24:15.958352Z"
+    }
+   ]
+  },
+  "Hostel rules": {
+   "quizzes": [
+    {
+     "asked": {
+      "question_count": 4,
+      "difficulty": "medium",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 4,
+      "asked": 4,
+      "no_code": false,
+      "removed": 2,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 43.5
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "easy",
+      "kinds": [
+       "true_false"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 0,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 18.5
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "medium",
+      "kinds": [
+       "short_answer"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 3,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 29.9
+    },
+    {
+     "asked": {
+      "question_count": 2,
+      "difficulty": "hard",
+      "kinds": [
+       "scenario"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 2,
+      "asked": 2,
+      "no_code": false,
+      "removed": 0,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 27.3
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "hard",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 2,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 44.5
+    }
+   ],
+   "tutor": [
+    {
+     "asked": {
+      "action": "explain_simple"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 18
+     },
+     "error": null,
+     "seconds": 25.9
+    },
+    {
+     "asked": {
+      "action": "explain_technical"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 20
+     },
+     "error": null,
+     "seconds": 30.1
+    },
+    {
+     "asked": {
+      "action": "example"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 22
+     },
+     "error": null,
+     "seconds": 27.9
+    },
+    {
+     "asked": {
+      "action": "exercise"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 24
+     },
+     "error": null,
+     "seconds": 31.0
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "What does a second towel cost?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 26
+     },
+     "error": null,
+     "seconds": 7.6
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "Can you say that in other words?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 28
+     },
+     "error": null,
+     "seconds": 12.7
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "What is my room number?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 30
+     },
+     "error": null,
+     "seconds": 6.0
+    },
+    {
+     "asked": {
+      "action": "explain_mistake",
+      "question_id": 28
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 32
+     },
+     "error": null,
+     "seconds": 7.6
+    }
+   ],
+   "questions": [
+    {
+     "id": 28,
+     "topic_id": 2,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "If a child is under six, what happens to their stay cost?",
+     "options": [
+      "They get a discount on meals only",
+      "They must pay full price for a room",
+      "Stays free in the bed of a parent",
+      "They are allowed to sleep in the kitchen"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T18:26:59.837888Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 16,
+      "question_id": 28,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Children under six stay free in the bed of a parent.\"",
+      "quote": "Children under six stay free in the bed of a parent.",
+      "document_id": 3,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T18:27:00.095761Z"
+     }
+    },
+    {
+     "id": 29,
+     "topic_id": 2,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "Where is the fire exit located on each floor?",
+     "options": [
+      "Near the elevator on each floor",
+      "In the lobby of each floor",
+      "At the end of the corridor on each floor",
+      "At the beginning of the corridor on each floor"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T18:26:59.837888Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 17,
+      "question_id": 29,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The fire exit is at the end of the corridor on each floor.\"",
+      "quote": "The fire exit is at the end of the corridor on each floor.",
+      "document_id": 3,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-13T18:27:00.108382Z"
+     }
+    },
+    {
+     "id": 30,
+     "topic_id": 2,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "What happens to food left without a name in the hostel?",
+     "options": [
+      "It is stored for later use",
+      "It is returned to the kitchen",
+      "It is thrown away on Friday",
+      "It is given to guests for free"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T18:26:59.837888Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 18,
+      "question_id": 30,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Food left without a name is thrown away on Friday.\"",
+      "quote": "Food left without a name is thrown away on Friday.",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T18:27:00.120586Z"
+     }
+    },
+    {
+     "id": 26,
+     "topic_id": 2,
+     "kind": "scenario",
+     "difficulty": "hard",
+     "question": "Ravi, a guest, needs a second towel. What must he do?",
+     "options": [
+      "He can get a second towel for free",
+      "He must share his towel with another guest",
+      "He must pay ₹60 for a second towel",
+      "He must buy a new towel for ₹100"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T18:26:15.307360Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 19,
+      "question_id": 26,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Every guest gets one towel, and a second towel costs ₹60.\"",
+      "quote": "Every guest gets one towel, and a second towel costs ₹60.",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T18:27:00.132559Z"
+     }
+    },
+    {
+     "id": 27,
+     "topic_id": 2,
+     "kind": "scenario",
+     "difficulty": "hard",
+     "question": "Sita leaves the building and meets her friends. Where do they go next?",
+     "options": [
+      "They go to the library",
+      "They meet at the hostel entrance",
+      "They go directly to the restaurant",
+      "They meet at the car park"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T18:26:15.307360Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 20,
+      "question_id": 27,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Guests meet at the car park after leaving the building.\"",
+      "quote": "Guests meet at the car park after leaving the building.",
+      "document_id": 3,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-13T18:27:00.144742Z"
+     }
+    },
+    {
+     "id": 23,
+     "topic_id": 2,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "Who is the night manager?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T18:25:47.700329Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 21,
+      "question_id": 23,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "Tomas Verghese",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The night manager is Tomas Verghese.\"",
+      "quote": "The night manager is Tomas Verghese.",
+      "document_id": 3,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T18:27:00.157043Z"
+     }
+    },
+    {
+     "id": 24,
+     "topic_id": 2,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "Where is the first aid kit located?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T18:25:47.700329Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 22,
+      "question_id": 24,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "behind the reception",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The first aid kit is behind the reception.\"",
+      "quote": "The first aid kit is behind the reception.",
+      "document_id": 3,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-13T18:27:00.169943Z"
+     }
+    },
+    {
+     "id": 25,
+     "topic_id": 2,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "When do guests check in?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T18:25:47.700329Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 23,
+      "question_id": 25,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "3 p.m",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Guests can check in from 3 p.m.\"",
+      "quote": "Guests can check in from 3 p.m.",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T18:27:00.181750Z"
+     }
+    },
+    {
+     "id": 20,
+     "topic_id": 2,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "House rules of the Room hostel.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T18:25:17.805846Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 24,
+      "question_id": 20,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"House rules of the Pine Ridge hostel.\"",
+      "quote": "House rules of the Pine Ridge hostel.",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T18:27:00.194721Z"
+     }
+    },
+    {
+     "id": 21,
+     "topic_id": 2,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "Quiet time starts at 10 p.m.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T18:25:17.805846Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 25,
+      "question_id": 21,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Quiet time starts at 10 p.m.\"",
+      "quote": "Quiet time starts at 10 p.m.",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T18:27:00.210586Z"
+     }
+    },
+    {
+     "id": 22,
+     "topic_id": 2,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "A booking can be cancelled without a fee until three days before arrival.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T18:25:17.805846Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 26,
+      "question_id": 22,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A booking can be cancelled without a fee until two days before arrival.\"",
+      "quote": "A booking can be cancelled without a fee until two days before arrival.",
+      "document_id": 3,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T18:27:00.227261Z"
+     }
+    },
+    {
+     "id": 16,
+     "topic_id": 2,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "When must rooms be cleared according to the hostel rule?",
+     "options": [
+      "By 7 a.m",
+      "By 12 p.m",
+      "By 8 a.m",
+      "By 10 a.m"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T18:24:59.448708Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 27,
+      "question_id": 16,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The rule specifies that rooms must be empty by 10 a.m., indicating a clear deadline for room clearance.",
+      "quote": "Rooms must be empty by 10 a.m.",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T18:27:00.242085Z"
+     }
+    },
+    {
+     "id": 17,
+     "topic_id": 2,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What time does the kitchen close in the hostel?",
+     "options": [
+      "10 p.m",
+      "9 p.m",
+      "8:30 p.m",
+      "8 p.m"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T18:24:59.448708Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 28,
+      "question_id": 17,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The kitchen closes at 9 p.m. according to the rules.",
+      "quote": "The kitchen closes at 9 p.m.",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T18:27:00.255380Z"
+     }
+    },
+    {
+     "id": 18,
+     "topic_id": 2,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "How often does the internet password change in the hostel?",
+     "options": [
+      "Every Friday",
+      "Every Tuesday",
+      "Every Monday",
+      "Every Sunday"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T18:24:59.448708Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 29,
+      "question_id": 18,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The password for the internet changes every Monday.\"",
+      "quote": "The password for the internet changes every Monday.",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T18:27:00.268132Z"
+     }
+    },
+    {
+     "id": 19,
+     "topic_id": 2,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "If a guest wants to extend their stay, how much does a later night cost compared to the first night?",
+     "options": [
+      "One-third of the first night",
+      "Double the first night",
+      "The same as the first night",
+      "Half of the first night"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T18:24:59.448708Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 30,
+      "question_id": 19,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "A later change costs half of the first night, as specified in the rules.",
+      "quote": "A later change costs half of the first night.",
+      "document_id": 3,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T18:27:00.280662Z"
+     }
+    }
+   ],
+   "messages": [
+    {
+     "id": 17,
+     "topic_id": 2,
+     "role": "learner",
+     "content": "Explain this in simple words.",
+     "details": null,
+     "created_at": "2026-12-13T18:27:25.925174Z"
+    },
+    {
+     "id": 18,
+     "topic_id": 2,
+     "role": "tutor",
+     "content": "Guests can check in from 3 p.m.\nRooms must be empty by 10 a.m.\nQuiet time starts at 10 p.m.\nand ends at 7 a.m.\nEvery guest gets one towel, and a second towel costs ₹60.\nThe kitchen closes at 9 p.m.\nHostel rules are simple. You can check in from 3 p.m. Rooms must be empty by 10 a.m. Quiet time is from 10 p.m. to 7 a.m. No noise then. Kitchen closes at 9 p.m. Each guest gets one towel. A second towel costs ₹60. Follow these rules to stay safe and happy.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_simple",
+      "points": [
+       {
+        "quote": "Guests can check in from 3 p.m",
+        "title": "Hostel rules",
+        "section": null,
+        "statement": "Guests can check in from 3 p.m.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "Rooms must be empty by 10 a.m",
+        "title": "Hostel rules",
+        "section": null,
+        "statement": "Rooms must be empty by 10 a.m.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "Quiet time starts at 10 p.m",
+        "title": "Hostel rules",
+        "section": null,
+        "statement": "Quiet time starts at 10 p.m.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "and ends at 7 a.m",
+        "title": "Hostel rules",
+        "section": null,
+        "statement": "and ends at 7 a.m.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "Every guest gets one towel, and a second towel costs ₹60",
+        "title": "Hostel rules",
+        "section": null,
+        "statement": "Every guest gets one towel, and a second towel costs ₹60.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "The kitchen closes at 9 p.m",
+        "title": "Hostel rules",
+        "section": null,
+        "statement": "The kitchen closes at 9 p.m.",
+        "document_id": 3,
+        "page_number": 1
+       }
+      ],
+      "general": "Hostel rules are simple. You can check in from 3 p.m. Rooms must be empty by 10 a.m. Quiet time is from 10 p.m. to 7 a.m. No noise then. Kitchen closes at 9 p.m. Each guest gets one towel. A second towel costs ₹60. Follow these rules to stay safe and happy.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T18:27:25.925174Z"
+    },
+    {
+     "id": 19,
+     "topic_id": 2,
+     "role": "learner",
+     "content": "Explain this in technical detail.",
+     "details": null,
+     "created_at": "2026-12-13T18:27:55.802980Z"
+    },
+    {
+     "id": 20,
+     "topic_id": 2,
+     "role": "tutor",
+     "content": "Guests can check in from 3 p.m.\nRooms must be empty by 10 a.m.\nQuiet time starts at 10 p.m.\nand ends at 7 a.m.\nEvery guest gets one towel, and a second towel costs ₹60.\nThe kitchen closes at 9 p.m.\nHostel rules define operational guidelines for guests. 'Check-in time' (3 p.m.) is when guests can enter. 'Check-out time' (10 a.m.) means rooms must be empty by then. 'Quiet time' (10 p.m.–7 a.m.) is a period when noise is prohibited to ensure rest. 'Kitchen closure' (9 p.m.) means the kitchen stops serving food. 'Towel provision' means each guest gets one towel; a second costs ₹60. These terms ensure order, safety, and comfort. Technical terms: check-in, check-out, quiet time, kitchen closure, towel provision. Each term refers to a specific rule about access, room use, noise, food, and supplies.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_technical",
+      "points": [
+       {
+        "quote": "Guests can check in from 3 p.m",
+        "title": "Hostel rules",
+        "section": null,
+        "statement": "Guests can check in from 3 p.m.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "Rooms must be empty by 10 a.m",
+        "title": "Hostel rules",
+        "section": null,
+        "statement": "Rooms must be empty by 10 a.m.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "Quiet time starts at 10 p.m",
+        "title": "Hostel rules",
+        "section": null,
+        "statement": "Quiet time starts at 10 p.m.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "and ends at 7 a.m",
+        "title": "Hostel rules",
+        "section": null,
+        "statement": "and ends at 7 a.m.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "Every guest gets one towel, and a second towel costs ₹60",
+        "title": "Hostel rules",
+        "section": null,
+        "statement": "Every guest gets one towel, and a second towel costs ₹60.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "The kitchen closes at 9 p.m",
+        "title": "Hostel rules",
+        "section": null,
+        "statement": "The kitchen closes at 9 p.m.",
+        "document_id": 3,
+        "page_number": 1
+       }
+      ],
+      "general": "Hostel rules define operational guidelines for guests. 'Check-in time' (3 p.m.) is when guests can enter. 'Check-out time' (10 a.m.) means rooms must be empty by then. 'Quiet time' (10 p.m.–7 a.m.) is a period when noise is prohibited to ensure rest. 'Kitchen closure' (9 p.m.) means the kitchen stops serving food. 'Towel provision' means each guest gets one towel; a second costs ₹60. These terms ensure order, safety, and comfort. Technical terms: check-in, check-out, quiet time, kitchen closure, towel provision. Each term refers to a specific rule about access, room use, noise, food, and supplies.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T18:27:55.802980Z"
+    },
+    {
+     "id": 21,
+     "topic_id": 2,
+     "role": "learner",
+     "content": "Give me a practical example.",
+     "details": null,
+     "created_at": "2026-12-13T18:28:23.801139Z"
+    },
+    {
+     "id": 22,
+     "topic_id": 2,
+     "role": "tutor",
+     "content": "Guests can check in from 3 p.m.\nRooms must be empty by 10 a.m.\nQuiet time starts at 10 p.m.\nImagine a library. Books must be returned by 5 p.m. (like rooms empty by 10 a.m.). Quiet time from 10 p.m. to 7 a.m. means no talking—like in a hostel. The kitchen closes at 9 p.m., like a library closing early. This shows how rules help maintain order and ensure everyone has space and peace.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "example",
+      "points": [
+       {
+        "quote": "Guests can check in from 3 p.m",
+        "title": "Hostel rules",
+        "section": null,
+        "statement": "Guests can check in from 3 p.m.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "Rooms must be empty by 10 a.m",
+        "title": "Hostel rules",
+        "section": null,
+        "statement": "Rooms must be empty by 10 a.m.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "Quiet time starts at 10 p.m",
+        "title": "Hostel rules",
+        "section": null,
+        "statement": "Quiet time starts at 10 p.m.",
+        "document_id": 3,
+        "page_number": 1
+       }
+      ],
+      "general": "Imagine a library. Books must be returned by 5 p.m. (like rooms empty by 10 a.m.). Quiet time from 10 p.m. to 7 a.m. means no talking—like in a hostel. The kitchen closes at 9 p.m., like a library closing early. This shows how rules help maintain order and ensure everyone has space and peace.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T18:28:23.801139Z"
+    },
+    {
+     "id": 23,
+     "topic_id": 2,
+     "role": "learner",
+     "content": "Give me an exercise.",
+     "details": null,
+     "created_at": "2026-12-13T18:28:54.705054Z"
+    },
+    {
+     "id": 24,
+     "topic_id": 2,
+     "role": "tutor",
+     "content": "Guests can check in from 3 p.m.\nRooms must be empty by 10 a.m.\nQuiet time starts at 10 p.m.\nImagine you are a guest at a hostel. You arrive on a weekday. Write a short daily schedule showing when you check in, when you must leave your room, when quiet time starts, and when the kitchen closes. Use the hostel rules you have learned.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "exercise",
+      "points": [
+       {
+        "quote": "Guests can check in from 3 p.m",
+        "title": "Hostel rules",
+        "section": null,
+        "statement": "Guests can check in from 3 p.m.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "Rooms must be empty by 10 a.m",
+        "title": "Hostel rules",
+        "section": null,
+        "statement": "Rooms must be empty by 10 a.m.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "Quiet time starts at 10 p.m",
+        "title": "Hostel rules",
+        "section": null,
+        "statement": "Quiet time starts at 10 p.m.",
+        "document_id": 3,
+        "page_number": 1
+       }
+      ],
+      "general": null,
+      "skipped": 0,
+      "exercise": "Imagine you are a guest at a hostel. You arrive on a weekday. Write a short daily schedule showing when you check in, when you must leave your room, when quiet time starts, and when the kitchen closes. Use the hostel rules you have learned.",
+      "sample_answer": "I check in at 3 p.m. when I arrive. I leave my room by 10 a.m. the next day so the room is ready for others. From 10 p.m. to 7 a.m., it is quiet time — I don’t talk or make noise. The kitchen closes at 9 p.m., so I don’t use it after that time.",
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T18:28:54.705054Z"
+    },
+    {
+     "id": 25,
+     "topic_id": 2,
+     "role": "learner",
+     "content": "What does a second towel cost?",
+     "details": null,
+     "created_at": "2026-12-13T18:29:02.261721Z"
+    },
+    {
+     "id": 26,
+     "topic_id": 2,
+     "role": "tutor",
+     "content": "A second towel costs ₹60.",
+     "details": {
+      "label": null,
+      "action": "ask",
+      "points": [
+       {
+        "quote": "Every guest gets one towel, and a second towel costs ₹60",
+        "title": "Hostel rules",
+        "section": null,
+        "statement": "A second towel costs ₹60.",
+        "document_id": 3,
+        "page_number": 1
+       }
+      ],
+      "general": null,
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T18:29:02.261721Z"
+    },
+    {
+     "id": 27,
+     "topic_id": 2,
+     "role": "learner",
+     "content": "Can you say that in other words?",
+     "details": null,
+     "created_at": "2026-12-13T18:29:15.121678Z"
+    },
+    {
+     "id": 28,
+     "topic_id": 2,
+     "role": "tutor",
+     "content": "A second towel costs ₹60.\nSure! A second towel costs ₹60. That means if you need one more towel after the first, it will be ₹60.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "ask",
+      "points": [
+       {
+        "quote": "Every guest gets one towel, and a second towel costs ₹60",
+        "title": "Hostel rules",
+        "section": null,
+        "statement": "A second towel costs ₹60.",
+        "document_id": 3,
+        "page_number": 1
+       }
+      ],
+      "general": "Sure! A second towel costs ₹60. That means if you need one more towel after the first, it will be ₹60.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T18:29:15.121678Z"
+    },
+    {
+     "id": 29,
+     "topic_id": 2,
+     "role": "learner",
+     "content": "What is my room number?",
+     "details": null,
+     "created_at": "2026-12-13T18:29:21.480973Z"
+    },
+    {
+     "id": 30,
+     "topic_id": 2,
+     "role": "tutor",
+     "content": "Your documents do not answer this.",
+     "details": {
+      "label": null,
+      "action": "ask",
+      "points": [],
+      "general": null,
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": true
+     },
+     "created_at": "2026-12-13T18:29:21.480973Z"
+    },
+    {
+     "id": 31,
+     "topic_id": 2,
+     "role": "learner",
+     "content": "Explain my wrong answer. If a child is under six, what happens to their stay cost?",
+     "details": null,
+     "created_at": "2026-12-13T18:29:28.851863Z"
+    },
+    {
+     "id": 32,
+     "topic_id": 2,
+     "role": "tutor",
+     "content": "The right answer is: Stays free in the bed of a parent\nThe learner's answer is wrong because it says only a discount on meals, but the document states that children under six stay free in the bed of a parent, which means no cost at all for the stay, not just meals. The right answer is correct because it matches the document exactly — the child stays free in the bed of a parent, meaning no cost for the stay. The learner misunderstood the full benefit described in the rule.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_mistake",
+      "points": [
+       {
+        "quote": "Children under six stay free in the bed of a parent.",
+        "title": "Hostel rules",
+        "section": null,
+        "statement": "The right answer is: Stays free in the bed of a parent",
+        "document_id": 3,
+        "page_number": 2
+       }
+      ],
+      "general": "The learner's answer is wrong because it says only a discount on meals, but the document states that children under six stay free in the bed of a parent, which means no cost at all for the stay, not just meals. The right answer is correct because it matches the document exactly — the child stays free in the bed of a parent, meaning no cost for the stay. The learner misunderstood the full benefit described in the rule.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T18:29:28.851863Z"
+    }
+   ]
+  },
+  "मिट्टी": {
+   "quizzes": [
+    {
+     "asked": {
+      "question_count": 4,
+      "difficulty": "medium",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 4,
+      "asked": 4,
+      "no_code": false,
+      "removed": 0,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 80.8
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "easy",
+      "kinds": [
+       "true_false"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 0,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 28.4
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "medium",
+      "kinds": [
+       "short_answer"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 0,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 25.7
+    },
+    {
+     "asked": {
+      "question_count": 2,
+      "difficulty": "hard",
+      "kinds": [
+       "scenario"
+      ]
+     },
+     "status": "failed",
+     "result": null,
+     "error": "Local AI made no question that passed the checks. Try other types, or a basic quiz.",
+     "seconds": 211.2
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "hard",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 0,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 49.4
+    }
+   ],
+   "tutor": [
+    {
+     "asked": {
+      "action": "explain_simple"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 34
+     },
+     "error": null,
+     "seconds": 38.9
+    },
+    {
+     "asked": {
+      "action": "explain_technical"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 36
+     },
+     "error": null,
+     "seconds": 49.5
+    },
+    {
+     "asked": {
+      "action": "example"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 38
+     },
+     "error": null,
+     "seconds": 43.7
+    },
+    {
+     "asked": {
+      "action": "exercise"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 40
+     },
+     "error": null,
+     "seconds": 58.9
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "अपरदन क्या है?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 42
+     },
+     "error": null,
+     "seconds": 13.8
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "Can you say that in other words?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 44
+     },
+     "error": null,
+     "seconds": 27.2
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "ताजमहल किस शहर में है?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 46
+     },
+     "error": null,
+     "seconds": 20.1
+    },
+    {
+     "asked": {
+      "action": "explain_mistake",
+      "question_id": 41
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 48
+     },
+     "error": null,
+     "seconds": 15.1
+    }
+   ],
+   "questions": [
+    {
+     "id": 41,
+     "topic_id": 3,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "एक खेत की ऊपरी मिट्टी को बहा लेने वाली विधि किसके कारण होती है?",
+     "options": [
+      "दाल के बीज के कारण",
+      "पानी के बहाव के कारण",
+      "मिट्टी की गहराई के कारण",
+      "तेज हवा और बहता पानी के कारण"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T18:36:04.261024Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 31,
+      "question_id": 41,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"तेज हवा और बहता पानी ऊपरी मिट्टी को बहा ले जाते हैं। इस क्रिया को अपरदन कहते हैं।\"",
+      "quote": "तेज हवा और बहता पानी ऊपरी मिट्टी को बहा ले जाते हैं। इस क्रिया को अपरदन कहते हैं।",
+      "document_id": 4,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T18:36:04.772303Z"
+     }
+    },
+    {
+     "id": 42,
+     "topic_id": 3,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "किस विधि से ढलान पर खेत में अपरदन कम होता है?",
+     "options": [
+      "सीढ़ीदार खेत बनाने से",
+      "पानी के बहाव को बंद करने से",
+      "मिट्टी के बारे में जानकारी देने से",
+      "खेत के ऊपरी हिस्से को बढ़ाने से"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T18:36:04.261024Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 32,
+      "question_id": 42,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"ढलान पर सीढ़ीदार खेत बनाने से अपरदन कम होता है।\"",
+      "quote": "ढलान पर सीढ़ीदार खेत बनाने से अपरदन कम होता है।",
+      "document_id": 4,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T18:36:04.787362Z"
+     }
+    },
+    {
+     "id": 43,
+     "topic_id": 3,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "किस फसल द्वारा मिट्टी में नाइट्रोजन बढ़ाया जा सकता है?",
+     "options": [
+      "चावल की फसल",
+      "पानी के बारे में जानकारी",
+      "गेहूं की फसल",
+      "दाल की फसलें"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T18:36:04.261024Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 33,
+      "question_id": 43,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"दाल की फसलें मिट्टी में नाइट्रोजन बढ़ाती हैं।\"",
+      "quote": "दाल की फसलें मिट्टी में नाइट्रोजन बढ़ाती हैं।",
+      "document_id": 4,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T18:36:04.801621Z"
+     }
+    },
+    {
+     "id": 38,
+     "topic_id": 3,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "फसल कई बार उगाने से मिट्टी क्या हो जाती है?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T18:31:43.835465Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 34,
+      "question_id": 38,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "कमजोर",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"एक ही फसल बार-बार उगाने से मिट्टी कमजोर हो जाती है।\"",
+      "quote": "एक ही फसल बार-बार उगाने से मिट्टी कमजोर हो जाती है।",
+      "document_id": 4,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T18:36:04.815440Z"
+     }
+    },
+    {
+     "id": 39,
+     "topic_id": 3,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "मिट्टी की जाँच कितने साल में कराई जाती है?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T18:31:43.835465Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 35,
+      "question_id": 39,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "हर तीन",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"मिट्टी की जाँच हर तीन साल में करानी चाहिए।\"",
+      "quote": "मिट्टी की जाँच हर तीन साल में करानी चाहिए।",
+      "document_id": 4,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T18:36:04.829990Z"
+     }
+    },
+    {
+     "id": 40,
+     "topic_id": 3,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "केंचुए मिट्टी को क्या बनाते हैं?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T18:31:43.835465Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 36,
+      "question_id": 40,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "भुरभुरा",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"केंचुए मिट्टी को भुरभुरा बनाते हैं।\"",
+      "quote": "केंचुए मिट्टी को भुरभुरा बनाते हैं।",
+      "document_id": 4,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T18:36:04.844270Z"
+     }
+    },
+    {
+     "id": 35,
+     "topic_id": 3,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "दोमट मिट्टी खेती के लिए सबसे अच्छी मानी जाती है।",
+     "options": [
+      "सही",
+      "गलत"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T18:31:17.874733Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 37,
+      "question_id": 35,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"दोमट मिट्टी खेती के लिए सबसे अच्छी मानी जाती है।\"",
+      "quote": "दोमट मिट्टी खेती के लिए सबसे अच्छी मानी जाती है।",
+      "document_id": 4,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T18:36:04.859492Z"
+     }
+    },
+    {
+     "id": 36,
+     "topic_id": 3,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "गोबर की खाद पेड़ की उपजाऊ शक्ति बढ़ाती है।",
+     "options": [
+      "सही",
+      "गलत"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T18:31:17.874733Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 38,
+      "question_id": 36,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"गोबर की खाद मिट्टी की उपजाऊ शक्ति बढ़ाती है।\"",
+      "quote": "गोबर की खाद मिट्टी की उपजाऊ शक्ति बढ़ाती है।",
+      "document_id": 4,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T18:36:04.873755Z"
+     }
+    },
+    {
+     "id": 37,
+     "topic_id": 3,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "पेड़ों की जड़ें मिट्टी को पकड़कर रखती हैं।",
+     "options": [
+      "सही",
+      "गलत"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T18:31:17.874733Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 39,
+      "question_id": 37,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"पेड़ों की जड़ें मिट्टी को पकड़कर रखती हैं।\"",
+      "quote": "पेड़ों की जड़ें मिट्टी को पकड़कर रखती हैं।",
+      "document_id": 4,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T18:36:04.888335Z"
+     }
+    },
+    {
+     "id": 31,
+     "topic_id": 3,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "मिट्टी कैसे बनती है?",
+     "options": [
+      "चट्टानों के टूटने से",
+      "पानी के उबलने से",
+      "हवा के चलने से",
+      "पौधों के बढ़ने से"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T18:30:49.561593Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 40,
+      "question_id": 31,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"मिट्टी चट्टानों के टूटने से बनती है।\"",
+      "quote": "मिट्टी चट्टानों के टूटने से बनती है।",
+      "document_id": 4,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T18:36:04.903232Z"
+     }
+    },
+    {
+     "id": 32,
+     "topic_id": 3,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "एक सेंटीमीटर मिट्टी के बनने में कितना समय लगता है?",
+     "options": [
+      "कुछ दिन",
+      "सैकड़ों साल",
+      "एक साल",
+      "कुछ हफ्ते"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T18:30:49.561593Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 41,
+      "question_id": 32,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "मिट्टी बनने में लंबा समय लगता है, जो सैकड़ों साल तक हो सकता है।",
+      "quote": "एक सेंटीमीटर मिट्टी बनने में सैकड़ों साल लगते हैं।",
+      "document_id": 4,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T18:36:04.917733Z"
+     }
+    },
+    {
+     "id": 33,
+     "topic_id": 3,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "रेतीली मिट्टी में पानी कैसे निकलता है?",
+     "options": [
+      "सामान्य तरीके से निकलता है",
+      "जल्दी निकल जाता है",
+      "कम निकलता है",
+      "जल्दी रहता है"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T18:30:49.561593Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 42,
+      "question_id": 33,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"रेतीली मिट्टी में पानी जल्दी निकल जाता है।\"",
+      "quote": "रेतीली मिट्टी में पानी जल्दी निकल जाता है।",
+      "document_id": 4,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T18:36:04.931877Z"
+     }
+    },
+    {
+     "id": 34,
+     "topic_id": 3,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "किस प्रकार की मिट्टी पानी को लंबे समय तक रोकती है?",
+     "options": [
+      "गहरी",
+      "दोमट",
+      "चिकनी",
+      "खुली"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T18:30:49.561593Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 43,
+      "question_id": 34,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"चिकनी मिट्टी पानी को देर तक रोकती है।\"",
+      "quote": "चिकनी मिट्टी पानी को देर तक रोकती है।",
+      "document_id": 4,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T18:36:04.946252Z"
+     }
+    }
+   ],
+   "messages": [
+    {
+     "id": 33,
+     "topic_id": 3,
+     "role": "learner",
+     "content": "Explain this in simple words.",
+     "details": null,
+     "created_at": "2026-12-13T18:36:43.547070Z"
+    },
+    {
+     "id": 34,
+     "topic_id": 3,
+     "role": "tutor",
+     "content": "मिट्टी चट्टानों के टूटने से बनती है।\nएक सेंटीमीटर मिट्टी बनने में सैकड़ों साल लगते हैं।\nरेतीली मिट्टी में पानी जल्दी निकल जाता है।\nचिकनी मिट्टी पानी को देर तक रोकती है।\nतेज हवा और बहता पानी ऊपरी मिट्टी को बहा ले जाते हैं।\nमिट्टी चट्टानों से बनती है। इसके बनने में हजारों साल लगते हैं। रेतीली मिट्टी पानी को जल्दी निकाल देती है। चिकनी मिट्टी पानी को देर तक रोकती है। तेज हवा और पानी ऊपरी मिट्टी को ले जाते हैं।",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_simple",
+      "points": [
+       {
+        "quote": "मिट्टी चट्टानों के टूटने से बनती है।",
+        "title": "मिट्टी",
+        "section": null,
+        "statement": "मिट्टी चट्टानों के टूटने से बनती है।",
+        "document_id": 4,
+        "page_number": 1
+       },
+       {
+        "quote": "एक सेंटीमीटर मिट्टी बनने में सैकड़ों साल लगते हैं।",
+        "title": "मिट्टी",
+        "section": null,
+        "statement": "एक सेंटीमीटर मिट्टी बनने में सैकड़ों साल लगते हैं।",
+        "document_id": 4,
+        "page_number": 1
+       },
+       {
+        "quote": "रेतीली मिट्टी में पानी जल्दी निकल जाता है।",
+        "title": "मिट्टी",
+        "section": null,
+        "statement": "रेतीली मिट्टी में पानी जल्दी निकल जाता है।",
+        "document_id": 4,
+        "page_number": 1
+       },
+       {
+        "quote": "चिकनी मिट्टी पानी को देर तक रोकती है।",
+        "title": "मिट्टी",
+        "section": null,
+        "statement": "चिकनी मिट्टी पानी को देर तक रोकती है।",
+        "document_id": 4,
+        "page_number": 1
+       },
+       {
+        "quote": "तेज हवा और बहता पानी ऊपरी मिट्टी को बहा ले जाते हैं।",
+        "title": "मिट्टी",
+        "section": null,
+        "statement": "तेज हवा और बहता पानी ऊपरी मिट्टी को बहा ले जाते हैं।",
+        "document_id": 4,
+        "page_number": 2
+       }
+      ],
+      "general": "मिट्टी चट्टानों से बनती है। इसके बनने में हजारों साल लगते हैं। रेतीली मिट्टी पानी को जल्दी निकाल देती है। चिकनी मिट्टी पानी को देर तक रोकती है। तेज हवा और पानी ऊपरी मिट्टी को ले जाते हैं।",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T18:36:43.547070Z"
+    },
+    {
+     "id": 35,
+     "topic_id": 3,
+     "role": "learner",
+     "content": "Explain this in technical detail.",
+     "details": null,
+     "created_at": "2026-12-13T18:37:33.131849Z"
+    },
+    {
+     "id": 36,
+     "topic_id": 3,
+     "role": "tutor",
+     "content": "मिट्टी चट्टानों के टूटने से बनती है।\nएक सेंटीमीटर मिट्टी बनने में सैकड़ों साल लगते हैं।\nरेतीली मिट्टी में पानी जल्दी निकल जाता है।\nचिकनी मिट्टी पानी को देर तक रोकती है।\nतेज हवा और बहता पानी ऊपरी मिट्टी को बहा ले जाते हैं।\nमिट्टी, चट्टानों के टूटने से बनती है। इस प्रक्रिया को 'विघटन' कहते हैं। एक सेंटीमीटर मिट्टी बनने में सैकड़ों साल लगते हैं। रेतीली मिट्टी में पानी जल्दी निकल जाता है, जिसे 'पानी के अवशोषण' कहते हैं। चिकनी मिट्टी पानी को देर तक रोकती है, क्योंकि इसमें अधिक अवशोषण होता है। तेज हवा और बहता पानी ऊपरी मिट्टी को बहा ले जाते हैं, जिसे 'मिट्टी का उत्सर्जन' कहते हैं। इन सभी घटनाओं से मिट्टी का निर्माण और गुण निर्धारित होता है।",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_technical",
+      "points": [
+       {
+        "quote": "मिट्टी चट्टानों के टूटने से बनती है।",
+        "title": "मिट्टी",
+        "section": null,
+        "statement": "मिट्टी चट्टानों के टूटने से बनती है।",
+        "document_id": 4,
+        "page_number": 1
+       },
+       {
+        "quote": "एक सेंटीमीटर मिट्टी बनने में सैकड़ों साल लगते हैं।",
+        "title": "मिट्टी",
+        "section": null,
+        "statement": "एक सेंटीमीटर मिट्टी बनने में सैकड़ों साल लगते हैं।",
+        "document_id": 4,
+        "page_number": 1
+       },
+       {
+        "quote": "रेतीली मिट्टी में पानी जल्दी निकल जाता है।",
+        "title": "मिट्टी",
+        "section": null,
+        "statement": "रेतीली मिट्टी में पानी जल्दी निकल जाता है।",
+        "document_id": 4,
+        "page_number": 1
+       },
+       {
+        "quote": "चिकनी मिट्टी पानी को देर तक रोकती है।",
+        "title": "मिट्टी",
+        "section": null,
+        "statement": "चिकनी मिट्टी पानी को देर तक रोकती है।",
+        "document_id": 4,
+        "page_number": 1
+       },
+       {
+        "quote": "तेज हवा और बहता पानी ऊपरी मिट्टी को बहा ले जाते हैं।",
+        "title": "मिट्टी",
+        "section": null,
+        "statement": "तेज हवा और बहता पानी ऊपरी मिट्टी को बहा ले जाते हैं।",
+        "document_id": 4,
+        "page_number": 2
+       }
+      ],
+      "general": "मिट्टी, चट्टानों के टूटने से बनती है। इस प्रक्रिया को 'विघटन' कहते हैं। एक सेंटीमीटर मिट्टी बनने में सैकड़ों साल लगते हैं। रेतीली मिट्टी में पानी जल्दी निकल जाता है, जिसे 'पानी के अवशोषण' कहते हैं। चिकनी मिट्टी पानी को देर तक रोकती है, क्योंकि इसमें अधिक अवशोषण होता है। तेज हवा और बहता पानी ऊपरी मिट्टी को बहा ले जाते हैं, जिसे 'मिट्टी का उत्सर्जन' कहते हैं। इन सभी घटनाओं से मिट्टी का निर्माण और गुण निर्धारित होता है।",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T18:37:33.131849Z"
+    },
+    {
+     "id": 37,
+     "topic_id": 3,
+     "role": "learner",
+     "content": "Give me a practical example.",
+     "details": null,
+     "created_at": "2026-12-13T18:38:16.840859Z"
+    },
+    {
+     "id": 38,
+     "topic_id": 3,
+     "role": "tutor",
+     "content": "मिट्टी चट्टानों के टूटने से बनती है।\nएक सेंटीमीटर मिट्टी बनने में सैकड़ों साल लगते हैं।\nरेतीली मिट्टी में पानी जल्दी निकल जाता है।\nजब हम बारिश के बाद खेत में गिरते पानी को रोकना चाहते हैं, तो चिकनी मिट्टी का उपयोग करते हैं। यह मिट्टी पानी को देर तक रोकती है और खेत में पानी की बचत करती है। इस तरह, मिट्टी की गुणवत्ता खेती में पानी के उपयोग को बढ़ावा देती है।",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "example",
+      "points": [
+       {
+        "quote": "मिट्टी चट्टानों के टूटने से बनती है।",
+        "title": "मिट्टी",
+        "section": null,
+        "statement": "मिट्टी चट्टानों के टूटने से बनती है।",
+        "document_id": 4,
+        "page_number": 1
+       },
+       {
+        "quote": "एक सेंटीमीटर मिट्टी बनने में सैकड़ों साल लगते हैं।",
+        "title": "मिट्टी",
+        "section": null,
+        "statement": "एक सेंटीमीटर मिट्टी बनने में सैकड़ों साल लगते हैं।",
+        "document_id": 4,
+        "page_number": 1
+       },
+       {
+        "quote": "रेतीली मिट्टी में पानी जल्दी निकल जाता है।",
+        "title": "मिट्टी",
+        "section": null,
+        "statement": "रेतीली मिट्टी में पानी जल्दी निकल जाता है।",
+        "document_id": 4,
+        "page_number": 1
+       }
+      ],
+      "general": "जब हम बारिश के बाद खेत में गिरते पानी को रोकना चाहते हैं, तो चिकनी मिट्टी का उपयोग करते हैं। यह मिट्टी पानी को देर तक रोकती है और खेत में पानी की बचत करती है। इस तरह, मिट्टी की गुणवत्ता खेती में पानी के उपयोग को बढ़ावा देती है।",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T18:38:16.840859Z"
+    },
+    {
+     "id": 39,
+     "topic_id": 3,
+     "role": "learner",
+     "content": "Give me an exercise.",
+     "details": null,
+     "created_at": "2026-12-13T18:39:15.600489Z"
+    },
+    {
+     "id": 40,
+     "topic_id": 3,
+     "role": "tutor",
+     "content": "मिट्टी चट्टानों के टूटने से बनती है।\nएक सेंटीमीटर मिट्टी बनने में सैकड़ों साल लगते हैं।\nरेतीली मिट्टी में पानी जल्दी निकल जाता है।\nएक खेत में बारिश के बाद पानी बह जाता है। इसके लिए आप अपने खेत के नीचे चिकनी मिट्टी या रेतीली मिट्टी का उपयोग कर सकते हैं। इस बात को समझाएं कि कौन-सी मिट्टी खेत में पानी को रोकेगी और क्यों?",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "exercise",
+      "points": [
+       {
+        "quote": "मिट्टी चट्टानों के टूटने से बनती है।",
+        "title": "मिट्टी",
+        "section": null,
+        "statement": "मिट्टी चट्टानों के टूटने से बनती है।",
+        "document_id": 4,
+        "page_number": 1
+       },
+       {
+        "quote": "एक सेंटीमीटर मिट्टी बनने में सैकड़ों साल लगते हैं।",
+        "title": "मिट्टी",
+        "section": null,
+        "statement": "एक सेंटीमीटर मिट्टी बनने में सैकड़ों साल लगते हैं।",
+        "document_id": 4,
+        "page_number": 1
+       },
+       {
+        "quote": "रेतीली मिट्टी में पानी जल्दी निकल जाता है।",
+        "title": "मिट्टी",
+        "section": null,
+        "statement": "रेतीली मिट्टी में पानी जल्दी निकल जाता है।",
+        "document_id": 4,
+        "page_number": 1
+       }
+      ],
+      "general": null,
+      "skipped": 0,
+      "exercise": "एक खेत में बारिश के बाद पानी बह जाता है। इसके लिए आप अपने खेत के नीचे चिकनी मिट्टी या रेतीली मिट्टी का उपयोग कर सकते हैं। इस बात को समझाएं कि कौन-सी मिट्टी खेत में पानी को रोकेगी और क्यों?",
+      "sample_answer": "चिकनी मिट्टी खेत में पानी को रोकेगी क्योंकि यह पानी को देर तक रोकती है। जब बारिश होती है, तो चिकनी मिट्टी पानी को खेत में बचाती है और इससे खेत के पौधों को पानी मिलता है। रेतीली मिट्टी में पानी जल्दी निकल जाता है, इसलिए इसका उपयोग खेत में पानी के बचाव के लिए नहीं किया जा सकता है।",
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T18:39:15.600489Z"
+    },
+    {
+     "id": 41,
+     "topic_id": 3,
+     "role": "learner",
+     "content": "अपरदन क्या है?",
+     "details": null,
+     "created_at": "2026-12-13T18:39:29.729512Z"
+    },
+    {
+     "id": 42,
+     "topic_id": 3,
+     "role": "tutor",
+     "content": "तेज हवा और बहता पानी ऊपरी मिट्टी को बहा ले जाते हैं।\nइस क्रिया को अपरदन कहते हैं।",
+     "details": {
+      "label": null,
+      "action": "ask",
+      "points": [
+       {
+        "quote": "तेज हवा और बहता पानी ऊपरी मिट्टी को बहा ले जाते हैं।",
+        "title": "मिट्टी",
+        "section": null,
+        "statement": "तेज हवा और बहता पानी ऊपरी मिट्टी को बहा ले जाते हैं।",
+        "document_id": 4,
+        "page_number": 2
+       },
+       {
+        "quote": "इस क्रिया को अपरदन कहते हैं।",
+        "title": "मिट्टी",
+        "section": null,
+        "statement": "इस क्रिया को अपरदन कहते हैं।",
+        "document_id": 4,
+        "page_number": 2
+       }
+      ],
+      "general": null,
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T18:39:29.729512Z"
+    },
+    {
+     "id": 43,
+     "topic_id": 3,
+     "role": "learner",
+     "content": "Can you say that in other words?",
+     "details": null,
+     "created_at": "2026-12-13T18:39:56.643253Z"
+    },
+    {
+     "id": 44,
+     "topic_id": 3,
+     "role": "tutor",
+     "content": "तेज हवा और बहता पानी ऊपरी मिट्टी को बहा ले जाते हैं।\nइस क्रिया को अपरदन कहते हैं।\nहां, अपरदन का मतलब है कि तेज हवा या बहता पानी खेत की ऊपरी मिट्टी को उठा लेते हैं और इसे बाहर ले जाते हैं। इससे मिट्टी का भाग गायब हो जाता है और खेत की उपज खतरे में पड़ सकती है।",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "ask",
+      "points": [
+       {
+        "quote": "तेज हवा और बहता पानी ऊपरी मिट्टी को बहा ले जाते हैं।",
+        "title": "मिट्टी",
+        "section": null,
+        "statement": "तेज हवा और बहता पानी ऊपरी मिट्टी को बहा ले जाते हैं।",
+        "document_id": 4,
+        "page_number": 2
+       },
+       {
+        "quote": "इस क्रिया को अपरदन कहते हैं।",
+        "title": "मिट्टी",
+        "section": null,
+        "statement": "इस क्रिया को अपरदन कहते हैं।",
+        "document_id": 4,
+        "page_number": 2
+       }
+      ],
+      "general": "हां, अपरदन का मतलब है कि तेज हवा या बहता पानी खेत की ऊपरी मिट्टी को उठा लेते हैं और इसे बाहर ले जाते हैं। इससे मिट्टी का भाग गायब हो जाता है और खेत की उपज खतरे में पड़ सकती है।",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T18:39:56.643253Z"
+    },
+    {
+     "id": 45,
+     "topic_id": 3,
+     "role": "learner",
+     "content": "ताजमहल किस शहर में है?",
+     "details": null,
+     "created_at": "2026-12-13T18:40:16.948374Z"
+    },
+    {
+     "id": 46,
+     "topic_id": 3,
+     "role": "tutor",
+     "content": "Your documents do not answer this.\nताजमहल अहमदाबाद में नहीं, यह दिल्ली में है।",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "ask",
+      "points": [],
+      "general": "ताजमहल अहमदाबाद में नहीं, यह दिल्ली में है।",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": true
+     },
+     "created_at": "2026-12-13T18:40:16.948374Z"
+    },
+    {
+     "id": 47,
+     "topic_id": 3,
+     "role": "learner",
+     "content": "Explain my wrong answer. एक खेत की ऊपरी मिट्टी को बहा लेने वाली विधि किसके कारण होती है?",
+     "details": null,
+     "created_at": "2026-12-13T18:40:32.143221Z"
+    },
+    {
+     "id": 48,
+     "topic_id": 3,
+     "role": "tutor",
+     "content": "The right answer is: तेज हवा और बहता पानी के कारण\nदाल के बीज के कारण मिट्टी बह जाती है नहीं। खेत की ऊपरी मिट्टी बहने के लिए तेज हवा और बहता पानी की जरूरत होती है। यह विधि अपरदन कहलाती है जो प्रकृति के द्वारा होता है। दाल के बीज बिना पानी या हवा के मिट्टी को नहीं बहा सकते हैं।",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_mistake",
+      "points": [
+       {
+        "quote": "तेज हवा और बहता पानी ऊपरी मिट्टी को बहा ले जाते हैं। इस क्रिया को अपरदन कहते हैं।",
+        "title": "मिट्टी",
+        "section": null,
+        "statement": "The right answer is: तेज हवा और बहता पानी के कारण",
+        "document_id": 4,
+        "page_number": 2
+       }
+      ],
+      "general": "दाल के बीज के कारण मिट्टी बह जाती है नहीं। खेत की ऊपरी मिट्टी बहने के लिए तेज हवा और बहता पानी की जरूरत होती है। यह विधि अपरदन कहलाती है जो प्रकृति के द्वारा होता है। दाल के बीज बिना पानी या हवा के मिट्टी को नहीं बहा सकते हैं।",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T18:40:32.143221Z"
+    }
+   ]
+  }
+ },
+ "plans": [
+  {
+   "asked": {
+    "request": "Teach me machine learning from beginner to intermediate in 45 days.",
+    "days": 45
+   },
+   "status": "succeeded",
+   "result": {
+    "label": "General knowledge, not checked",
+    "topics": [
+     {
+      "title": "Introduction to Machine Learning",
+      "document": null,
+      "topic_id": null,
+      "description": "Understand the basic concepts of machine learning, including supervised, unsupervised, and reinforcement learning. Learn the difference between machine learning"
+     },
+     {
+      "title": "Types of Machine Learning",
+      "document": null,
+      "topic_id": null,
+      "description": "Explore the three main types of machine learning: supervised, unsupervised, and reinforcement learning. Understand their applications and use cases."
+     },
+     {
+      "title": "Data Preprocessing",
+      "document": null,
+      "topic_id": null,
+      "description": null
+     },
+     {
+      "title": "Exploratory Data Analysis (EDA)",
+      "document": null,
+      "topic_id": null,
+      "description": "Master techniques for visualizing and understanding data distributions, correlations, and patterns using tools like histograms, scatter plots, and box plots."
+     },
+     {
+      "title": "Supervised Learning Basics",
+      "document": null,
+      "topic_id": null,
+      "description": "Learn the fundamentals of supervised learning, including regression and classification tasks. Understand the difference between them."
+     },
+     {
+      "title": "Linear Regression",
+      "document": null,
+      "topic_id": null,
+      "description": "Study linear regression models, including how to fit a line to data, interpret coefficients, and evaluate model performance using metrics like MSE and R²."
+     },
+     {
+      "title": "Logistic Regression",
+      "document": null,
+      "topic_id": null,
+      "description": "Learn how to apply logistic regression for binary classification problems. Understand the sigmoid function and probability outputs."
+     },
+     {
+      "title": "Evaluation Metrics",
+      "document": null,
+      "topic_id": null,
+      "description": "Learn key metrics for evaluating models: accuracy, precision, recall, F1-score, and confusion matrices. Understand when to use each metric."
+     },
+     {
+      "title": "Decision Trees",
+      "document": null,
+      "topic_id": null,
+      "description": "Study decision trees, including how they split data and make predictions. Learn about information gain and Gini impurity."
+     },
+     {
+      "title": "Ensemble Methods",
+      "document": null,
+      "topic_id": null,
+      "description": "Explore ensemble techniques like bagging and boosting. Learn how to combine multiple models to improve performance, such as Random Forest and Gradient Boosting."
+     },
+     {
+      "title": "Unsupervised Learning Basics",
+      "document": null,
+      "topic_id": null,
+      "description": "Understand the purpose of unsupervised learning, including clustering and dimensionality reduction. Learn about K-Means and PCA."
+     },
+     {
+      "title": "K-Means Clustering",
+      "document": null,
+      "topic_id": null,
+      "description": "Learn how to implement K-Means clustering to group similar data points. Understand initialization, convergence, and evaluation of clusters."
+     },
+     {
+      "title": "Principal Component Analysis (PCA)",
+      "document": null,
+      "topic_id": null,
+      "description": "Study PCA as a technique for reducing dimensionality while preserving variance. Learn how to visualize and interpret principal components."
+     },
+     {
+      "title": "Model Selection and Validation",
+      "document": null,
+      "topic_id": null,
+      "description": "Learn techniques like train-test split, cross-validation, and hyperparameter tuning. Understand how to avoid overfitting and select the best model."
+     },
+     {
+      "title": "Introduction to Neural Networks",
+      "document": null,
+      "topic_id": null,
+      "description": "Begin learning about neural networks, including layers, activation functions, forward propagation, and backpropagation. Focus on simple feedforward networks."
+     }
+    ]
+   },
+   "error": null,
+   "seconds": 36.5
+  },
+  {
+   "asked": {
+    "request": "Play simple songs on the guitar",
+    "days": 14
+   },
+   "status": "succeeded",
+   "result": {
+    "label": "General knowledge, not checked",
+    "topics": [
+     {
+      "title": "Guitar Basics",
+      "document": null,
+      "topic_id": null,
+      "description": "Learn the parts of a guitar, how to hold it properly, and how to tune it using a tuner or by ear."
+     },
+     {
+      "title": "Basic Chords",
+      "document": null,
+      "topic_id": null,
+      "description": "Master the most common guitar chords: C, G, D, A, and E, and learn how to transition between them."
+     },
+     {
+      "title": "Strumming Technique",
+      "document": null,
+      "topic_id": null,
+      "description": "Practice consistent strumming patterns using downstrokes and upstrokes to create a steady rhythm."
+     },
+     {
+      "title": "Simple Song Structure",
+      "document": null,
+      "topic_id": null,
+      "description": "Understand the basic structure of a song—verse, chorus, and bridge—and how to apply it to guitar playing."
+     },
+     {
+      "title": "Play a Simple Song",
+      "document": null,
+      "topic_id": null,
+      "description": "Apply chords and strumming to play a simple song like 'Twinkle Twinkle Little Star' or 'Happy Birthday' using only a few chords."
+     },
+     {
+      "title": "Practice Routine",
+      "document": null,
+      "topic_id": null,
+      "description": "Create a daily practice schedule that includes warm-ups, chord practice, strumming, and song playing to build consistency."
+     }
+    ]
+   },
+   "error": null,
+   "seconds": 15.5
+  },
+  {
+   "asked": {
+    "request": "मुझे 10 दिनों में हिंदी व्याकरण सिखाओ",
+    "days": 10
+   },
+   "status": "succeeded",
+   "result": {
+    "label": "General knowledge, not checked",
+    "topics": [
+     {
+      "title": "हिंदी के वर्णमाला और वर्ण के प्रकार",
+      "document": null,
+      "topic_id": null,
+      "description": "हिंदी वर्णमाला के वर्णों का अध्ययन, उनके वर्ग और उनके उपयोग के बारे में जानना, जैसे कि विषम और समान वर्ण"
+     },
+     {
+      "title": "संज्ञा, क्रिया, विशेषण और विशेषण के उदाहरण",
+      "document": null,
+      "topic_id": null,
+      "description": "हिंदी में भाषा के अवयवों को समझना, जैसे संज्ञा, क्रिया, विशेषण और उनके उदाहरणों के अनुसार उपयोग करना"
+     },
+     {
+      "title": "क्रिया के विभिन्न रूप",
+      "document": null,
+      "topic_id": null,
+      "description": "क्रिया के विभिन्न रूपों का अध्ययन, जैसे अव्यय, अनुप्रयोग, अव्यय और अनुप्रयोग के रूप"
+     },
+     {
+      "title": "विराम चिह्न और वाक्य संरचना",
+      "document": null,
+      "topic_id": null,
+      "description": "विराम चिह्नों का उपयोग और वाक्य की संरचना के बारे में जानना, जैसे कि वाक्य के अंत में विराम चिह्न का उपयोग"
+     },
+     {
+      "title": "वाक्य के अवयव और उनका उपयोग",
+      "document": null,
+      "topic_id": null,
+      "description": "वाक्य के अवयवों के बारे में जानना, जैसे कि विषम और समान वाक्य, उनके उपयोग और उनके उदाहरण"
+     }
+    ]
+   },
+   "error": null,
+   "seconds": 36.0
+  }
+ ]
+}

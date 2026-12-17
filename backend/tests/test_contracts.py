@@ -11,8 +11,8 @@ from app.models import Notification
 class ContractTests(unittest.TestCase):
     def test_models_openapi_and_migration_head(self):
         configure_mappers()
-        self.assertEqual(app.version, "0.15.0")
-        self.assertEqual(ScriptDirectory.from_config(Config("alembic.ini")).get_heads(), ["20261213_15"])
+        self.assertEqual(app.version, "0.18.0")
+        self.assertEqual(ScriptDirectory.from_config(Config("alembic.ini")).get_heads(), ["20261217_18"])
         self.assertEqual(
             {column.name for column in Notification.__table__.columns},
             {"id", "user_id", "kind", "module", "title", "message", "severity", "route", "is_read", "dedupe_key", "created_at", "read_at"},
@@ -79,6 +79,19 @@ class ContractTests(unittest.TestCase):
             ("delete", "/knowledge/collections/{collection_id}/documents/{document_id}"),
             ("get", "/knowledge/answers"), ("post", "/knowledge/answers"), ("delete", "/knowledge/answers/{answer_id}"),
             ("delete", "/knowledge/summaries/{summary_id}"),
+            ("delete", "/learn/topics/{topic_id}"), ("delete", "/learn/quiz/questions/{question_id}"),
+            ("patch", "/learn/quiz/attempts/{attempt_id}"), ("get", "/learn/goals/{goal_id}/results"),
+            ("get", "/learn/topics/{topic_id}/messages"), ("delete", "/learn/topics/{topic_id}/messages"),
+            ("get", "/learn/goals/{goal_id}/plan"), ("post", "/learn/goals/{goal_id}/plan"),
+            ("delete", "/learn/goals/{goal_id}/plan"), ("post", "/learn/goals/{goal_id}/plan/preview"),
+            ("get", "/learn/goals/{goal_id}/plan/change"), ("post", "/learn/goals/{goal_id}/plan/change"),
+            ("patch", "/learn/sessions/{session_id}"),
+            ("patch", "/money/transactions/{transaction_id}"), ("get", "/money/merchants"), ("delete", "/money/merchants/{merchant_id}"),
+            ("get", "/money/budgets"), ("put", "/money/budgets"), ("delete", "/money/budgets/{budget_id}"),
+            ("get", "/money/goals"), ("post", "/money/goals"), ("patch", "/money/goals/{goal_id}"), ("delete", "/money/goals/{goal_id}"),
+            ("get", "/money/findings"), ("put", "/money/repeated"), ("post", "/money/transactions/categories"),
+            ("post", "/ai/money/categories"), ("post", "/ai/money/ask"), ("post", "/ai/money/explain"),
+            ("post", "/ai/topics/{topic_id}/quiz"), ("post", "/ai/topics/{topic_id}/tutor"), ("post", "/ai/goals/{goal_id}/plan"),
         }
         missing = sorted((method, path) for method, path in operations if path not in paths or method not in paths[path])
         self.assertEqual(missing, [])

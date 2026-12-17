@@ -52,10 +52,14 @@ export function LocalAiPanel({ token }: { token: string }) {
       <p role="status"><strong>{status.message}</strong>{status.model && ` Model: ${status.model}.`}</p>
       <ul>
         <li>AI runs only on the computer that runs NEXUS. Nothing is sent to an outside AI company.</li>
-        <li>If you allow it, AI reads your saved documents to answer questions, write summaries, find details such as dates and amounts, and explain differences. It prepares search data from each document, now and when you add more.</li>
-        <li>Summaries and details that you ask for are saved in your account. Answers are saved only when you choose to keep one. You can delete all of them.</li>
-        <li>If you stop allowing it, running requests stop and the search data is deleted. Your documents, summaries, details and saved answers stay until you delete them.</li>
+        <li>If you allow it, AI reads your saved documents to answer questions, write summaries, find details such as dates and amounts, explain differences, and write quiz questions. It prepares search data from each document, now and when you add more.</li>
+        <li>In Learn, AI also reads your goals, topics, levels, quiz answers and tutor messages, so it can teach you and suggest study plans.</li>
+        <li>In Money, AI also reads your transactions, budgets, savings goals and questions, so it can suggest categories and explain results. Long numbers, such as account numbers, are hidden from it. NEXUS itself calculates every amount.</li>
+        <li>In Work, AI also reads your projects, tasks and the documents you choose to plan from, so it can draft plans, split tasks and understand questions. NEXUS itself works out dates, risks and progress. A plan becomes tasks only when you approve it.</li>
+        <li>Summaries, details, quiz questions and tutor conversations that you ask for are saved in your account. Answers about documents are saved only when you choose to keep one, a study plan only when you accept it, and a category only when you accept it or approve the import, and a work plan stays a draft until you approve or cancel it. You can delete all of them. Answers about money and work are not saved.</li>
+        <li>If you stop allowing it, running requests stop and the search data is deleted. Your documents and everything saved in your account stay until you delete them.</li>
         <li>Your text and the answers are never written to usage records.</li>
+        <li>The tutor and study plans may use the general knowledge of the model. That text is always marked “General knowledge, not checked”.</li>
         <li>AI can be wrong. It never changes your records by itself.</li>
         <li>Everything else in NEXUS works without AI.</li>
       </ul>

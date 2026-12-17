@@ -1,0 +1,2723 @@
+{
+ "topics": {
+  "Barista notes": {
+   "quizzes": [
+    {
+     "asked": {
+      "question_count": 4,
+      "difficulty": "medium",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 4,
+      "asked": 4,
+      "no_code": false,
+      "removed": 1,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 54.8
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "easy",
+      "kinds": [
+       "true_false"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 0,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 20.9
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "medium",
+      "kinds": [
+       "short_answer"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 5,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 50.1
+    },
+    {
+     "asked": {
+      "question_count": 2,
+      "difficulty": "hard",
+      "kinds": [
+       "scenario"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 2,
+      "asked": 2,
+      "no_code": false,
+      "removed": 1,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 30.8
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "hard",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 3,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 53.7
+    }
+   ],
+   "tutor": [],
+   "questions": [
+    {
+     "id": 13,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "A barista chooses a dark roast for a customer who prefers a strong, bold flavor. What is the likely result?",
+     "options": [
+      "Dark roasted beans have a sweeter taste than light roasts",
+      "Dark roasted beans are better for cold brew than hot brew",
+      "Dark roasted beans require less water to brew than light ones",
+      "Dark roasted beans taste bitter"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:46:59.990117Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 1,
+      "question_id": 13,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Dark roasted beans taste bitter.\"",
+      "quote": "Dark roasted beans taste bitter.",
+      "document_id": 2,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:47:00.092887Z"
+     }
+    },
+    {
+     "id": 14,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "A milk container is opened at 8 a.m. and used at 4 p.m. Is this within the allowed time?",
+     "options": [
+      "Open milk must be used within 12 hours of opening",
+      "Open milk should be stored in the fridge for at least 24 hours",
+      "Open milk is used within three days",
+      "Open milk can be used after five days if kept cold"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:46:59.990117Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 2,
+      "question_id": 14,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Open milk is used within three days.\"",
+      "quote": "Open milk is used within three days.",
+      "document_id": 2,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-14T04:47:00.134813Z"
+     }
+    },
+    {
+     "id": 15,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "What happens if an espresso shot runs too slowly?",
+     "options": [
+      "It needs more milk",
+      "It tastes bitter",
+      "It tastes sweet",
+      "It becomes watery"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:46:59.990117Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 3,
+      "question_id": 15,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "A shot that runs too slowly tastes bitter.",
+      "quote": "A shot that runs too slowly tastes bitter.",
+      "document_id": 2,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T04:47:00.152089Z"
+     }
+    },
+    {
+     "id": 11,
+     "topic_id": 1,
+     "kind": "scenario",
+     "difficulty": "hard",
+     "question": "A customer complains the espresso tastes sour. The barista checks the machine. What must be done to fix it?",
+     "options": [
+      "Reduce the amount of coffee used",
+      "Increase the water temperature to 98 degrees",
+      "Add more milk to the espresso",
+      "The coffee must then be ground finer"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:46:05.864638Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 4,
+      "question_id": 11,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "A shot that runs too fast tastes sour, requiring finer grinding.",
+      "quote": "A shot that runs too fast tastes sour, and the coffee must then be ground finer.",
+      "document_id": 2,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T04:47:00.167692Z"
+     }
+    },
+    {
+     "id": 12,
+     "topic_id": 1,
+     "kind": "scenario",
+     "difficulty": "hard",
+     "question": "The milk fridge temperature reads 6 degrees. A new batch of milk is just added. What must be done?",
+     "options": [
+      "Set the fridge to 4 degrees and turn it off",
+      "Mix the new milk with old milk immediately",
+      "Leave the milk out for 10 minutes to warm it up",
+      "The milk fridge must stay below 5 degrees"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:46:05.864638Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 5,
+      "question_id": 12,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The fridge must remain below 5 degrees to preserve milk quality.",
+      "quote": "The milk fridge must stay below 5 degrees.",
+      "document_id": 2,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-14T04:47:00.182520Z"
+     }
+    },
+    {
+     "id": 8,
+     "topic_id": 1,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "How often is the machine cleaned?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:45:35.328780Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 6,
+      "question_id": 8,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "every evening",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The machine is cleaned with powder every evening.\"",
+      "quote": "The machine is cleaned with powder every evening.",
+      "document_id": 2,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-14T04:47:00.196560Z"
+     }
+    },
+    {
+     "id": 9,
+     "topic_id": 1,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "Which beans taste milder?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:45:35.328780Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 7,
+      "question_id": 9,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "Arabica beans",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Arabica beans taste milder than robusta beans.\"",
+      "quote": "Arabica beans taste milder than robusta beans.",
+      "document_id": 2,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:47:00.211214Z"
+     }
+    },
+    {
+     "id": 10,
+     "topic_id": 1,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "What must be done after each cup?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:45:35.328780Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 8,
+      "question_id": 10,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "Clean the steam pipe",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Clean the steam pipe after every cup.\"",
+      "quote": "Clean the steam pipe after every cup.",
+      "document_id": 2,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T04:47:00.223824Z"
+     }
+    },
+    {
+     "id": 5,
+     "topic_id": 1,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "Light roasted beans keep more of their fruit taste.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:44:45.033405Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 9,
+      "question_id": 5,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Light roasted beans keep more of their fruit taste.\"",
+      "quote": "Light roasted beans keep more of their fruit taste.",
+      "document_id": 2,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:47:00.236757Z"
+     }
+    },
+    {
+     "id": 6,
+     "topic_id": 1,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "A good shot runs for 10 to 15 seconds.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:44:45.033405Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 10,
+      "question_id": 6,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A good shot runs for 25 to 30 seconds.\"",
+      "quote": "A good shot runs for 25 to 30 seconds.",
+      "document_id": 2,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T04:47:00.250305Z"
+     }
+    },
+    {
+     "id": 7,
+     "topic_id": 1,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "Milk is heated to about 65 degrees and never boiled.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:44:45.033405Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 11,
+      "question_id": 7,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Milk is heated to about 65 degrees and never boiled.\"",
+      "quote": "Milk is heated to about 65 degrees and never boiled.",
+      "document_id": 2,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T04:47:00.262877Z"
+     }
+    },
+    {
+     "id": 1,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What part of a coffee plant produces the beans used in coffee?",
+     "options": [
+      "The seeds of a red fruit",
+      "The leaves of a coffee plant",
+      "The flowers of a coffee plant",
+      "The roots of a coffee plant"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:44:24.248760Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 12,
+      "question_id": 1,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "Coffee beans are the seeds of a red fruit, which grows on the coffee plant.",
+      "quote": "Coffee beans are the seeds of a red fruit.",
+      "document_id": 2,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:47:00.275940Z"
+     }
+    },
+    {
+     "id": 2,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "Which type of coffee bean has more caffeine than arabica?",
+     "options": [
+      "Mocha",
+      "Robusta",
+      "Latte",
+      "Espresso"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:44:24.248760Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 13,
+      "question_id": 2,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "Robusta beans contain about twice as much caffeine as arabica beans.",
+      "quote": "Robusta contains about twice as much caffeine as arabica.",
+      "document_id": 2,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:47:00.288426Z"
+     }
+    },
+    {
+     "id": 3,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What is the best way to store coffee beans to preserve their quality?",
+     "options": [
+      "In a glass jar with a lid",
+      "In a plastic bag exposed to sunlight",
+      "In a closed tin away from light",
+      "In the refrigerator with a damp cloth"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:44:24.248760Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 14,
+      "question_id": 3,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Keep beans in a closed tin away from light.\"",
+      "quote": "Keep beans in a closed tin away from light.",
+      "document_id": 2,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:47:00.300636Z"
+     }
+    },
+    {
+     "id": 4,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What is the ideal temperature range for water when brewing coffee?",
+     "options": [
+      "Between 80 and 85 degrees",
+      "At room temperature",
+      "Between 100 and 105 degrees",
+      "Between 90 and 96 degrees"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:44:24.248760Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 15,
+      "question_id": 4,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The water should be between 90 and 96 degrees.\"",
+      "quote": "The water should be between 90 and 96 degrees.",
+      "document_id": 2,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T04:47:00.312856Z"
+     }
+    }
+   ]
+  },
+  "JavaScript notes": {
+   "quizzes": [
+    {
+     "asked": {
+      "question_count": 4,
+      "difficulty": "medium",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 4,
+      "asked": 4,
+      "no_code": false,
+      "removed": 2,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 47.4
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "easy",
+      "kinds": [
+       "true_false"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 0,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 18.4
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "medium",
+      "kinds": [
+       "short_answer"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 3,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 33.6
+    },
+    {
+     "asked": {
+      "question_count": 2,
+      "difficulty": "hard",
+      "kinds": [
+       "scenario"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 2,
+      "asked": 2,
+      "no_code": false,
+      "removed": 3,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 52.6
+    },
+    {
+     "asked": {
+      "question_count": 2,
+      "difficulty": "easy",
+      "kinds": [
+       "coding"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 2,
+      "asked": 2,
+      "no_code": false,
+      "removed": 0,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 12.8
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "hard",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 2,
+      "asked": 3,
+      "no_code": false,
+      "removed": 10,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 86.4
+    }
+   ],
+   "tutor": [],
+   "questions": [
+    {
+     "id": 30,
+     "topic_id": 2,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "In JavaScript, what does null indicate about a value?",
+     "options": [
+      "It represents a mathematical zero value",
+      "It is a syntax error during execution",
+      "It is a typo in the code",
+      "A value was left empty on purpose"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:51:11.580200Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 16,
+      "question_id": 30,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A missing value is undefined, while null means that a value was left empty on purpose.\"",
+      "quote": "A missing value is undefined, while null means that a value was left empty on purpose.",
+      "document_id": 3,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T04:51:11.648083Z"
+     }
+    },
+    {
+     "id": 31,
+     "topic_id": 2,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "Which method creates a new array by applying a condition to each item?",
+     "options": [
+      "The method sort arranges items in alphabetical order",
+      "The method push removes the last item from the array",
+      "The method map adds a new item to the end of the array",
+      "The method filter keeps only the items that pass a test"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:51:11.580200Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 17,
+      "question_id": 31,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The method filter keeps only the items that pass a test.\"",
+      "quote": "The method filter keeps only the items that pass a test.",
+      "document_id": 3,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T04:51:11.671705Z"
+     }
+    },
+    {
+     "id": 28,
+     "topic_id": 2,
+     "kind": "coding",
+     "difficulty": "easy",
+     "question": "Create an array called 'fruits' with three fruits of your choice. Add a new fruit to the end of the array using the push method, and then print the total number of fruits in the array using the length property.",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:49:45.137136Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 18,
+      "question_id": 28,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "const fruits = ['apple', 'banana', 'orange'];\nfruits.push('grape');\nconsole.log(fruits.length);",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "This sample answer was written by local AI. It was not run or checked.",
+      "quote": null,
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:51:11.688949Z"
+     }
+    },
+    {
+     "id": 29,
+     "topic_id": 2,
+     "kind": "coding",
+     "difficulty": "easy",
+     "question": "Write an arrow function called 'square' that takes a number as input and returns its square. Then, use this function to calculate and print the square of 5.",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:49:45.137136Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 19,
+      "question_id": 29,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "const square = (number) => number * number;\nconsole.log(square(5));",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "This sample answer was written by local AI. It was not run or checked.",
+      "quote": null,
+      "document_id": 3,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T04:51:11.704799Z"
+     }
+    },
+    {
+     "id": 26,
+     "topic_id": 2,
+     "kind": "scenario",
+     "difficulty": "hard",
+     "question": "Milo wants to find the first item in a list that matches a rule. What must he do?",
+     "options": [
+      "He must change every item in the list",
+      "He must remove all items that don't fit",
+      "He must use the method map",
+      "He must use the method find"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:49:32.137157Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 20,
+      "question_id": 26,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The method find returns the first item that fits.",
+      "quote": "The method find returns the first item that fits.",
+      "document_id": 3,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T04:51:11.720223Z"
+     }
+    },
+    {
+     "id": 27,
+     "topic_id": 2,
+     "kind": "scenario",
+     "difficulty": "hard",
+     "question": "Lena writes code that might crash. What must she do first to avoid errors?",
+     "options": [
+      "She must write a catch block first",
+      "Code inside try runs first",
+      "She should skip the try block entirely",
+      "She needs to add a finally block immediately after try"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:49:32.137157Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 21,
+      "question_id": 27,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Code inside try runs first, and catch runs only when an error happens.\"",
+      "quote": "Code inside try runs first, and catch runs only when an error happens.",
+      "document_id": 3,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T04:51:11.735831Z"
+     }
+    },
+    {
+     "id": 23,
+     "topic_id": 2,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "What does JSON.parse do?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:48:39.729656Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 22,
+      "question_id": 23,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "turns text into an object",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"JSON.parse turns text into an object.\"",
+      "quote": "JSON.parse turns text into an object.",
+      "document_id": 3,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T04:51:11.752455Z"
+     }
+    },
+    {
+     "id": 24,
+     "topic_id": 2,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "What can a let variable do?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:48:39.729656Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 23,
+      "question_id": 24,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "can be changed later",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A variable declared with let can be changed later.\"",
+      "quote": "A variable declared with let can be changed later.",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:51:11.767181Z"
+     }
+    },
+    {
+     "id": 25,
+     "topic_id": 2,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "What is a short way to write a function?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:48:39.729656Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 24,
+      "question_id": 25,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "arrow function",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"An arrow function is a short way to write a function.\"",
+      "quote": "An arrow function is a short way to write a function.",
+      "document_id": 3,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T04:51:11.781337Z"
+     }
+    },
+    {
+     "id": 20,
+     "topic_id": 2,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "A value declared with let cannot be assigned again.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:48:05.960670Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 25,
+      "question_id": 20,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A value declared with const cannot be assigned again.\"",
+      "quote": "A value declared with const cannot be assigned again.",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:51:11.795054Z"
+     }
+    },
+    {
+     "id": 21,
+     "topic_id": 2,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "The first item of an array has index 0.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:48:05.960670Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 26,
+      "question_id": 21,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The first item of an array has index 0.\"",
+      "quote": "The first item of an array has index 0.",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:51:11.809009Z"
+     }
+    },
+    {
+     "id": 22,
+     "topic_id": 2,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "The method push makes a new array by changing every item.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:48:05.960670Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 27,
+      "question_id": 22,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The method map makes a new array by changing every item.\"",
+      "quote": "The method map makes a new array by changing every item.",
+      "document_id": 3,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T04:51:11.822267Z"
+     }
+    },
+    {
+     "id": 16,
+     "topic_id": 2,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What is the term used for text enclosed in quotation marks in programming?",
+     "options": [
+      "A string",
+      "A number",
+      "A variable",
+      "A function"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:47:47.691142Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 28,
+      "question_id": 16,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Text between quotes is called a string.\"",
+      "quote": "Text between quotes is called a string.",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:51:11.836056Z"
+     }
+    },
+    {
+     "id": 17,
+     "topic_id": 2,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "Which operator checks both the value and the type of two variables in JavaScript?",
+     "options": [
+      "!==",
+      "&&",
+      "===",
+      "||"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:47:47.691142Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 29,
+      "question_id": 17,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The operator === is specifically designed to compare both the value and the type of two variables.",
+      "quote": "The operator === compares both the value and the type.",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:51:11.851950Z"
+     }
+    },
+    {
+     "id": 18,
+     "topic_id": 2,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What action does the push method perform on an array in JavaScript?",
+     "options": [
+      "Sorts the items in an array",
+      "Creates a new array with a copy of the original",
+      "Adds an item to the end of an array",
+      "Removes the last item from an array"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:47:47.691142Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 30,
+      "question_id": 18,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The method push adds an item to the end of an array.\"",
+      "quote": "The method push adds an item to the end of an array.",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:51:11.867282Z"
+     }
+    },
+    {
+     "id": 19,
+     "topic_id": 2,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "Which property indicates the number of elements in an array in JavaScript?",
+     "options": [
+      "count",
+      "size",
+      "length",
+      "sizeOf"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:47:47.691142Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 31,
+      "question_id": 19,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The length property returns the total number of elements in an array.",
+      "quote": "The property length tells how many items an array has.",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:51:11.880941Z"
+     }
+    }
+   ]
+  },
+  "Museum guide": {
+   "quizzes": [
+    {
+     "asked": {
+      "question_count": 4,
+      "difficulty": "medium",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 4,
+      "asked": 4,
+      "no_code": false,
+      "removed": 2,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 45.4
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "easy",
+      "kinds": [
+       "true_false"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 0,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 20.5
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "medium",
+      "kinds": [
+       "short_answer"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 0,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 16.3
+    },
+    {
+     "asked": {
+      "question_count": 2,
+      "difficulty": "hard",
+      "kinds": [
+       "scenario"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 2,
+      "asked": 2,
+      "no_code": false,
+      "removed": 4,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 53.7
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "hard",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 2,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 49.9
+    }
+   ],
+   "tutor": [],
+   "questions": [
+    {
+     "id": 44,
+     "topic_id": 3,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "A tour at the museum lasts how long if it has exactly 15 visitors?",
+     "options": [
+      "20 minutes",
+      "30 minutes",
+      "60 minutes",
+      "45 minutes"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:54:17.459920Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 32,
+      "question_id": 44,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A tour lasts 45 minutes and has at most 20 visitors.\"",
+      "quote": "A tour lasts 45 minutes and has at most 20 visitors.",
+      "document_id": 4,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:54:17.726135Z"
+     }
+    },
+    {
+     "id": 45,
+     "topic_id": 3,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "What was used in lamps before petroleum?",
+     "options": [
+      "Whale oil",
+      "Gas",
+      "Coal",
+      "Wood"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:54:17.459920Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 33,
+      "question_id": 45,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "Whale oil was burned in lamps before petroleum came.",
+      "quote": "Whale oil was burned in lamps before petroleum came.",
+      "document_id": 4,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T04:54:17.740633Z"
+     }
+    },
+    {
+     "id": 46,
+     "topic_id": 3,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "Where was rope made according to the text?",
+     "options": [
+      "in a factory near the sea",
+      "in a small room",
+      "in a ship's hold",
+      "in a building more than 200 metres long"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:54:17.459920Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 34,
+      "question_id": 46,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "Rope was made in a building more than 200 metres long.",
+      "quote": "Rope was made in a building more than 200 metres long.",
+      "document_id": 4,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T04:54:17.752502Z"
+     }
+    },
+    {
+     "id": 42,
+     "topic_id": 3,
+     "kind": "scenario",
+     "difficulty": "hard",
+     "question": "A visitor wants to take a photo of the lighthouse at night. What is the rule?",
+     "options": [
+      "Visitors may take photos, but without a flash",
+      "Photos are not allowed at all during evening hours",
+      "A flash is required for clear photos",
+      "The visitor must use a smartphone with night mode"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:53:27.352942Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 35,
+      "question_id": 42,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The rule explicitly allows photos without flash.",
+      "quote": "Visitors may take photos, but without a flash.",
+      "document_id": 4,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:54:17.764793Z"
+     }
+    },
+    {
+     "id": 43,
+     "topic_id": 3,
+     "kind": "scenario",
+     "difficulty": "hard",
+     "question": "A visitor named Lila arrives at the museum and sees a volunteer waiting. What must she do first?",
+     "options": [
+      "She must ask for a map from the caretaker",
+      "She must sign in at the side door",
+      "She must wait for the tour to start at 3 PM. (This is not mentioned.)",
+      "She must buy a ticket at the front desk"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:53:27.352942Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 36,
+      "question_id": 43,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Volunteers sign in at the side door.\"",
+      "quote": "Volunteers sign in at the side door.",
+      "document_id": 4,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-14T04:54:17.778046Z"
+     }
+    },
+    {
+     "id": 39,
+     "topic_id": 3,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "Why is old paper kept in the dark?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:52:33.955236Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 37,
+      "question_id": 39,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "light makes it yellow",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Old paper is kept in the dark because light makes it yellow.\"",
+      "quote": "Old paper is kept in the dark because light makes it yellow.",
+      "document_id": 4,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T04:54:17.790159Z"
+     }
+    },
+    {
+     "id": 40,
+     "topic_id": 3,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "Where are cotton gloves located?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:52:33.955236Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 38,
+      "question_id": 40,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "top drawer",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Cotton gloves are in the top drawer.\"",
+      "quote": "Cotton gloves are in the top drawer.",
+      "document_id": 4,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-14T04:54:17.802870Z"
+     }
+    },
+    {
+     "id": 41,
+     "topic_id": 3,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "How many days do volunteers work?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:52:33.955236Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 39,
+      "question_id": 41,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "two days a month",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Each volunteer works two days a month.\"",
+      "quote": "Each volunteer works two days a month.",
+      "document_id": 4,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-14T04:54:17.815143Z"
+     }
+    },
+    {
+     "id": 36,
+     "topic_id": 3,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "The oldest boat in the hall was built in 1820.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:52:17.591200Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 40,
+      "question_id": 36,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The oldest boat in the hall was built in 1821.\"",
+      "quote": "The oldest boat in the hall was built in 1821.",
+      "document_id": 4,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:54:17.826544Z"
+     }
+    },
+    {
+     "id": 37,
+     "topic_id": 3,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "Bags larger than a school bag go into the lockers.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:52:17.591200Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 41,
+      "question_id": 37,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Bags larger than a school bag go into the lockers.\"",
+      "quote": "Bags larger than a school bag go into the lockers.",
+      "document_id": 4,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:54:17.838833Z"
+     }
+    },
+    {
+     "id": 38,
+     "topic_id": 3,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "A sextant measures the height of the sun.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:52:17.591200Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 42,
+      "question_id": 38,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A sextant measures the angle between the sun and the horizon.\"",
+      "quote": "A sextant measures the angle between the sun and the horizon.",
+      "document_id": 4,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T04:54:17.851433Z"
+     }
+    },
+    {
+     "id": 32,
+     "topic_id": 3,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "On which day is the museum closed?",
+     "options": [
+      "Fridays",
+      "Tuesdays",
+      "Mondays",
+      "Sundays"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:51:57.157799Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 43,
+      "question_id": 32,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The museum is closed on Tuesdays.\"",
+      "quote": "The museum is closed on Tuesdays.",
+      "document_id": 4,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:54:17.863583Z"
+     }
+    },
+    {
+     "id": 33,
+     "topic_id": 3,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "Until what year was the lighthouse lamp in use?",
+     "options": [
+      "1950",
+      "1980",
+      "1960",
+      "1974"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:51:57.157799Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 44,
+      "question_id": 33,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The lighthouse lamp was used until 1974.\"",
+      "quote": "The lighthouse lamp was used until 1974.",
+      "document_id": 4,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:54:17.875047Z"
+     }
+    },
+    {
+     "id": 34,
+     "topic_id": 3,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "Why did sailors historically eat lemons when at sea?",
+     "options": [
+      "To make their food taste better",
+      "To stay hydrated",
+      "To improve their mood",
+      "To prevent scurvy"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:51:57.157799Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 45,
+      "question_id": 34,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Sailors ate lemons to prevent scurvy.\"",
+      "quote": "Sailors ate lemons to prevent scurvy.",
+      "document_id": 4,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T04:54:17.886629Z"
+     }
+    },
+    {
+     "id": 35,
+     "topic_id": 3,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What is the name given to the figure on the front of a ship?",
+     "options": [
+      "A sail",
+      "A keel",
+      "A figurehead",
+      "A mast"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:51:57.157799Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 46,
+      "question_id": 35,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The figure on the front of a ship is called a figurehead.\"",
+      "quote": "The figure on the front of a ship is called a figurehead.",
+      "document_id": 4,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T04:54:17.897622Z"
+     }
+    }
+   ]
+  },
+  "पक्षी": {
+   "quizzes": [
+    {
+     "asked": {
+      "question_count": 4,
+      "difficulty": "medium",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 4,
+      "asked": 4,
+      "no_code": false,
+      "removed": 0,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 74.7
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "easy",
+      "kinds": [
+       "true_false"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 0,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 31.8
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "medium",
+      "kinds": [
+       "short_answer"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 1,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 58.6
+    },
+    {
+     "asked": {
+      "question_count": 2,
+      "difficulty": "hard",
+      "kinds": [
+       "scenario"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 2,
+      "asked": 2,
+      "no_code": false,
+      "removed": 0,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 45.9
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "hard",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 1,
+      "asked": 3,
+      "no_code": false,
+      "removed": 7,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 134.0
+    }
+   ],
+   "tutor": [],
+   "questions": [
+    {
+     "id": 59,
+     "topic_id": 4,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "एक दवा के कारण किस जानवर की संख्या घट गई थी?",
+     "options": [
+      "गर्मी में पानी का बर्तन छाया में रखना चाहिए",
+      "पंख उन्हें उड़ने में मदद करते हैं",
+      "पक्षियों की हड्डियाँ खोखली होती हैं",
+      "गिद्धों की संख्या बहुत घट गई"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T05:00:02.403043Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 47,
+      "question_id": 59,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"एक दवा के कारण गिद्धों की संख्या बहुत घट गई।\"",
+      "quote": "एक दवा के कारण गिद्धों की संख्या बहुत घट गई।",
+      "document_id": 5,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T05:00:02.816008Z"
+     }
+    },
+    {
+     "id": 57,
+     "topic_id": 4,
+     "kind": "scenario",
+     "difficulty": "hard",
+     "question": "रितिका एक कोयल है जो अपने अंडे लगाती है। उसके लिए क्या करना चाहिए?",
+     "options": [
+      "अंडे गर्म पानी में डालना चाहिए",
+      "अंडे बाहर रखना चाहिए",
+      "अंडे खाना चाहिए",
+      "अंडे कौए के घोंसले में रखना चाहिए"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:57:48.705199Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 48,
+      "question_id": 57,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"कोयल अपने अंडे कौए के घोंसले में रखती है।\"",
+      "quote": "कोयल अपने अंडे कौए के घोंसले में रखती है।",
+      "document_id": 5,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T05:00:02.832198Z"
+     }
+    },
+    {
+     "id": 58,
+     "topic_id": 4,
+     "kind": "scenario",
+     "difficulty": "hard",
+     "question": "विक्रम एक पक्षी है जो गर्मी में खुद के बाहर रहता है। उसके लिए क्या करना चाहिए?",
+     "options": [
+      "पानी का बर्तन छाया में रखना चाहिए",
+      "पानी का बर्तन बारिश के बाद रखना चाहिए",
+      "पानी का बर्तन खुले में रखना चाहिए",
+      "पानी का बर्तन ठंडे में रखना चाहिए"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:57:48.705199Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 49,
+      "question_id": 58,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"गर्मी में पक्षियों के लिए पानी का बर्तन छाया में रखना चाहिए।\"",
+      "quote": "गर्मी में पक्षियों के लिए पानी का बर्तन छाया में रखना चाहिए।",
+      "document_id": 5,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T05:00:02.847116Z"
+     }
+    },
+    {
+     "id": 54,
+     "topic_id": 4,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "गिद्ध किसे खाते हैं?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:57:02.520692Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 50,
+      "question_id": 54,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "मरे हुए जानवरों",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"गिद्ध मरे हुए जानवरों को खाकर सफाई रखते हैं।\"",
+      "quote": "गिद्ध मरे हुए जानवरों को खाकर सफाई रखते हैं।",
+      "document_id": 5,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T05:00:02.859473Z"
+     }
+    },
+    {
+     "id": 55,
+     "topic_id": 4,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "किसका अंडा सबसे बड़ा होता है?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:57:02.520692Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 51,
+      "question_id": 55,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "शुतुरमुर्ग",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"शुतुरमुर्ग का अंडा सबसे बड़ा होता है।\"",
+      "quote": "शुतुरमुर्ग का अंडा सबसे बड़ा होता है।",
+      "document_id": 5,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T05:00:02.871698Z"
+     }
+    },
+    {
+     "id": 56,
+     "topic_id": 4,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "पक्षी किस दिशा की ओर उड़ते हैं?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:57:02.520692Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 52,
+      "question_id": 56,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "गर्म देशों",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"कुछ पक्षी सर्दियों में गर्म देशों की ओर उड़ जाते हैं। इस यात्रा को प्रवास कहते हैं।\"",
+      "quote": "कुछ पक्षी सर्दियों में गर्म देशों की ओर उड़ जाते हैं। इस यात्रा को प्रवास कहते हैं।",
+      "document_id": 5,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T05:00:02.883751Z"
+     }
+    },
+    {
+     "id": 51,
+     "topic_id": 4,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "पेंगुइन उड़ नहीं सकता, लेकिन वह अच्छा तैराक है।",
+     "options": [
+      "सही",
+      "गलत"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:56:03.967043Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 53,
+      "question_id": 51,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"पेंगुइन उड़ नहीं सकता, लेकिन वह अच्छा तैराक है।\"",
+      "quote": "पेंगुइन उड़ नहीं सकता, लेकिन वह अच्छा तैराक है।",
+      "document_id": 5,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T05:00:02.896483Z"
+     }
+    },
+    {
+     "id": 52,
+     "topic_id": 4,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "बया पत्ती से लटकता हुआ घोंसला बनाती है।",
+     "options": [
+      "सही",
+      "गलत"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:56:03.967043Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 54,
+      "question_id": 52,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"बया घास से लटकता हुआ घोंसला बनाती है।\"",
+      "quote": "बया घास से लटकता हुआ घोंसला बनाती है।",
+      "document_id": 5,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T05:00:02.908734Z"
+     }
+    },
+    {
+     "id": 53,
+     "topic_id": 4,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "साइबेरियाई सारस भारत तक लगभग पाँच हजार किलोमीटर उड़ता है।",
+     "options": [
+      "सही",
+      "गलत"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:56:03.967043Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 55,
+      "question_id": 53,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"साइबेरियाई सारस भारत तक लगभग पाँच हजार किलोमीटर उड़ता है।\"",
+      "quote": "साइबेरियाई सारस भारत तक लगभग पाँच हजार किलोमीटर उड़ता है।",
+      "document_id": 5,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T05:00:02.921275Z"
+     }
+    },
+    {
+     "id": 47,
+     "topic_id": 4,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "पक्षियों की हड्डियों का क्या विशेष गुण होता है?",
+     "options": [
+      "उनकी हड्डियाँ खोखली और हल्की होती हैं",
+      "उनकी हड्डियाँ बहुत मजबूत होती हैं",
+      "उनकी हड्डियाँ गर्म रहने में मदद करती हैं",
+      "उनकी हड्डियाँ लंबी और लचकदार होती हैं"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:55:32.215014Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 56,
+      "question_id": 47,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"पक्षियों की हड्डियाँ खोखली और हल्की होती हैं।\"",
+      "quote": "पक्षियों की हड्डियाँ खोखली और हल्की होती हैं।",
+      "document_id": 5,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T05:00:02.936085Z"
+     }
+    },
+    {
+     "id": 48,
+     "topic_id": 4,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "पक्षियों के पंख किस गति के लिए उपयोगी होते हैं?",
+     "options": [
+      "पंख उन्हें घुमाने में मदद करते हैं",
+      "पंख उन्हें नीचे ले जाने में मदद करते हैं",
+      "उड़ने के लिए",
+      "पंख उन्हें चलने में मदद करते हैं"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:55:32.215014Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 57,
+      "question_id": 48,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"पंख उन्हें उड़ने और गर्म रहने में मदद करते हैं।\"",
+      "quote": "पंख उन्हें उड़ने और गर्म रहने में मदद करते हैं।",
+      "document_id": 5,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T05:00:02.950375Z"
+     }
+    },
+    {
+     "id": 49,
+     "topic_id": 4,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "किस पक्षी को रात में शिकार करने की आदत है?",
+     "options": [
+      "उल्लू",
+      "पेंगुइन",
+      "शुतुरमुर्ग",
+      "बाज"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:55:32.215014Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 58,
+      "question_id": 49,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"उल्लू रात में शिकार करता है।\"",
+      "quote": "उल्लू रात में शिकार करता है।",
+      "document_id": 5,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T05:00:02.963488Z"
+     }
+    },
+    {
+     "id": 50,
+     "topic_id": 4,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "किस पक्षी को बहुत ऊँचाई से शिकार देखने की आदत है?",
+     "options": [
+      "उल्लू",
+      "बाज",
+      "पेंगुइन",
+      "शुतुरमुर्ग"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:55:32.215014Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 59,
+      "question_id": 50,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"बाज बहुत ऊँचाई से अपना शिकार देख सकता है।\"",
+      "quote": "बाज बहुत ऊँचाई से अपना शिकार देख सकता है।",
+      "document_id": 5,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T05:00:02.976495Z"
+     }
+    }
+   ]
+  },
+  "Bread course": {
+   "quizzes": [
+    {
+     "asked": {
+      "question_count": 4,
+      "difficulty": "medium",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 4,
+      "asked": 4,
+      "no_code": false,
+      "removed": 2,
+      "skipped": 3
+     },
+     "error": null,
+     "seconds": 45.8
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "easy",
+      "kinds": [
+       "true_false"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 0,
+      "skipped": 3
+     },
+     "error": null,
+     "seconds": 17.1
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "medium",
+      "kinds": [
+       "short_answer"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 0,
+      "skipped": 3
+     },
+     "error": null,
+     "seconds": 14.4
+    },
+    {
+     "asked": {
+      "question_count": 2,
+      "difficulty": "hard",
+      "kinds": [
+       "scenario"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 1,
+      "asked": 2,
+      "no_code": false,
+      "removed": 5,
+      "skipped": 3
+     },
+     "error": null,
+     "seconds": 128.6
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "hard",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "failed",
+     "result": null,
+     "error": "Local AI made no question that passed the checks. Try other types, or a basic quiz.",
+     "seconds": 82.7
+    }
+   ],
+   "tutor": [],
+   "questions": [
+    {
+     "id": 70,
+     "topic_id": 5,
+     "kind": "scenario",
+     "difficulty": "hard",
+     "question": "After baking, a loaf is left in a warm room. What must be done to ensure proper texture?",
+     "options": [
+      "Let the loaf cool for an hour before cutting",
+      "Wrap it in foil and leave it overnight",
+      "Place it in the oven to reheat",
+      "Cut the loaf immediately after baking"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T05:03:28.453109Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 60,
+      "question_id": 70,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Let the loaf cool for an hour before cutting.\"",
+      "quote": "Let the loaf cool for an hour before cutting.",
+      "document_id": 6,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T05:04:51.537324Z"
+     }
+    },
+    {
+     "id": 67,
+     "topic_id": 5,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "What is fed daily in a starter?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T05:01:20.128404Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 61,
+      "question_id": 67,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "flour and water",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A sourdough starter is fed with flour and water every day.\"",
+      "quote": "A sourdough starter is fed with flour and water every day.",
+      "document_id": 6,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T05:04:51.556593Z"
+     }
+    },
+    {
+     "id": 68,
+     "topic_id": 5,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "What keeps the crust soft?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T05:01:20.128404Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 62,
+      "question_id": 68,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "steam in the oven",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Steam in the oven keeps the crust soft for longer.\"",
+      "quote": "Steam in the oven keeps the crust soft for longer.",
+      "document_id": 6,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T05:04:51.568743Z"
+     }
+    },
+    {
+     "id": 69,
+     "topic_id": 5,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "When is a loaf done?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T05:01:20.128404Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 63,
+      "question_id": 69,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "it sounds hollow",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A loaf is done when it sounds hollow.\"",
+      "quote": "A loaf is done when it sounds hollow.",
+      "document_id": 6,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T05:04:51.581127Z"
+     }
+    },
+    {
+     "id": 64,
+     "topic_id": 5,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "Water is a living thing that turns sugar into gas.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T05:01:05.826998Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 64,
+      "question_id": 64,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Yeast is a living thing that turns sugar into gas.\"",
+      "quote": "Yeast is a living thing that turns sugar into gas.",
+      "document_id": 6,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T05:04:51.593218Z"
+     }
+    },
+    {
+     "id": 65,
+     "topic_id": 5,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "Salt slows the yeast down and gives taste.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T05:01:05.826998Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 65,
+      "question_id": 65,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Salt slows the yeast down and gives taste.\"",
+      "quote": "Salt slows the yeast down and gives taste.",
+      "document_id": 6,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T05:04:51.604735Z"
+     }
+    },
+    {
+     "id": 66,
+     "topic_id": 5,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "Cover the dough with a dry cloth while it rests.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T05:01:05.826998Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 66,
+      "question_id": 66,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Cover the dough with a wet cloth while it rests.\"",
+      "quote": "Cover the dough with a wet cloth while it rests.",
+      "document_id": 6,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T05:04:51.617979Z"
+     }
+    },
+    {
+     "id": 60,
+     "topic_id": 5,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What effect does the gas produced by yeast have on dough?",
+     "options": [
+      "It makes the dough taste salty",
+      "It makes the dough shrink",
+      "It makes the dough rise",
+      "It causes the dough to dry out"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T05:00:48.546364Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 67,
+      "question_id": 60,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The gas makes the dough rise.\"",
+      "quote": "The gas makes the dough rise.",
+      "document_id": 6,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T05:04:51.629693Z"
+     }
+    },
+    {
+     "id": 61,
+     "topic_id": 5,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What is the ideal temperature for water used in making dough?",
+     "options": [
+      "60 degrees",
+      "40 degrees",
+      "20 degrees",
+      "30 degrees"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T05:00:48.546364Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 68,
+      "question_id": 61,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Water for the dough should be about 30 degrees.\"",
+      "quote": "Water for the dough should be about 30 degrees.",
+      "document_id": 6,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T05:04:51.640958Z"
+     }
+    },
+    {
+     "id": 62,
+     "topic_id": 5,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "At what temperature does yeast stop functioning?",
+     "options": [
+      "40 degrees",
+      "30 degrees",
+      "55 degrees",
+      "25 degrees"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T05:00:48.546364Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 69,
+      "question_id": 62,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "Yeast dies above 55 degrees, which means it stops functioning at that temperature.",
+      "quote": "Yeast dies above 55 degrees.",
+      "document_id": 6,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T05:04:51.654067Z"
+     }
+    },
+    {
+     "id": 63,
+     "topic_id": 5,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What effect does ten minutes of kneading have on dough?",
+     "options": [
+      "It makes the dough rise faster",
+      "It makes the dough dry out",
+      "It makes the dough stretch without tearing",
+      "It causes the dough to break apart"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T05:00:48.546364Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 70,
+      "question_id": 63,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Kneading for ten minutes makes the dough stretch without tearing.\"",
+      "quote": "Kneading for ten minutes makes the dough stretch without tearing.",
+      "document_id": 6,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T05:04:51.666156Z"
+     }
+    }
+   ]
+  }
+ },
+ "plans": []
+}

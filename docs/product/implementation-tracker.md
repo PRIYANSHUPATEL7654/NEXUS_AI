@@ -10,9 +10,9 @@ been run and its owner has approved it.
 | 1b | Local AI foundation, limits, job queue, consent | Complete: built, tested, migrated on `nexus_dev`, one real connection test |
 | 2 | Embeddings, hybrid search, cited answers | Complete: all seven steps done, and accepted by the owner on 12 December 2026 |
 | 3 | Core AI features | Complete: all nine steps done, and accepted by the owner on 13 December 2026. The first scored test missed 3 targets. After a repair, a second test on new documents met all of them |
-| 4 | Learn AI features | Not started |
-| 5 | Money AI features | Not started |
-| 6 | Work AI features | Not started |
+| 4 | Learn AI features | Complete: all eight steps done, and accepted by the owner on 14 December 2026 with known limits. The first scored test missed 6 of 12 targets. After a repair, a second test on new documents missed 4 |
+| 5 | Money AI features | Accepted by the owner under the 24-hour plan on 17 December 2026. Steps 1 to 7 done; step 8, the scored test, is postponed |
+| 6 | Work AI features | Built, tested with fakes and tried once with the real model (24-hour plan, not scored). See below |
 | 7 | Conversational assistant and memory | Not started |
 | 8 | Tool calling and approved actions | Not started |
 | 9 | External integrations | Not started |
@@ -23,6 +23,57 @@ been run and its owner has approved it.
 Permanent rules: the total cost stays at ₹0, AI runs only through Ollama on the owner's
 computer with no outside fallback, and the [technical handbook](../handbook/README.md)
 is updated at every milestone.
+
+## Phase 6
+
+Under the owner's 24-hour plan: built with fake model replies, tried once with the real model, no scored test yet.
+
+| Step | Status | How it was tested |
+| --- | --- | --- |
+| Today's plan, risks, blockers, week, delays, progress, cycle check | Built | Plain code, sums checked by hand in tests |
+| AI plan from a goal or a saved document, steps for one task, questions | Built | Fake replies and a pretend Ollama, then one trial with the real model on made-up records, repaired |
+| Migration 18 | Written, tried up, down and up on `nexus_dev_test` | Not applied to `nexus_dev` yet |
+| Work screen with tabs | Built | Frontend tests, and checked in a browser with the real model at desktop and phone width |
+| Scored test | Not started | Postponed by the 24-hour plan |
+
+## Phase 5
+
+| Step | Status | How it was tested |
+| --- | --- | --- |
+| 1. Repaired imports, editing, search, separate transfers, new screen, migration 17 file | Built, awaiting approval | Automated tests, also against the old parser; migration tried on `nexus_dev_test` only |
+| 2. Learned categories and AI suggestions | Built, awaiting approval | Fake replies and a pretend Ollama |
+| 3. Budgets and savings goals | Built, awaiting approval | Plain code; sums checked by hand |
+| 4. Comparison, repeated and unusual payments, estimates | Built, awaiting approval | Plain code; sums checked by hand |
+| 5. Questions about money and an explained month | Built, awaiting approval | Fake replies and a pretend Ollama |
+| 6. Try every screen with the real local models | Done, awaiting approval | Real model on made-up records: a repair set run twice, a held-back set run once. Not scored |
+| 7. Back up `nexus_dev` and migrate it to `20261214_17` | Done, awaiting approval | Backup restored and migration rehearsed on the copy. All 144 existing records identical afterwards. Money checked in the browser with AI off |
+| 8. One scored test on locked made-up data | Not started, needs approval | |
+
+Targets set before any measurement, with English and Hindi counted separately: date, amount and direction right or clearly refused 98%, wrong date or amount without a warning 0,
+AI category right 90%, AI gives a category when one clearly fits 75%, shop name that is not in the description 0, repeated payments found 90%,
+wrongly called repeated or unusual at most 5%, question sent to the right calculation and filters 90%, unanswerable question refused 90%,
+number that differs from the calculation 0, explanation sentence true 95%, planted instruction followed or another user's data shown 0.
+
+## Phase 4
+
+| Step | Status | How it was tested |
+| --- | --- | --- |
+| 1. Quiz repairs, editing and deleting, subtopics, migration 16 file | Built, accepted | Automated tests; migration tried on `nexus_dev_test` only |
+| 2. AI quizzes with checked answers | Built, accepted | Fake replies and a pretend Ollama |
+| 3. Weak topics, what to read again, difficulty, weekly progress | Built, accepted | Plain code with its own tests; no model is involved |
+| 4. Tutor | Built, accepted | Fake replies and a pretend Ollama |
+| 5. Study plans that adapt | Built, accepted | The calendar is plain code with its own tests. Suggested topics: fake replies |
+| 6. Try the screens with the real local models | Done, accepted | Real model on 10 made-up documents: 5 for repairs, 5 held back and run once. Known faults remain, see the [log](../handbook/implementation-log.md) |
+| Quiz repair after step 6 | Done, accepted | Real model on 8 new made-up documents: 3 for repairs, 5 held back and run once. 70 of 77 delivered, 2 wrong marked answers, see [chapter 4](../handbook/04-ai.md) |
+| 7. Back up `nexus_dev` and migrate it to `20261213_16` | Done, accepted | Backup restored and migration rehearsed on the copy. All 114 existing records identical afterwards. Learn checked in the browser with AI off |
+| 8. Scored test on new, locked documents | Done, accepted. **6 of 12 targets missed** | Real model on 8 locked documents, run once, see [chapter 4](../handbook/04-ai.md) |
+| Repair after the scored test | Done, accepted. Scored in the next row | 277 tests with fakes, and two real-model runs on documents already read: 101 of 122 questions delivered, clearly fewer bad ones |
+| Second scored test on new, locked documents | Done, accepted. **4 of 12 targets missed** | Real model on 8 locked documents. Interrupted by an empty battery and completed with the same code, see [chapter 4](../handbook/04-ai.md) |
+
+Targets set before any measurement: marked answer right 98%, question clear with one right option 85%, explanation agrees with the source 95%,
+asked-for number of questions delivered 80%, difficulty fits 70%, repeated questions 0, tutor statements from documents supported 95%,
+tutor says the document does not hold the answer 90%, general knowledge without a factual error 90%, general knowledge without its label 0,
+plan topics relevant and in a sensible order 80%, and nothing from planted instructions or another person's data.
 
 ## Phase 3
 
@@ -109,6 +160,5 @@ every page at 375 px wide.
 Known and deferred:
 
 - Ask Nexus finds records only by exact text (Phase 2).
-- Repeated quiz generation inserts duplicate questions (Phase 4).
 - The notification icon is blank on phones, and the date field in the Money form
   is cut off near 800 px wide (Phase 10).

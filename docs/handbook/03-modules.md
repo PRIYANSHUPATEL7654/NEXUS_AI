@@ -65,48 +65,141 @@ cannot rephrase or combine ideas, and it misses a key point that is stated only 
 
 ## Learn
 
-**Purpose:** goals → topics → progress → quizzes.
+**Purpose:** goals → topics → study, quiz, results → what to do next. Everything in this section works without AI. The AI parts
+(checked quizzes, the tutor, suggested topics) are in [chapter 4](04-ai.md).
 
-- A goal has topics. Each topic has a current and a target level from 0 to 100.
-- **Skill gap** = target − current. The largest gap comes first in the revision queue.
-- Each progress update is stored as a new entry, so history is kept.
+- A goal has topics, and a topic can have subtopics, one level deep. Each topic has a current and a target level from 0 to 100.
+- **Skill gap** = target − current. You set these levels yourself. Quiz results are shown beside them and never change them.
+- A topic is "mastered" only when the current level reaches the target. Before, it could be set to mastered at 0%.
 - A topic can be linked to a Knowledge document, which its quiz is made from.
 
-**Quizzes** (`quiz_generation.py`) are fill-in-the-blank. The generator takes the 80 most
-frequent words of four or more letters, finds a sentence containing one, blanks it, and
-offers three other keywords as wrong answers. Shuffling uses a seed computed from the
-document, so results repeat exactly.
+**Basic quizzes** (`quiz_generation.py`) are fill-in-the-blank:
+1. Split the document into sentences, without cutting at "Rs." or "Dr.". Hindi works too.
+2. From each sentence, remove one of the 80 most used words.
+3. Offer three other words that are *not* in the sentence, as similar in form as possible.
 
-**Known limit:** generating again for the same topic adds the same questions again.
+One sentence gives one question, and a sentence that any question already uses is skipped. When nothing is left, Nexus says so.
+
+**No repeated questions.** Each question gets a fingerprint, a hash of its words and answer. The database allows each fingerprint once per
+topic, so two clicks at the same moment cannot add a pair. Near repeats are found by comparing words. "The fee in 2026" and "the fee in
+2027" are different questions, because their numbers differ.
+
+**Results** (`quiz_results.py`):
+
+| Rule | Value | Why |
+| --- | --- | --- |
+| Which answers count | The first answer to each question | The right answer is shown afterwards, so a second try proves little |
+| Weak topic | Fewer than 60% of the last 10 right, and at least 5 answers | With fewer answers Nexus says "not enough answers yet" |
+| Next difficulty | One step up after 4 of the last 5 right, one down after 2 or fewer | Only answers at the present level count |
+| What to read again | The source of each question whose latest answer was wrong | It links to the page |
+
+**Study plan** (`study_schedule.py`) is date arithmetic, not AI:
+- Topics get the study days evenly, in order. Each ends with a quiz.
+- The last study day of each week is a checkpoint, when that week has at least three study days.
+- A short revision comes 1, 3, 7 and 14 days after a topic, where there is room. This is called **spaced repetition**: meeting
+  something again just before you forget it helps you keep it.
+- Every study day adds up to exactly the minutes you chose. A plan that does not fit is refused with a reason.
+
+**When the plan no longer fits.** Missed sessions, or a weak topic that is not planned again, lead to a *suggested* new calendar. You see it and
+accept it, or not. Finished sessions never change. The screen sends back a signature of what it showed, so the server saves exactly that
+calendar or asks you to look again.
 
 ## Money
 
-**Purpose:** record income and expenses, by hand or from pasted text and files.
+**Purpose:** record income and expenses, then see where the money goes. Status: **tested**, the AI parts **tested with fakes**.
 
-**Flow:** upload → extract → parse into **drafts** → edit → approve → transactions.
+**The main rule:** code calculates every number. The model may only suggest a category, recognise what a question is about, and explain finished results (chapter 4).
 
-**Files with columns** (`money_file_parser.py`): recognises headers such as
-`narration`, `withdrawal` or `txn date`. Direction comes from debit and credit columns
-first, then a type column, then the sign, and only then a guess from words.
+**Flow:** upload or paste → read into **drafts** → correct → approve → transactions.
 
-**Free text** (`transaction_parser.py`): regular expressions find the amount, date and
-category in lines like "Paid Rs 450 for lunch yesterday".
+### Reading dates and amounts (`written_money.py`)
 
-**Confidence** is a rule-based score for ordering the user's attention. It is *not* a
-measured probability of being right. For text it starts at 0.55 and gains 0.20 for a
-date, 0.20 for a known category and 0.05 for a clear verb.
+Text and bank files use the same rules, so a date means the same everywhere.
 
-**Duplicates** inside one import are found by a fingerprint (a hash of date, amount,
-direction and cleaned description). Against saved transactions there are two steps: same date, amount and direction, then
-descriptions at least 80% similar (`difflib`). A suspected duplicate is flagged for
-the user, not deleted, because two identical bus fares on one day can both be real.
+| Text | Read as | Rule |
+| --- | --- | --- |
+| `2026-12-05` | 5 December | Year first is always year, month, day |
+| `05/12/2026` | 5 December, no warning | Day first, as in India |
+| `12/25/2025` | 25 December, with a warning | It can only be month first |
+| `28 Dec` on 14 December 2026 | 28 December **2025**, with a warning | Money notes look back |
+| `UPI/123456789012/SWIGGY/450.00` | ₹450 | Long numbers are references, not amounts |
+| `Rs 1.5 lakh`, `1k`, `₹६०` | 150,000, 1,000 and 60 | Indian words and Hindi digits |
+| `Paid 3 coffees 450` | ₹450, with a warning | Several numbers could be the amount |
+| `$20` in a rupee import | Refused | Saving it as ₹20 would be wrong |
+| `Opening balance 5000` | Skipped, with a reason | It is not a payment |
 
-**Approving twice:** the batch row is locked while it is approved, so two quick clicks
-create the records once.
+**Bank files** (`money_file_parser.py`): the header row may stand in the first 25 rows, below the bank's name. `1.00 Dr` and `(500.00)` are money out. When one date in a file
+can only be month first, the whole file is read that way, with a warning.
+
+**Refuse or warn, never guess silently.** A skipped line gives a message. A wrong amount gives a wrong total.
+
+**Duplicates** (`money_duplicates.py`): same day, amount and direction, then the same name or a description at least 80% similar. They are flagged, not deleted, because two
+identical bus fares can both be real. The check runs again after every correction of a draft.
+
+**Approving twice:** the batch row is locked while it is approved, so two quick clicks create the records once.
+
+### One place for sums (`money_totals.py`)
+
+The Money page, budgets, the daily brief and Ask Nexus use the same function. Before, two places added up separately and could differ.
+**Transfers** are kept apart, because moving money to your own savings is neither income nor spending. Currencies are never added together.
+
+### Categories that learn (`money_merchants.py`)
+
+| Order | Source | Shown as |
+| --- | --- | --- |
+| 1 | Your earlier correction for this name | your rule |
+| 2 | A known word, such as "petrol" or "किराया" | known word |
+| 3 | Local AI, when you ask for it | AI suggestion |
+| 4 | Nothing fits | unsure |
+
+A **name** is what remains of a description without dates, amounts, long numbers and payment words: `UPI/998877/BLUE FERN/450` becomes `blue fern`. Correct one
+entry and later entries with these words get your category. You can see and forget every remembered name.
+
+### Budgets and goals (`money_budgets.py`)
+
+| State | When |
+| --- | --- |
+| Over the limit | Spending is above it |
+| Likely to go over | From day 8, when the estimate or the pace points above it |
+| Nearly used | 80% is spent |
+| On track | None of these |
+
+With three finished months the estimate comes from them. Otherwise it is the pace: spent so far ÷ days so far × days in the month. A savings goal shows what is missing ÷ months left,
+rounded up, so that the last month is not short.
+
+### Findings (`money_patterns.py`)
+
+| Finding | Rule | Why |
+| --- | --- | --- |
+| Repeated payment | Same name, amount within 25% of the middle one, a regular gap, at least 3 times | Two payments can be chance |
+| Stopped | More than 10 days late (monthly) | Shown, but not counted in the monthly sum |
+| Unusual | More than 3 times the middle of at least 5 earlier payments in the category | One large payment does not move a middle value (median) |
+| Comparison | A running month against the **same days** of the month before | Half a month is always cheaper than a full one |
+| Estimate for this month | Spent so far + what finished months still spent after this day | Uses your own habits |
+| What you could save | Middle income − middle spending of finished months | No advice, only your records |
+
+Estimates are a **range**, lowest to highest month, and need three finished months. With fewer, Nexus says "not enough history yet".
+
+**Limits:** names are compared as words, so a shop that writes its name in two ways counts as two. A yearly payment is found only after three years. A wrongly read old entry stays wrong until you correct it.
 
 ## Work
 
-**Purpose:** projects and tasks, including plans taken from documents.
+**Purpose:** projects, tasks and subtasks, with plans that a person reviews before anything is saved.
+
+Plain code, no AI (`work_insights.py`). Work days are Monday to Friday, and the person sets their hours a day (4 by default):
+
+- **Today:** tasks that are open, not blocked and not waiting for an unfinished task, ranked by points: priority × 10, overdue +100
+  (plus a day each, up to 30), due within 2 days +60, within 7 days +30, already started +15, and +5 for each task that waits for it.
+  The highest go first until the day is full. The first one is always shown, even when it is longer than the day.
+- **Deadline risk:** going through the dates from the earliest, NEXUS adds up all the work due by each date and compares it with the
+  work days until then. A task is also at risk when it waits for a task that is due later, or is marked blocked and due within a week.
+- **What holds work back:** tasks marked blocked, and unfinished tasks that others wait for, most waiting first.
+- **Week:** tasks finished in the last 7 days, recorded time against the estimates of the same tasks, overdue and coming work.
+- **Delays:** only after 5 finished tasks have recorded time. Then the middle ratio of real to estimated time stretches every
+  remaining estimate. With fewer, NEXUS says that there is not enough history.
+- **Progress:** finished work as a share of estimated minutes. A task with subtasks counts only through them, also in the old
+  estimate and dashboard sums, so its own estimate is not counted twice.
+- **Dependencies:** a change that would make a task wait for itself, through any number of tasks, is refused.
 
 **Plan from a document** (`work_plan_parser.py`): lines that start with a bullet or
 contain an action word ("build", "test", "deploy") become task drafts, at most 30.
@@ -116,6 +209,11 @@ contain an action word ("build", "test", "deploy") become task drafts, at most 3
 The score maps to 20, 45, 90, 180 or 300 minutes, and testing adds 30. The high estimate
 is 1.6 times the low one. These are fixed rules, not learned from past work, and the
 screen lists the assumptions.
+
+**With local AI** (chapter 4): a plan from a goal or a saved document, steps for one task, and questions such as "What should I
+work on today?". Every one ends as a draft or a list from code. Approving a plan is the only way it becomes tasks.
+
+**Screen:** tabs for Today, Projects and tasks (subtasks shown under their task), Plans (review, AI plan, import, history) and Ask.
 
 ## Intelligence
 

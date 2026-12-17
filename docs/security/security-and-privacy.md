@@ -43,11 +43,13 @@ Basic summaries, quizzes, parsers, estimates, search ranking, document compariso
 recommendations and intent routing are deterministic local services. No owned
 record content is automatically sent to a paid or external model.
 
-With permission, document questions, summaries, key details and explained differences use a
-model on the owner's computer. It reads saved documents there and nowhere else. AI results
+With permission, document questions, summaries, key details, explained differences, quizzes, the tutor
+and study plans use a model on the owner's computer. It reads saved documents and learning records there and nowhere else. AI results
 are shown with their source, and details stay suggestions until the owner accepts them.
 Withdrawing permission stops running AI work and deletes the search vectors. Saved summaries,
-details and answers stay until the owner deletes them. The hosted site uses no model.
+details, quizzes, tutor conversations and answers stay until the owner deletes them.
+In Money the model also reads transactions, budgets, goals and questions, with long numbers hidden. It only suggests
+categories, chooses a calculation and explains results. Code calculates every amount. Answers about money are not saved. The hosted site uses no model.
 
 ## Production checks
 

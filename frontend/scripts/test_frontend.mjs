@@ -152,6 +152,81 @@ async function testDocumentLibrary() {
   assert.doesNotMatch(compared, /Explained by local AI/);
 }
 
+async function testLearn() {
+  const calls = [];
+  let status = 200;
+  globalThis.fetch = async (url, options) => {
+    const address = new URL(url);
+    calls.push([options.method || "GET", address.pathname + address.search, options.body && JSON.parse(options.body)]);
+    return new Response(JSON.stringify({ detail: "Not here" }), { status });
+  };
+  const { learnApi } = await bundle("src/api/modules.ts", "learn-modules");
+  const { aiApi } = await bundle("src/api/ai.ts", "learn-ai");
+  await learnApi.answer("t", 4, { answer_text: "thick stem" });
+  await learnApi.markAnswer("t", 9, true);
+  await learnApi.planChange("t", 2, "2027-04-30");
+  await aiApi.writeQuiz("t", 3, 5, "hard", ["true_false"]);
+  await aiApi.askTutor("t", 3, { action: "explain_mistake", question_id: 4 });
+  status = 404;
+  assert.equal(await learnApi.plan("t", 2), null, "a goal without a plan is not an error");
+  status = 500;
+  await assert.rejects(() => learnApi.plan("t", 2));
+  assert.deepEqual(calls.slice(0, 5), [
+    ["POST", "/learn/quiz/questions/4/answer", { answer_text: "thick stem" }],
+    ["PATCH", "/learn/quiz/attempts/9", { is_correct: true }],
+    ["GET", "/learn/goals/2/plan/change?end_date=2027-04-30", undefined],
+    ["POST", "/ai/topics/3/quiz", { question_count: 5, difficulty: "hard", kinds: ["true_false"] }],
+    ["POST", "/ai/topics/3/tutor", { action: "explain_mistake", question_id: 4 }],
+  ]);
+
+  const element = (component, props) => renderToStaticMarkup(React.createElement(component, props));
+  const { QuestionCard, outcomeNote } = await bundle("src/components/learn/TopicQuiz.tsx", "learn-quiz");
+  const question = { id: 1, topic_id: 3, kind: "multiple_choice", difficulty: "easy", question: "What is <b>green</b>?", options: ["Moss", "Sand"], generation_method: "local_ai:x", created_at: "2027-03-01", last_answer: null };
+  const answer = { attempt_id: 1, question_id: 1, selected_option_index: 1, answer_text: null, correct_option_index: 0, right_answer: null, is_correct: false, self_marked: false, counts: true, explanation: "Because.", quote: "Moss is green.", document_id: 7, page_number: 2, section: null, attempted_at: "2027-03-01" };
+  const card = (change, more) => element(QuestionCard, { question: { ...question, ...change }, number: 1, busy: false, onAnswer() {}, onMark() {}, onDelete() {}, ...more });
+  assert.doesNotMatch(card({}), /correct|wrong|disabled|<b>/, "nothing is given away before an answer");
+  const wrong = card({ last_answer: answer }, { onExplain() {} });
+  assert.match(wrong, /class="correct"[^>]*>Moss</);
+  assert.match(wrong, /class="wrong"[^>]*>Sand</);
+  assert.match(wrong, /page=2">Open page 2</);
+  assert.match(wrong, /Explain my mistake/);
+  assert.doesNotMatch(card({ last_answer: answer }), /Explain my mistake/, "not offered without AI");
+  const words = { kind: "short_answer", options: [] };
+  assert.match(card(words), /<textarea/);
+  const waiting = card({ ...words, last_answer: { ...answer, selected_option_index: null, correct_option_index: null, answer_text: "stem", right_answer: "thick stem", is_correct: null } });
+  assert.match(waiting, /mark it yourself/);
+  assert.match(waiting, /I was right/);
+  assert.match(card({ last_answer: { ...answer, is_correct: true, counts: false } }), /does not change your score/);
+  assert.equal(outcomeNote({ added: 1, asked: 5, removed: 2, skipped: 0, no_code: true }), "1 of 5 questions were added. 2 drafts were dropped because a check failed. The document has no code, so no coding questions were made.");
+
+  const { MessageView } = await bundle("src/components/learn/TopicTutor.tsx", "learn-tutor");
+  const details = { action: "ask", points: [], general: "<i>Mars</i> is red.", exercise: null, sample_answer: null, label: "General knowledge, not checked", skipped: 0, not_in_documents: true };
+  const message = { id: 1, topic_id: 3, role: "tutor", content: "x", details, created_at: "2027-03-01" };
+  const general = element(MessageView, { message });
+  assert.match(general, /Your documents do not answer this/);
+  assert.match(general, /class="unchecked"><strong>General knowledge, not checked<\/strong>/);
+  assert.doesNotMatch(general, /<i>/);
+  const sourced = element(MessageView, { message: { ...message, details: { ...details, general: null, label: null, not_in_documents: false, points: [{ statement: "Moss is green.", quote: "Moss is green", page_number: 2, section: null, document_id: 7, title: "Plants" }] } } });
+  assert.match(sourced, /From your documents/);
+  assert.doesNotMatch(sourced, /unchecked/);
+
+  const { byWeek, Calendar, ChangeNotice } = await bundle("src/components/learn/StudyPlanPanel.tsx", "learn-plan");
+  const session = (day, more) => ({ day, kind: "study", title: "Learn: Roots", minutes: 60, ...more });
+  assert.deepEqual(byWeek([session("2027-03-03"), session("2027-03-09"), session("2027-03-10")], "2027-03-03").map((item) => [item.week, item.sessions.length]), [[1, 2], [2, 1]]);
+  const calendar = element(Calendar, { sessions: [session("2027-03-03", { id: 1, topic_id: 1, status: "done", completed_at: "x" }), session("2027-03-04", { id: 2, topic_id: 1, status: "planned", completed_at: null })], start: "2027-03-03", today: "2027-03-04", onChange() {} });
+  assert.match(calendar, /Week 1 · 1 of 2 done/);
+  assert.match(calendar, /aria-label="Undo: /);
+  assert.match(calendar, /aria-label="Skip: /);
+  const change = { needed: true, reasons: ["2 sessions were missed."], end_date: "2027-03-20", problem: "There are too many topics", signature: null, sessions: [] };
+  const problem = element(ChangeNotice, { change, busy: false, onEnd() {}, onAccept() {} });
+  assert.match(problem, /too many topics/);
+  assert.doesNotMatch(problem, /Use the new calendar/, "a plan that does not fit cannot be accepted");
+  assert.equal(element(ChangeNotice, { change: { ...change, needed: false }, busy: false, onEnd() {}, onAccept() {} }), "");
+
+  const { nested } = await bundle("src/components/learn/TopicPanel.tsx", "learn-topics");
+  assert.deepEqual(nested([{ id: 1, parent_topic_id: null }, { id: 2, parent_topic_id: null }, { id: 3, parent_topic_id: 1 }]).map((item) => item.id), [1, 3, 2]);
+}
+
 async function testReusableUiStates() {
   const components = await bundle("src/components/ModuleUi.tsx", "components");
   const errorMarkup = renderToStaticMarkup(React.createElement(components.Notice, { kind: "error" }, "Could not save"));
@@ -201,6 +276,124 @@ async function testRoutesAndDates() {
   }
 }
 
+async function testMoney() {
+  const calls = [];
+  globalThis.fetch = async (url, options) => {
+    const address = new URL(url);
+    calls.push([options.method || "GET", address.pathname + address.search, options.body && JSON.parse(options.body)]);
+    return new Response(JSON.stringify({}), { status: 200 });
+  };
+  const { moneyApi } = await bundle("src/api/modules.ts", "money-modules");
+  const { aiApi } = await bundle("src/api/ai.ts", "money-ai");
+  await moneyApi.transactions("t", { q: "दूध", category: "", skip: 50, limit: 51 });
+  await moneyApi.updateTransaction("t", 4, { category: "Food" });
+  await moneyApi.setBudget("t", "All", 500, "INR");
+  await moneyApi.decideRepeated("t", "netflix", false);
+  await aiApi.suggestCategories("t", null);
+  await aiApi.askMoney("t", "What did I spend?", "INR");
+  assert.deepEqual(calls, [
+    ["GET", `/money/transactions?q=${encodeURIComponent("दूध")}&skip=50&limit=51`, undefined],
+    ["PATCH", "/money/transactions/4", { category: "Food" }],
+    ["PUT", "/money/budgets", { category: "All", amount: 500, currency: "INR" }],
+    ["PUT", "/money/repeated", { key: "netflix", repeats: false }],
+    ["POST", "/ai/money/categories", { batch_id: null }],
+    ["POST", "/ai/money/ask", { question: "What did I spend?", currency: "INR" }],
+  ]);
+
+  const render = (component, props) => renderToStaticMarkup(React.createElement(component, props));
+  const { categoryOrigin, sameValues } = await bundle("src/components/money/TransactionFields.tsx", "money-fields");
+  assert.equal(categoryOrigin("Food", "ai"), "Food (AI suggestion)");
+  assert.equal(categoryOrigin("Other", null), "Other (unsure)");
+  assert.equal(categoryOrigin("Other", "user"), "Other");
+  const draft = { id: 1, transaction_date: "2026-12-05", description: "<b>Tea</b>", amount: "5.00", transaction_type: "expense", category: "Food", category_source: "word", merchant: null, warnings: ["Check it"], source_location: "row 4", possible_duplicate: true };
+  assert.equal(sameValues({ ...draft, amount: "5" }, draft), true);
+  assert.equal(sameValues({ ...draft, amount: "6" }, draft), false);
+
+  const { DraftEditor, categoryNote } = await bundle("src/components/money/ImportPanel.tsx", "money-import");
+  const editor = render(DraftEditor, { draft });
+  assert.match(editor, /row 4 · Food \(known word\)/);
+  assert.match(editor, /Possible duplicate/);
+  assert.match(editor, /disabled=""[^>]*>Save correction/);
+  assert.doesNotMatch(editor, /<b>Tea|%/);
+  assert.equal(categoryNote({ looked_at: 5, suggested: 2, left: 1 }), "AI suggested a category for 2 of 5 unsure entries. 2 stayed unsure. 1 are left for the next request.");
+
+  const { BudgetCard, GoalCard } = await bundle("src/components/money/BudgetsPanel.tsx", "money-budgets");
+  const budget = { id: 1, category: "Food", currency: "INR", amount: "100.00", spent: "130.00", remaining: "-30.00", percent: 130, state: "over", estimate: null, pace: null };
+  assert.match(render(BudgetCard, { budget }), /₹30\.00 over the limit/);
+  assert.match(render(BudgetCard, { budget }), /width:100%/);
+  const goal = { id: 1, name: "Laptop", currency: "INR", target_amount: "1000.00", saved_amount: "0.00", target_date: "2027-02-28", remaining: "1000.00", percent: 0, months_left: 3, per_month: "333.34" };
+  assert.match(render(GoalCard, { goal }), /₹333\.34 a month is needed \(3 months left\)/);
+  assert.match(render(GoalCard, { goal: { ...goal, months_left: 0, per_month: null } }), /date has passed/);
+
+  const { FindingsView } = await bundle("src/components/money/FindingsPanel.tsx", "money-findings");
+  const empty = { currency: "INR", today: "2026-12-14", full_months: 1, repeated: [], repeated_per_month: "0", unusual: [], rising: [], this_month: null, next_month: null, saving: null,
+    comparison: { first: "2026-12-01", last: "2026-12-14", earlier_first: "2026-11-01", earlier_last: "2026-11-14", same_days: true, comparable: false, spent_before: "0", spent_now: "0", changes: [] } };
+  assert.match(render(FindingsView, { findings: empty }), /Not enough history yet\. 2 more finished months are needed/);
+  const full = render(FindingsView, { findings: { ...empty, comparison: { ...empty.comparison, comparable: true, spent_before: "100", spent_now: "150", changes: [{ category: "Food", before: "100", now: "150" }] } } });
+  assert.match(full, /first 14 days of this month/);
+  assert.match(full, /\+₹50\.00/);
+
+  const { MoneyAnswerView, AskMoney } = await bundle("src/components/money/AskMoney.tsx", "money-ask");
+  const answer = { answered: true, title: "Spending", lines: ["<i>x</i>: ₹5"], explanation: ["Food rose by ₹5."], removed: 1 };
+  assert.match(render(MoneyAnswerView, { answer }), /calculated every amount.*Local AI wrote.*1 more sentence was hidden/s);
+  assert.doesNotMatch(render(MoneyAnswerView, { answer }), /<i>x/);
+  assert.doesNotMatch(render(MoneyAnswerView, { answer: { ...answer, answered: false } }), /calculated every amount/);
+  assert.match(render(AskMoney, { token: "t", currency: "INR", ai: { available: true, consented: false } }), /needs your permission/);
+  assert.doesNotMatch(render(AskMoney, { token: "t", currency: "INR", ai: null }), /<form/);
+
+  const { Overview } = await bundle("src/pages/MoneyPage.tsx", "money-page");
+  const analytics = { currency: "INR", income_total: "10", expense_total: "5", net_total: "5", transfers_in: "0", transfers_out: "7", transaction_count: 3, category_breakdown: [], monthly_trend: [], largest_expenses: [] };
+  assert.match(render(Overview, { analytics }), /Transfers are not counted as income or expenses: ₹7\.00 out/);
+}
+
+async function testWork() {
+  const calls = [];
+  globalThis.fetch = async (url, options) => {
+    const address = new URL(url);
+    calls.push([options.method || "GET", address.pathname + address.search, options.body && JSON.parse(options.body)]);
+    return new Response(JSON.stringify({}), { status: 200 });
+  };
+  const { workApi } = await bundle("src/api/modules.ts", "work-modules");
+  const { aiApi } = await bundle("src/api/ai.ts", "work-ai");
+  await workApi.insights("t", 180);
+  await aiApi.planWork("t", { objective: "Build a portfolio website", project_id: null, target_date: "2027-01-31", minutes_per_day: 180 });
+  await aiApi.splitTask("t", 9);
+  await aiApi.askWork("t", "What is blocking me?", 120);
+  assert.deepEqual(calls, [
+    ["GET", "/work/insights?minutes_per_day=180", undefined],
+    ["POST", "/ai/work/plan", { objective: "Build a portfolio website", project_id: null, target_date: "2027-01-31", minutes_per_day: 180 }],
+    ["POST", "/ai/work/tasks/9/steps", undefined],
+    ["POST", "/ai/work/ask", { question: "What is blocking me?", minutes_per_day: 120 }],
+  ]);
+
+  const render = (component, props) => renderToStaticMarkup(React.createElement(component, props));
+  const { PlanReview } = await bundle("src/components/work/PlanReview.tsx", "work-review");
+  const draft = (position, more) => ({
+    id: position + 1, plan_import_id: 1, title: `Task ${position}`, description: null, priority: 3, complexity: 2, due_date: "2027-01-05",
+    estimated_minutes_low: 30, estimated_minutes_high: 60, confidence: "0.5", source_location: null, warnings: [], position,
+    milestone: "Design", depends_on: [], source_quote: null, due_date_source: "schedule", created_at: "2027-01-01", ...more,
+  });
+  const plan = {
+    id: 1, project_id: null, file_id: null, import_job_id: null, status: "awaiting_review", proposed_project_title: "Bakery <b>site</b>",
+    extraction_method: "local_ai_plan_v1", estimated_minutes_low: 90, estimated_minutes_high: 180, estimate_confidence: "low", assumptions: ["Dates are recommended by NEXUS.", "Deliverable: Order page"], warnings: [],
+    source: "ai_document", objective: null, risks: ["Photos arrive late"], parent_task_id: null, approved_at: null, created_at: "2027-01-01",
+    drafts: [draft(0, { source_quote: "The menu must be ready by 5 January 2027.", due_date_source: "document" }), draft(1, { depends_on: [0], milestone: "Build", warnings: ["Suggested by AI; the document does not say this"] })],
+  };
+  const review = render(PlanReview, { plan, onSave() {}, onDelete() {}, onApprove() {}, onCancel() {}, onClose() {} });
+  assert.match(review, /Planned by local AI from a document/);
+  assert.match(review, /<h3>Design<\/h3>.*<h3>Build<\/h3>/s);
+  assert.match(review, /Date from the document/);
+  assert.match(review, /Date recommended by NEXUS · After: Task 0/);
+  assert.match(review, /“The menu must be ready by 5 January 2027\.”/);
+  assert.match(review, /Photos arrive late/);
+  assert.match(review, /<h3>Deliverables<\/h3><ul class="plain-list"><li>Order page<\/li>/);
+  assert.doesNotMatch(review, /Deliverable: /);
+  assert.match(review, /Approve and create tasks/);
+  assert.doesNotMatch(review, /<b>/);
+  const approved = render(PlanReview, { plan: { ...plan, status: "approved", source: "ai_steps" }, onSave() {}, onDelete() {}, onApprove() {}, onCancel() {}, onClose() {} });
+  assert.doesNotMatch(approved, /Approve|Save draft/, "a finished plan cannot be changed");
+}
+
 try {
   await testApiClient();
   console.log("PASS frontend API client contracts and validation errors");
@@ -214,7 +407,13 @@ try {
   console.log("PASS frontend document answers with sources");
   await testDocumentLibrary();
   console.log("PASS frontend summaries, details, collections and comparison");
-  console.log("6 frontend test groups passed");
+  await testLearn();
+  console.log("PASS frontend quizzes, tutor and study plans");
+  await testMoney();
+  console.log("PASS frontend money review, budgets, findings and answers");
+  await testWork();
+  console.log("PASS frontend work insights, AI plans and plan review");
+  console.log("9 frontend test groups passed");
 } finally {
   fs.rmSync(outputRoot, { recursive: true, force: true });
 }

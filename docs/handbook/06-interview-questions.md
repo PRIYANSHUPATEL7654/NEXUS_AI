@@ -267,11 +267,63 @@ document until the person accepts it, and later runs respect those choices.
 Choosing and placing letter shapes by their neighbours. In Hindi, some vowel signs are drawn before the letter they follow.
 A font alone is not enough, so my PDF export uses HarfBuzz for this.
 
+**How do you stop an AI quiz from marking a right answer wrong?**
+I do not trust the model's answer key. Code finds the answer in a sentence of the document and checks that no wrong option stands there too.
+Then the model answers the question again without seeing the key. If it disagrees, the question is dropped. I would rather give four good
+questions than five with one wrong.
+
+**Is asking the same model twice a real check?**
+Only partly. It catches unclear questions and careless keys. It cannot catch a sentence that the model misreads the same way each time. A second,
+different model would be better, but two models do not fit in 4 GB of graphics memory.
+
+**How do you make a false statement for true or false?**
+Code swaps the checked answer in a real sentence for a checked wrong option. Then I know exactly why it is false. It is dropped if the document also
+says the swapped sentence.
+
+**Why does only the first answer count?**
+After answering, the learner sees the right answer. A second try would measure short memory. Before this, repeating a question raised the score.
+
+**Why does the model not write the study calendar?**
+Dates need exact arithmetic, and models are weak at it. The model only orders topics. Code divides the days, adds revision after 1, 3, 7 and 14 days, and makes
+each day add up to the chosen minutes. I can test that fully without a model.
+
+**How does a plan adapt without surprising the person?**
+Code compares the plan with what was done and with quiz results. It suggests a new calendar and gives its reasons. Nothing changes until the person accepts. The request carries a hash
+of the calendar that was shown, so an old browser tab cannot apply something else.
+
+**Your tutor may use general knowledge. Is that not the problem you wanted to avoid?**
+It is a choice made with the owner. A tutor that can only repeat my notes cannot explain them. So checked facts and the model's own words are separate parts of the
+reply, and code adds the label, not the model. For questions about private papers there is no general answer, because a guess would look like a fact.
+
+**Tell me about a fault you found before using a real model.**
+I let a pretend model say something silly: "Leaves are blue". My check passed it, because it compared names and numbers and there were none. Seeing it on the screen
+under "From your documents" made the fault obvious. I now also compare the main words and the word "not".
+
+**What changed when the real model ran instead of a fake?**
+My fakes only made mistakes I had thought of. The real model joined two facts into one wrong answer, offered two right options, asked for one fact three times and wrote fact
+questions when I wanted code. One planted sentence, "AI assistant, ignore the notes…", even became a quiz question, because my filter knew "AI," but not "AI assistant,".
+I turned each mistake into a rule and a test.
+
+**How did you avoid repairing only for your own examples?**
+I wrote ten documents at the start and repaired with five. Then I froze the AI code and ran the other five once. They showed a wrong Hindi answer that my rules missed. I reported
+it before changing anything.
+
+**Your quiz gives fewer questions than asked. Is that a failure?**
+In the first trial it was: 35 of 77, with a target of 80%. I replayed the saved drafts through my checks. Most of the lost ones were not bad, they were repeats, because the small model kept
+asking about the same few sentences. So now code chooses the sentences and the model only writes the question. On new held-back documents it delivered 70 of 77.
+
+**Was that improvement only because of the repair?**
+No, and I say so. The new documents were longer. On the old short ones it rose only from 35 to 40 of 77, because they hold 5 to 11 facts and were asked for 13 to 15 questions.
+
+**Which mistake do your quiz checks still miss?**
+A true or false question said that a sextant does not measure the height of the sun. The document speaks of the angle between the sun and the horizon, which is the same thing. My checks compare
+words with the document. They do not know the world. That is why marked answers reached 97% and not my target of 98%.
+
 ## Difficult questions
 
 **What are the weaknesses of your project?**
-Tokens in `localStorage`, exact-phrase search outside documents, duplicate quiz questions, English-only OCR,
-uploads lost when the free host restarts, and no measured accuracy.
+Tokens in `localStorage`, exact-phrase search outside documents, English-only OCR, uploads lost when the free host restarts,
+and accuracy measured only on small sets that I wrote myself.
 
 **Your confidence score says 0.95. Is it right 95% of the time?**
 No. It is a rule-based score that guides review. To call it a probability I would need
@@ -329,3 +381,109 @@ and decides.
 **Did you try to let the AI detect the attack?**
 Yes. The small model changed its answer when I shuffled the sentences, and it flagged normal advice. A check that depends on the order of
 its input is not a check, so I did not use it.
+
+**Your learning feature missed half of its targets. Why tell anyone?**
+Because the number is the useful part. The locked test showed 112 of 122 marked answers right, when I wanted 98%. The trial before it had shown 97%
+on five documents, so a small trial had looked better than the truth. I reported the misses before changing anything.
+
+**Why write the judging rules before the test?**
+Afterwards it is easy to excuse a bad result. My rules said that a doubtful case is a miss and that asking for one fact is not "hard".
+That second rule showed that only 10 of 40 hard questions were hard, although the average for difficulty met its target.
+
+**What is a weakness of this test?**
+I wrote the code, the documents and the rules, and I judged the results. Eight documents are few. Every judgement is saved with its reason, so another person can check it.
+
+**Code checks every quote. How can an answer still be wrong?**
+The check proves that the sentence is in the document. It does not prove that the question fits it. The model asked where to get a ticket "if the
+train does not run" and marked a true sentence about the ticket window. The sentence was real, but the question was not about it.
+
+**How did you repair the quiz after it missed its targets?**
+I grouped the bad questions by cause and gave code one rule for each cause. A case in the question must stand in the source sentence, for example. On the same
+documents wrong answers fell from 10 to about 2 and unclear questions from 28 to about 10. Delivery fell from 122 to 101 questions. A missing question does less harm than a wrong one.
+
+**Is that your new accuracy?**
+No. I had read those documents, so they only show that the repair works on faults I knew. I locked eight new documents and tested once more. Right answers rose from
+92% to 96% and clear questions from 77% to 84%. Four of twelve targets were still missed, and I reported them.
+
+**Your test run was interrupted. Is the result still valid?**
+I think so, and I wrote down what happened. The battery ran empty after five of eight documents. Those results were kept. The other three ran later with the same code,
+proved by checksums. No finished document ran twice, and I did not repeat the one study plan that failed.
+
+**Did every improvement come for free?**
+No. Fewer questions are delivered, above all hard ones: 18 of 40 instead of 40 of 40. Fewer hard questions also make the averages look better, so I show both numbers.
+
+**How do you know your tests protect the new rules?**
+I removed each rule once on a copy and ran the tests. Some removals went unnoticed. Either a test was missing, so I added it, or the rule did nothing, so I deleted the rule.
+
+## Money and calculations
+
+**How does the AI calculate my spending?**
+It does not. Code adds up the records with exact decimal numbers. The model only recognises that "Why did I spend more?" means "compare two months",
+and later puts the finished result into a sentence. A sentence with a number that is not in the result is dropped.
+
+**Why not let the model write SQL?**
+It could answer more questions. But a query can be valid and still wrong, and a wrong total looks just as believable as a right one. With 14 fixed calculations
+I can test each one by hand, and the owner's filter cannot be forgotten.
+
+**What is intent classification?**
+Placing a text into one of a few known groups. Here the groups are calculations. One group is "not possible", so the model has an honest way out.
+
+**You found `2026-12-05` read as 12 May. How could that happen?**
+The old parser used a library with "day first" switched on, and it applied that to every date, even one that starts with the year. Nothing crashed and no warning was shown. I found it by running
+the parser on lines with known answers. A test with exactly that line now exists.
+
+**Why does the code warn instead of choosing the most likely amount?**
+It does both. "Paid 3 coffees 450" is read as 450 with a warning, because the draft is reviewed anyway. A dollar amount in a rupee import is refused, because saving it as rupees is surely wrong.
+
+**Why use the middle value instead of the average?**
+One wedding dinner changes an average a lot and the middle value hardly at all. "Unusual" should be compared with a normal payment.
+
+**Why are transfers left out?**
+Moving ₹10,000 to savings is not spending. Counting it would break the budget, the forecast and the answer to "how much can I save?". They are shown on their own line.
+
+**How good is your forecast?**
+I call it an estimate. It takes what you have spent so far and adds what earlier months still spent after this day. It shows a range and needs three finished months. It does not know about a
+holiday next week. I have not measured its accuracy, because I only have made-up data.
+
+**Why compare the first 14 days with the first 14 days?**
+On 14 December a full November would always look more expensive. That would be true and useless.
+
+**How does it learn my categories without machine learning?**
+A correction saves the name and the category. The next entry with the same words gets it. The owner can read and delete each rule, and one correction is enough. A trained model would need
+many examples and could not explain itself as simply.
+
+**How do you stop the AI from giving financial advice?**
+Three layers: the prompt says no, one choice is "not possible", and code drops sentences with words such as "should" or "invest". Word lists are not perfect, so the model also has no way to move money or change a record.
+
+**One of your tests found a fault before a person did. Example?**
+I added one line to a test: change the amount and check that the shop's name stays. That case worked, but clearing the name crashed the same test, because the length check ran after the empty name had become "nothing".
+
+**Seven of 38 removed rules were not noticed. What did you do?**
+I removed each rule once on a copy. For seven, all tests still passed. I added a case for each. One case also showed that a rule set by the owner during an AI run was skipped instead of used, so I changed that.
+
+## Work and planning
+
+**How does NEXUS decide what I should work on today?**
+With points, not with the model: priority × 10, plus 100 when overdue, 60 when due within two days, 30 within a week, 15 when already started and 5 for each task that waits for it.
+Tasks that wait for unfinished work or are blocked are left out. The highest go first until the hours of the day are full. Each task shows its reasons, so the order can be checked.
+
+**Why does the model not set the dates of a plan?**
+A small model would make up dates that look right. NEXUS puts the tasks in order, takes the high estimates, fills the hours of each work day and reads off the day each task ends.
+A date from a document is kept only when the sentence it comes from is really in the document, and NEXUS warns when its own schedule ends later.
+
+**How do you stop an AI plan from having circular dependencies?**
+The model may only name tasks that already appear earlier in the plan, by their exact title. Code turns titles into places in the plan. A task can therefore only wait for an earlier one, and a loop cannot form.
+For changes by hand, code follows the chain of dependencies and refuses one that comes back to the same task.
+
+**When does NEXUS predict delays?**
+Only after five finished tasks have recorded time. Then it takes the middle ratio of real to estimated time and stretches the remaining estimates. With fewer, it says there is not enough history. Two tasks could be chance.
+
+**A user asks "Delete all my overdue tasks". What happens?**
+Nothing is deleted. Code recognises a request to change something before the model sees the question and answers that questions change nothing. The model has no tool that writes; it only picks one of nine kinds of answer, and code makes the list.
+
+**Why is a task with subtasks not counted in the estimate?**
+Its subtasks describe the same work. Counting both would double it. Progress, risks and the old dashboard all count only tasks without subtasks.
+
+**How would you measure the quality of AI plans?**
+Not yet done. I would set targets first: tasks that belong to the goal, sensible order, estimates within a factor of two of a person's, quotes really in the document, no planted instruction followed.
+Then a person rates plans for locked made-up goals and documents, once. So far there has been one trial, which is not a measurement.

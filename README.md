@@ -8,8 +8,8 @@ identity, file/import pipeline and ownership model.
 ## MVP checkpoint
 
 ```text
-API version: 0.12.0
-Alembic head: 20260912_12
+API version: 0.18.0
+Alembic head: 20261217_18
 Primary client: responsive installable React PWA
 Payment requirement: none
 ```
@@ -19,9 +19,9 @@ Payment requirement: none
 - **Today** - daily brief, explainable recommendations, quick actions and Ask
   Nexus.
 - **Knowledge** - private files, extraction, search, summaries and PDF export.
-- **Learn** - goals, topics, progress, skill gaps and local quizzes.
-- **Money** - manual or reviewed imports, categorization, duplicate review,
-  analytics and CSV export.
+- **Learn** - goals, topics, quizzes from your documents, weak topics, a tutor and study plans.
+- **Money** - reviewed imports, categories that learn from you, budgets, savings goals,
+  repeated and unusual payments, estimates, questions about your records and CSV export.
 - **Work** - projects, tasks, document-to-plan drafts and low/high estimates.
 - **Intelligence** - owned cross-module search and audited read-only tools.
 - **Notifications** - owned import-review, import-failure and overdue-task

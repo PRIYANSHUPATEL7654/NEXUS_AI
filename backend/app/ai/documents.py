@@ -130,7 +130,7 @@ def _run_embed(job: BackgroundJob) -> dict[str, Any]:
     return {"passages": saved}
 
 
-def _question_vector(user_id: int, question: str) -> tuple[list[float] | None, str | None]:
+def question_vector(user_id: int, question: str) -> tuple[list[float] | None, str | None]:
     """Return the question's vector, or nothing when only word search is possible."""
     settings = _meaning_settings()
     if settings is None:
@@ -175,30 +175,30 @@ def source_quote(quote: str, passage: str) -> str | None:
     quote = BROKEN_END.split(quote)[0].replace("\\n", " ").translate(SAME_MARKS).strip(" \t\r\n\"'.…")
     if len(" ".join(quote.split())) < MIN_QUOTE_CHARACTERS:
         return None
-    match = _find(quote, passage)
+    match = find_words(quote, passage)
     return passage[match.start():match.end()] if match else None
 
 
-def _find(words: str, text: str) -> re.Match | None:
+def find_words(words: str, text: str) -> re.Match | None:
     pattern = r"(?<!\w)" + r"\s+".join(re.escape(word) for word in words.translate(SAME_MARKS).split()) + r"(?!\w)"
     return re.search(pattern, text.translate(SAME_MARKS), re.IGNORECASE)
 
 
 def contains(words: str, text: str) -> bool:
     """Report whether the exact words appear in the text, ignoring capitals and spacing."""
-    return bool(words.split()) and _find(words, text) is not None
+    return bool(words.split()) and find_words(words, text) is not None
 
 
 def supported(statement: str, quote: str, question: str, source: str) -> bool:
     """Check that the numbers, subject and names of a statement come from its source."""
     return (
-        not _numbers(statement) - _numbers(quote) - _numbers(question)
+        not numbers(statement) - numbers(quote) - numbers(question)
         and _about_the_quote(statement, quote, question)
         and _names_are_in_source(statement, question, source)
     )
 
 
-def _numbers(text: str) -> set[str]:
+def numbers(text: str) -> set[str]:
     return {number.replace(",", "") for number in NUMBER.findall(text)}
 
 
@@ -212,7 +212,7 @@ def _about_the_quote(statement: str, quote: str, question: str) -> bool:
     words, quoted = _subjects(statement), _subjects(quote)
     if not words:
         return True
-    shared = bool(words & quoted or _numbers(statement) & _numbers(quote))
+    shared = bool(words & quoted or numbers(statement) & numbers(quote))
     return shared and 2 * len(words & (quoted | _subjects(question))) >= len(words)
 
 
@@ -272,7 +272,7 @@ def _run_question(job: BackgroundJob) -> dict[str, Any]:
     question = str(job.payload["question"])
     try:
         settings = allowed_settings()
-        vector, model = _question_vector(job.user_id, question)
+        vector, model = question_vector(job.user_id, question)
         search = "words" if vector is None else "words_and_meaning"
         with SessionLocal() as db:
             found = find_passages(db, job.user_id, question, PASSAGES_PER_ANSWER, vector, model)

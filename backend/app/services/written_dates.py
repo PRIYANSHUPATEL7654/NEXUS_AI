@@ -9,14 +9,14 @@ import re
 from datetime import date
 
 
-_HINDI_MONTHS = (
+HINDI_MONTHS = (
     ("जनवरी",), ("फरवरी", "फ़रवरी"), ("मार्च",), ("अप्रैल",), ("मई",), ("जून",),
     ("जुलाई",), ("अगस्त",), ("सितंबर", "सितम्बर"), ("अक्टूबर", "अक्तूबर"), ("नवंबर", "नवम्बर"), ("दिसंबर", "दिसम्बर"),
 )
 MONTHS = {
     name.lower(): number
     for number in range(1, 13)
-    for name in (calendar.month_name[number], calendar.month_abbr[number], *_HINDI_MONTHS[number - 1])
+    for name in (calendar.month_name[number], calendar.month_abbr[number], *HINDI_MONTHS[number - 1])
 } | {"sept": 9}
 _MONTH = "|".join(sorted(map(re.escape, MONTHS), key=len, reverse=True))
 MONTH_WORD = re.compile(rf"(?<!\w)(?:{_MONTH})(?!\w)", re.IGNORECASE)

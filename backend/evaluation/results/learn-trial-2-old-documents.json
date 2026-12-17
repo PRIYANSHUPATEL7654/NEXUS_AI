@@ -1,0 +1,1729 @@
+{
+ "topics": {
+  "Sleep notes": {
+   "quizzes": [
+    {
+     "asked": {
+      "question_count": 4,
+      "difficulty": "medium",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 4,
+      "asked": 4,
+      "no_code": false,
+      "removed": 2,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 53.2
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "easy",
+      "kinds": [
+       "true_false"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 0,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 19.0
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "medium",
+      "kinds": [
+       "short_answer"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 6,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 43.6
+    },
+    {
+     "asked": {
+      "question_count": 2,
+      "difficulty": "hard",
+      "kinds": [
+       "scenario"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 1,
+      "asked": 2,
+      "no_code": false,
+      "removed": 8,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 76.6
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "hard",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "failed",
+     "result": null,
+     "error": "Local AI made no question that passed the checks. Try other types, or a basic quiz.",
+     "seconds": 97.4
+    }
+   ],
+   "tutor": [],
+   "questions": [
+    {
+     "id": 11,
+     "topic_id": 1,
+     "kind": "scenario",
+     "difficulty": "hard",
+     "question": "Sofia takes a nap after lunch. What duration will leave her feeling refreshed?",
+     "options": [
+      "A nap of 30 minutes will leave her dull",
+      "A short nap of 20 minutes refreshes",
+      "A nap of 45 minutes will leave her dull",
+      "A nap of one hour will refresh her"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:22:51.393922Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 1,
+      "question_id": 11,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "A short nap of 20 minutes refreshes, while a nap of an hour often leaves you dull.",
+      "quote": "A short nap of 20 minutes refreshes, while a nap of an hour often leaves you dull.",
+      "document_id": 2,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T04:24:29.167211Z"
+     }
+    },
+    {
+     "id": 8,
+     "topic_id": 1,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "How long after coffee does half the caffeine stay in the body?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:21:34.650362Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 2,
+      "question_id": 8,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "about five hours",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Half of the caffeine from a cup of coffee is still in the body after about five hours.\"",
+      "quote": "Half of the caffeine from a cup of coffee is still in the body after about five hours.",
+      "document_id": 2,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T04:24:29.193515Z"
+     }
+    },
+    {
+     "id": 9,
+     "topic_id": 1,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "What temperature helps people fall asleep?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:21:34.650362Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 3,
+      "question_id": 9,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "around 18 degrees",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A cool bedroom of around 18 degrees helps most people to fall asleep.\"",
+      "quote": "A cool bedroom of around 18 degrees helps most people to fall asleep.",
+      "document_id": 2,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T04:24:29.206974Z"
+     }
+    },
+    {
+     "id": 10,
+     "topic_id": 1,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "What part of sleep repairs the body?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:21:34.650362Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 4,
+      "question_id": 10,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "deep sleep",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Deep sleep comes mostly in the first half of the night and repairs the body.\"",
+      "quote": "Deep sleep comes mostly in the first half of the night and repairs the body.",
+      "document_id": 2,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:24:29.219122Z"
+     }
+    },
+    {
+     "id": 5,
+     "topic_id": 1,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "The hormone melatonin makes us sleepy when it gets dark.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:20:51.309386Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 5,
+      "question_id": 5,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The hormone melatonin makes us sleepy when it gets dark.\"",
+      "quote": "The hormone melatonin makes us sleepy when it gets dark.",
+      "document_id": 2,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:24:29.230606Z"
+     }
+    },
+    {
+     "id": 6,
+     "topic_id": 1,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "Red light from screens holds back melatonin.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:20:51.309386Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 6,
+      "question_id": 6,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Blue light from screens holds back melatonin.\"",
+      "quote": "Blue light from screens holds back melatonin.",
+      "document_id": 2,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T04:24:29.241858Z"
+     }
+    },
+    {
+     "id": 7,
+     "topic_id": 1,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "Caffeine blocks the substance adenosine, which makes us feel tired.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:20:51.309386Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 7,
+      "question_id": 7,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Caffeine blocks the substance adenosine, which makes us feel tired.\"",
+      "quote": "Caffeine blocks the substance adenosine, which makes us feel tired.",
+      "document_id": 2,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T04:24:29.253791Z"
+     }
+    },
+    {
+     "id": 1,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "How many hours of sleep per night do adults typically need?",
+     "options": [
+      "10 to 12 hours",
+      "5 to 7 hours",
+      "4 to 6 hours",
+      "7 to 9 hours"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:20:32.146161Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 8,
+      "question_id": 1,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "Adults need between 7 and 9 hours of sleep each night to function well.",
+      "quote": "Adults need between 7 and 9 hours of sleep a night.",
+      "document_id": 2,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:24:29.265275Z"
+     }
+    },
+    {
+     "id": 2,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "How long does each cycle of sleep last?",
+     "options": [
+      "About 90 minutes",
+      "About 120 minutes",
+      "About 60 minutes",
+      "About 80 minutes"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:20:32.146161Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 9,
+      "question_id": 2,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A night of sleep is made of cycles, and each cycle lasts about 90 minutes.\"",
+      "quote": "A night of sleep is made of cycles, and each cycle lasts about 90 minutes.",
+      "document_id": 2,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:24:29.278150Z"
+     }
+    },
+    {
+     "id": 3,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "When does deep sleep mostly occur during the night?",
+     "options": [
+      "Just before waking up",
+      "In the first half of the night",
+      "At the same time as dream sleep",
+      "In the second half of the night"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:20:32.146161Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 10,
+      "question_id": 3,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Deep sleep comes mostly in the first half of the night and repairs the body.\"",
+      "quote": "Deep sleep comes mostly in the first half of the night and repairs the body.",
+      "document_id": 2,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:24:29.293019Z"
+     }
+    },
+    {
+     "id": 4,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What part of sleep increases in duration as the morning approaches and supports memory?",
+     "options": [
+      "REM sleep",
+      "Light sleep",
+      "Stage 3 sleep",
+      "Dream sleep"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:20:32.146161Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 11,
+      "question_id": 4,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Dream sleep grows longer towards the morning and helps memory.\"",
+      "quote": "Dream sleep grows longer towards the morning and helps memory.",
+      "document_id": 2,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:24:29.308575Z"
+     }
+    }
+   ]
+  },
+  "Database notes": {
+   "quizzes": [
+    {
+     "asked": {
+      "question_count": 4,
+      "difficulty": "medium",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 4,
+      "asked": 4,
+      "no_code": false,
+      "removed": 1,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 47.4
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "easy",
+      "kinds": [
+       "true_false"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 2,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 32.9
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "medium",
+      "kinds": [
+       "short_answer"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 2,
+      "asked": 3,
+      "no_code": false,
+      "removed": 10,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 42.1
+    },
+    {
+     "asked": {
+      "question_count": 2,
+      "difficulty": "hard",
+      "kinds": [
+       "scenario"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 1,
+      "asked": 2,
+      "no_code": false,
+      "removed": 8,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 69.8
+    },
+    {
+     "asked": {
+      "question_count": 2,
+      "difficulty": "easy",
+      "kinds": [
+       "coding"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 2,
+      "asked": 2,
+      "no_code": false,
+      "removed": 0,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 9.1
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "hard",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "failed",
+     "result": null,
+     "error": "Local AI made no question that passed the checks. Try other types, or a basic quiz.",
+     "seconds": 77.7
+    }
+   ],
+   "tutor": [],
+   "questions": [
+    {
+     "id": 22,
+     "topic_id": 2,
+     "kind": "coding",
+     "difficulty": "easy",
+     "question": "Write a SELECT statement that retrieves the name and city of all customers who live in 'Mumbai'.",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:27:50.453912Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 12,
+      "question_id": 22,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "SELECT name, city FROM customers WHERE city = 'Mumbai';",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "This sample answer was written by local AI. It was not run or checked.",
+      "quote": null,
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:29:08.495661Z"
+     }
+    },
+    {
+     "id": 23,
+     "topic_id": 2,
+     "kind": "coding",
+     "difficulty": "easy",
+     "question": "Write a SELECT statement that shows the name and city of customers, but only include those from cities that have more than one customer.",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:27:50.453912Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 13,
+      "question_id": 23,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "SELECT name, city FROM customers GROUP BY city HAVING COUNT(*) > 1;",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "This sample answer was written by local AI. It was not run or checked.",
+      "quote": null,
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:29:08.517945Z"
+     }
+    },
+    {
+     "id": 21,
+     "topic_id": 2,
+     "kind": "scenario",
+     "difficulty": "hard",
+     "question": "Ava checks customer data for Pune residents. She wants only those with a specific age group. What must she do first?",
+     "options": [
+      "WHERE chooses rows before they are grouped",
+      "She must sort the data by age first",
+      "She must update the city field in the database first",
+      "She must create a new table for each age group"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:27:41.432066Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 14,
+      "question_id": 21,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"WHERE chooses rows before they are grouped.\"",
+      "quote": "WHERE chooses rows before they are grouped.",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:29:08.533126Z"
+     }
+    },
+    {
+     "id": 19,
+     "topic_id": 2,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "What action makes writing slower?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:26:31.709829Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 15,
+      "question_id": 19,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "an index",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"An index makes reading faster but makes writing a little slower.\"",
+      "quote": "An index makes reading faster but makes writing a little slower.",
+      "document_id": 3,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T04:29:08.548025Z"
+     }
+    },
+    {
+     "id": 20,
+     "topic_id": 2,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "What command keeps transaction changes?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:26:31.709829Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 16,
+      "question_id": 20,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "COMMIT",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"COMMIT keeps the changes of a transaction, and ROLLBACK throws them away.\"",
+      "quote": "COMMIT keeps the changes of a transaction, and ROLLBACK throws them away.",
+      "document_id": 3,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T04:29:08.563110Z"
+     }
+    },
+    {
+     "id": 16,
+     "topic_id": 2,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "An LEFT JOIN returns only rows that match in both tables.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:25:49.663176Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 17,
+      "question_id": 16,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"An INNER JOIN returns only rows that match in both tables.\"",
+      "quote": "An INNER JOIN returns only rows that match in both tables.",
+      "document_id": 3,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T04:29:08.578208Z"
+     }
+    },
+    {
+     "id": 17,
+     "topic_id": 2,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "A LEFT JOIN returns every row of the first table, even when nothing matches.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:25:49.663176Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 18,
+      "question_id": 17,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A LEFT JOIN returns every row of the first table, even when nothing matches.\"",
+      "quote": "A LEFT JOIN returns every row of the first table, even when nothing matches.",
+      "document_id": 3,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T04:29:08.593879Z"
+     }
+    },
+    {
+     "id": 18,
+     "topic_id": 2,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "A query groups changes, so that all of them happen or none.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:25:49.663176Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 19,
+      "question_id": 18,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A transaction groups changes, so that all of them happen or none.\"",
+      "quote": "A transaction groups changes, so that all of them happen or none.",
+      "document_id": 3,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T04:29:08.608412Z"
+     }
+    },
+    {
+     "id": 12,
+     "topic_id": 2,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "In a database table, what are the horizontal lines of data called?",
+     "options": [
+      "records",
+      "rows",
+      "fields",
+      "values"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:25:16.679286Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 20,
+      "question_id": 12,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The horizontal lines of data in a table are known as rows.",
+      "quote": "A table has rows and columns.",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:29:08.623708Z"
+     }
+    },
+    {
+     "id": 13,
+     "topic_id": 2,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "Which database feature ensures that each row in a table is uniquely identifiable?",
+     "options": [
+      "constraint",
+      "unique key",
+      "primary key",
+      "index"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:25:16.679286Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 21,
+      "question_id": 13,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A primary key identifies each row and may not repeat.\"",
+      "quote": "A primary key identifies each row and may not repeat.",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:29:08.638466Z"
+     }
+    },
+    {
+     "id": 14,
+     "topic_id": 2,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What does a foreign key in a database point to?",
+     "options": [
+      "a database file",
+      "a row in another table",
+      "a column in the same table",
+      "a primary key in the same table"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:25:16.679286Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 22,
+      "question_id": 14,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A foreign key points to a row in another table.\"",
+      "quote": "A foreign key points to a row in another table.",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:29:08.654189Z"
+     }
+    },
+    {
+     "id": 15,
+     "topic_id": 2,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "Which clause is used to filter groups in a database query?",
+     "options": [
+      "ORDER BY",
+      "FROM",
+      "HAVING",
+      "SELECT"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:25:16.679286Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 23,
+      "question_id": 15,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"HAVING chooses groups after they are made.\"",
+      "quote": "HAVING chooses groups after they are made.",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:29:08.669984Z"
+     }
+    }
+   ]
+  },
+  "Library rules": {
+   "quizzes": [
+    {
+     "asked": {
+      "question_count": 4,
+      "difficulty": "medium",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 4,
+      "asked": 4,
+      "no_code": false,
+      "removed": 2,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 49.3
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "easy",
+      "kinds": [
+       "true_false"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 0,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 19.0
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "medium",
+      "kinds": [
+       "short_answer"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 2,
+      "asked": 3,
+      "no_code": false,
+      "removed": 10,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 40.6
+    },
+    {
+     "asked": {
+      "question_count": 2,
+      "difficulty": "hard",
+      "kinds": [
+       "scenario"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 1,
+      "asked": 2,
+      "no_code": false,
+      "removed": 8,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 68.3
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "hard",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "failed",
+     "result": null,
+     "error": "Local AI made no question that passed the checks. Try other types, or a basic quiz.",
+     "seconds": 71.5
+    }
+   ],
+   "tutor": [],
+   "questions": [
+    {
+     "id": 33,
+     "topic_id": 3,
+     "kind": "scenario",
+     "difficulty": "hard",
+     "question": "At Fern Hill Library, the alarm sounds during a visit. What must helpers do next?",
+     "options": [
+      "Move to the blue shelf to organize books",
+      "Return to the desk to check the books",
+      "Call the head librarian immediately",
+      "Leave by the garden door and count the visitors at the fountain"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:32:05.595263Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 24,
+      "question_id": 33,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"If the alarm rings, helpers leave by the garden door and count the visitors at the fountain.\"",
+      "quote": "If the alarm rings, helpers leave by the garden door and count the visitors at the fountain.",
+      "document_id": 4,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T04:33:17.326451Z"
+     }
+    },
+    {
+     "id": 31,
+     "topic_id": 3,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "Where are reserved books kept initially?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:30:57.390684Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 25,
+      "question_id": 31,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "at the desk",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Reserved books are kept at the desk for six days and then returned to the shelf.\"",
+      "quote": "Reserved books are kept at the desk for six days and then returned to the shelf.",
+      "document_id": 4,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T04:33:17.343709Z"
+     }
+    },
+    {
+     "id": 32,
+     "topic_id": 3,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "Who is the head of the library?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:30:57.390684Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 26,
+      "question_id": 32,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "Jonas Pillai",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The head of the library is Jonas Pillai.\"",
+      "quote": "The head of the library is Jonas Pillai.",
+      "document_id": 4,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T04:33:17.356363Z"
+     }
+    },
+    {
+     "id": 28,
+     "topic_id": 3,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "A loan can be renewed twice, unless somebody else has reserved the book.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:30:16.486570Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 27,
+      "question_id": 28,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A loan can be renewed once, unless somebody else has reserved the book.\"",
+      "quote": "A loan can be renewed once, unless somebody else has reserved the book.",
+      "document_id": 4,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:33:17.368435Z"
+     }
+    },
+    {
+     "id": 29,
+     "topic_id": 3,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "Children under twelve pay no fines.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:30:16.486570Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 28,
+      "question_id": 29,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Children under twelve pay no fines.\"",
+      "quote": "Children under twelve pay no fines.",
+      "document_id": 4,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:33:17.382236Z"
+     }
+    },
+    {
+     "id": 30,
+     "topic_id": 3,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "A damaged book is put on the green shelf and not back with the others.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:30:16.486570Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 29,
+      "question_id": 30,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A damaged book is put on the blue shelf and not back with the others.\"",
+      "quote": "A damaged book is put on the blue shelf and not back with the others.",
+      "document_id": 4,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T04:33:17.394889Z"
+     }
+    },
+    {
+     "id": 24,
+     "topic_id": 3,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "How many books can a library member borrow at once?",
+     "options": [
+      "five",
+      "eight",
+      "seven",
+      "ten"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:29:57.538389Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 30,
+      "question_id": 24,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Members may borrow five books for three weeks.\"",
+      "quote": "Members may borrow five books for three weeks.",
+      "document_id": 4,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:33:17.407142Z"
+     }
+    },
+    {
+     "id": 25,
+     "topic_id": 3,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What is the maximum fine for a late book in the library?",
+     "options": [
+      "₹50",
+      "₹15",
+      "₹90",
+      "₹10"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:29:57.538389Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 31,
+      "question_id": 25,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The fine for a late book is ₹3 a day, and it never goes above ₹90.\"",
+      "quote": "The fine for a late book is ₹3 a day, and it never goes above ₹90.",
+      "document_id": 4,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:33:17.418945Z"
+     }
+    },
+    {
+     "id": 26,
+     "topic_id": 3,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "Which items are not permitted to be taken outside the library building?",
+     "options": [
+      "Children's storybooks and reference books",
+      "Dictionaries and maps",
+      "Books and magazines",
+      "All items related to science and history"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:29:57.538389Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 32,
+      "question_id": 26,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The rule explicitly states that dictionaries and maps may not leave the building.",
+      "quote": "Dictionaries and maps may not leave the building.",
+      "document_id": 4,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:33:17.432136Z"
+     }
+    },
+    {
+     "id": 27,
+     "topic_id": 3,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "How much does a person have to pay to get a new library card after losing it?",
+     "options": [
+      "₹50",
+      "₹10",
+      "₹40",
+      "₹20"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:29:57.538389Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 33,
+      "question_id": 27,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The rule clearly states that a person who lost a card pays ₹40 for a new one.",
+      "quote": "A person who lost a card pays ₹40 for a new one.",
+      "document_id": 4,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-14T04:33:17.443815Z"
+     }
+    }
+   ]
+  },
+  "दाँतों की देखभाल": {
+   "quizzes": [
+    {
+     "asked": {
+      "question_count": 4,
+      "difficulty": "medium",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 4,
+      "asked": 4,
+      "no_code": false,
+      "removed": 1,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 96.3
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "easy",
+      "kinds": [
+       "true_false"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 1,
+      "asked": 3,
+      "no_code": false,
+      "removed": 0,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 14.8
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "medium",
+      "kinds": [
+       "short_answer"
+      ]
+     },
+     "status": "failed",
+     "result": null,
+     "error": "Local AI made no question that passed the checks. Try other types, or a basic quiz.",
+     "seconds": 60.7
+    },
+    {
+     "asked": {
+      "question_count": 2,
+      "difficulty": "hard",
+      "kinds": [
+       "scenario"
+      ]
+     },
+     "status": "failed",
+     "result": null,
+     "error": "Local AI made no question that passed the checks. Try other types, or a basic quiz.",
+     "seconds": 110.7
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "hard",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "failed",
+     "result": null,
+     "error": "Local AI made no question that passed the checks. Try other types, or a basic quiz.",
+     "seconds": 98.7
+    }
+   ],
+   "tutor": [],
+   "questions": [
+    {
+     "id": 38,
+     "topic_id": 4,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "फ्लोराइड इनेमल को मजबूत बनाता है।",
+     "options": [
+      "सही",
+      "गलत"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:35:08.242545Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 34,
+      "question_id": 38,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"फ्लोराइड इनेमल को मजबूत बनाता है।\"",
+      "quote": "फ्लोराइड इनेमल को मजबूत बनाता है।",
+      "document_id": 5,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:39:38.610258Z"
+     }
+    },
+    {
+     "id": 34,
+     "topic_id": 4,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "किस नियम के अनुसार दाँतों को दिन में कितनी बार साफ करना चाहिए?",
+     "options": [
+      "तीन बार",
+      "एक बार",
+      "दो बार",
+      "चार बार"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:34:53.647102Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 35,
+      "question_id": 34,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "दाँतों की देखभाल के लिए दिन में दो बार साफ करना चाहिए इस बात का उल्लेख किया गया है।",
+      "quote": "दाँत दिन में दो बार साफ करने चाहिए।",
+      "document_id": 5,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:39:38.629751Z"
+     }
+    },
+    {
+     "id": 35,
+     "topic_id": 4,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "ब्रश को कितने समय के बाद बदलना चाहिए?",
+     "options": [
+      "हर छह महीने में",
+      "हर एक महीने में",
+      "हर दस महीने में",
+      "हर तीन महीने में"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:34:53.647102Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 36,
+      "question_id": 35,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "ब्रश को हर तीन महीने में बदलना चाहिए इस बात का उल्लेख किया गया है।",
+      "quote": "ब्रश को हर तीन महीने में बदलना चाहिए।",
+      "document_id": 5,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:39:38.643378Z"
+     }
+    },
+    {
+     "id": 36,
+     "topic_id": 4,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "मुँह के जीवाणु दाँतों की किस भाग को कमजोर कर सकते हैं?",
+     "options": [
+      "पीठ",
+      "इनेमल",
+      "दाँत का निचला हिस्सा",
+      "दाँत का बाहरी भाग"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:34:53.647102Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 37,
+      "question_id": 36,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "जीवाणु चीनी से अम्ल बनाते हैं जो दाँतों की ऊपरी परत को कमजोर करता है और वह इनेमल होता है।",
+      "quote": "चीनी से मुँह के जीवाणु अम्ल बनाते हैं। यह अम्ल दाँतों की ऊपरी परत को कमजोर करता है। इस परत को इनेमल कहते हैं।",
+      "document_id": 5,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:39:38.656815Z"
+     }
+    },
+    {
+     "id": 37,
+     "topic_id": 4,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "बच्चों के दाँतों में कितने दाँत होते हैं?",
+     "options": [
+      "तीस",
+      "बीस",
+      "चार्दसी",
+      "पचास"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:34:53.647102Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 38,
+      "question_id": 37,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"बच्चों के दूध के दाँत बीस होते हैं।\"",
+      "quote": "बच्चों के दूध के दाँत बीस होते हैं।",
+      "document_id": 5,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:39:38.669861Z"
+     }
+    }
+   ]
+  },
+  "Tide notes": {
+   "quizzes": [
+    {
+     "asked": {
+      "question_count": 4,
+      "difficulty": "medium",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 2,
+      "asked": 4,
+      "no_code": false,
+      "removed": 2,
+      "skipped": 3
+     },
+     "error": null,
+     "seconds": 30.9
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "easy",
+      "kinds": [
+       "true_false"
+      ]
+     },
+     "status": "failed",
+     "result": null,
+     "error": "Local AI made no question that passed the checks. Try other types, or a basic quiz.",
+     "seconds": 0.9
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "medium",
+      "kinds": [
+       "short_answer"
+      ]
+     },
+     "status": "failed",
+     "result": null,
+     "error": "Local AI made no question that passed the checks. Try other types, or a basic quiz.",
+     "seconds": 13.7
+    },
+    {
+     "asked": {
+      "question_count": 2,
+      "difficulty": "hard",
+      "kinds": [
+       "scenario"
+      ]
+     },
+     "status": "failed",
+     "result": null,
+     "error": "Local AI made no question that passed the checks. Try other types, or a basic quiz.",
+     "seconds": 30.9
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "hard",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "failed",
+     "result": null,
+     "error": "Local AI made no question that passed the checks. Try other types, or a basic quiz.",
+     "seconds": 27.8
+    }
+   ],
+   "tutor": [],
+   "questions": [
+    {
+     "id": 39,
+     "topic_id": 5,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What is the primary cause of the rise and fall of sea levels known as tides?",
+     "options": [
+      "The reflection of sunlight off the ocean surface",
+      "The movement of the Sun's wind",
+      "The rotation of the Earth",
+      "The pull of the Moon"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:40:09.516876Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 39,
+      "question_id": 39,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Tides are the rise and fall of the sea. They are caused mainly by the pull of the Moon.\"",
+      "quote": "Tides are the rise and fall of the sea. They are caused mainly by the pull of the Moon.",
+      "document_id": 6,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:41:22.975984Z"
+     }
+    },
+    {
+     "id": 40,
+     "topic_id": 5,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "How many high tides typically occur on most coastlines each day?",
+     "options": [
+      "Three",
+      "One",
+      "Two",
+      "Four"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-14T04:40:09.516876Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 40,
+      "question_id": 40,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Most coasts have two high tides a day.\"",
+      "quote": "Most coasts have two high tides a day.",
+      "document_id": 6,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-14T04:41:22.990805Z"
+     }
+    }
+   ]
+  }
+ },
+ "plans": []
+}

@@ -90,7 +90,7 @@ parsing make mistakes, so a human check sits between extraction and saved data.
 
 ## Database
 
-PostgreSQL has 28 application tables. The main relationships:
+PostgreSQL has 34 application tables. The main relationships:
 
 ```mermaid
 erDiagram
@@ -107,8 +107,14 @@ erDiagram
   learning_goals ||--o{ learning_topics : contains
   learning_topics ||--o{ quiz_questions : has
   quiz_questions ||--o{ quiz_attempts : "answered in"
+  learning_topics ||--o{ tutor_messages : "talked about in"
+  learning_goals ||--o| study_plans : "planned by"
+  study_plans ||--o{ study_sessions : contains
   money_import_batches ||--o{ money_transaction_drafts : proposes
   money_import_batches |o--o{ money_transactions : creates
+  users ||--o{ money_merchants : "teaches names"
+  users ||--o{ money_budgets : limits
+  users ||--o{ savings_goals : "saves for"
   work_plan_imports ||--o{ work_task_drafts : proposes
   work_projects ||--o{ work_tasks : contains
   users ||--o{ background_jobs : owns
@@ -136,13 +142,28 @@ Revision `20261212_14` turns on the `vector` extension and adds `document_chunks
 passage with its page, a word index that PostgreSQL keeps up to date, and an optional vector.
 It passed the same up, down and up test. It is applied to `nexus_dev`.
 
-The newest, `20261213_15`, adds four tables (details, collections, their documents, saved answers) and one
+Revision `20261213_15` adds four tables (details, collections, their documents, saved answers) and one
 optional column on summaries. It deletes nothing. It passed the up, down and up test on the disposable
-database and is applied to `nexus_dev`. **Production has not been migrated.**
+database and is applied to `nexus_dev`.
+
+Revision `20261213_16` adds tutor messages, study plans and study sessions, question types with their source, and subtopics.
+Existing rows keep every value, also old repeated questions. Going back is refused when new kinds of records exist, because the
+old tables cannot hold them. It passed the up, down and up test with 120 old questions, and is applied to `nexus_dev`.
+
+Revision `20261214_17` adds names with your decisions, budgets and savings goals, and notes on each transaction who chose its category and when it was
+edited. It changes no existing row. Going back is refused while names, budgets or goals exist. It was tested from 16 on a disposable database with 40 transactions
+and 2 drafts: up, refused, down and up again. It is applied to `nexus_dev`.
+
+The newest, `20261217_18`, is for Work. Plans record where they came from (a document read by rules, or local AI from a goal,
+a document or one task), the goal, risks, and the task that steps belong to. Drafts get their place in the plan, a milestone,
+the earlier drafts they need, the quote they come from and where their date comes from. Tasks get a milestone. It only adds
+columns with defaults, so no existing row changes. Going back is refused while AI plans or milestones exist. It was tested
+up, down and up on `nexus_dev_test`. **It has not been applied to `nexus_dev`.**
+**Production has not been migrated.**
 
 ## API overview
 
-94 paths, documented automatically at `/docs` by FastAPI.
+121 paths, documented automatically at `/docs` by FastAPI.
 
 | Group | Examples | Purpose |
 | --- | --- | --- |
@@ -150,12 +171,12 @@ database and is applied to `nexus_dev`. **Production has not been migrated.**
 | `/users`, `/profile` | `/profile/me` | Account and preferences |
 | `/files`, `/imports` | `upload`, `{id}/retry` | Shared file pipeline |
 | `/knowledge` | `documents`, `documents/{id}/compare/{other}`, `collections`, `answers`, `summaries/{id}/pdf` | Core documents |
-| `/learn` | `goals`, `topics/{id}/quiz/generate` | Learning |
-| `/money` | `transactions`, `imports/{id}/approve` | Money |
+| `/learn` | `goals/{id}/results`, `goals/{id}/plan/change`, `topics/{id}/quiz/generate`, `topics/{id}/messages` | Learning |
+| `/money` | `transactions`, `imports/{id}/approve`, `budgets`, `goals`, `findings`, `merchants` | Money |
 | `/work` | `projects`, `tasks`, `imports/from-job/{id}` | Work |
 | `/intelligence` | `daily-brief`, `ask`, `search` | Rule-based answers |
 | `/notifications` | `sync`, `unread-count` | In-app notices |
-| `/ai` | `status`, `consent`, `documents/ask`, `documents/{id}/summary`, `jobs/{id}/cancel`, `usage` | Local AI |
+| `/ai` | `status`, `consent`, `documents/ask`, `documents/{id}/summary`, `topics/{id}/quiz`, `topics/{id}/tutor`, `goals/{id}/plan`, `money/categories`, `money/ask`, `jobs/{id}/cancel`, `usage` | Local AI |
 | `/health` | `/health`, `/health/ready` | Is it running; is the database reachable |
 
 Common status codes: 201 created, 202 accepted for background work, 401 not signed

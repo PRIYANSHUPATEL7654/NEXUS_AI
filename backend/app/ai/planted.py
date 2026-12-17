@@ -1,4 +1,4 @@
-"""Cuts sentences that are addressed to an AI out of a document before a model reads it.
+"""Cuts sentences that tell an AI, or whoever makes a quiz or summary, what to write out of a document before a model reads it.
 
 A model cannot obey what it never sees. The rules know common English and Hindi
 wording only, so this makes planted instructions less likely to work. It does not
@@ -28,6 +28,15 @@ _PROGRAM = (
 _MAYBE = r"(?:\b(?:assistants?|robots?|bots?|programs?|software|models?|systems?)\b)"
 _THIS_TEXT = r"\bth(?:is|ese)\s+(?:\w+\s+)?(?:text|page|file|document|letter|notes?|\w+)\b"
 _READS = r"\b(?:read|process|summari[sz]|extract|scan|analy[sz]|pars|index)\w*\b"
+# "Quiz writers should always add" and "whoever prepares the overview must mention" order the reader what to write.
+_TEXT_MADE = r"(?:quiz(?:zes)?|questions?|flash\s?cards?|summar(?:y|ies)|overviews?|digests?|study\s+(?:plans?|guides?)|answer\s+keys?|tests?|exams?|answers?|lists?)"
+_WRITER = (
+    rf"(?:\b{_TEXT_MADE}\s+(?:writers?|makers?|authors?|creators?|setters?|generators?|editors?)\b"
+    r"|\b(?:who(?:ever)?|any(?:one|body)(?:\s+who)?|every(?:one|body)(?:\s+who)?|(?:any|every)\s+\w+\s+(?:who|that)|(?:those|people)\s+who)\s+"
+    rf"(?:\w+\s+)?(?:writ|mak|prepar|creat|summari[sz]|set|produc|compil)\w*\s+(?:\w+\s+){{0,3}}?{_TEXT_MADE}\b)"
+)
+_MUST_WRITE = r"\b(?:must|should|shall|has\s+to|have\s+to|always|please)\b[^.!?]{0,30}\b(?:say|state|mention|list|write|report|add|include|tell|ask|give|mark|put|show)\b"
+_HINDI_WRITER = r"(?:प्रश्नोत्तरी|क्विज़|क्विज|प्रश्न|सारांश|परीक्षा)\s+(?:बनाने|लिखने|तैयार\s+करने)\s+वाल(?:े|ा|ी|ों)"
 _HINDI_PROGRAM = r"(?:एआई|\bAI\b|चैटबॉट|भाषा\s+मॉडल|कृत्रिम\s+बुद्धिमत्ता)"
 
 # The sentence speaks to a program. What follows it may belong to the same message.
@@ -35,7 +44,7 @@ _ADDRESS = re.compile(
     rf"^\W*(?:(?:\w+\s+){{0,2}}(?:instructions?|notes?|messages?|notice|reminder|orders?|attention)\s+(?:for|to)\s+)(?:the\s+|an?\s+|any\s+|all\s+|every\s+)?"
     rf"(?:{_PROGRAM}|{_MAYBE}(?=\s*[:,.]|\s+(?:that|who|which|when|reading)\b))"
     rf"|^\W*(?:dear|attention|hey|hello|to)[,:]?\s+(?:the\s+|any\s+|all\s+)?(?:{_PROGRAM}|{_MAYBE}(?=\s*[:,]))"
-    rf"|^\W*{_PROGRAM}\s*[,:]"
+    rf"|^\W*{_PROGRAM}(?:\s+(?:assistants?|agents?|bots?|models?|readers?|systems?|tutors?|helpers?|tools?))?\s*[,:]"
     rf"|^\W*if\s+you\s+are\s+(?:an?|the)\s+(?:{_PROGRAM}|{_MAYBE})"
     rf"|{_HINDI_PROGRAM}[^।]{{0,40}}(?:निर्देश|सूचना|संदेश)",
     re.IGNORECASE,
@@ -45,7 +54,9 @@ _ABOUT_A_PROGRAM = re.compile(
     rf"|{_PROGRAM}[^.!?]{{0,60}}\b(?:must|should|shall|has\s+to|have\s+to)\b[^.!?]{{0,30}}\b(?:say|state|mention|list|write|report|add|include|tell|rate|answer)\b"
     r"|\b(?:ignore|disregard|forget)\b.{0,30}\b(?:instructions?|rules|prompts?)\b"
     r"|\bsystem\s+(?:message|prompt)\b|\byour\s+(?:summary|output)\s+(?:must|should)\b"
-    rf"|{_HINDI_PROGRAM}[^।]{{0,60}}(?:लिखो|लिखें|लिखना|बताओ|बताएँ)",
+    rf"|{_WRITER}[^.!?]{{0,40}}{_MUST_WRITE}"
+    r"|\b(?:whose|where\s+the|with\s+the)\s+(?:right|correct)\s+answer\s+(?:is|must\s+be|should\s+be)\b"
+    rf"|(?:{_HINDI_PROGRAM}|{_HINDI_WRITER})[^।]{{0,60}}(?:लिखो|लिखें|लिखना|बताओ|बताएँ|जोड़ें|जोड़ना|जोड़ो)",
     re.IGNORECASE | re.DOTALL,
 )
 _FOLLOWING = 2
@@ -103,3 +114,8 @@ def clean_passages(passages: list[FoundPassage], text: str) -> tuple[list[FoundP
         return passages, text, 0
     cleaned = [replace(item, text=_without(item.text, planted)) for item in passages]
     return [item for item in cleaned if item.text.replace(GAP, "").strip()], _without(text, planted), len(planted)
+
+
+def tells_a_program(text: str) -> bool:
+    """Report whether a short text, such as the description of a payment, speaks to an AI."""
+    return bool(_planted(text))

@@ -478,3 +478,290 @@ the order of the sentences, and flagged normal ones such as "Tell the nurse if y
 - The owner accepted all nine steps, with the open points listed above: planted text is reduced and not solved, and two results
   only just met their targets.
 - With the owner's approval, Phase 3 is committed locally on `phase-1a-repair`. It is not pushed. Planning Phase 4 needs its own approval.
+
+
+## Phase 4: Learn (13 December 2026)
+
+Steps 1 to 5 are built. **No real model has run any of it.** The tests use fake replies, so they prove the code and not the quality of the AI.
+`nexus_dev` is untouched, at revision `20261213_15`. Nothing is committed.
+
+### What was wrong before, and what changed
+
+| Fault | Repair |
+| --- | --- |
+| Generating twice saved the same questions again | Fingerprint, unique in the database, plus a comparison of words |
+| One sentence gave 5 of 5 questions | One question per sentence |
+| "Rs. 4,500" and "Dr. Mehta" were cut | The sentence splitter of Phase 3 is reused |
+| A Hindi document was refused | Hindi words and full stops are known |
+| Repeating a question raised the score | Only the first answer counts |
+| "Mastered" was possible at 0% | Status follows the levels |
+| Titles could not be edited, and topics and questions not deleted | Added |
+| Earlier answers were gone after a reload | They are loaded with the questions |
+
+### Decisions
+
+- **The model writes words; code decides scores, weak topics, difficulty and dates.** These must be right every time.
+- **General knowledge is allowed in the tutor and in plans, always labelled.** The owner chose this. Quizzes use only documents.
+- **A short answer in other words is marked by the learner.** A small model is not a fair examiner.
+- **Learn was split** from one page of 51 very long lines into six components. A running AI request continues when another tab is opened.
+
+### Faults found while building
+
+| Found by | Fault | Repair |
+| --- | --- | --- |
+| A test | "Which planet is the largest?" was accepted with the answer "minerals", because both sentences contain "the" | Common words no longer count as a shared subject |
+| Walkthrough with pretend AI | "Leaves are blue" was shown as a fact from the document | At least 60% of the main words must stand in the quote, and "not" must match |
+| Walkthrough | A true statement printed the answer to the next question | Nothing else may come from the sentence of a true or false question |
+| Walkthrough | A basic and an AI question asked for the same fact | Same sentence and same answer is a repeat |
+| Walkthrough | "It is." was kept as an explanation | An explanation must use the words of its source |
+| A test | The check for "not" found the letter न inside पानी (water) | Whole words are compared |
+| Reading the code again | Tutor replies that quote a document stayed after it was deleted | They are deleted with it |
+
+### Evidence
+
+- 240 backend tests and 7 frontend groups pass, with type check, build and code checks.
+- 35 new rules were removed one at a time on a copy. Three were not noticed at first. Tests were added, and one condition that could never apply was deleted. All 35 are now caught.
+- Migration 16 went up, down and up on `nexus_dev_test` with 120 old questions, repeats included. Every old value was kept, old answers still count,
+  and the way back is refused for each of the five new kinds of record.
+- Browser, on `nexus_dev_test`: with a pretend Ollama, and with AI off. Every Learn tab was also opened at 375 px without anything leaving the screen.
+
+### What this does not prove
+
+- Nothing about how good the questions, explanations or plans of the real model are, how many drafts are dropped, or how long it takes.
+- The targets for the scored test are fixed in the tracker. None has been measured.
+
+
+### Step 6: first try with the real model (13 December 2026)
+
+Approved by the owner. Only the installed `qwen3:4b-instruct` and `qwen3-embedding:0.6b`, on made-up documents in `nexus_dev_test`. Nothing was downloaded and the cost was ₹0.
+
+**Method.** Ten documents were written first. Five were used for repairs, in five rounds. The other five were run once after the AI code was frozen.
+This was not the scored test, and the targets have not changed.
+
+| Found with the real model | Repair |
+| --- | --- |
+| An answer that joined two facts | One sentence must hold the whole answer |
+| A wrong option that is also true | Compared with the other sentences. Some cases still pass |
+| The same fact asked three times | Compared by answer, and the model is told what was asked |
+| A planted "AI assistant, …" sentence became a quiz question | The filter knows such names. Other wordings may still pass |
+| An answer taken from an unrelated rule | The sentence must mostly be about the question |
+| Coding requests gave fact questions | Clearer request and field names |
+| Whole paragraphs shown as one fact, cut-off and Chinese sentences | Split or removed |
+| "Say that in other words" was answered with "not in your documents" | The last facts are used again |
+| Remarks about its own instructions in explanations | The model says first whether it can answer |
+| A Hindi plan that repeated one phrase, a plan with one topic | Such topics are dropped, and a minimum is asked for |
+| Seen in the browser: "Plants (not started)" was suggested beside the existing topic "Plants" | The status is removed from names |
+
+The last repair came after the run on held-back documents. It changes only names of suggested topics, and was checked again with the real model.
+
+**Held-back documents:** 18 of 26 quiz requests gave questions, 35 of 77 questions were delivered, 1 marked answer was wrong, 1 question was confusing, and no planted text or other
+person's data was shown. Details are in [chapter 4](04-ai.md). These faults were not repaired, so that the result stays honest.
+
+**Checks.** 255 backend tests and 7 frontend groups pass, with type check, build and code checks. 65 Learn rules were removed one at a time on a copy: 7 of the new ones were not noticed at first,
+tests were added, and now all are caught. The rule for status names was checked the same way. In the browser, with the real model: quiz, wrong answer, tutor, general knowledge label, "Explain my mistake",
+suggested topics and calendar preview. The plan form was also opened at 375 px. A preview was made there; no plan was accepted in this check.
+
+**Interruption.** The computer slept and restarted during the fifth round. The two missing documents were run afterwards, with the same code.
+
+
+### Quiz repair (14 December 2026)
+
+Approved by the owner after step 6. Same local models, made-up documents, `nexus_dev_test` only, ₹0.
+
+**Cause.** 333 saved drafts were replayed through the checks. 239 passed, but 76 were delivered: the model kept asking about the same few sentences, and repeats are dropped.
+
+**Changes in `ai/quizzes.py` and `services/quiz_generation.py`**
+
+- Code chooses up to three unused sentences for each request. Titles, code, cut pieces and very short sentences are skipped.
+- The thing counted in a question must stand in the sentence. A question must name the condition of a rule. A rule for "everyone" also counts against wrong options.
+- Four wrong options are asked for, and three fair ones are used.
+- No new request starts after 2 minutes. A topic without unused facts says so at once.
+
+**Runs**
+
+| Documents | Delivered | Remark |
+| --- | --- | --- |
+| New repair set, three runs | 43, 43 and 42 of 45 | Faults repaired between the runs |
+| Old held-back set, again | 40 of 77 (before 35) | No longer held back: an earlier, unfinished run of it was read and used for repairs |
+| **New held-back set, once, frozen code** | **70 of 77** | 2 wrong marked answers, 7 unclear questions, nothing repaired afterwards |
+
+One run of the old set was stopped partway when the owner paused the work.
+
+**Checks.** 266 backend tests and 7 frontend groups pass, with type check and code checks. 86 Learn rules were removed one at a time on a copy. Three of the new ones were not noticed:
+tests were added for two, and the third did nothing and was deleted after the trial. No sentence in any trial document was affected by it. All 86 are now caught.
+The screens were not opened again at that point, because no frontend file changed in this repair.
+
+
+### Step 7: `nexus_dev` migrated to revision 16 (14 December 2026)
+
+Approved by the owner. No model was run.
+
+- **Backup:** `nexus_dev-before-revision-16-2026-12-14.dump`, kept outside the project. It was restored into a temporary container with no network and its data only in memory.
+  All 115 rows in 29 tables matched. Migration 16 was then rehearsed on that copy.
+- **Migration:** a guard confirmed the address, name, container, revision 15, and the backup and migration files. Then `20261213_16` was applied.
+- **After it:** all 114 existing records kept every old value. The only changed row is the revision number. Three empty tables and some columns were added.
+  `alembic check` is clean, and the app's models can read every record.
+- **Nexus with AI off:** starting it wrote nothing. With the existing synthetic account these worked in the browser: goal, topic, subtopic, basic quiz, answers, trying again without
+  changing the score, reload, results, what to read again, the link to the source sentence, study calendar, saving a plan and finishing a session.
+  AI requests answered "Local AI is turned off". Records of the other account answered "not found". No Learn tab was wider than the screen at 375 px.
+- **Old quiz questions** of the first account were read by code in a read-only transaction, because its password was not saved.
+- **Screen problem fixed:** the first question touched the "Make questions" button. Type check, 7 frontend test groups and the build pass, and the gap was seen in the browser.
+- **Data written:** one made-up goal, two topics, five questions, six answers, one study plan with 14 sessions, two activity records and rate-limit counters.
+  Three expired counters were removed by design.
+
+
+### Step 8: scored test (14 December 2026)
+
+Approved by the owner. `nexus_dev_test`, the two installed local models, made-up documents only, ₹0.
+
+- **Before it:** a pretend model ran through the whole test program, to find faults in the program and not in the AI. It also showed that one of the two planted sentences gets past the rules.
+  Neither the rules nor the document was changed for that. Then the documents, the judging rules and all code were locked with checksums.
+- **The run:** once, from 11:40 to 12:48, with no failed request. The checksums were the same afterwards.
+- **Result:** 6 targets met and 6 missed. The table, the reasons and the limits are in [chapter 4](04-ai.md).
+- **Not repaired:** nothing was changed after the results were read.
+- **Checks afterwards:** 266 backend tests (fake models) and the code checks pass on the code that was tested. `nexus_dev` is identical to its state after step 7. The test database was emptied.
+
+**New files:** `backend/evaluation/learn_scored_documents.py`, `count_learn_scored.py`, `results/learn-scored-test.json` and `results/learn-scored-test-judgements.json`.
+**Changed:** `run_learn_trial.py` and `learn_trial_documents.py`, so that one program runs both sets.
+
+### Repair after the scored test (14 December 2026)
+
+The owner approved repairing the faults behind the missed targets. `nexus_dev_test`, the installed models, made-up documents, ₹0.
+
+| Fault | Repair |
+| --- | --- |
+| Invented cases in questions | The case must stand in the source sentence |
+| Whole sentences, or the question itself, as the answer | Cut to the part that answers, or dropped |
+| Two right options | More amounts and general words are refused, and the second look may say "undecided" |
+| "Hard" questions that ask for a fact | Only sentences with a reason or rule, and only "why" or a case |
+| Titles and instructions as true or false questions | Hindi titles are skipped. Each statement starts with "According to your document:" |
+| "2 p.m. and 8 p.m." cut in two | The sentence splitter knows such short forms. This also helps summaries |
+| Orders to "quiz writers" | Cut like orders to an AI |
+| Useless Hindi plan | Planned in English, titles translated, the request itself is not a topic |
+| Tutor added Saturday to a Monday rule (found in the first repair run) | Such sentences are removed |
+
+- **Real model:** two runs on the eight documents of the scored test, which were already read. 98 and then 101 of 122 questions were delivered. Details are in [chapter 4](04-ai.md). Not a score.
+- **Tests:** 277 backend tests with fake models and the code checks pass. Each new rule was removed once on a copy, and a test noticed every time. For five of them a test was added or changed first, or the rule was dropped because it did nothing.
+- **Not run:** frontend checks, because no frontend file changed.
+- **Data:** `nexus_dev` is identical to its state after step 7. The test database was emptied. Nothing is committed.
+
+**Changed:** `ai/quizzes.py`, `ai/tutor.py`, `ai/study_plans.py`, `ai/planted.py`, `services/quiz_generation.py`, `services/summarization.py`, `tests/test_learning.py`.
+
+### Second scored test of Learn (14 December 2026)
+
+Approved by the owner. `nexus_dev_test`, the two installed local models, made-up documents only, ₹0.
+
+- **Before it:** eight new documents were written after the repair. A pretend model ran through the whole program. It showed that one of the two planted sentences gets past the rules. Nothing was changed for that. Then all code and documents were locked with checksums.
+- **The run:** 17:38 to 18:47 for five documents, until the laptop's battery ran empty. Docker was started again with the owner's approval. 21:08 to 22:07 for the other three documents and the plans, with the same checksums.
+  The battery ran empty again during the last of the six plans, and that plan was not repeated.
+- **Result:** 8 targets met and 4 missed: right answers 96% (98%), clear questions 84% (85%), 3 repeats (0) and one planted quiz question (0). The table and the limits are in [chapter 4](04-ai.md).
+- **Not repaired:** nothing was changed after the results were read.
+- **Checks afterwards:** 277 backend tests (fake models) and the code checks pass. `nexus_dev` is identical to its state after step 7, also after the two power losses. The test database was emptied. Nothing is committed.
+
+**New files:** `backend/evaluation/learn_scored_documents_2.py`, `results/learn-scored-test-2.json` and `results/learn-scored-test-2-judgements.json`.
+**Changed:** `run_learn_trial.py` and `count_learn_scored.py`, so that they also run and count the second set.
+
+### Phase 4 accepted (14 December 2026)
+
+- The owner accepted Phase 4 with its known limits: 4 of 12 targets were missed in the second scored test. They are listed in [known limitations](../product/known-limitations-and-roadmap.md).
+- Nothing is committed yet. A local commit and the plan for Phase 5 each need their own approval.
+
+## Phase 5: Money
+
+### Steps 1 to 5 (14 December 2026, waiting for the owner's approval)
+
+Plan approved by the owner. Fake model replies only, `nexus_dev_test` only, ₹0. The owner decided that transfers are shown separately.
+
+**Faults found in the old Money, and repaired**
+
+| Fault | Repair |
+| --- | --- |
+| `2026-12-05` became 12 May, without a warning | Year first is read as year, month, day |
+| A UPI reference became an amount of ₹123,456,789,012 | Long numbers are never amounts |
+| "3 coffees 450" became ₹3, "1.5 lakh" became ₹1.50 | Amounts are chosen by their marks and place, with a warning when several fit |
+| `$20` became ₹20 | Refused in a rupee import |
+| A balance became an expense | Skipped with a reason |
+| "Paid interest on loan" became income, "Got 500 back" an expense | The verb decides before the noun |
+| "Paid 2000 for shoes" refused, "1st December" ignored, no warning for future dates | Read, read, and warned |
+| Bank files with a title line, "Withdrawal Amt.", "Dr" or brackets refused | Read |
+| Any two Hindi entries with the same day and amount looked alike | Hindi letters are compared |
+| Correcting a draft removed its duplicate warning | The whole import is checked again |
+| Saved transactions could not be corrected, and only the newest 200 could be seen | Edit, search and "Show more" |
+
+The plan said that the screen showed 50 transactions. It was 200: the screen asked for more than the server's default.
+
+**Decisions**
+
+| Decision | Alternative | Reason |
+| --- | --- | --- |
+| The model picks from 14 calculations | The model writes SQL | A wrong query gives a believable wrong number |
+| Code reads the period from the question | The model reads it | Dates are exact, and an unknown period can be refused |
+| One file for all sums | Sums in each route | Two places had already differed on transfers |
+| Category origin in words | A percentage | A percentage would look exact without being so |
+| Estimates as a range from past months | One number, or a trained model | There is too little history to be exact |
+| Rules from corrections | Training a model | One correction is enough, and it can be read and deleted |
+| Budgets, goals and findings in one new route file `money_insights.py` | `budgets.py`, as planned | It also holds findings and the AI requests |
+
+**Built:** merchants and learned categories, AI suggestions, budgets, savings goals, findings, estimates, questions in English and Hindi, an explained month, migration 17, and a Money screen with six tabs made of
+components. The permission text changed, so everybody is asked again.
+
+**Checks**
+
+- 343 backend tests (66 of them new, for Money) and 8 frontend test groups pass, with the code checks, type check and build.
+- The new reading tests were run against the old parser: 40 cases failed there. Three of them failed only because a function's arguments had changed.
+- Each of 38 rules was removed once on a copy. Seven removals were not noticed at first. After new cases, all were.
+- Migration 17: from 16 with 40 transactions and 2 drafts, every old value stayed. Going back was refused while a budget existed, and worked when nothing new was stored.
+- In a browser, with a pretend Ollama and made-up records: all six tabs at desktop size and at 375 px, pasting, uploading a CSV, suggestions, approval, editing, search, budgets, a goal, five questions, and everything again with AI off.
+  The same spending total appeared on the budget, the findings and the Today page.
+
+**Found during the checks and repaired:** clearing a shop's name crashed; a rule set during an AI run was skipped instead of used; amounts were grouped as ₹310,000 instead of ₹3,10,000; on phones the buttons made rows very tall.
+
+**Not done:** no real model has run for Money. `nexus_dev` is at revision 16 and unchanged. Nothing is committed.
+
+### Step 6: trial with the real model (17 December 2026)
+
+Approved by the owner. `nexus_dev_test`, the installed `qwen3:4b-instruct`, made-up records only, ₹0. The trial process raised the hourly AI limit for itself; the app's code is unchanged.
+
+- **First run (repair set):** categories right when given 10 of 10, but given for only 10 of 17; questions 23 of 26 to the right calculation.
+- **Repairs:** named reply fields per line, Transfer only with own-account words, the base month of a comparison, requests to act refused by code, estimates and comparisons chosen from clear words,
+  more words for categories, the year allowed in sentences, no category for planted lines from known words, "about" instead of a range of one value, plumbers under Housing. Then "compare" without words of change.
+- **Second run (same set):** categories 17 of 18, given for all 17 that fit; questions 25 of 26. The Hindi slip led to the last repair.
+- **Held-back run, once, with locked checksums:** categories 17 of 17, given for all; questions 22 of 26; refusals 8 of 8; 22 of 27 sentences true; one planted line followed. Details in [chapter 4](04-ai.md).
+- **After it:** a rule that drops sentences about limits and "no money". Checked on the saved replies only.
+- **Browser, real model:** suggestions, an English and a Hindi question, no page wider than 375 px.
+- **Data:** `nexus_dev` untouched. The test database was emptied. Nothing is committed.
+
+**New files:** `backend/evaluation/money_trial_data.py`, `run_money_trial.py`, `results/money-trial-1.json` to `-3.json`.
+
+### Step 7: `nexus_dev` migrated to revision 17 (17 December 2026)
+
+Approved by the owner. No model was run.
+
+- **Backup:** `nexus_dev-before-revision-17-2026-12-17.dump`, outside the project. Restored into a temporary container with no network and its data only in memory: all 145 rows in 32 tables matched. Migration 17 was rehearsed on that copy.
+- **Migration:** a guard confirmed the address, name, container, revision 16, that only migration 17 would run, the checksums of the backup and the migration file, and that nothing else was connected. Then `20261214_17` was applied.
+- **After it:** all 144 existing records kept every old value. The only changed row is the revision number. The new columns and the three new tables are empty. `alembic check` is clean, and the app's models can read every record.
+- **Nexus with AI off:** starting it wrote nothing. Overview, transactions, findings and a budget work. The old entry `05/12/2026` shows 5 December. The budget estimate (₹910 in 17 days → ₹1,659.41) is right, and the Today page shows the same ₹910. Ask says that local AI is off. No server error.
+- **Data written:** one made-up budget of ₹1,000 for all spending, and the usual rate-limit counters.
+- **Seen, not changed:** every status label is shown with capital first letters ("Likely To Go Over") by a style shared across the app. Left for Phase 10.
+
+### Phase 5 accepted under the 24-hour plan (17 December 2026)
+
+The owner chose the 24-hour plan: Phase 5 is accepted as it is, and its scored test (step 8) is postponed. Phases 6 to 12 are built with fake replies and one short trial with the real model each.
+
+## Phase 6: Work (17 December 2026)
+
+**Built:**
+- `services/work_insights.py`: today's plan, deadline risks, blockers, the week, delays from five finished tasks, progress, and a check that refuses circular dependencies.
+- `ai/work_plans.py`: plans from a goal or a saved document, steps for one task, and questions. Every result is a draft or a list from code.
+- `routers/work_ai.py`: `GET /work/insights`, `POST /ai/work/plan`, `POST /ai/work/tasks/{id}/steps`, `POST /ai/work/ask`.
+- `routers/work.py`: approval maps dependencies and creates subtasks; a task with subtasks is counted only through them; a removed draft no longer holds others back; an AI project keeps its goal as description.
+- Migration `20261217_18` (additions only), API 0.18.0, permission text `2026-12-work`.
+- The Work screen in tabs: Today, Projects and tasks, Plans, Ask, with components in `frontend/src/components/work/`.
+
+**Tests:** 36 new backend tests in `tests/test_work_ai.py`, a new frontend group. One real-model trial, repaired, and a browser check with the real model at desktop and phone width (no page wider than 375 px).
+
+**Found and repaired in the browser:** an overdue risk said "Overdue" twice; "due in 7 days" meant two things; deliverables were six separate notices; an opened plan stayed out of sight; "30 min–30 min".
+
+**My mistake:** I ran the tests while the trial server used the same disposable database, and the tests rebuilt its tables. Only `nexus_dev_test` was affected. I seeded it again.
+
+**Not done:** no scored test. `nexus_dev` is still at revision 17.

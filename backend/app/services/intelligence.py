@@ -1,7 +1,6 @@
 from __future__ import annotations
 
 import re
-from calendar import monthrange
 from datetime import date, datetime
 from decimal import Decimal
 from typing import Any
@@ -13,6 +12,7 @@ from ..models import (
     KnowledgeDocument, KnowledgeSummary, LearningGoal, LearningTopic,
     MoneyTransaction, User, WorkProject, WorkTask,
 )
+from .money_totals import month_range, totals
 from .passages import find_documents
 from .user_time import user_timezone, user_today
 
@@ -196,20 +196,11 @@ def money_summary(db: Session, user_id: int, local_date: date, currency: str = "
         raise ValueError("year must be between 1900 and 2200")
     if not 1 <= selected_month <= 12:
         raise ValueError("month must be between 1 and 12")
-    first = date(selected_year, selected_month, 1)
-    last = date(selected_year, selected_month, monthrange(selected_year, selected_month)[1])
-    rows = list(db.scalars(select(MoneyTransaction).where(
-        MoneyTransaction.user_id == user_id,
-        MoneyTransaction.currency == currency.upper(),
-        MoneyTransaction.transaction_date >= first,
-        MoneyTransaction.transaction_date <= last,
-    )).all())
-    income = sum((row.amount for row in rows if row.transaction_type == "income"), Decimal("0"))
-    expenses = sum((row.amount for row in rows if row.transaction_type == "expense"), Decimal("0"))
+    found = totals(db, user_id, currency, *month_range(selected_year, selected_month))
     return {
         "year": selected_year, "month": selected_month, "currency": currency.upper(),
-        "income": income, "expenses": expenses, "net": income - expenses,
-        "transaction_count": len(rows),
+        "income": found.income, "expenses": found.expenses, "net": found.net,
+        "transfers_in": found.transfers_in, "transfers_out": found.transfers_out, "transaction_count": found.count,
     }
 
 

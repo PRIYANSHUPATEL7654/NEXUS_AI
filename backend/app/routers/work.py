@@ -11,6 +11,7 @@ from ..models import ImportJob, User, WorkPlanImport, WorkProject, WorkTask, Wor
 from ..security import get_current_active_user
 from ..services.work_plan_parser import parse_work_plan
 from ..services.user_time import user_today
+from ..services.work_insights import creates_cycle, leaves
 from ..work_schemas import (
     WorkDashboardResponse, WorkPlanApprovalResponse, WorkPlanApprove,
     WorkPlanImportCreate, WorkPlanImportDetail, WorkPlanImportResponse,
@@ -146,6 +147,9 @@ def update_task(task_id: int, payload: WorkTaskUpdate, db: Session = Depends(get
             dependency = owned_task(dependency_id, current_user.id, db)
             if dependency.project_id != task.project_id:
                 raise HTTPException(status_code=409, detail="Dependencies must belong to the same project")
+        project_tasks = {row.id: row for row in db.scalars(select(WorkTask).where(WorkTask.project_id == task.project_id, WorkTask.user_id == current_user.id))}
+        if creates_cycle(task.id, values["dependencies"], project_tasks):
+            raise HTTPException(status_code=409, detail="This would make the task wait for itself through other tasks")
     for field, value in values.items():
         setattr(task, field, value)
     if "status" in values:
@@ -262,6 +266,10 @@ def delete_work_draft(draft_id: int, db: Session = Depends(get_db), current_user
         raise HTTPException(status_code=404, detail="Work task draft not found")
     if draft.plan_import.status != "awaiting_review":
         raise HTTPException(status_code=409, detail="Only awaiting-review work drafts can be deleted")
+    # Tasks that needed the removed one no longer wait for it.
+    for other in draft.plan_import.drafts:
+        if draft.position in other.depends_on and other.id != draft.id:
+            other.depends_on = [place for place in other.depends_on if place != draft.position]
     db.delete(draft)
     db.commit()
     return Response(status_code=204)
@@ -275,25 +283,37 @@ def approve_work_plan(plan_id: int, payload: WorkPlanApprove, db: Session = Depe
     if not plan.drafts:
         raise HTTPException(status_code=409, detail="At least one reviewed task draft is required")
     project = plan.project
+    parent = None
+    if plan.parent_task_id is not None:
+        parent = db.scalar(select(WorkTask).where(WorkTask.id == plan.parent_task_id, WorkTask.user_id == current_user.id))
+        if parent is None or parent.status in {"completed", "cancelled"} or project is None or parent.project_id != project.id:
+            raise HTTPException(status_code=409, detail="The task these steps belong to is no longer open")
     if project is None:
         if not payload.create_project_if_missing:
             raise HTTPException(status_code=409, detail="Select a project or allow project creation")
         project = WorkProject(
             user_id=current_user.id, title=plan.proposed_project_title,
-            description="Created from an approved work document", status="planned",
+            description=f"Goal: {plan.objective}"[:5000] if plan.source == "ai_goal" and plan.objective else "Created from an approved work document",
+            status="planned",
         )
         db.add(project)
         db.flush()
         plan.project_id = project.id
     tasks = [WorkTask(
         user_id=current_user.id, project_id=project.id, source_plan_id=plan.id,
+        parent_task_id=parent.id if parent else None, milestone=draft.milestone,
         title=draft.title, description=draft.description, status="planned",
         priority=draft.priority, complexity=draft.complexity, due_date=draft.due_date,
         estimated_minutes_low=draft.estimated_minutes_low,
         estimated_minutes_high=draft.estimated_minutes_high,
-        dependencies=[],
+        dependencies=[], notes=f"From the document: “{draft.source_quote}”" if draft.source_quote else None,
     ) for draft in plan.drafts]
     db.add_all(tasks)
+    db.flush()
+    # Drafts name earlier drafts by their place in the plan; tasks name tasks.
+    created = {draft.position: task.id for draft, task in zip(plan.drafts, tasks)}
+    for draft, task in zip(plan.drafts, tasks):
+        task.dependencies = [created[place] for place in draft.depends_on if place in created]
     plan.status = "approved"
     plan.approved_at = datetime.now(timezone.utc)
     job = db.get(ImportJob, plan.import_job_id) if plan.import_job_id else None
@@ -332,7 +352,7 @@ def cancel_work_plan(plan_id: int, db: Session = Depends(get_db), current_user: 
 @router.get("/projects/{project_id}/estimate", response_model=WorkProjectEstimateResponse)
 def project_estimate(project_id: int, db: Session = Depends(get_db), current_user: User = Depends(get_current_active_user)):
     owned_project(project_id, current_user.id, db)
-    tasks = list(db.scalars(select(WorkTask).where(WorkTask.project_id == project_id, WorkTask.user_id == current_user.id)).all())
+    tasks = leaves(list(db.scalars(select(WorkTask).where(WorkTask.project_id == project_id, WorkTask.user_id == current_user.id)).all()))
     pending = [task for task in tasks if task.status not in {"completed", "cancelled"}]
     completed_actual = sum(task.actual_minutes or 0 for task in tasks if task.status == "completed")
     return {
@@ -342,6 +362,7 @@ def project_estimate(project_id: int, db: Session = Depends(get_db), current_use
         "completed_actual_minutes": completed_actual,
         "assumptions": [
             "Pending estimates are added without parallel-work reduction",
+            "A task with subtasks counts through its subtasks only",
             "Blocked/external waiting time is not included",
             "Actual minutes improve future learned estimation after enough history exists",
         ],
@@ -351,7 +372,7 @@ def project_estimate(project_id: int, db: Session = Depends(get_db), current_use
 @router.get("/dashboard", response_model=WorkDashboardResponse)
 def work_dashboard(db: Session = Depends(get_db), current_user: User = Depends(get_current_active_user)):
     projects = list(db.scalars(select(WorkProject).where(WorkProject.user_id == current_user.id)).all())
-    tasks = list(db.scalars(select(WorkTask).where(WorkTask.user_id == current_user.id)).all())
+    tasks = leaves(list(db.scalars(select(WorkTask).where(WorkTask.user_id == current_user.id)).all()))
     today = user_today(current_user)
     pending = [task for task in tasks if task.status not in {"completed", "cancelled"}]
     return {
