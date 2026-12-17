@@ -24,6 +24,9 @@
 - Money parsing supports explicit user input but is not a bank-grade statement
   ingestion engine.
 - Work estimates are low/high planning aids, not delivery guarantees.
+- The assistant answers only; it cannot create, change or delete records yet (Phase 8). Answers arrive whole, not word by word.
+  It reads only the last six turns, each cut to 400 characters, so a long conversation forgets its beginning. Memory spotting is a word check for
+  "remember", "keep in mind" and the Hindi "याद रखना"; other phrasings are answered instead of kept.
 - Notifications are in-app only and synchronize while the PWA is active.
 - Access tokens do not yet use refresh-token rotation.
 - The deployment smoke script is unauthenticated; full flows remain part of the

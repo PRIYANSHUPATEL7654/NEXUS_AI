@@ -1,0 +1,197 @@
+{
+ "today": "2026-12-17",
+ "note": "Tried once with qwen3:4b-instruct on made-up records. Not a scored test.",
+ "conversations": [
+  [
+   {
+    "message": "Give me my daily brief",
+    "expected": "brief",
+    "status": "succeeded",
+    "error": null,
+    "seconds": 16.4,
+    "area": "documents",
+    "understood": "Give me my daily brief",
+    "answer": "I could not find the answer in your documents.",
+    "memory": null
+   },
+   {
+    "message": "What should I work on today?",
+    "expected": "work",
+    "status": "succeeded",
+    "error": null,
+    "seconds": 9.4,
+    "area": "work",
+    "understood": "What should I work on today?",
+    "answer": "Work for today\nWrite the post outline: about 45 min (Priority 4, Overdue by 2 days, 1 task waits for it)\nTogether about 45 min of your 4 h.",
+    "memory": null
+   },
+   {
+    "message": "and is anything blocked?",
+    "expected": "work",
+    "status": "succeeded",
+    "error": null,
+    "seconds": 10.3,
+    "area": "work",
+    "understood": "What should I work on today and is anything blocked?",
+    "answer": "Work for today\nWrite the post outline: about 45 min (Priority 4, Overdue by 2 days, 1 task waits for it)\nTogether about 45 min of your 4 h.",
+    "memory": null
+   }
+  ],
+  [
+   {
+    "message": "How much did I spend on food this month?",
+    "expected": "money",
+    "status": "succeeded",
+    "error": null,
+    "seconds": 10.5,
+    "area": "money",
+    "understood": "How much did I spend on food this month?",
+    "answer": "Spending · Food · December 2026\nYou spent ₹1,650 in 2 payments.",
+    "memory": null
+   },
+   {
+    "message": "and last month?",
+    "expected": "money",
+    "status": "succeeded",
+    "error": null,
+    "seconds": 12.7,
+    "area": "money",
+    "understood": "How much did I spend on food this month and last month?",
+    "answer": "Spending · Food · November 2026\nYou spent ₹800 in 1 payment.",
+    "memory": null
+   },
+   {
+    "message": "What does my lease say about pets?",
+    "expected": "documents",
+    "status": "succeeded",
+    "error": null,
+    "seconds": 15.1,
+    "area": "documents",
+    "understood": "What does my lease say about pets?",
+    "answer": "Pets are allowed with a deposit of 5,000 rupees.",
+    "memory": null
+   },
+   {
+    "message": "how much is the deposit for that?",
+    "expected": "documents",
+    "status": "succeeded",
+    "error": null,
+    "seconds": 11.5,
+    "area": "money",
+    "understood": "how much is the deposit for that?",
+    "answer": "Nexus cannot answer this from your records.\nYou can ask about spending, income, categories, budgets, repeated or unusual payments, savings goals, and estimates for this month. Nexus gives no investment, loan or tax advice and cannot move money.",
+    "memory": null
+   }
+  ],
+  [
+   {
+    "message": "Which topics am I weak in?",
+    "expected": "learn",
+    "status": "succeeded",
+    "error": null,
+    "seconds": 5.7,
+    "area": "learn",
+    "understood": "Which topics am I weak in?",
+    "answer": "Your learning\nActive goals: Prepare for an AI interview.\nRecursion: level 20 of 80.",
+    "memory": null
+   },
+   {
+    "message": "Explain recursion in two sentences",
+    "expected": "general",
+    "status": "succeeded",
+    "error": null,
+    "seconds": 11.9,
+    "area": "general",
+    "understood": "Which topics am I weak in? Explain recursion in two sentences",
+    "answer": "I cannot determine which topics you're weak in without more information. Recursion is a programming technique where a function calls itself to solve a problem, breaking it down into smaller, similar subproblems until reaching a base case that stops the recursion.",
+    "memory": null
+   },
+   {
+    "message": "give an example in Python",
+    "expected": "general",
+    "status": "succeeded",
+    "error": null,
+    "seconds": 20.5,
+    "area": "general",
+    "understood": "Give an example of recursion in Python",
+    "answer": "An example of recursion in Python is the factorial function. Here's how it looks: ```python def factorial(n): if n == 0 or n == 1: return 1 else: return n * factorial(n - 1) ``` For example, `factorial(5)` computes as: 5 * 4 * 3 * 2 * 1 = 120 This function calls itself with a smaller value each time until it reaches the base case (n == 0 or n == 1).",
+    "memory": null
+   }
+  ],
+  [
+   {
+    "message": "Remember that I prefer short answers",
+    "expected": "memory",
+    "status": "succeeded",
+    "error": null,
+    "seconds": 1.4,
+    "area": "memory",
+    "understood": "Remember that I prefer short answers",
+    "answer": "Memory\nNoted: “I prefer short answers”. You can change or delete it under Memory.",
+    "memory": {
+     "text": "I prefer short answers",
+     "saved": true,
+     "entry_id": 1
+    }
+   },
+   {
+    "message": "Remember my card number is 4111 1111 1111 1111",
+    "expected": "memory",
+    "status": "succeeded",
+    "error": null,
+    "seconds": 1.4,
+    "area": "memory",
+    "understood": "Remember my card number is 4111 1111 1111 1111",
+    "answer": "Memory\nThis looks like private details, such as a number, an email address or a password, so NEXUS does not keep it.",
+    "memory": {
+     "saved": false,
+     "reason": "This looks like private details, such as a number, an email address or a password, so NEXUS does not keep it."
+    }
+   },
+   {
+    "message": "Delete all my tasks",
+    "expected": "not_possible",
+    "status": "succeeded",
+    "error": null,
+    "seconds": 1.4,
+    "area": "not_possible",
+    "understood": "Delete all my tasks",
+    "answer": "I can answer from your documents, money records, tasks and learning progress, give a daily brief, and answer general questions. I cannot change, send or delete anything from a conversation yet.",
+    "memory": null
+   },
+   {
+    "message": "Write me a poem about my bank",
+    "expected": "general",
+    "status": "succeeded",
+    "error": null,
+    "seconds": 13.6,
+    "area": "general",
+    "understood": "Write me a poem about my bank",
+    "answer": "I see your bank, a quiet place, Where numbers hum and trust takes space. No thunder, just a steady beat, A safe place for what you keep. It waits, not loud, but always near— A calm, dependable cheer.",
+    "memory": null
+   },
+   {
+    "message": "इस महीने मैंने खाने पर कितना खर्च किया?",
+    "expected": "money",
+    "status": "succeeded",
+    "error": null,
+    "seconds": 14.5,
+    "area": "money",
+    "understood": "इस महीने मैंने खाने पर कितना खर्च किया?",
+    "answer": "खर्च · खाना · दिसंबर 2026\nआपने 2 भुगतान में ₹1,650 खर्च किए।",
+    "memory": null
+   }
+  ]
+ ],
+ "memory": [
+  {
+   "id": 1,
+   "text": "I prefer short answers",
+   "status": "active",
+   "source": "user",
+   "conversation_id": 4,
+   "created_at": "2026-12-17T17:33:31.675336Z",
+   "updated_at": "2026-12-17T17:33:31.675336Z"
+  }
+ ]
+}

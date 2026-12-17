@@ -8,7 +8,7 @@ import { KnowledgePage } from "./pages/KnowledgePage";
 import { LearnPage } from "./pages/LearnPage";
 import { LoginPage } from "./pages/LoginPage";
 import { MoneyPage } from "./pages/MoneyPage";
-import { ModulePage } from "./pages/ModulePage";
+import { AssistantPage } from "./pages/AssistantPage";
 import { ProfilePage } from "./pages/ProfilePage";
 import { SearchPage } from "./pages/SearchPage";
 import { WorkPage } from "./pages/WorkPage";
@@ -34,7 +34,7 @@ export default function App() {
   else if (route === "learn") page = <LearnPage />;
   else if (route === "money") page = <MoneyPage />;
   else if (route === "work") page = <WorkPage />;
-  else if (route === "intelligence") page = <ModulePage />;
+  else if (route === "intelligence") page = <AssistantPage />;
 
   return <Shell route={route}>{page}</Shell>;
 }

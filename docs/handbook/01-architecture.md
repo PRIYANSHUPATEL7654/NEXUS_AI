@@ -154,16 +154,20 @@ Revision `20261214_17` adds names with your decisions, budgets and savings goals
 edited. It changes no existing row. Going back is refused while names, budgets or goals exist. It was tested from 16 on a disposable database with 40 transactions
 and 2 drafts: up, refused, down and up again. It is applied to `nexus_dev`.
 
-The newest, `20261217_18`, is for Work. Plans record where they came from (a document read by rules, or local AI from a goal,
+Revision `20261217_18` is for Work. Plans record where they came from (a document read by rules, or local AI from a goal,
 a document or one task), the goal, risks, and the task that steps belong to. Drafts get their place in the plan, a milestone,
 the earlier drafts they need, the quote they come from and where their date comes from. Tasks get a milestone. It only adds
 columns with defaults, so no existing row changes. Going back is refused while AI plans or milestones exist. It was tested
 up, down and up on `nexus_dev_test`, and applied to `nexus_dev` on 17 December 2026.
+
+The newest, `20261218_19`, is for the assistant. It adds three new tables: conversations, their messages, and memory entries.
+It changes no existing table. Going back is refused while any conversation or memory entry exists. It was tested up, down and up
+on `nexus_dev_test`. **It has not been applied to `nexus_dev`.**
 **Production has not been migrated.**
 
 ## API overview
 
-121 paths, documented automatically at `/docs` by FastAPI.
+126 paths, documented automatically at `/docs` by FastAPI.
 
 | Group | Examples | Purpose |
 | --- | --- | --- |

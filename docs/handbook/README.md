@@ -45,7 +45,7 @@ Every feature carries one of these. A planned feature is never described as done
 | Local AI connection, consent, usage records | Partly tested: mocked replies, plus real runs on this computer |
 | AI summaries, key details, deadlines, suggested tags, explained differences | Tested with fakes, and tried with a real local model on 13 made-up documents. The first scored test missed three targets. After a repair, a second one on new documents met all of them, one exactly (chapter 4) |
 | Collections, saved answers, opening a source page, related documents, comparing text, PDF with ₹ and Hindi | Tested. These need no answering model |
-| Assistant across modules | Planned |
+| Assistant across modules: conversations, follow-ups, search, memory | Tested with fakes and tried once with the real model. Not scored. It answers and remembers; it changes no record (actions are Phase 8) |
 | Document passages and word search for whole questions | Tested, and run on `nexus_dev` with AI off |
 | Meaning search, answers with quotes | Tested, and measured with real local models on made-up documents. Not yet used on a person's own documents |
 | Agent, tool calling by a model, memory | Planned (Phases 7 and 8) |

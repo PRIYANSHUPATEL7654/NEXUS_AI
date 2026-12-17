@@ -487,3 +487,26 @@ Its subtasks describe the same work. Counting both would double it. Progress, ri
 **How would you measure the quality of AI plans?**
 Not yet done. I would set targets first: tasks that belong to the goal, sensible order, estimates within a factor of two of a person's, quotes really in the document, no planted instruction followed.
 Then a person rates plans for locked made-up goals and documents, once. So far there has been one trial, which is not a measurement.
+
+## Assistant and memory
+
+**How does the assistant understand "and last month?"**
+It sends the model the last six turns, each cut to 400 characters, with the new message. The model rewrites it into a complete question, such as "How much did I spend on food last month?", and picks which part of NEXUS answers.
+The first message of a conversation is used as written, because there is nothing to fill in. The screen shows the rewritten question, so a wrong reading is visible.
+
+**Why not let the model answer everything itself?**
+A small model would invent amounts and dates. So the model only routes. Documents answer with quotes that code finds in the text, Money and Work answer with lists that code calculates, and Learn and the daily brief need no model at all.
+Only a general question, such as "explain recursion", gets text written by the model, and it is labelled as not coming from the person's records.
+
+**Is this an agent?**
+Not yet, and on purpose. It is one orchestrator that chooses among fixed answer paths. It cannot call tools that write. Phase 8 adds a tool registry and actions that run only after the owner approves them.
+
+**How is memory kept safe?**
+Memory holds only what the owner asked to keep, in their own words, and at most 50 entries. Code refuses passwords, PINs, card, account, Aadhaar and PAN numbers, long digit runs and email addresses, in a conversation and on the Memory screen.
+Every entry is visible and can be changed or deleted. It reaches the model only for its owner, which a test checks.
+
+**What happens if local AI is off when someone sends a message?**
+The server refuses with 503 before keeping the message, so the conversation never shows a question without an answer. Reading, searching, renaming and deleting conversations and managing Memory work without AI.
+
+**Why no streaming?**
+Answers are made by code after the model chooses the route, so there is nothing to stream word by word for most of them. The screen shows two steps instead, understanding and answering, and a Stop button.

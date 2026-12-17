@@ -13,7 +13,7 @@ been run and its owner has approved it.
 | 4 | Learn AI features | Complete: all eight steps done, and accepted by the owner on 14 December 2026 with known limits. The first scored test missed 6 of 12 targets. After a repair, a second test on new documents missed 4 |
 | 5 | Money AI features | Accepted by the owner under the 24-hour plan on 17 December 2026. Steps 1 to 7 done; step 8, the scored test, is postponed |
 | 6 | Work AI features | Built, tested with fakes and tried once with the real model (24-hour plan, not scored). See below |
-| 7 | Conversational assistant and memory | Not started |
+| 7 | Conversational assistant and memory | Built under the 24-hour plan, not scored |
 | 8 | Tool calling and approved actions | Not started |
 | 9 | External integrations | Not started |
 | 10 | UI/UX and dashboard | Not started |
@@ -23,6 +23,20 @@ been run and its owner has approved it.
 Permanent rules: the total cost stays at ₹0, AI runs only through Ollama on the owner's
 computer with no outside fallback, and the [technical handbook](../handbook/README.md)
 is updated at every milestone.
+
+## Phase 7
+
+Under the owner's 24-hour plan: built with fake model replies, tried once with the real model, no scored test yet.
+
+| Step | Status | How it was tested |
+| --- | --- | --- |
+| Conversations: several, titles, rename, delete, search in titles and messages | Built | Automated tests, including another user's conversations |
+| Follow-ups read with the last 6 turns, answers from Documents, Money, Work, Learn, the daily brief, or a labelled general answer | Built | Fake replies and a pretend Ollama, then one trial with the real model on made-up records |
+| Memory the owner sees, changes and deletes; private details refused | Built | Automated tests |
+| Migration 19 | Written, tried up, down and up on `nexus_dev_test` | Not applied to `nexus_dev` yet |
+| Assistant screen | Built | Frontend tests |
+| Streaming | Not done | Answers arrive whole, with progress shown while waiting |
+| Scored test | Not started | Postponed by the 24-hour plan |
 
 ## Phase 6
 

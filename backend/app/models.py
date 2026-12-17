@@ -44,6 +44,8 @@ class User(Base):
     work_plan_imports: Mapped[list["WorkPlanImport"]] = relationship(back_populates="user", cascade="all, delete-orphan", passive_deletes=True)
     work_task_drafts: Mapped[list["WorkTaskDraft"]] = relationship(back_populates="user", cascade="all, delete-orphan", passive_deletes=True)
     intelligence_runs: Mapped[list["IntelligenceRun"]] = relationship(back_populates="user", cascade="all, delete-orphan", passive_deletes=True)
+    conversations: Mapped[list["Conversation"]] = relationship(back_populates="user", cascade="all, delete-orphan", passive_deletes=True)
+    memory_entries: Mapped[list["MemoryEntry"]] = relationship(back_populates="user", cascade="all, delete-orphan", passive_deletes=True)
     notifications: Mapped[list["Notification"]] = relationship(back_populates="user", cascade="all, delete-orphan", passive_deletes=True)
     background_jobs: Mapped[list["BackgroundJob"]] = relationship(back_populates="user", cascade="all, delete-orphan", passive_deletes=True)
     ai_usage_events: Mapped[list["AIUsageEvent"]] = relationship(back_populates="user", cascade="all, delete-orphan", passive_deletes=True)
@@ -732,6 +734,58 @@ class IntelligenceRun(Base):
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now(), nullable=False)
 
     user: Mapped[User] = relationship(back_populates="intelligence_runs")
+
+
+class Conversation(Base):
+    __tablename__ = "conversations"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    user_id: Mapped[int] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"), nullable=False, index=True)
+    title: Mapped[str] = mapped_column(String(120), nullable=False)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now(), nullable=False)
+    updated_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now(), nullable=False)
+
+    user: Mapped[User] = relationship(back_populates="conversations")
+    messages: Mapped[list["ConversationMessage"]] = relationship(
+        back_populates="conversation", cascade="all, delete-orphan", passive_deletes=True, order_by="ConversationMessage.id",
+    )
+
+
+class ConversationMessage(Base):
+    __tablename__ = "conversation_messages"
+    __table_args__ = (CheckConstraint("role IN ('user', 'assistant')", name="ck_conversation_messages_role"),)
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    conversation_id: Mapped[int] = mapped_column(ForeignKey("conversations.id", ondelete="CASCADE"), nullable=False, index=True)
+    user_id: Mapped[int] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"), nullable=False, index=True)
+    role: Mapped[str] = mapped_column(String(20), nullable=False)
+    content: Mapped[str] = mapped_column(Text, nullable=False)
+    # For an answer: which part of NEXUS answered, the question it understood, and the result that code made.
+    details: Mapped[dict[str, Any]] = mapped_column(JSONB, default=dict, server_default=text("'{}'::jsonb"), nullable=False)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now(), nullable=False)
+
+    conversation: Mapped[Conversation] = relationship(back_populates="messages")
+
+
+class MemoryEntry(Base):
+    """Something the owner wants the assistant to keep in mind. The owner sees, changes and deletes every entry."""
+
+    __tablename__ = "memory_entries"
+    __table_args__ = (
+        CheckConstraint("status IN ('active', 'suggested')", name="ck_memory_entries_status"),
+        CheckConstraint("source IN ('user', 'assistant')", name="ck_memory_entries_source"),
+    )
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    user_id: Mapped[int] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"), nullable=False, index=True)
+    text: Mapped[str] = mapped_column(String(300), nullable=False)
+    status: Mapped[str] = mapped_column(String(20), nullable=False)
+    source: Mapped[str] = mapped_column(String(20), nullable=False)
+    conversation_id: Mapped[int | None] = mapped_column(ForeignKey("conversations.id", ondelete="SET NULL"), nullable=True)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now(), nullable=False)
+    updated_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now(), nullable=False)
+
+    user: Mapped[User] = relationship(back_populates="memory_entries")
 
 
 class Notification(Base):

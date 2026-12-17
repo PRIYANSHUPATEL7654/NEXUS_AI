@@ -132,6 +132,9 @@ statement that is not about its quote, or that names someone the document never 
 - It changed once more for Learn (`2026-12-learn`), because AI now also reads goals, topics, levels, quiz answers and tutor messages.
 - And for Money (`2026-12-money`), because AI may now read transactions, budgets, goals and questions about them. Long numbers are hidden from it first.
 - And for Work (`2026-12-work`), because AI may now read projects, tasks and the documents a person chooses to plan from.
+- And for the assistant (`2026-12-assistant`), because AI now reads the last turns of a conversation and the person's memory entries.
+- Memory never keeps passwords, PINs, card, account, Aadhaar or PAN numbers, phone-length numbers or email addresses. Code refuses them both in a conversation and on the Memory screen.
+  This is a word and pattern check, so an unusual way of writing a secret can still get through. Every entry is shown to the owner, who can change or delete it.
 - Summaries, details, quiz questions, tutor conversations and saved answers are the person's own records. They stay after permission is withdrawn, until the person deletes them.
 - Withdrawing permission deletes the search vectors. Documents and word search stay.
 - Passage searches check the owner of both the passage and its document inside the SQL.

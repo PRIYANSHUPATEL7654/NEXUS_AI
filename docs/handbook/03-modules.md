@@ -222,6 +222,11 @@ work on today?". Every one ends as a draft or a list from code. Approving a plan
 - **Daily brief:** counts and totals for today, in the user's own timezone.
 - **Recommendations:** fixed rules, such as overdue tasks before skill gaps. Each shows its evidence.
 - **Search:** `ILIKE '%text%'` across documents, topics, transactions, projects and tasks, then ranked: 5 points per word found in the title, 1 in the body. It needs the exact phrase, so "papers about planning" will not find "project plan". Phase 2 is meant to fix this.
+- **Assistant (Phase 7):** conversations kept per user, with titles, search, rename and delete. Local AI reads a message with the last six turns and the owner's memory,
+  rewrites a follow-up such as "and last month?" into a complete question, and chooses which part of NEXUS answers: documents (checked quotes), money or work
+  (lists made by code), learning progress or the daily brief (code only), or a general answer that is labelled as not coming from the person's records.
+  "Remember that …" saves the person's own words to Memory without the model. Requests to change something are refused by code before the model sees them.
+  Details are in chapter 4.
 - **Ask Nexus:** regular expressions place a question into one of five types, then a normal database query answers with a fixed sentence. It does not understand language.
 - **Tools:** eight read-only functions with checked parameters. They are useful groundwork for Phase 8, but no model calls them today.
 - **Notifications:** imports waiting or failed, and overdue tasks. A `dedupe_key` stops the same notice appearing twice.

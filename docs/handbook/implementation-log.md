@@ -779,3 +779,28 @@ Approved by the owner. No model was run.
   The backup and migration file were the rehearsed ones (checked afterwards, the checksums match), but that guard did not protect this run. The script now stops on a wrong checksum.
 - **With AI off:** Nexus started on `nexus_dev` and wrote nothing beyond rate-limit counters. The trial account signed in normally; Work insights, projects, plans and the dashboard answered, and asking a Work question gave 503 ("Local AI is turned off").
   The old Work records belong to the walkthrough account, so its plan for today was worked out read-only in code: 206 minutes of 240, two overdue tasks first, checked by hand.
+
+## Phase 7: Conversational assistant and memory (17 December 2026)
+
+**Built:**
+- `ai/assistant.py`: one orchestrator. The model routes a message and rewrites a follow-up. Code corrects the route where the words are clear, and the existing parts of NEXUS answer.
+  Memory is kept from "Remember that …" without the model.
+- `routers/assistant.py`: conversations (list with search, create, read, rename, delete, send a message) and Memory (list, add, change, delete).
+- Migration `20261218_19`: three new tables, nothing else changed. API 0.19.0, permission text `2026-12-assistant`.
+- The Intelligence page is now the assistant: conversations, a chat, and a Memory tab (`frontend/src/pages/AssistantPage.tsx`, `components/assistant/`).
+
+**Decisions:**
+- One orchestrator and no separate agents: no part needs to plan on its own yet. Tools that write come in Phase 8.
+- No streaming: most answers are made by code after routing. The screen shows the two steps and a Stop button instead.
+- A message is not kept if AI is off, so a conversation never shows a question without an answer.
+
+**Tests:** 35 new backend tests in `tests/test_assistant.py`, a new frontend group. Three trial runs with the real model (chapter 4): 12, 12 and 15 of 15 routed right, the last after repairs made from the run before it.
+
+**Found by the trial and repaired:** follow-ups were never rewritten; document and concept questions were routed wrong; my own rule took "brief" as a document word; joined rewrites made Work answer the previous question.
+Also found while reading my code: when Memory was full, the reply still said "Noted".
+
+**Browser check with the real model** (made-up records in `nexus_dev_test`): an example question, a typed follow-up sent with Enter ("and what is blocking it?" got the blockers list),
+"Remember that …", the Memory tab, and phone width (375 px, nothing wider). Repaired: a memory reply showed "Memory" twice and said "you can change or delete it" twice.
+
+**Not done:** no scored test; migration 19 is not applied to `nexus_dev`; the unused `pages/ModulePage.tsx` is left in place, because deleting files needs the owner's approval.
+

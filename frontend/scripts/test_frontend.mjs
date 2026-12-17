@@ -394,6 +394,52 @@ async function testWork() {
   assert.doesNotMatch(approved, /Approve|Save draft/, "a finished plan cannot be changed");
 }
 
+async function testAssistant() {
+  const calls = [];
+  globalThis.fetch = async (url, options) => {
+    const address = new URL(url);
+    calls.push([options.method || "GET", address.pathname + address.search, options.body && JSON.parse(options.body)]);
+    return new Response(options.method === "DELETE" ? null : JSON.stringify({}), { status: options.method === "DELETE" ? 204 : 200 });
+  };
+  const { assistantApi } = await bundle("src/api/assistant.ts", "assistant-api");
+  await assistantApi.conversations("t", "rent & pets");
+  await assistantApi.create("t");
+  await assistantApi.send("t", 4, "And last month?");
+  await assistantApi.rename("t", 4, "Spending");
+  await assistantApi.remove("t", 4);
+  await assistantApi.addMemory("t", "I prefer short answers");
+  await assistantApi.updateMemory("t", 2, "I prefer examples");
+  await assistantApi.removeMemory("t", 2);
+  assert.deepEqual(calls, [
+    ["GET", "/assistant/conversations?q=rent%20%26%20pets", undefined],
+    ["POST", "/assistant/conversations", {}],
+    ["POST", "/assistant/conversations/4/messages", { message: "And last month?" }],
+    ["PATCH", "/assistant/conversations/4", { title: "Spending" }],
+    ["DELETE", "/assistant/conversations/4", undefined],
+    ["POST", "/assistant/memory", { text: "I prefer short answers" }],
+    ["PATCH", "/assistant/memory/2", { text: "I prefer examples" }],
+    ["DELETE", "/assistant/memory/2", undefined],
+  ]);
+
+  const render = (component, props) => renderToStaticMarkup(React.createElement(component, props));
+  const { AssistantMessage } = await bundle("src/components/assistant/AssistantMessage.tsx", "assistant-message");
+  const message = (details, content = "text") => ({ id: 2, role: "assistant", content, details, created_at: "2027-01-01" });
+  const work = render(AssistantMessage, { message: message({ area: "work", understood: "What about Garden?", result: { answered: true, title: "Today", lines: ["Plant <b>seeds</b>", "Water"] } }), previous: "and Garden?" });
+  assert.match(work, /Answered from your tasks · understood as “What about Garden\?”/);
+  assert.match(work, /<li>Plant &lt;b&gt;seeds&lt;\/b&gt;<\/li>/);
+  const same = render(AssistantMessage, { message: message({ area: "work", understood: "Today?", result: { answered: true, lines: ["One"] } }), previous: "Today?" });
+  assert.doesNotMatch(same, /understood as/, "a question read as written is not repeated");
+  const general = render(AssistantMessage, { message: message({ area: "general", result: { answered: true, lines: ["A function that calls itself."], label: "General answer from local AI, not from your records. It can be wrong." } }) });
+  assert.match(general, /General answer<\/p><p>A function that calls itself\.<\/p>.*It can be wrong/s);
+  const sources = render(AssistantMessage, { message: message({ area: "documents", result: { answered: true, points: [{ statement: "Pets are allowed.", quote: "pets are allowed", page_number: 2, section: null, document_id: 3, title: "Lease" }] } }) });
+  assert.match(sources, /Pets are allowed\./);
+  assert.match(sources, /Lease/);
+  const remembered = render(AssistantMessage, { message: message({ area: "memory", memory: { saved: true, entry_id: 1, text: "x" }, result: { answered: true, title: "", lines: ["Noted: “x”."] } }) });
+  assert.match(remembered, /<p class="chat-source">Memory<\/p><p>Noted: “x”\.<\/p>/);
+  const mine = render(AssistantMessage, { message: { id: 1, role: "user", content: "Hi <script>", details: {}, created_at: "2027-01-01" } });
+  assert.match(mine, /class="chat-turn mine"><p>Hi &lt;script&gt;<\/p>/);
+}
+
 try {
   await testApiClient();
   console.log("PASS frontend API client contracts and validation errors");
@@ -413,7 +459,9 @@ try {
   console.log("PASS frontend money review, budgets, findings and answers");
   await testWork();
   console.log("PASS frontend work insights, AI plans and plan review");
-  console.log("9 frontend test groups passed");
+  await testAssistant();
+  console.log("PASS frontend assistant conversations, memory and answers");
+  console.log("10 frontend test groups passed");
 } finally {
   fs.rmSync(outputRoot, { recursive: true, force: true });
 }
