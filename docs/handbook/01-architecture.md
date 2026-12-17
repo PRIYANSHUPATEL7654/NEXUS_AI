@@ -158,7 +158,7 @@ The newest, `20261217_18`, is for Work. Plans record where they came from (a doc
 a document or one task), the goal, risks, and the task that steps belong to. Drafts get their place in the plan, a milestone,
 the earlier drafts they need, the quote they come from and where their date comes from. Tasks get a milestone. It only adds
 columns with defaults, so no existing row changes. Going back is refused while AI plans or milestones exist. It was tested
-up, down and up on `nexus_dev_test`. **It has not been applied to `nexus_dev`.**
+up, down and up on `nexus_dev_test`, and applied to `nexus_dev` on 17 December 2026.
 **Production has not been migrated.**
 
 ## API overview

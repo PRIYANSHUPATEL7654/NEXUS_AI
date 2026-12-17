@@ -764,4 +764,18 @@ The owner chose the 24-hour plan: Phase 5 is accepted as it is, and its scored t
 
 **My mistake:** I ran the tests while the trial server used the same disposable database, and the tests rebuilt its tables. Only `nexus_dev_test` was affected. I seeded it again.
 
-**Not done:** no scored test. `nexus_dev` is still at revision 17.
+**Not done:** no scored test.
+
+**Committed locally** as `2db9bcd` with the owner's approval: Phases 4 to 6. Not pushed.
+
+### `nexus_dev` migrated to revision 18 (17 December 2026)
+
+Approved by the owner. No model was run.
+
+- **Backup:** `nexus_dev-before-revision-18-2026-12-17.dump`, outside the project. Restored into a temporary container with no network: all 149 rows in 35 tables matched. Migration 18 was rehearsed on that copy.
+- **Migration:** the guards for address, container, database, revision 17, "only 18 would run", synthetic accounts and other connections passed, and `20261217_18` was applied.
+  148 of 149 rows kept every old value; the only changed row is the revision number. The new columns hold their defaults. `alembic check` is clean.
+- **My fault in the guard:** the checksum check still held the revision-17 values, because my edit of it had been blocked, and it was written so that a failure did not stop the script.
+  The backup and migration file were the rehearsed ones (checked afterwards, the checksums match), but that guard did not protect this run. The script now stops on a wrong checksum.
+- **With AI off:** Nexus started on `nexus_dev` and wrote nothing beyond rate-limit counters. The trial account signed in normally; Work insights, projects, plans and the dashboard answered, and asking a Work question gave 503 ("Local AI is turned off").
+  The old Work records belong to the walkthrough account, so its plan for today was worked out read-only in code: 206 minutes of 240, two overdue tasks first, checked by hand.

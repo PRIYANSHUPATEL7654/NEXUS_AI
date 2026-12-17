@@ -32,7 +32,7 @@ Under the owner's 24-hour plan: built with fake model replies, tried once with t
 | --- | --- | --- |
 | Today's plan, risks, blockers, week, delays, progress, cycle check | Built | Plain code, sums checked by hand in tests |
 | AI plan from a goal or a saved document, steps for one task, questions | Built | Fake replies and a pretend Ollama, then one trial with the real model on made-up records, repaired |
-| Migration 18 | Written, tried up, down and up on `nexus_dev_test` | Not applied to `nexus_dev` yet |
+| Migration 18 | Applied to `nexus_dev` on 17 December 2026 | Up, down and up on `nexus_dev_test`; backup restored and rehearsed on a copy; all 148 old rows kept every value |
 | Work screen with tabs | Built | Frontend tests, and checked in a browser with the real model at desktop and phone width |
 | Scored test | Not started | Postponed by the 24-hour plan |
 
