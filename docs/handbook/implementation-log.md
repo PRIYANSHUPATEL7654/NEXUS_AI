@@ -819,4 +819,17 @@ Also found while reading my code: when Memory was full, the reply still said "No
 
 **Also committed:** Phase 7 as `1d34871`, with the owner's approval.
 
-**Not done:** no scored test; migrations 19 and 20 are not applied to `nexus_dev`; nothing of Phase 8 is committed.
+**Not done:** no scored test.
+
+**Committed locally** as `32bc8db` with the owner's approval. Not pushed.
+
+### `nexus_dev` migrated to revision 20 (17 December 2026)
+
+Approved by the owner. No model was run.
+
+- **Backup:** `nexus_dev-before-revisions-19-20-2026-12-17.dump` (160,587 bytes), outside the project. Restored into a temporary container with no network: all 149 rows in 35 tables matched.
+  Migrations 19 and 20 were rehearsed on that copy: only the revision number changed, and four empty tables were added.
+- **Migration:** every guard passed this time, including the checksums of the backup and both migration files, which now stop the script when wrong.
+  148 of 149 rows kept every old value; the only changed row is the revision number. `alembic check` is clean.
+- **With AI off:** the trial account signed in; conversations, Memory, proposals and the 12 tools answered; a message gave 503 ("Local AI is turned off") and was not kept;
+  one test conversation was made and deleted and one read tool run was logged. Nothing else changed.

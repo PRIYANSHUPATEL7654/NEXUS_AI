@@ -33,7 +33,7 @@ Under the owner's 24-hour plan: built with fake model replies, tried with the re
 | Tool registry: 6 read and 6 write tools with schemas, access levels, owner checks and logs | Built | Automated tests, including another user and a write tool run without a proposal |
 | Proposals, approval, rejection, expiry, typed title for deleting, check that the task did not change | Built | Automated tests; two guards removed once each to prove a test notices |
 | Questions in two or three parts | Built | Fake replies, then the real model |
-| Migration 20 | Written, tried up, down and up on `nexus_dev_test` | Not applied to `nexus_dev` yet |
+| Migration 20 | Applied to `nexus_dev` on 17 December 2026, with 19 | Up, down and up on `nexus_dev_test`; backup restored and both rehearsed on a copy; all 148 old rows kept every value |
 | Approval cards on the assistant screen | Built | Frontend tests, and a delete approved in a browser with the real model |
 | Scored test | Not started | Postponed by the 24-hour plan |
 
@@ -46,7 +46,7 @@ Under the owner's 24-hour plan: built with fake model replies, tried once with t
 | Conversations: several, titles, rename, delete, search in titles and messages | Built | Automated tests, including another user's conversations |
 | Follow-ups read with the last 6 turns, answers from Documents, Money, Work, Learn, the daily brief, or a labelled general answer | Built | Fake replies and a pretend Ollama, then one trial with the real model on made-up records |
 | Memory the owner sees, changes and deletes; private details refused | Built | Automated tests |
-| Migration 19 | Written, tried up, down and up on `nexus_dev_test` | Not applied to `nexus_dev` yet |
+| Migration 19 | Applied to `nexus_dev` on 17 December 2026 | See migration 20 |
 | Assistant screen | Built | Frontend tests |
 | Streaming | Not done | Answers arrive whole, with progress shown while waiting |
 | Scored test | Not started | Postponed by the 24-hour plan |
