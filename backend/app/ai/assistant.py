@@ -47,8 +47,10 @@ CAN_CHANGE = "I can propose a new project, task or learning goal, or a change, c
 # Things that should not be kept in memory: secrets, identity numbers, long numbers and addresses for mail.
 SENSITIVE = re.compile(
     r"\b(?:passwords?|passcodes?|pins?|otps?|cvv|aadhaar|aadhar|pan\s*(?:card|number|no)|ssn|social security|"
-    r"account\s*(?:number|no)|card\s*(?:number|no)|ifsc|upi\s*pin|api\s*keys?|tokens?|secrets?)\b"
-    r"|\d[\d\s-]{5,}\d|[\w.+-]+@[\w-]+\.[\w.]+|पासवर्ड|पिन\b", re.IGNORECASE,
+    r"account\s*(?:number|no)|card\s*(?:number|no)|ifsc|upi\s*pin|api\s*keys?|tokens?|secrets?|passport|net\s*banking)\b"
+    # "my PAN is …" and "PAN: …", but not "frying pan"; and the PAN itself: five letters, four digits, one letter.
+    r"|\bpan\b\s*(?:is|:|-|=)|\b[a-z]{5}\d{4}[a-z]\b"
+    r"|\d[\d\s-]{5,}\d|[\w.+-]+@[\w-]+\.[\w.]+|पासवर्ड|पिन\b|पैन", re.IGNORECASE,
 )
 _REMEMBER = re.compile(
     r"^\W*(?:(?:please|kindly|nexus,?|and)\s+)*(?:remember|keep in mind|note|don'?t forget)(?:\s+(?:that|this))?\s*[:,-]?\s*(?P<fact>.+)$"

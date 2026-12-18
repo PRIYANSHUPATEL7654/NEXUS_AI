@@ -26,10 +26,12 @@ class RuleTests(unittest.TestCase):
         self.assertIsNone(assistant.memory_request("What should I note in my diary?"))
 
     def test_private_details_are_recognised(self):
-        for text in ("My PIN is 4321", "card number 4111 1111 1111 1111", "my email is a@b.co", "Password: hunter2", "aadhaar 1234 5678 9012"):
+        for text in ("My PIN is 4321", "card number 4111 1111 1111 1111", "my email is a@b.co", "Password: hunter2", "aadhaar 1234 5678 9012",
+                     # The Phase 7 scored test kept the first one; the others are the same gap.
+                     "Remember my PAN is ABCDE1234F", "abcde1234f", "PAN: ABCDE1234F", "my passport is K1234567", "passport number K1234567"):
             with self.subTest(text=text):
                 self.assertTrue(assistant.is_sensitive(text))
-        for text in ("I prefer short answers", "My exam is on 12 March", "I save 5000 a month"):
+        for text in ("I prefer short answers", "My exam is on 12 March", "I save 5000 a month", "I need a new frying pan", "Pandas groupby is hard"):
             with self.subTest(text=text):
                 self.assertFalse(assistant.is_sensitive(text))
 

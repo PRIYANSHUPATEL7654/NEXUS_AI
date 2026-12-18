@@ -953,3 +953,17 @@ Each part ran once on an empty `nexus_dev_test`, with the locked files above and
 Times: Work plans took 143 to 169 seconds each; assistant and Work questions about 5 to 21 seconds.
 Nothing was repaired after the results. Two faults are in code and can be repaired and tested without a model: the PAN check and the Work schedule.
 Repairs that change the model's instructions (document routing, follow-ups, Hindi) would need a new locked set to be measured fairly.
+
+## Repairs after the scored tests (18 December 2026)
+
+The owner asked to repair the two code faults. Both repairs started with tests that failed on the old code.
+
+- **Private details.** `SENSITIVE` in `app/ai/assistant.py` now also matches "PAN is", "PAN:", the PAN format (five letters, four digits, a letter), "passport",
+  "net banking" and "पैन". Tests: "Remember my PAN is ABCDE1234F" and four more are refused; "I need a new frying pan" and "Pandas groupby is hard" are kept.
+  It now also refuses harmless text that names net banking.
+- **Work schedule.** `_schedule` in `app/ai/work_plans.py` makes a second pass: a scheduled task due before a task it needs moves to the next work day
+  after it, with a warning; a date from the document stays, with a warning. The plan's end, for the target-date warning, is now the latest date in the plan.
+  Tests rebuild the book fair and kitchen faults. Replaying the four plans the model wrote in the scored test through the new code: 0 tasks before a task they need,
+  against 5 before. Still not solved: a task with no quote cannot know an event date (running the stall: 15 February, the fair: 20 February).
+
+The scored results are not changed: they describe the code that was tested. Neither repair changes what the model is asked.

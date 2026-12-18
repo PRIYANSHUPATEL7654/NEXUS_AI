@@ -157,8 +157,8 @@ the cost of deployment stability, privacy or the final test gate.
 
 ### Found by the scored tests (18 December 2026)
 
-- **Memory kept a PAN number.** The private-detail check misses "my PAN is ABCDE1234F": it needs "PAN card" or "PAN number" and has no pattern for the PAN format. Code fault.
-- **Work schedule against the document.** Tasks without their own date get the next free day from today, even when a task they need has a later date from the document. Code fault.
+- **Memory kept a PAN number.** Repaired the same day: "PAN is", "PAN:", the PAN format and passport or net-banking details are now refused. It also refuses harmless text such as "I use net banking on Sundays".
+- **Work schedule against the document.** Repaired the same day: a scheduled task now falls after every task it needs. A task with no quote of its own still cannot know an event date in the document; in the book fair plan, running the stall moved from 30 December to 15 February, still before the 20 February fair.
 - **Document questions reach the documents only when they say so.** The assistant's router is not told which documents exist, and nothing falls back to them.
 - **Hindi Money questions** chose the right calculation 5 times in 8; a Hindi Work goal produced no plan.
 - **Actions:** four of eight change requests got no proposal (starting a task, a project name without quotes, a learning goal, moving a date).

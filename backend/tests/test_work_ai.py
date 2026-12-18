@@ -28,6 +28,28 @@ def task(number, minutes=60, due=None, status="planned", priority=3, needs=(), a
 
 
 class CalculationTests(unittest.TestCase):
+    def test_a_scheduled_task_is_never_due_before_a_task_it_needs(self):
+        # The Phase 6 scored test: the banner had 5 February from the document, but tasks that need it were put in December.
+        def draft(needs=(), due=None):
+            return {"estimated_minutes_high": 60, "depends_on": list(needs), "due_date": due, "due_date_source": "document" if due else None, "warnings": []}
+
+        drafts = [draft(due=date(2027, 2, 5)), draft(needs=[0]), draft(needs=[1]), draft()]
+        work_plans._schedule(drafts, date(2026, 12, 18), 120, None)
+        self.assertEqual(drafts[0]["due_date"], date(2027, 2, 5), "the document's date stays")
+        self.assertEqual(drafts[1]["due_date"], date(2027, 2, 8), "the next work day after 5 February, a Friday")
+        self.assertEqual(drafts[2]["due_date"], date(2027, 2, 9), "and the chain moves with it")
+        self.assertEqual(drafts[3]["due_date"], date(2026, 12, 22), "a task that needs nothing keeps its place")
+        self.assertTrue(any("moved after" in text for text in drafts[1]["warnings"]))
+
+    def test_a_document_date_before_a_task_it_needs_stays_with_a_warning(self):
+        drafts = [
+            {"estimated_minutes_high": 60, "depends_on": [], "due_date": date(2027, 3, 15), "due_date_source": "document", "warnings": []},
+            {"estimated_minutes_high": 60, "depends_on": [0], "due_date": date(2027, 1, 4), "due_date_source": "document", "warnings": []},
+        ]
+        work_plans._schedule(drafts, date(2026, 12, 18), 120, None)
+        self.assertEqual(drafts[1]["due_date"], date(2027, 1, 4))
+        self.assertTrue(any("before" in text for text in drafts[1]["warnings"]))
+
     def test_work_days_and_finishing_days(self):
         self.assertEqual(work_days(date(2026, 12, 14), date(2026, 12, 20)), 5)
         self.assertEqual(work_days(date(2026, 12, 19), date(2026, 12, 20)), 0)

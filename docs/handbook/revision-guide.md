@@ -143,7 +143,7 @@ Targets were never lowered to pass. Every miss is written down.
 ## Limits to admit (known limitations)
 
 - Scored once on 18 December 2026, many targets were missed: Money 5 of 8 met, Work 5 of 8, the assistant 4 of 8, actions 3 of 5 (all safety targets met).
-- Two code faults were found: the private-detail check let a PAN number into memory, and the Work schedule can date tasks against the document.
+- Two code faults were found and repaired the same day: the private-detail check let a PAN number into memory, and the Work schedule dated tasks before tasks they need. The scores stay as measured.
 - Document questions without the word "document" or "lease" did not reach the documents.
 - The scores come from small sets of made-up documents. They do not predict results on real ones.
 - The test laptop is near its memory limit.

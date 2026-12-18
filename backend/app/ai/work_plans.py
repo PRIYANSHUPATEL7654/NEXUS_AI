@@ -209,7 +209,8 @@ def _checked(proposed: ProposedTask, milestone: str, titles: dict[str, int], sou
 def _schedule(drafts: list[dict], today: date, per_day: int, target: str | None) -> list[str]:
     """Recommend dates: the plan is worked through in order, at the owner's minutes a day, from the next work day.
 
-    A date written in the document stays, with a warning when the schedule ends later.
+    A date written in the document stays, with a warning when the schedule ends later. A scheduled task never falls due
+    before a task it needs.
     """
     ends = finish_days([draft["estimated_minutes_high"] for draft in drafts], next_work_day(date.fromordinal(today.toordinal() + 1)), per_day)
     for draft, end in zip(drafts, ends):
@@ -218,8 +219,21 @@ def _schedule(drafts: list[dict], today: date, per_day: int, target: str | None)
                 draft["warnings"].append(f"The schedule finishes this on {end.isoformat()}, after the date in the document")
         else:
             draft["due_date"], draft["due_date_source"] = end, "schedule"
-    if target and ends[-1] > date.fromisoformat(target):
-        return [f"At {hours(per_day)} a work day the plan ends on {ends[-1].isoformat()}, after your target date {target}"]
+    # A task cannot be finished before a task it needs. Tasks only need earlier ones, so one pass in order is enough.
+    # The scored test found tasks put in December that needed a banner due on 5 February from the document.
+    for draft in drafts:
+        latest = max((drafts[place]["due_date"] for place in draft["depends_on"]), default=None)
+        # The same day is fine: the schedule works through tasks in order within a day.
+        if latest is None or draft["due_date"] >= latest:
+            continue
+        if draft["due_date_source"] == "document":
+            draft["warnings"].append(f"The document gives {draft['due_date'].isoformat()}, before {latest.isoformat()}, when a task it needs is due")
+        else:
+            draft["due_date"] = next_work_day(date.fromordinal(latest.toordinal() + 1))
+            draft["warnings"].append(f"Date moved after {latest.isoformat()}, when a task it needs is due")
+    last = max(draft["due_date"] for draft in drafts) if drafts else today
+    if target and last > date.fromisoformat(target):
+        return [f"At {hours(per_day)} a work day the plan ends on {last.isoformat()}, after your target date {target}"]
     return []
 
 

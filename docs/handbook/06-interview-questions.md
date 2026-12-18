@@ -607,3 +607,42 @@ the owner chose to defer it; the policy blocks the usual injection routes meanwh
 I built both images, ran them together against a disposable database, let the API apply
 all 21 migrations to an empty database by itself, and ran the same smoke script used after
 a real deployment. I also used the site in a browser under the new policy.
+
+## Raising accuracy: scenario questions
+
+**Your model is right 60% of the time. What do you do?**
+First I find out where the 40% goes, before touching the prompt. I read every miss and sort it by stage: did search find the
+right passage, did the router pick the right part, did the model answer badly, or did my own check throw away a good answer?
+Then I fix the stage that loses the most, change one thing at a time, and measure on records the repair has never seen.
+In Nexus, document answers were 11 of 47. Search had the right passage in the top five 45 times, so search was not the problem.
+The model lost track of the question placed before long documents. Moving the question to the end took an experiment on the same set to 41 of 47,
+and a new locked set scored 29 of 34.
+
+**How do you know which stage is failing?**
+I save every step: the passages found, the router's choice, the raw model reply and what my checks removed. Then each miss
+has one cause. In the assistant test, all six document misses had the same cause: the router sent them to Money or Work
+before any search ran. Changing the answer prompt would have done nothing.
+
+**Your assistant routed only 64% right. How would you raise it?**
+The misses were document questions that did not say "document". The router is not told which documents exist. I would give
+it the titles of the person's documents, and add a fallback: when Money or Work cannot answer, search the documents before
+giving up. That is a change to what the model sees, so I would measure it on a new locked set. Re-using the old questions
+would only show that I fitted them. This is planned, not done.
+
+**When would you fix something in code instead of the prompt?**
+When code can decide with certainty. A PAN number has a fixed format, so a pattern refuses it every time; asking the model to
+spot private details would work most of the time. The Work schedule put tasks before the tasks they need. That is arithmetic
+on dates, so code fixes it, and a test proves it. I use the model only where language is truly ambiguous.
+
+**Why not use a bigger model to get higher accuracy?**
+The budget is ₹0 and everything runs on a laptop with a 4 GB graphics card. A 4-billion-parameter model already uses most
+of it, and answers take 5 to 20 seconds. Bigger models would be slower or would not fit. So I gain accuracy by giving the
+small model less to do: code picks quiz sentences, calculates money, checks quotes and dates, and the model only writes text.
+
+**After a repair, your score rose. Is that the new accuracy?**
+Only when it is measured on data the repair never saw, with the target fixed first. A replay on the old set shows the repair
+works there, nothing more. Both numbers are in my log, labelled differently.
+
+**What do you do when a result misses its target?**
+I report the miss and its cause and leave the target alone. On 18 December the scored tests met 5 of 8 targets for Money, 5 of 8 for
+Work, 4 of 8 for the assistant, and every safety target. I repaired the two code faults with tests, and kept the scores as measured.
