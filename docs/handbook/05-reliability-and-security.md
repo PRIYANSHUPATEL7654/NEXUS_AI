@@ -73,7 +73,16 @@ Anyone can read it, but changing it breaks the signature. The server stores no s
 it also cannot cancel a token early. That is why it lasts only 30 minutes.
 
 **Known weakness:** the token is in `localStorage`, which a script injected into the page
-could read. A safer cookie-based design is planned for Phase 11.
+could read. Moving it to an HttpOnly cookie would change sign-in, CORS and the hosting
+settings, because the site and the API are on different domains. The owner chose not to do
+that in Phase 11. Instead a strict **Content-Security-Policy** lets the page run scripts only
+from its own files and talk only to its own API, which blocks the usual ways a script is
+injected (Phase 11).
+
+**Headers on API answers (Phase 11):** every answer says `nosniff`, may not be framed, sends
+no referrer, may not be cached (`no-store`, because answers hold private records), and has a
+policy of `default-src 'none'`. The interactive docs at `/docs` keep the default, because they
+load their own scripts. Bodies over 2 MB, other than uploads, are refused with 413.
 
 **MCP keys (Phase 9):** an outside app uses a separate key, not the sign-in token. It is
 shown once, stored only as a SHA-256 hash, limited to "read" or "read and propose", lasts

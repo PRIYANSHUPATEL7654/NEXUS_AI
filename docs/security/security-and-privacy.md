@@ -15,7 +15,14 @@
 - Exact production CORS origins.
 - HTTPS frontend/API transport supplied by deployment platforms.
 - Secrets excluded from Git, containers and frontend build output.
-- Static security headers for the PWA host.
+- Static security headers for the PWA host, including a strict Content-Security-Policy
+  (Phase 11): scripts only from the site itself, the API as the only place it may call,
+  no frames, no plugins. The build writes the API's origin into the policy.
+- The same headers in the frontend Docker image, in every nginx location.
+- API responses carry `nosniff`, `X-Frame-Options: DENY`, `Referrer-Policy: no-referrer`,
+  `Content-Security-Policy: default-src 'none'` and `Cache-Control: no-store` (Phase 11).
+- Non-upload request bodies over 2 MB are refused with 413 before they are read (Phase 11).
+- Scoped, hashed, expiring MCP keys that can only read or propose (Phase 9).
 
 ## Secret locations
 
@@ -64,6 +71,10 @@ categories, chooses a calculation and explains results. Code calculates every am
 - Use a dedicated demonstration account with synthetic data.
 
 ## Remaining hardening
+
+The sign-in token stays in `localStorage`. The owner chose on 18 December 2026 not to move
+it to an HttpOnly cookie now; the Content-Security-Policy is the defence against the script
+injection that could read it.
 
 Refresh-token rotation, account recovery, email verification,
 malware scanning, durable object storage, managed backups, disaster recovery,

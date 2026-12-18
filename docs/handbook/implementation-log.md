@@ -884,3 +884,30 @@ box looking like the assistant. Today now also shows how many changes wait for a
 - `npm audit`: the packages the browser receives had **no known vulnerabilities**. Two development tools did: Vite 8.2.2 (critical advisories for its dev server,
   which never runs in production) and `source-map-js` (high). Vite is now pinned at 8.4.4 and `npm audit` reports 0. Typecheck, the 11 frontend groups and the build pass.
 - A scan of the Python packages was not run in this session.
+
+## Phase 11: hardening (18 December 2026)
+
+**Decisions by the owner:** keep the sign-in token in `localStorage` for now; finish every local check, then ask before pushing or deploying.
+
+**What changed**
+
+- **Content-Security-Policy for the site.** Scripts only from the site's own files, styles from the site and Google Fonts, calls only to the site and its API, no frames, no plugins.
+  The policy is in `public/_headers` with a placeholder; `vite.config.ts` replaces it with the API's origin (from `VITE_API_BASE_URL`) after each build.
+  The frontend Docker image copies the same policy into nginx. nginx forgets server-level headers in any location that sets its own, so the headers now live in
+  one included file used by every location. Before this, `/assets/`, `/sw.js` and the manifest were served without the security headers in the Docker image.
+- **API headers.** Every answer has `nosniff`, `X-Frame-Options: DENY`, `Referrer-Policy: no-referrer`, `Content-Security-Policy: default-src 'none'` and `Cache-Control: no-store`.
+  `/docs` keeps the default because it loads its own scripts.
+- **Body limit.** A request that declares more than 2 MB, other than an upload, gets 413 before it is read. The largest text field is 50,000 characters.
+- **CI** installs the `mcp` extra, so the four MCP server tests run there, and compiles and checks `mcp_server` and `evaluation`.
+- **Smoke script** checks the API headers and that the site's policy names exactly the API it calls.
+
+**Checks**
+
+- 452 backend tests pass (210 s); hygiene passes for 153 files; `alembic check` is clean. Typecheck, 11 frontend groups and the build pass; `npm audit` reports 0.
+- Both Docker images were built and run together on this computer against the test database. The API image applied all 21 migrations to an empty database by itself.
+  `deployment_smoke.py` passed all seven checks. Every page path served the policy.
+- In a browser, a made-up account opened Today, Money and Work under the policy: no violations, Google Fonts loaded, bars drew.
+- The service worker would not register in the app's built-in browser. Serving the same files with no headers failed the same way, so the cause is that browser,
+  not the policy. It has not been checked in a normal browser.
+
+**Not done:** the Python package scan, the HttpOnly cookie, push and deploy.

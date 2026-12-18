@@ -52,11 +52,12 @@ jobs:
           enable-cache: true
           cache-dependency-glob: backend/uv.lock
       - name: Install backend dependencies
-        run: uv sync --frozen
+        # The mcp extra lets the MCP server tests run here; the hosted image does not install it.
+        run: uv sync --frozen --extra mcp
       - name: Compile and lint Python source
         run: |
-          uv run python -m compileall app tests alembic/versions
-          uv run python ../scripts/python_hygiene.py app tests alembic/versions
+          uv run python -m compileall app tests alembic/versions mcp_server evaluation
+          uv run python ../scripts/python_hygiene.py app tests alembic/versions mcp_server evaluation
       - name: Create disposable test database
         run: uv run python -m tests.create_test_database
       - name: Apply and compare migrations

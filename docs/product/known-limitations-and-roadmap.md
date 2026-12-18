@@ -146,3 +146,11 @@ the cost of deployment stability, privacy or the final test gate.
 - The calendar is a file to download and import again, not a live feed, so it does not update by itself. Removed tasks stay in the outside calendar until removed there.
 - Calendar events are all-day events with titles only. Times, reminders and amounts are not included.
 - There is no Google Calendar sync: it would need a Google Cloud OAuth client and accepting Google's terms.
+
+### Hardening (Phase 11)
+
+- The sign-in token stays in `localStorage`; the owner chose not to move it to an HttpOnly cookie now. The Content-Security-Policy is the defence.
+- The site loads its fonts from Google Fonts, so Google sees the visitor's address. Self-hosting the fonts would remove that.
+- The 2 MB body limit reads the declared size. A body sent without one is still read in full, as before.
+- `CF-Connecting-IP` is set in `render.yaml` but has not been checked on the live service.
+- The Python packages were not scanned for known vulnerabilities in this session; the npm packages were (0 found).

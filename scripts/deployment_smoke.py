@@ -43,6 +43,12 @@ def get(url: str, expected_content_type: str | None = None) -> bytes:
         return response.read()
 
 
+def headers_of(url: str):
+    request = Request(url, headers={"User-Agent": "NEXUS-deployment-smoke/1.0"})
+    with urlopen(request, timeout=90, context=ssl.create_default_context()) as response:
+        return response.headers
+
+
 def main() -> None:
     api = normalized_url("NEXUS_API_URL")
     frontend = normalized_url("NEXUS_FRONTEND_URL")
@@ -60,10 +66,21 @@ def main() -> None:
         raise RuntimeError(f"Deployed OpenAPI is missing paths: {sorted(missing)}")
     print("PASS API version and required routes")
 
+    api_headers = headers_of(f"{api}/health")
+    for name, value in (("X-Content-Type-Options", "nosniff"), ("Cache-Control", "no-store"), ("X-Frame-Options", "DENY")):
+        if api_headers.get(name) != value:
+            raise RuntimeError(f"API response header {name} is not {value}")
+    print("PASS API security headers")
+
     html = get(frontend, "text/html").decode("utf-8")
     if "NEXUS AI" not in html or "manifest.webmanifest" not in html:
         raise RuntimeError("Frontend HTML does not contain the NEXUS PWA shell")
     print("PASS frontend HTML")
+
+    policy = headers_of(frontend).get("Content-Security-Policy", "")
+    if "script-src 'self'" not in policy or f"connect-src 'self' {urlparse(api).scheme}://{urlparse(api).netloc}" not in policy:
+        raise RuntimeError("Frontend Content-Security-Policy is missing or does not allow exactly this API")
+    print("PASS frontend Content-Security-Policy")
 
     manifest = json.loads(get(f"{frontend}/manifest.webmanifest"))
     if manifest.get("name") != "NEXUS AI" or manifest.get("display") != "standalone":

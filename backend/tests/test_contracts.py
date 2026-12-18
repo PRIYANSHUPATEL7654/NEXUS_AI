@@ -113,3 +113,21 @@ class WordingTests(unittest.TestCase):
         self.assertEqual(amount_text("INR", "-13249.5"), "−₹13,249.50")
         self.assertEqual(amount_text("INR", 300), "₹300.00")
         self.assertEqual(amount_text("USD", "1200"), "USD 1,200.00")
+
+
+class SecurityHeaderTests(unittest.TestCase):
+    def test_api_answers_carry_security_headers_and_are_not_cached(self):
+        from fastapi.testclient import TestClient
+        client = TestClient(app)
+        response = client.get("/health")
+        for name, value in (
+            ("X-Content-Type-Options", "nosniff"), ("X-Frame-Options", "DENY"), ("Referrer-Policy", "no-referrer"),
+            ("Content-Security-Policy", "default-src 'none'; frame-ancestors 'none'"), ("Cache-Control", "no-store"),
+        ):
+            self.assertEqual(response.headers.get(name), value, name)
+        docs = client.get("/docs")
+        self.assertNotIn("content-security-policy", {key.lower() for key in docs.headers}, "the docs page loads its own scripts")
+        big = client.post("/auth/login", content=b"x" * (3 * 1024 * 1024), headers={"Content-Type": "application/x-www-form-urlencoded"})
+        self.assertEqual((big.status_code, big.headers.get("X-Frame-Options")), (413, "DENY"))
+        refused = client.get("/auth/me")
+        self.assertEqual((refused.status_code, refused.headers.get("Cache-Control")), (401, "no-store"))

@@ -17,7 +17,7 @@ been run and its owner has approved it.
 | 8 | Tool registry and approved actions | Built under the 24-hour plan, not scored |
 | 9 | External integrations: MCP keys and server, calendar file | Built under the 24-hour plan, not scored. Migration 21 applied to `nexus_dev` on 18 December 2026 |
 | 10 | UI/UX and dashboard | Screen audit done and its faults repaired (24-hour plan). See below |
-| 11 | Hardening and deployment | Not started |
+| 11 | Hardening and deployment | Local hardening done and checked in production images. Push and deploy wait for the owner. See below |
 | 12 | Final audit and README | Not started |
 
 Permanent rules: the total cost stays at ₹0, AI runs only through Ollama on the owner's
@@ -218,3 +218,18 @@ Known and deferred:
 - Ask Nexus finds records only by exact text (Phase 2).
 - The notification icon is blank on phones, and the date field in the Money form
   is cut off near 800 px wide (Phase 10).
+
+## Phase 11
+
+| Item | Status |
+| --- | --- |
+| npm packages | 0 known vulnerabilities after Vite 8.4.4 (development-only advisories) |
+| Python packages | Not scanned in this session |
+| Frontend Content-Security-Policy | Done: `_headers` and the nginx image; the build writes in the API origin. Checked in a browser: no violations |
+| API security headers and `no-store` | Done, with a test |
+| 2 MB limit on non-upload bodies | Done, with a test (413, headers kept) |
+| Sign-in token in an HttpOnly cookie | Not done: the owner chose to keep `localStorage` for now |
+| CI runs the MCP server tests and checks `mcp_server` and `evaluation` | Done in the workflow; not yet run on GitHub |
+| Docker images | Both build. The API image migrated an empty database to revision 21 by itself; the smoke script passed against both images |
+| Smoke script | Now also checks API headers and the frontend policy |
+| Deployment | Waiting for the owner's approval |
