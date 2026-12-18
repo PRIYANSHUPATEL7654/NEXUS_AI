@@ -230,7 +230,10 @@ work on today?". Every one ends as a draft or a list from code. Approving a plan
 - **Actions (Phase 8):** "Mark the outline as done", "Add a task 'Call the plumber' to Home repairs by Friday" or "Delete the old draft" become a proposal card.
   Nothing changes until the owner presses Approve, or types the title for a delete. A joined question such as "What should I work on today and how much did I spend
   on food?" is answered in two parts. The tools are listed with their schemas at `GET /assistant/tools`; every proposal and its result at `GET /assistant/actions`.
-- **Ask Nexus:** regular expressions place a question into one of five types, then a normal database query answers with a fixed sentence. It does not understand language.
+- **Ask Nexus:** regular expressions place a question into one of five types, then a normal database query answers with a fixed sentence. It does not understand language. The Today page marks it "no AI" and links to the assistant.
+- **Waiting for approval (Phase 10):** Today shows how many proposals from the assistant or from apps are waiting, with links to where they are approved.
+- **Connections (Phase 9):** MCP keys for an AI app on the owner's computer, the changes such apps proposed, their activity, and the calendar file. Details are in chapter 4.
+- **Wording (Phase 10):** `services/wording.py` writes counts ("1 task", "3 tasks"), dates ("Wed 16 Dec 2026") and amounts ("₹13,249.50", "−₹500.00") the same way everywhere.
 - **Tools:** eight read-only functions with checked parameters. They are useful groundwork for Phase 8, but no model calls them today.
 - **Notifications:** imports waiting or failed, and overdue tasks. A `dedupe_key` stops the same notice appearing twice.
 

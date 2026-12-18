@@ -378,9 +378,9 @@ class TransactionTests(MoneyApiTestCase):
         summary = money_summary(self.db, self.user.id, TODAY)
         self.assertEqual((summary["income"], summary["expenses"], summary["transfers_out"]), (1000, 300, 5000))
         with patch("app.services.intelligence.user_today", lambda user: TODAY):
-            self.assertIn("INR 300.00 expenses", ask_nexus(self.db, self.user, "What did I spend this month?")[1])
+            self.assertIn("₹300.00 expenses", ask_nexus(self.db, self.user, "What did I spend this month?")[1])
         with patch("app.services.intelligence.money_summary", lambda *args: summary):
-            self.assertIn("INR 300.00 spent", str(daily_brief(self.db, self.user)["sections"]))
+            self.assertIn("₹300.00 spent", str(daily_brief(self.db, self.user)["sections"]))
 
     def test_totals_match_a_sum_by_hand(self):
         self.add_money(date(2026, 10, 31), "0.10")

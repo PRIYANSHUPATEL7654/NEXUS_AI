@@ -15,6 +15,7 @@ from ..models import (
 from .money_totals import month_range, totals
 from .passages import find_documents
 from .user_time import user_timezone, user_today
+from .wording import amount_text, plural
 
 
 TOOL_REGISTRY = {
@@ -278,7 +279,7 @@ def recommendations(db: Session, user: User) -> dict[str, Any]:
     overdue = [item for item in pending if item["overdue"]]
     if overdue:
         items.append({
-            "module": "work", "priority": 5, "title": f"Resolve {overdue_total} overdue Work task(s)",
+            "module": "work", "priority": 5, "title": f"Resolve {plural(overdue_total, 'overdue Work task')}",
             "reason": "Due dates have passed while the tasks remain open.",
             "evidence": [item["title"] for item in overdue[:3]],
             "action": "Complete, reschedule or mark the blocking reason.", "route": "/work",
@@ -297,7 +298,7 @@ def recommendations(db: Session, user: User) -> dict[str, Any]:
         items.append({
             "module": "money", "priority": 3, "title": "Review this month's spending",
             "reason": "Recorded expenses are above recorded income for the current month.",
-            "evidence": [f"Income {currency} {money['income']}", f"Expenses {currency} {money['expenses']}"],
+            "evidence": [f"Income {amount_text(currency, money['income'])}", f"Expenses {amount_text(currency, money['expenses'])}"],
             "action": "Check categories and missing income entries before drawing conclusions.", "route": "/money",
         })
     document_count = len(db.scalars(select(KnowledgeDocument.id).where(KnowledgeDocument.user_id == user.id)).all())
@@ -325,29 +326,29 @@ def daily_brief(db: Session, user: User) -> dict[str, Any]:
     overdue_count = work_result["overdue_count"]
     sections = [
         {
-            "title": "Learning", "value": f"{learning_result['total_count']} topic(s) need attention",
+            "title": "Learning", "value": f"{plural(learning_result['total_count'], 'topic')} {'needs' if learning_result['total_count'] == 1 else 'need'} attention",
             "detail": learning[0]["title"] if learning else "No active skill gap was found",
             "severity": "warning" if learning else "success", "route": "/learn",
         },
         {
-            "title": "Work", "value": f"{work_result['total_count']} pending task(s)",
+            "title": "Work", "value": f"{plural(work_result['total_count'], 'pending task')}",
             "detail": f"{overdue_count} overdue" if overdue_count else (work[0]["title"] if work else "No pending tasks"),
             "severity": "urgent" if overdue_count else "info", "route": "/work",
         },
         {
-            "title": "Money", "value": f"{currency} {money['expenses']} spent this month",
-            "detail": f"Net recorded amount: {currency} {money['net']}",
+            "title": "Money", "value": f"{amount_text(currency, money['expenses'])} spent this month",
+            "detail": f"Income {amount_text(currency, money['income'])} · net {amount_text(currency, money['net'])}",
             "severity": "warning" if money["expenses"] > money["income"] and money["expenses"] else "info", "route": "/money",
         },
         {
-            "title": "Knowledge", "value": f"{document_count} saved document(s)",
+            "title": "Knowledge", "value": f"{plural(document_count, 'saved document')}",
             "detail": "Search and summaries use only your owned records",
             "severity": "info", "route": "/knowledge",
         },
     ]
     focus_parts = []
     if overdue_count:
-        focus_parts.append(f"resolve {overdue_count} overdue task(s)")
+        focus_parts.append(f"resolve {plural(overdue_count, 'overdue task')}")
     if learning:
         focus_parts.append(f"revise {learning[0]['title']}")
     summary = "Today, " + " and ".join(focus_parts) + "." if focus_parts else "Your recorded plan has no urgent item today."
@@ -419,16 +420,16 @@ def ask_nexus(db: Session, user: User, message: str) -> tuple[str, str, list[str
     if intent == "money_summary":
         currency = user.profile.preferred_currency if user.profile else "INR"
         data = money_summary(db, user.id, local_date, currency)
-        answer = f"This month you recorded {currency} {data['income']} income and {currency} {data['expenses']} expenses, for a net of {currency} {data['net']}."
+        answer = f"This month you recorded {amount_text(currency, data['income'])} income and {amount_text(currency, data['expenses'])} expenses, for a net of {amount_text(currency, data['net'])}."
         return "money_summary", answer, ["get_money_summary"], data
     if intent == "learning_progress":
         data = revision_queue(db, user.id, 5)
-        answer = f"I found {data['total_count']} learning topic(s) that need attention."
+        answer = f"I found {plural(data['total_count'], 'learning topic')} that {'needs' if data['total_count'] == 1 else 'need'} attention."
         return "learning_progress", answer, ["get_revision_queue"], data
     if intent == "pending_work":
         data = pending_tasks(db, user.id, local_date, 10)
-        answer = f"You have {data['total_count']} pending task(s), {data['overdue_count']} overdue."
+        answer = f"You have {plural(data['total_count'], 'pending task')}, {data['overdue_count']} overdue."
         return "pending_work", answer, ["get_pending_tasks"], data
     data = cross_module_search(db, user.id, message, 10)
-    answer = f"I found {data['total']} matching record(s) across your NEXUS modules."
+    answer = f"I found {plural(data['total'], 'matching record')} across your NEXUS modules."
     return "search", answer, ["cross_module_search"], data

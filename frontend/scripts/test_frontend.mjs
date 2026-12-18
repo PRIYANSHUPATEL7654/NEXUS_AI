@@ -234,6 +234,8 @@ async function testReusableUiStates() {
   assert.match(errorMarkup, /Could not save/);
   const statusMarkup = renderToStaticMarkup(React.createElement(components.Status, { value: "awaiting_review" }));
   assert.match(statusMarkup, /awaiting review/);
+  assert.match(components.monthLabel("2026-12"), /December.*2026|2026.*December/);
+  assert.equal(components.monthLabel("not a month"), "not a month");
   const emptyMarkup = renderToStaticMarkup(React.createElement(components.Empty, null, "Nothing here"));
   assert.match(emptyMarkup, /empty-state/);
 }

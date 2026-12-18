@@ -317,9 +317,9 @@ class IntelligenceRegressions(DatabaseTestCase):
         self.db.add_all([LearningTopic(user_id=self.user.id, goal_id=goal.id, title=f"Topic {index}") for index in range(7)])
         self.db.commit()
         sections = {item["title"]: item for item in daily_brief(self.db, self.user)["sections"]}
-        self.assertEqual(sections["Work"]["value"], "23 pending task(s)")
+        self.assertEqual(sections["Work"]["value"], "23 pending tasks")
         self.assertEqual(sections["Work"]["detail"], "23 overdue")
-        self.assertEqual(sections["Learning"]["value"], "7 topic(s) need attention")
+        self.assertEqual(sections["Learning"]["value"], "7 topics need attention")
 
     def test_overdue_uses_the_users_own_date(self):
         # These zones are 26 hours apart, so the server date is wrong for at least one.

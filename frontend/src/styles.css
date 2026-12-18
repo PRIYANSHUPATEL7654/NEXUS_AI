@@ -282,3 +282,13 @@ textarea { resize: vertical; line-height: 1.5; }
 .status-active { color: #25603c; background: #eaf8ef; }
 .status-revoked, .status-expired { color: #6b7385; background: #f2f5f9; }
 @media (max-width: 760px) { .key-form { grid-template-columns: 1fr; } .key-form > button { margin-top: 0; } .activity-list li { flex-direction: column; gap: 2px; } }
+
+/* Phase 10: small fixes found in the screen audit. */
+.header-icon .bell { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.compact-list b, .detail-row > :last-child, .money-value { white-space: nowrap; }
+.priority-chip { white-space: nowrap; }
+.compact-list > div > span { white-space: nowrap; }
+.waiting-strip { display: grid; gap: 6px; margin: 0 0 18px; padding: 14px 16px; color: #79500e; background: #fff6df; border: 1px solid #f0d99e; border-radius: 14px; }
+.waiting-strip span { overflow-wrap: anywhere; font-size: 13px; }
+.waiting-strip .action-row { margin-top: 4px; }
+.waiting-strip a.secondary-button { text-decoration: none; }

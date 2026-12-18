@@ -61,7 +61,7 @@ export function KnowledgePage(){
           <button className="primary-button" disabled={!file||!!busy}>Upload and extract</button>
         </form>
         {detail?<div className="panel detail-panel"><div className="detail-title"><div><p className="eyebrow">SELECTED DOCUMENT</p><h2>{detail.title}</h2></div><div className="action-row"><button className="secondary-button" onClick={()=>setEditing(!editing)}>Edit</button><button className="danger-button" onClick={removeDocument}>Delete</button></div></div>
-          <div className="meta-row"><span>{detail.page_count?`${detail.page_count} page(s)`:"Page count unavailable"}</span><span>{detail.extraction_method}</span><span>{detail.extracted_text.length.toLocaleString()} characters</span>{detail.tags.map(tag=><span key={tag}>{tag}</span>)}</div>
+          <div className="meta-row"><span>{detail.page_count?`${detail.page_count} ${detail.page_count === 1 ? "page" : "pages"}`:"Page count unavailable"}</span><span>{detail.extraction_method}</span><span>{detail.extracted_text.length.toLocaleString()} characters</span>{detail.tags.map(tag=><span key={tag}>{tag}</span>)}</div>
           {detail.description&&<p>{detail.description}</p>}
           {token&&<div key={detail.id}>
             {editing&&<DocumentEditor token={token} document={detail} collections={collections} onSaved={refreshDetail} onClose={()=>setEditing(false)}/>}

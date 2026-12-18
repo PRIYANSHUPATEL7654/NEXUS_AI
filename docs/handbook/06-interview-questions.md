@@ -548,3 +548,14 @@ Results are marked as data inside `<nexus-data>`, the worst it can do is propose
 
 **Why a calendar file and not two-way sync?**
 Sync would need an OAuth client, the owner's acceptance of a provider's terms, and stored refresh tokens. The file is free, works with any calendar and holds titles and dates only.
+
+## UI and polish
+
+**How did you find UI problems without users?**
+I filled every module with made-up records and looked at each screen on a desktop and at a phone width of 375 px. That found an invisible notification button, pages that opened halfway down, and three date styles on one page.
+
+**Why format money on the server for the daily brief and not only in the browser?**
+The brief is a sentence the server writes, and the same text is used by Ask Nexus. One helper (`services/wording.py`) writes counts, dates and amounts, so the server's sentences match the screens. Screens that show raw numbers format them with `Intl.NumberFormat`.
+
+**Why write ₹12,34,567.50 and not ₹1,234,567.50?**
+Indian grouping is how amounts are read in India, where the owner lives. Other currencies use groups of three.

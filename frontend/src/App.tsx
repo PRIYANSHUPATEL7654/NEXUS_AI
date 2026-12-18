@@ -19,7 +19,12 @@ export default function App() {
 
   useEffect(() => {
     if (!window.location.hash) window.location.hash = "#/dashboard";
-    const handler = () => setRoute((current) => routeFromHash(window.location.hash) ?? current);
+    // A new page starts at the top; without this it opened at the old page's scroll position.
+    const handler = () => setRoute((current) => {
+      const next = routeFromHash(window.location.hash) ?? current;
+      if (next !== current) window.scrollTo({ top: 0 });
+      return next;
+    });
     window.addEventListener("hashchange", handler);
     return () => window.removeEventListener("hashchange", handler);
   }, []);

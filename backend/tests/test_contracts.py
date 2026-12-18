@@ -99,3 +99,17 @@ class ContractTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class WordingTests(unittest.TestCase):
+    def test_counts_dates_and_amounts_are_written_the_same_way_everywhere(self):
+        from datetime import date
+        from decimal import Decimal
+
+        from app.services.wording import amount_text, day_text, plural
+        self.assertEqual((plural(1, "task"), plural(3, "task"), plural(2, "entry", "entries")), ("1 task", "3 tasks", "2 entries"))
+        self.assertEqual(day_text(date(2026, 12, 6)), "Sun 6 Dec 2026")
+        self.assertEqual(amount_text("INR", Decimal("1234567.5")), "₹12,34,567.50")
+        self.assertEqual(amount_text("INR", "-13249.5"), "−₹13,249.50")
+        self.assertEqual(amount_text("INR", 300), "₹300.00")
+        self.assertEqual(amount_text("USD", "1200"), "USD 1,200.00")

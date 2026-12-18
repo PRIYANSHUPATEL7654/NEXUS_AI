@@ -15,14 +15,30 @@ been run and its owner has approved it.
 | 6 | Work AI features | Built, tested with fakes and tried once with the real model (24-hour plan, not scored). See below |
 | 7 | Conversational assistant and memory | Built under the 24-hour plan, not scored |
 | 8 | Tool registry and approved actions | Built under the 24-hour plan, not scored |
-| 9 | External integrations: MCP keys and server, calendar file | Built under the 24-hour plan, not scored. Migration 21 not yet applied to `nexus_dev` |
-| 10 | UI/UX and dashboard | Not started |
+| 9 | External integrations: MCP keys and server, calendar file | Built under the 24-hour plan, not scored. Migration 21 applied to `nexus_dev` on 18 December 2026 |
+| 10 | UI/UX and dashboard | Screen audit done and its faults repaired (24-hour plan). See below |
 | 11 | Hardening and deployment | Not started |
 | 12 | Final audit and README | Not started |
 
 Permanent rules: the total cost stays at ₹0, AI runs only through Ollama on the owner's
 computer with no outside fallback, and the [technical handbook](../handbook/README.md)
 is updated at every milestone.
+
+## Phase 10
+
+Under the owner's 24-hour plan. Every screen was looked at on a desktop and at 375 px with made-up records; each fault below was found that way.
+
+| Fault found | Repair | How it was checked |
+| --- | --- | --- |
+| The notification button on phones was an empty square | A bell icon | Browser at 375 px |
+| A new page opened at the old page's scroll position | Each new page starts at the top | Browser: scrolled Today, opened Money, position 0 |
+| "1 overdue task(s)", "3 topic(s)", "0 saved document(s)", "page(s)", "import(s)" | Real plurals (`services/wording.py`) | Backend test, browser |
+| Amounts on Today as "INR 13249.50" | "₹13,249.50", Indian grouping, a real minus sign | Backend test, browser |
+| Dates as 2026-12-16 beside Dec 16, 2026; months as "2026-12"; Today's date as 2026-12-18 | "Wed 16 Dec 2026" in Work risks, "December 2026", "Friday, December 18, 2026" | Backend and frontend tests, browser |
+| Dates and amounts broke over two or three lines | They no longer wrap | Browser |
+| "P4" on recommendations | "Priority 4" | Browser |
+| The rule-based Ask Nexus box looked like the assistant | Marked "no AI", with a link to the assistant | Browser |
+| Changes waiting for approval were only visible in the assistant or Connections | Today shows how many wait and links to them | Browser, with a proposal from an MCP key |
 
 ## Phase 9
 
@@ -35,7 +51,7 @@ Under the owner's 24-hour plan. No model is involved. The owner approved the new
 | Local MCP server (`backend/mcp_server`) | Built | A real MCP client in-process with a faked API, then a real client starting the server as a process against a real NEXUS on the test database |
 | Calendar file (`/integrations/calendar.ics`) | Built | Automated tests: open dates of the owner only, escaping, folding |
 | Profile → Connections: keys, proposals from apps, activity, calendar download | Built | Frontend tests and a browser check |
-| Migration 21 | Written | Up, down (refused while keys exist) and up on `nexus_dev_test`; not applied to `nexus_dev` |
+| Migration 21 | Applied to `nexus_dev` on 18 December 2026 | Up, down (refused while keys exist) and up on `nexus_dev_test`; backup restored and rehearsed on a copy; 149 of 150 rows kept every value |
 
 ## Phase 8
 

@@ -9,6 +9,8 @@ export function Busy({label="Loading…"}:{label?:string}) { return <div classNa
 export function Empty({children}:{children:ReactNode}) { return <div className="empty-state compact-empty">{children}</div>; }
 export function Status({value}:{value:string}) { return <span className={`record-status status-${value}`}>{value.replaceAll("_"," ")}</span>; }
 export const readableDate = (value:string|null|undefined) => value ? parseDate(value).toLocaleDateString(undefined,{day:"numeric",month:"short",year:"numeric"}) : "No date";
+/** "2026-12" as "December 2026". */
+export const monthLabel = (value:string) => /^\d{4}-\d{2}$/.test(value) ? parseDate(`${value}-01`).toLocaleDateString(undefined,{month:"long",year:"numeric"}) : value;
 export const money = (value:string|number,currency="INR") => new Intl.NumberFormat(currency==="INR"?"en-IN":undefined,{style:"currency",currency,maximumFractionDigits:2}).format(Number(value));
 export const minutes = (value:number) => value < 60 ? `${value} min` : `${Math.floor(value/60)}h ${value%60}m`;
 export const minuteRange = (low:number, high:number) => low === high ? minutes(low) : `${minutes(low)}–${minutes(high)}`;

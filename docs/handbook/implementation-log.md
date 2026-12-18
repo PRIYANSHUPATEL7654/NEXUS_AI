@@ -857,3 +857,24 @@ A real MCP client ran the server as a process against a real NEXUS twice, and th
 **Fault on the way:** Docker Desktop and the `nexus-dev-db` container were stopped after a restart, so the first test run could not reach the test database. I started both; no container or volume was changed.
 
 **Not done:** migration 21 is not applied to `nexus_dev`; nothing committed or pushed.
+
+### `nexus_dev` migrated to revision 21 (18 December 2026)
+
+The owner asked me to go on without waiting for approvals for two hours, so I ran it with the same guards as revision 20.
+
+- **Backup:** `nexus_dev-before-revision-21-2026-12-18.dump` (176,527 bytes), outside the project. Restored into a temporary container with no network: 39 tables and 150 rows matched.
+  Migration 21 was rehearsed on that copy: only the revision number changed, and the empty table `mcp_keys` was added. `nexus_dev` and the Docker volumes were unchanged by the check.
+- **Migration:** every guard passed (checksums of the backup and the migration file, address, container, revision 20, "only 21 would run", only synthetic accounts, nothing else connected).
+  149 of 150 rows kept every value; the only changed row is the revision number. `alembic check` is clean, and the models read all 149 records.
+
+## Phase 10: screen audit and repairs (18 December 2026)
+
+Every screen was looked at on a desktop and at 375 px, with made-up records in every module on the test database. AI was off.
+
+**Faults found and repaired:** an empty notification button on phones; pages opening at the previous scroll position; "task(s)"-style wording;
+amounts written as "INR 13249.50"; three date styles side by side; dates and amounts breaking over lines; "P4" for priority; the rule-based Ask Nexus
+box looking like the assistant. Today now also shows how many changes wait for approval, from the assistant or from apps.
+
+**Built:** `services/wording.py` (plurals, dates, amounts) used by the daily brief, recommendations, Ask Nexus and Work risks; frontend `monthLabel`; bell icon; scroll reset.
+
+**Not done:** no new design system or dark mode; the long Learn and Knowledge pages were not restructured. Nothing pushed.

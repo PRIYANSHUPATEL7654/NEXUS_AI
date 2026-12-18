@@ -9,6 +9,7 @@ from dataclasses import dataclass, field
 from datetime import date, timedelta
 
 from ..models import WorkTask
+from .wording import day_text
 
 
 DONE = {"completed", "cancelled"}
@@ -136,12 +137,12 @@ class Workload:
         for task in sorted((task for task in self.work if task.due_date), key=lambda task: (task.due_date, task.id)):
             before += remaining(task, self.factor)
             if task.due_date < self.today:
-                found.append(self._risk(task, "overdue", f"Overdue since {task.due_date.isoformat()}"))
+                found.append(self._risk(task, "overdue", f"Overdue since {day_text(task.due_date)}"))
                 continue
             available = work_days(self.today, task.due_date) * self.per_day
             if before > available:
                 found.append(self._risk(task, "too_little_time", (
-                    f"Work due by {task.due_date.isoformat()} needs about {hours(before)}; "
+                    f"Work due by {day_text(task.due_date)} needs about {hours(before)}; "
                     f"{work_days(self.today, task.due_date)} work days at {hours(self.per_day)} give {hours(available)}"
                 )))
                 continue

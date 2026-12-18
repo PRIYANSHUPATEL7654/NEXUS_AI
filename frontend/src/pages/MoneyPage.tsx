@@ -8,7 +8,7 @@ import { BudgetsPanel } from "../components/money/BudgetsPanel";
 import { FindingsPanel } from "../components/money/FindingsPanel";
 import { ImportPanel } from "../components/money/ImportPanel";
 import { AddTransaction, TransactionsPanel } from "../components/money/TransactionsPanel";
-import { Empty, FieldError, Tabs, money, readableDate } from "../components/ModuleUi";
+import { Empty, FieldError, Tabs, money, monthLabel, readableDate } from "../components/ModuleUi";
 import type { MoneyAnalytics } from "../module-types";
 
 type MoneyTab = "overview" | "transactions" | "import" | "budgets" | "findings" | "ask";
@@ -30,7 +30,7 @@ export function Overview({ analytics }: { analytics: MoneyAnalytics }) {
       <div className="panel"><div className="panel-heading"><h2>Spending by category</h2></div>
         {analytics.category_breakdown.length === 0 ? <Empty>Add expenses to see them by category.</Empty> : <div className="bar-list">{analytics.category_breakdown.map((item) => <div key={item.category}><span>{item.category}</span><i style={{ width: `${Math.max(4, Number(item.total) / largest * 100)}%` }}/><strong>{show(item.total)}</strong></div>)}</div>}</div>
       <div className="panel"><div className="panel-heading"><h2>Months</h2></div>
-        {analytics.monthly_trend.length === 0 ? <Empty>No months with records yet.</Empty> : <div className="compact-list">{[...analytics.monthly_trend].reverse().map((item) => <div key={item.month}><div><strong>{item.month}</strong><small>Income {show(item.income)} · Expenses {show(item.expenses)}</small></div><b>{show(item.net)}</b></div>)}</div>}</div>
+        {analytics.monthly_trend.length === 0 ? <Empty>No months with records yet.</Empty> : <div className="compact-list">{[...analytics.monthly_trend].reverse().map((item) => <div key={item.month}><div><strong>{monthLabel(item.month)}</strong><small>Income {show(item.income)} · Expenses {show(item.expenses)}</small></div><b>{show(item.net)}</b></div>)}</div>}</div>
     </div>
     <div className="panel"><div className="panel-heading"><h2>Largest expenses</h2></div>
       {analytics.largest_expenses.length === 0 ? <Empty>No recorded expenses yet.</Empty> : <div className="compact-list">{analytics.largest_expenses.map((item) => <div key={item.id}><div><strong>{item.description}</strong><small>{readableDate(item.transaction_date)} · {item.category}</small></div><b>{money(item.amount, item.currency)}</b></div>)}</div>}</div>

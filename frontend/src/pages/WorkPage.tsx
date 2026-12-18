@@ -7,6 +7,8 @@ import { useAuth } from "../auth/AuthContext";
 import { AiProgress } from "../components/AiProgress";
 import { Busy, Empty, FieldError, Notice, Status, Tabs, minuteRange, minutes, readableDate } from "../components/ModuleUi";
 import { AskWork } from "../components/work/AskWork";
+
+const failedImports = (count: number) => count === 0 ? "No failed Work imports." : `${count} failed Work ${count === 1 ? "import" : "imports"}.`;
 import { PlanReview } from "../components/work/PlanReview";
 import { PlanWithAi } from "../components/work/PlanWithAi";
 import { TodayPanel } from "../components/work/TodayPanel";
@@ -206,7 +208,7 @@ export function WorkPage() {
         <form onSubmit={importPlan}><label><span>PDF, DOCX, TXT or spreadsheet</span><input required type="file" accept=".pdf,.docx,.txt,.md,.csv,.xlsx" onChange={(e) => setFile(e.target.files?.[0] || null)}/></label>
           <div className="form-grid two"><label><span>Add tasks to</span><select value={planProject} onChange={(e) => setPlanProject(e.target.value)}><option value="">Create a project after approval</option>{projects.map((p) => <option value={p.id} key={p.id}>{p.title}</option>)}</select></label><label><span>Fallback project title</span><input minLength={2} value={fallbackTitle} onChange={(e) => setFallbackTitle(e.target.value)}/></label></div>
           <button className="primary-button" disabled={!file}>Upload and create draft plan</button></form>
-        <small className="muted">Rules read action lines and dates. {imports.filter((i) => i.status === "failed").length} failed Work import(s).</small></div>
+        <small className="muted">Rules read action lines and dates. {failedImports(imports.filter((i) => i.status === "failed").length)}</small></div>
       <section className="panel"><div className="panel-heading"><div><p className="eyebrow">PLAN HISTORY</p><h2>Work plans</h2></div><span>{plans.length}</span></div>
         {plans.length === 0 ? <Empty>No plans yet.</Empty>
           : <div className="compact-list">{plans.map((item) => <button key={item.id} onClick={() => void openPlan(item.id)}><div><strong>{item.proposed_project_title}</strong><small>{readableDate(item.created_at)} · {item.source === "document" ? "Rules" : "Local AI"} · {minuteRange(item.estimated_minutes_low, item.estimated_minutes_high)}</small></div><Status value={item.status}/></button>)}</div>}</section>

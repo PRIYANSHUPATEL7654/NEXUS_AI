@@ -169,7 +169,7 @@ started from, and what became of it. Going back is refused while any exists. Tes
 
 The newest, `20261218_21`, adds the table `mcp_keys` (hashes of keys for outside apps, their scope and dates) and a column
 `assistant_actions.mcp_key_id` that is empty for every existing row. Going back is refused while any key exists.
-Tested up, down and up on `nexus_dev_test`. **Not yet applied to `nexus_dev`.**
+Tested up, down and up on `nexus_dev_test`, and applied to `nexus_dev` on 18 December 2026.
 **Production has not been migrated.**
 
 ## API overview

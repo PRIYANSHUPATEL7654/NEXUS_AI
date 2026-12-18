@@ -1,13 +1,19 @@
 import { useCallback, useEffect, useState, type FormEvent } from "react";
 
+import { assistantApi, type AssistantAction } from "../api/assistant";
 import { api, ApiError } from "../api/client";
 import { useAuth } from "../auth/AuthContext";
+import { parseDate } from "../lib/dates";
 import type { AskResponse, DailyBrief, Recommendation } from "../types";
+
+const DAY = 24 * 60 * 60 * 1000; // Proposals expire after a day.
+const longDate = (value?: string) => value ? parseDate(value).toLocaleDateString(undefined, { weekday: "long", day: "numeric", month: "long", year: "numeric" }) : "";
 
 export function DashboardPage() {
   const { token } = useAuth();
   const [brief, setBrief] = useState<DailyBrief | null>(null);
   const [recommendations, setRecommendations] = useState<Recommendation[]>([]);
+  const [waiting, setWaiting] = useState<AssistantAction[]>([]);
   const [loading, setLoading] = useState(true);
   const [slow, setSlow] = useState(false);
   const [error, setError] = useState("");
@@ -26,6 +32,8 @@ export function DashboardPage() {
       ]);
       setBrief(briefResult);
       setRecommendations(recommendationResult.recommendations);
+      // Proposals are extra: the brief still shows if they cannot be loaded.
+      assistantApi.actions(token).then((actions) => setWaiting(actions.filter((action) => action.status === "proposed" && Date.now() - new Date(action.created_at).getTime() < DAY)), () => setWaiting([]));
     } catch (caught) {
       setError(caught instanceof ApiError ? caught.message : "Could not load the dashboard.");
     } finally {
@@ -61,8 +69,17 @@ export function DashboardPage() {
   return (
     <>
       <header className="page-heading">
-        <div><p className="eyebrow">{brief?.local_date} · {brief?.timezone}</p><h1>{brief?.greeting}</h1><p>{brief?.summary}</p></div>
+        <div><p className="eyebrow">{longDate(brief?.local_date)} · {brief?.timezone}</p><h1>{brief?.greeting}</h1><p>{brief?.summary}</p></div>
       </header>
+
+      {waiting.length > 0 && <section className="waiting-strip" aria-label="Changes waiting for you">
+        <strong>{waiting.length === 1 ? "1 change waits" : `${waiting.length} changes wait`} for your approval</strong>
+        <span>{waiting.slice(0, 2).map((action) => action.summary).join(" · ")}{waiting.length > 2 ? " · …" : ""}</span>
+        <span className="action-row">
+          {waiting.some((action) => action.mcp_key_id) && <a className="secondary-button" href="#/profile">Review in Connections</a>}
+          {waiting.some((action) => !action.mcp_key_id) && <a className="secondary-button" href="#/intelligence">Review in the assistant</a>}
+        </span>
+      </section>}
 
       <section className="brief-grid" aria-label="Daily brief">
         {brief?.sections.map((section) => (
@@ -89,7 +106,7 @@ export function DashboardPage() {
               {recommendations.map((item) => (
                 <a href={`#${item.route}`} className="recommendation" key={`${item.module}-${item.title}`}>
                   <span className={`module-badge ${item.module}`}>{item.module.slice(0, 1).toUpperCase()}</span>
-                  <div><div className="recommendation-title"><strong>{item.title}</strong><small>P{item.priority}</small></div><p>{item.reason}</p><small>{item.action}</small></div>
+                  <div><div className="recommendation-title"><strong>{item.title}</strong><small className="priority-chip" title="Priority, 5 is the highest">Priority {item.priority}</small></div><p>{item.reason}</p><small>{item.action}</small></div>
                 </a>
               ))}
             </div>
@@ -97,8 +114,8 @@ export function DashboardPage() {
         </div>
 
         <div className="panel ask-panel">
-          <div className="panel-heading"><div><p className="eyebrow">QUICK ANSWERS</p><h2>Ask Nexus</h2></div></div>
-          <p className="muted">Ask about today, pending work, learning progress, spending or saved records.</p>
+          <div className="panel-heading"><div><p className="eyebrow">QUICK ANSWERS, NO AI</p><h2>Ask Nexus</h2></div></div>
+          <p className="muted">Quick answers about today, pending work, learning, spending or saved records, worked out by rules. For follow-up questions and changes, <a href="#/intelligence">open the assistant</a>.</p>
           <form onSubmit={ask}>
             <textarea value={question} onChange={(event) => setQuestion(event.target.value)} placeholder="What should I focus on today?" rows={3} maxLength={2000} />
             <div className="prompt-row">
