@@ -878,3 +878,9 @@ box looking like the assistant. Today now also shows how many changes wait for a
 **Built:** `services/wording.py` (plurals, dates, amounts) used by the daily brief, recommendations, Ask Nexus and Work risks; frontend `monthLabel`; bell icon; scroll reset.
 
 **Not done:** no new design system or dark mode; the long Learn and Knowledge pages were not restructured. Nothing pushed.
+
+## Phase 11, first checks (18 December 2026)
+
+- `npm audit`: the packages the browser receives had **no known vulnerabilities**. Two development tools did: Vite 8.2.2 (critical advisories for its dev server,
+  which never runs in production) and `source-map-js` (high). Vite is now pinned at 8.4.4 and `npm audit` reports 0. Typecheck, the 11 frontend groups and the build pass.
+- A scan of the Python packages was not run in this session.
