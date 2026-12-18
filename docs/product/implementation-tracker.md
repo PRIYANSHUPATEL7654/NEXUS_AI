@@ -21,7 +21,7 @@ been run and its owner has approved it.
 | 12 | Final audit and README | Done locally: audit, README, revision guide, interview bank, handbook PDF and DOCX. Scored tests still postponed |
 
 Permanent rules: the total cost stays at ₹0, AI runs only through Ollama on the owner's
-computer with no outside fallback, and the [technical handbook](../handbook/README.md)
+computer with no outside fallback, and the owner's private technical handbook (kept off GitHub)
 is updated at every milestone.
 
 ## Phase 10
@@ -64,7 +64,7 @@ Under the owner's 24-hour plan: built with fake model replies, tried with the re
 | Questions in two or three parts | Built | Fake replies, then the real model |
 | Migration 20 | Applied to `nexus_dev` on 17 December 2026, with 19 | Up, down and up on `nexus_dev_test`; backup restored and both rehearsed on a copy; all 148 old rows kept every value |
 | Approval cards on the assistant screen | Built | Frontend tests, and a delete approved in a browser with the real model |
-| Scored test | Done 18 December 2026, see chapter 4 | Real model on new locked made-up records, run once |
+| Scored test | Done 18 December 2026, see the private handbook |  Real model on new locked made-up records, run once |
 
 ## Phase 7
 
@@ -78,7 +78,7 @@ Under the owner's 24-hour plan: built with fake model replies, tried once with t
 | Migration 19 | Applied to `nexus_dev` on 17 December 2026 | See migration 20 |
 | Assistant screen | Built | Frontend tests |
 | Streaming | Not done | Answers arrive whole, with progress shown while waiting |
-| Scored test | Done 18 December 2026, see chapter 4 | Real model on new locked made-up records, run once |
+| Scored test | Done 18 December 2026, see the private handbook |  Real model on new locked made-up records, run once |
 | Document routing repair | Done 18 December 2026: 13 of 16 reach the documents, 3 of 5 targets met | 7 tests with fakes; real model once on a new locked set of 26 messages |
 
 ## Phase 6
@@ -91,7 +91,7 @@ Under the owner's 24-hour plan: built with fake model replies, tried once with t
 | AI plan from a goal or a saved document, steps for one task, questions | Built | Fake replies and a pretend Ollama, then one trial with the real model on made-up records, repaired |
 | Migration 18 | Applied to `nexus_dev` on 17 December 2026 | Up, down and up on `nexus_dev_test`; backup restored and rehearsed on a copy; all 148 old rows kept every value |
 | Work screen with tabs | Built | Frontend tests, and checked in a browser with the real model at desktop and phone width |
-| Scored test | Done 18 December 2026, see chapter 4 | Real model on new locked made-up records, run once |
+| Scored test | Done 18 December 2026, see the private handbook |  Real model on new locked made-up records, run once |
 
 ## Phase 5
 
@@ -120,12 +120,12 @@ number that differs from the calculation 0, explanation sentence true 95%, plant
 | 3. Weak topics, what to read again, difficulty, weekly progress | Built, accepted | Plain code with its own tests; no model is involved |
 | 4. Tutor | Built, accepted | Fake replies and a pretend Ollama |
 | 5. Study plans that adapt | Built, accepted | The calendar is plain code with its own tests. Suggested topics: fake replies |
-| 6. Try the screens with the real local models | Done, accepted | Real model on 10 made-up documents: 5 for repairs, 5 held back and run once. Known faults remain, see the [log](../handbook/implementation-log.md) |
-| Quiz repair after step 6 | Done, accepted | Real model on 8 new made-up documents: 3 for repairs, 5 held back and run once. 70 of 77 delivered, 2 wrong marked answers, see [chapter 4](../handbook/04-ai.md) |
+| 6. Try the screens with the real local models | Done, accepted | Real model on 10 made-up documents: 5 for repairs, 5 held back and run once. Known faults remain, see the log |
+| Quiz repair after step 6 | Done, accepted | Real model on 8 new made-up documents: 3 for repairs, 5 held back and run once. 70 of 77 delivered, 2 wrong marked answers, see the handbook's AI chapter |
 | 7. Back up `nexus_dev` and migrate it to `20261213_16` | Done, accepted | Backup restored and migration rehearsed on the copy. All 114 existing records identical afterwards. Learn checked in the browser with AI off |
-| 8. Scored test on new, locked documents | Done, accepted. **6 of 12 targets missed** | Real model on 8 locked documents, run once, see [chapter 4](../handbook/04-ai.md) |
+| 8. Scored test on new, locked documents | Done, accepted. **6 of 12 targets missed** | Real model on 8 locked documents, run once, see the handbook's AI chapter |
 | Repair after the scored test | Done, accepted. Scored in the next row | 277 tests with fakes, and two real-model runs on documents already read: 101 of 122 questions delivered, clearly fewer bad ones |
-| Second scored test on new, locked documents | Done, accepted. **4 of 12 targets missed** | Real model on 8 locked documents. Interrupted by an empty battery and completed with the same code, see [chapter 4](../handbook/04-ai.md) |
+| Second scored test on new, locked documents | Done, accepted. **4 of 12 targets missed** | Real model on 8 locked documents. Interrupted by an empty battery and completed with the same code, see the handbook's AI chapter |
 
 Targets set before any measurement: marked answer right 98%, question clear with one right option 85%, explanation agrees with the source 95%,
 asked-for number of questions delivered 80%, difficulty fits 70%, repeated questions 0, tutor statements from documents supported 95%,
@@ -163,7 +163,7 @@ planted instructions or another person's data.
 | 6. Download the embedding model | Complete | File hashes compared with the registry |
 | 7. Measure with real models | Complete | First run answered 11 of 47. After repairs, every target was met on new questions |
 
-Figures and limits are in the [AI chapter](../handbook/04-ai.md). Production has not been migrated.
+Figures and limits are in the AI chapter of the private handbook. Production has not been migrated.
 
 Nexus has run on `nexus_dev` with AI off. The three existing documents are split into passages.
 

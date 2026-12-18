@@ -23,3 +23,6 @@ backend/storage/exports/
 .idea/
 .DS_Store
 Thumbs.db
+
+# The owner's technical handbook and its PDF and Word copies stay on the owner's computer only.
+docs/handbook/

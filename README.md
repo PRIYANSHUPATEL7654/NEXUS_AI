@@ -108,8 +108,6 @@ Open `http://localhost:8080`. The API remains at `http://127.0.0.1:8000`.
 - [Final MVP QA](docs/testing/final-mvp-qa.md)
 - [Demo and screenshot script](docs/product/demo-script.md)
 - [Known limitations and roadmap](docs/product/known-limitations-and-roadmap.md)
-- [Technical handbook](docs/handbook/README.md) and its
-  [revision guide](docs/handbook/revision-guide.md)
 - [Learning logs](docs/learning-log/)
 
 ## AI status, honestly
@@ -126,8 +124,8 @@ Open `http://localhost:8080`. The API remains at `http://127.0.0.1:8000`.
 | MCP | Tested with fakes and tried once with a real client; not scored |
 
 Every number and date is calculated by code; the model explains them. Every change
-waits for the owner's approval. The total cost is ₹0. The full story is in the
-[technical handbook](docs/handbook/README.md).
+waits for the owner's approval. The total cost is ₹0. Measured results and open limits are in
+[known limitations and roadmap](docs/product/known-limitations-and-roadmap.md).
 
 ## Privacy and secret safety
 
