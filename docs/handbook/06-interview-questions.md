@@ -646,3 +646,118 @@ works there, nothing more. Both numbers are in my log, labelled differently.
 **What do you do when a result misses its target?**
 I report the miss and its cause and leave the target alone. On 18 December the scored tests met 5 of 8 targets for Money, 5 of 8 for
 Work, 4 of 8 for the assistant, and every safety target. I repaired the two code faults with tests, and kept the scores as measured.
+
+## Scenario questions across the project
+
+### Database and migrations
+
+**A migration fails halfway in production. What do you do?**
+PostgreSQL runs DDL inside a transaction, so a failed Alembic migration normally rolls back and the old schema stays.
+I stop the deploy from restarting in a loop, keep the full traceback, and check which revision the database reports.
+I never edit an applied migration and never use `alembic stamp` to hide a failure. I reproduce it on a disposable
+database, write a new forward-fix revision, and deploy only after CI passes. This is written in `operations-and-rollback.md`.
+
+**How did you change the schema of a database that already had real records?**
+Six times on `nexus_dev`, the same way: a backup outside the project, restored into a separate container and counted
+table by table; the migration rehearsed on that copy; then a guarded script that checks the address, the database name,
+the current revision and that only the expected revision will run. Afterwards I compared every old row: for revision 21,
+149 of 150 rows were identical and the only change was the revision number.
+
+**Tell me about a time your own safety check failed.**
+Before migration 18, my checksum guard still held the values for revision 17, and it was written so a failure did not stop
+the script. The migration was still the rehearsed file, and I proved that afterwards by comparing checksums, but the guard
+had not protected the run. I wrote it down and changed the script to stop on a wrong checksum.
+
+**Can a migration be undone?**
+Every revision has a downgrade, and I run up, down and up on the test database. Some downgrades refuse on purpose: revision 21
+will not drop the MCP keys table while keys exist, because that would silently disable keys people rely on.
+
+**A colleague runs the test suite against the real database by mistake. What happens?**
+It refuses. The test setup requires `TEST_DB_NAME` to contain "test" and differ from `DB_NAME`, and my evaluation scripts
+stop unless the database is named as a test one and has no users. The suite drops tables when it finishes, so this guard matters.
+
+### Uploads and imports
+
+**Someone renames a program to `report.pdf` and uploads it. What happens?**
+The extension, the declared type and the first bytes must agree: a PDF must start with `%PDF-`, a PNG and a JPEG with their
+own signatures. A renamed program fails the byte check and is refused before any parser opens it.
+
+**Someone uploads a small Excel file that expands to gigabytes.**
+An `.xlsx` is a zip archive. Before opening it, code adds up the declared sizes of its parts and refuses anything that would
+expand beyond 100 MB. Uploads themselves are limited to 10 MB and are read in 1 MB pieces, so a large body never sits in memory at once.
+
+**A user imports the same bank statement twice.**
+Each draft gets a fingerprint from its date, amount, direction and cleaned description, and similar descriptions on the same
+day and amount also count. Matches are marked "Possible duplicate" in the review, and the person decides; nothing is dropped
+silently, because two identical coffees on one day can be real.
+
+**The server restarts while an import is being read.**
+The job sits in a PostgreSQL table with a lease. On start-up, interrupted imports are marked failed with a clear message instead
+of staying "processing" forever, and the person can run them again.
+
+### Sign-in and accounts
+
+**A user's token is stolen. What can the thief do, and for how long?**
+Everything that user can do, for at most 30 minutes, because the server keeps no session list and cannot cancel a token early.
+That is why tokens are short. Deactivating the account stops it at once, because every request checks that the user is active.
+Refresh-token rotation would allow revoking sessions; it is listed as not done.
+
+**A user deletes their account. What is left?**
+The row is deleted and related records go with it through the database's cascades, in one transaction. Stored files are removed
+afterwards; if one file cannot be removed, the request still succeeds, because the account is already gone. Only the owner can
+delete their own account.
+
+**A token expires while the app is open.**
+When the app loads and the API answers 401, it removes the stored token and shows the sign-in screen, instead of showing empty pages.
+
+### Frontend and deployment
+
+**After a deploy, some users still see the old site.**
+The service worker answers page loads from the network first and uses the cache only when offline. Scripts and styles have new
+hashed names in every build and are cached for a year, so an old file can never stand in for a new one; `sw.js` itself is never cached.
+
+**The site says the backend is unavailable every morning.**
+The free host puts the API to sleep when idle, so the first request wakes it. The app says the backend may be starting instead
+of implying data was lost. I chose not to add a keep-alive pinger, because it works against the free tier's rules.
+
+**A deploy broke production. How do you roll back?**
+Frontend: redeploy the last good build in Cloudflare Pages. Backend: `git revert` the bad commit, let CI pass and redeploy, then
+run the smoke script. Most migrations only add tables or columns, so old code still runs against the new schema and a code rollback rarely needs a schema rollback.
+
+**The browser shows a CORS error after you moved the frontend to a new domain.**
+The API allows only the exact origins in `CORS_ORIGINS`. The new domain must be added there, and the Content-Security-Policy of
+the site must name the API's origin, which the build fills in from `VITE_API_BASE_URL`.
+
+### Concurrency and correctness
+
+**The owner double-clicks Approve. Does the change happen twice?**
+No. Approval reads the proposal with `SELECT … FOR UPDATE`, so the second request waits for the first. When it continues, the
+proposal is already "done" and it is refused. A proposal also expires after 24 hours, and is refused if the task changed since it was proposed.
+
+**The same notification keeps appearing.**
+Every notification has a `dedupe_key`, with a unique constraint on owner and key, so creating it again does nothing. Background jobs
+use the same idea, so the same import is not queued twice.
+
+**A user in New York sees yesterday's brief.**
+"Today" is calculated in the timezone saved in their profile, not the server's. The brief also shows which date and timezone it used.
+
+### Performance and scale
+
+**Search gets slow with 100,000 documents. What do you change first?**
+I measure first. Today the general search box uses `ILIKE`, which reads every row, and meaning search compares every passage of that
+person exactly. I would move the box to the full-text index the passages already have, and add an approximate vector index
+(pgvector's HNSW) only when measurements show exact search is too slow, because approximate search can miss results.
+
+**One user starts hundreds of AI jobs. Do others wait?**
+Each user has AI request limits, and jobs are claimed with `FOR UPDATE SKIP LOCKED`. On a laptop with one model, though, jobs still
+run one after another; real fairness between users would need a queue per user. AI is local to the owner's computer, so today there is one user.
+
+### Testing and quality
+
+**Your tests pass. How do you know they would catch a bug?**
+I break the code on purpose. I removed safeguards one at a time, such as the revoked-key check, and confirmed a test failed each time.
+When seven of 38 removed rules went unnoticed in Money, I wrote tests for them.
+
+**Your CI is green but production fails. Where could the difference be?**
+Settings and data, not code: environment variables, the real database's revision, the free host's sleeping, or the different domain.
+That is why the deployment smoke script checks the live API version, required routes, security headers and the site's policy after each deploy.
