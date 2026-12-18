@@ -13,6 +13,20 @@ project is complete, after a final audit against the code.
 | [05-reliability-and-security.md](05-reliability-and-security.md) | Failures, recovery, limits, security, privacy and cost |
 | [06-interview-questions.md](06-interview-questions.md) | Questions with answers based on this project |
 | [implementation-log.md](implementation-log.md) | Decisions, problems and measured results, by phase |
+| [revision-guide.md](revision-guide.md) | The handbook in short, for the day before an interview |
+
+## PDF and DOCX
+
+The built files are in [`output/`](output/): `nexus-ai-handbook.pdf` and `.docx` (all chapters and the log),
+and `nexus-ai-revision-guide.pdf` and `.docx`. Rebuild them after any change, from the `backend` folder:
+
+```powershell
+.venv\Scripts\python.exe ..\scripts\build_handbook.py
+```
+
+The script uses reportlab and python-docx, which the backend already installs, so it costs nothing.
+In the PDF, the few Hindi examples use the app's Noto font but are not shaped, so joined letters
+may look wrong; the DOCX leaves shaping to Word.
 
 ## Status labels
 
@@ -28,7 +42,7 @@ Every feature carries one of these. A planned feature is never described as done
 | **Planned** | Agreed for a later phase; no code exists |
 | **Not implemented** | No code exists and no phase has started it |
 
-## Where the project stands (17 December 2026)
+## Where the project stands (18 December 2026)
 
 | Area | Status |
 | --- | --- |
@@ -49,11 +63,16 @@ Every feature carries one of these. A planned feature is never described as done
 | Assistant actions: tool registry, proposals, approval, logs | Tested with fakes, tried with the real model and checked in a browser. Not scored |
 | Document passages and word search for whole questions | Tested, and run on `nexus_dev` with AI off |
 | Meaning search, answers with quotes | Tested, and measured with real local models on made-up documents. Not yet used on a person's own documents |
-| Agent, tool calling by a model, memory | Planned (Phases 7 and 8) |
+| MCP keys, local MCP server, calendar file | Tested with fakes, tried once with a real MCP client over stdio, checked in a browser |
+| UI wording, dates, amounts, waiting approvals on Today | Tested, checked in a browser on desktop and at 375 px |
+| Security headers, content security policy, body limit | Tested, and checked in the production Docker images on this computer |
+| Agents that act without approval | Not implemented, on purpose: one orchestrator, and every change waits for the owner |
 
 In an interview, the honest one-line description today is: "a multi-user workspace
-with a tested, rule-based core, and document questions answered with checked quotes,
-measured with a local model on small sets of made-up documents."
+with a tested, rule-based core; a local-model assistant that answers from your own
+records and proposes changes you approve; and outside AI apps connected through scoped
+MCP keys. Document answers and Learn quizzes were measured on made-up documents; the
+other AI parts were tested with fakes and tried with the real model, not scored."
 
 ## Rules for keeping this current
 

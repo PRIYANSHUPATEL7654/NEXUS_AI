@@ -221,7 +221,7 @@ work on today?". Every one ends as a draft or a list from code. Approving a plan
 
 - **Daily brief:** counts and totals for today, in the user's own timezone.
 - **Recommendations:** fixed rules, such as overdue tasks before skill gaps. Each shows its evidence.
-- **Search:** `ILIKE '%text%'` across documents, topics, transactions, projects and tasks, then ranked: 5 points per word found in the title, 1 in the body. It needs the exact phrase, so "papers about planning" will not find "project plan". Phase 2 is meant to fix this.
+- **Search:** `ILIKE '%text%'` across documents, topics, transactions, projects and tasks, then ranked: 5 points per word found in the title, 1 in the body. It needs the exact phrase, so "papers about planning" will not find "project plan". This box is still the old word match. Questions about documents go through the assistant instead, which uses passage word search and meaning search (Phases 2 and 3).
 - **Assistant (Phase 7):** conversations kept per user, with titles, search, rename and delete. Local AI reads a message with the last six turns and the owner's memory,
   rewrites a follow-up such as "and last month?" into a complete question, and chooses which part of NEXUS answers: documents (checked quotes), money or work
   (lists made by code), learning progress or the daily brief (code only), or a general answer that is labelled as not coming from the person's records.
@@ -234,7 +234,7 @@ work on today?". Every one ends as a draft or a list from code. Approving a plan
 - **Waiting for approval (Phase 10):** Today shows how many proposals from the assistant or from apps are waiting, with links to where they are approved.
 - **Connections (Phase 9):** MCP keys for an AI app on the owner's computer, the changes such apps proposed, their activity, and the calendar file. Details are in chapter 4.
 - **Wording (Phase 10):** `services/wording.py` writes counts ("1 task", "3 tasks"), dates ("Wed 16 Dec 2026") and amounts ("₹13,249.50", "−₹500.00") the same way everywhere.
-- **Tools:** eight read-only functions with checked parameters. They are useful groundwork for Phase 8, but no model calls them today.
+- **Tools:** two lists. `/intelligence/tools` has eight read-only functions with checked parameters that a person can run. The assistant and MCP use a separate registry in `app/ai/tools.py`: six read tools and six write tools (create, update, complete or delete a task, create a project or learning goal). A write tool only ever makes a proposal for the owner to approve.
 - **Notifications:** imports waiting or failed, and overdue tasks. A `dedupe_key` stops the same notice appearing twice.
 
 ## How the modules connect

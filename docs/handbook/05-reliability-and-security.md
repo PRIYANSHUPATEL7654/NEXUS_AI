@@ -126,8 +126,8 @@ Nexus reduces the harm:
 
 1. Data sits between random markers, with an instruction not to obey it.
 2. Output must match a fixed structure.
-3. The model has no tools and cannot change records.
-4. Planned for Phase 8: every change needs the person's approval.
+3. The model cannot change records. It can only fill in a tool's parameters, and code checks them.
+4. Every change is a proposal that waits for the person's approval (Phase 8). A delete needs the title typed. MCP keys can never approve.
 
 5. A document answer appears only with a quote found in the passage it names.
 6. Summaries and key details skip sentences plainly written for an AI, such as "ignore all earlier instructions".

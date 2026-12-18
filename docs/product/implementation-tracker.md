@@ -18,7 +18,7 @@ been run and its owner has approved it.
 | 9 | External integrations: MCP keys and server, calendar file | Built under the 24-hour plan, not scored. Migration 21 applied to `nexus_dev` on 18 December 2026 |
 | 10 | UI/UX and dashboard | Screen audit done and its faults repaired (24-hour plan). See below |
 | 11 | Hardening and deployment | Local hardening done and checked in production images. Push and deploy wait for the owner. See below |
-| 12 | Final audit and README | Not started |
+| 12 | Final audit and README | Done locally: audit, README, revision guide, interview bank, handbook PDF and DOCX. Scored tests still postponed |
 
 Permanent rules: the total cost stays at ₹0, AI runs only through Ollama on the owner's
 computer with no outside fallback, and the [technical handbook](../handbook/README.md)

@@ -7,14 +7,22 @@ Answers describe the project as it is now. Say "planned" for anything marked so.
 **Tell me about Nexus AI.**
 It is a private workspace that joins documents, learning, money and work. You upload a
 file, it extracts the text, proposes records, and you approve them. The backend is
-FastAPI with PostgreSQL and the frontend is React. Today the features are rule-based.
-The foundation for local AI exists, with consent, limits and safe failure, and is
-tested with mocked replies. A local model has been tried on its own and is not connected yet.
+FastAPI with PostgreSQL and pgvector, and the frontend is React. On the owner's computer a
+local model through Ollama answers questions from your own documents with checked quotes,
+makes quizzes, explains your money and drafts work plans. An assistant joins the modules
+and proposes changes that happen only when you approve them. Outside AI apps can connect
+through an MCP server with scoped keys. The whole project costs ₹0.
 
 **Is it really AI?**
-Not yet in the language-model sense. OCR uses a neural network, but summaries and "Ask
-Nexus" are rules. They are free and predictable, and are meant to remain as the
-fallback when a model is unavailable.
+Yes, with clear limits. A 4-billion-parameter model runs locally, and document answers and
+quizzes were measured against targets set in advance on made-up documents. But code does
+every calculation and every check, the model never changes data by itself, and the hosted
+site runs without AI. The rule-based features stay as the fallback.
+
+**What would you say is not finished?**
+Money AI, Work AI, the assistant and actions were tried with the real model but not scored.
+The Learn scored test missed 4 of 12 targets. The sign-in token is still in `localStorage`,
+and the Python packages have not been scanned.
 
 **What was the hardest part?**
 Making background work survive a restart. Extraction used to run in memory, so a
@@ -153,7 +161,8 @@ would only test my assumptions.
 **What is a hallucination and how do you handle it?**
 A fluent answer that is false. A model predicts likely text, not verified facts. The output's
 structure is validated, facts are checked in code where possible, the model cannot change
-data, and money is calculated in Python. Grounding answers in documents is planned.
+data, and money is calculated in Python. Document answers must quote their source, and code
+checks that every quote is really there; an answer that fails is not shown.
 
 **What is structured output? Does it guarantee correctness?**
 The model is restricted to a JSON schema, and Pydantic validates the reply again. That checks
@@ -499,7 +508,7 @@ A small model would invent amounts and dates. So the model only routes. Document
 Only a general question, such as "explain recursion", gets text written by the model, and it is labelled as not coming from the person's records.
 
 **Is this an agent?**
-Not yet, and on purpose. It is one orchestrator that chooses among fixed answer paths. It cannot call tools that write. Phase 8 adds a tool registry and actions that run only after the owner approves them.
+No, on purpose. It is one orchestrator that chooses among fixed answer paths. Since Phase 8 the model can fill in a registered tool's parameters, but a write only becomes a proposal, and nothing changes until the owner approves it. There is no loop where the model acts, looks and acts again.
 
 **How is memory kept safe?**
 Memory holds only what the owner asked to keep, in their own words, and at most 50 entries. Code refuses passwords, PINs, card, account, Aadhaar and PAN numbers, long digit runs and email addresses, in a conversation and on the Memory screen.
@@ -559,3 +568,36 @@ The brief is a sentence the server writes, and the same text is used by Ask Nexu
 
 **Why write ₹12,34,567.50 and not ₹1,234,567.50?**
 Indian grouping is how amounts are read in India, where the owner lives. Other currencies use groups of three.
+
+## Hardening and deployment
+
+**What is a Content-Security-Policy, and what does yours allow?**
+A header that tells the browser what the page may load and contact. Nexus allows scripts
+only from its own files, styles from itself and Google Fonts, and network calls only to
+itself and its API. It forbids frames, plugins and other sites framing it. If someone
+managed to inject a script tag, the browser would refuse to run it.
+
+**How does the policy know the API's address?**
+The site and API are on different domains, and the address is only known at build time.
+The headers file holds a placeholder, and a small Vite plugin writes the API's origin into
+it after each build. The Docker image copies the same policy into nginx.
+
+**What bug did you find in the nginx headers?**
+nginx forgets every `add_header` from the server block in a location that sets its own
+header. The cache rules for `/assets/`, `sw.js` and the manifest set `Cache-Control`, so
+those files were served without any security header. The headers now live in one file
+included in every location, and the deployment smoke test checks them.
+
+**Why `Cache-Control: no-store` on the API?**
+Answers contain private records. Without it, a shared computer's browser or a proxy could
+keep a copy of someone's transactions.
+
+**Why not move the token into an HttpOnly cookie?**
+It is the better design, but with the site and API on different domains it needs
+cross-site cookies, CSRF protection and new hosting settings. I explained the trade-off and
+the owner chose to defer it; the policy blocks the usual injection routes meanwhile.
+
+**How do you know the production images work before deploying?**
+I built both images, ran them together against a disposable database, let the API apply
+all 21 migrations to an empty database by itself, and ran the same smoke script used after
+a real deployment. I also used the site in a browser under the new policy.

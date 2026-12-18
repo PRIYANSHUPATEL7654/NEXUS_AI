@@ -911,3 +911,17 @@ box looking like the assistant. Today now also shows how many changes wait for a
   not the policy. It has not been checked in a normal browser.
 
 **Not done:** the Python package scan, the HttpOnly cookie, push and deploy.
+
+## Phase 12: final audit and handbook (18 December 2026)
+
+**Audit against the code.** API 0.21.0, revision `20261218_21`, 139 paths with 179 operations and 39 tables were read from the running code and match the docs.
+Stale lines were fixed: the status tables in the handbook index and chapter 4 still listed the assistant, memory and tool calling as planned; chapter 3 said no
+model calls the tools; chapter 5 listed approval as planned; three interview answers still said the features were rule-based or that grounding was planned.
+
+**Written:** the main README now describes the assistant, local AI, MCP and an honest AI status table. `revision-guide.md` is new. The interview bank has 140
+questions, with a new section on hardening and deployment.
+
+**Built:** `scripts/build_handbook.py` turns the Markdown into `output/nexus-ai-handbook.pdf` (76 pages, with bookmarks) and `.docx`, and the revision guide
+(5 pages) in both forms. Checked by reading the text back: key passages present, no Markdown symbols left. Looked at the cover and page thumbnails, not every page.
+
+**Still open:** the scored tests of Money AI, Work AI, the assistant and actions; the Python package scan; deployment.

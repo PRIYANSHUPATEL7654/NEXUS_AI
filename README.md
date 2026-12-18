@@ -24,6 +24,9 @@ Payment requirement: none
   repeated and unusual payments, estimates, questions about your records and CSV export.
 - **Work** - projects, tasks, document-to-plan drafts and low/high estimates.
 - **Intelligence** - owned cross-module search and audited read-only tools.
+- **Assistant** - conversations with a local model (Ollama) that answers from your
+  own records with checked quotes, remembers what you ask it to, and proposes
+  changes that happen only after you approve them.
 - **Connections** - scoped MCP keys so an AI app on your computer can read your records or
   propose changes you approve, a local MCP server, and a calendar (.ics) file of your dates.
 - **Notifications** - owned import-review, import-failure and overdue-task
@@ -31,7 +34,10 @@ Payment requirement: none
 
 ## Technology
 
-- Python 3.13, FastAPI, SQLAlchemy, Alembic and PostgreSQL
+- Python 3.13, FastAPI, SQLAlchemy, Alembic and PostgreSQL with pgvector
+- Local AI only, through Ollama on the owner's computer (`qwen3:4b-instruct`,
+  `qwen3-embedding:0.6b`); AI is off on hosted servers and there is no cloud fallback
+- Model Context Protocol (MCP) server for local AI apps
 - React 19, TypeScript and Vite
 - JWT bearer authentication and Argon2 password hashing
 - Docker and Docker Compose
@@ -68,7 +74,7 @@ Open `http://localhost:5173`. API documentation is available at
 ```powershell
 cd backend
 uv run python -m compileall app tests alembic\versions
-uv run python ..\scripts\python_hygiene.py app tests alembic\versions
+uv run python ..\scripts\python_hygiene.py app tests alembic\versions mcp_server evaluation
 uv run python -m unittest tests.test_contracts tests.test_services -v
 uv run alembic heads
 
@@ -102,7 +108,22 @@ Open `http://localhost:8080`. The API remains at `http://127.0.0.1:8000`.
 - [Final MVP QA](docs/testing/final-mvp-qa.md)
 - [Demo and screenshot script](docs/product/demo-script.md)
 - [Known limitations and roadmap](docs/product/known-limitations-and-roadmap.md)
+- [Technical handbook](docs/handbook/README.md) and its
+  [revision guide](docs/handbook/revision-guide.md)
 - [Learning logs](docs/learning-log/)
+
+## AI status, honestly
+
+| Part | Status |
+| --- | --- |
+| Document answers with quotes, meaning search | Measured with the real local models on made-up documents |
+| Learn quizzes and tutor | Measured twice; the second test missed 4 of 12 targets |
+| Document summaries and deadlines | Measured; the second test met all targets |
+| Money AI, Work AI, assistant, approved actions, MCP | Tested with fakes and tried with the real model; not scored |
+
+Every number and date is calculated by code; the model explains them. Every change
+waits for the owner's approval. The total cost is ₹0. The full story is in the
+[technical handbook](docs/handbook/README.md).
 
 ## Privacy and secret safety
 
