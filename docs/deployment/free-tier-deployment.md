@@ -99,9 +99,11 @@ uvicorn app.main:app --host 0.0.0.0 --port $PORT
 Expected startup log includes:
 
 ```text
-Running upgrade 20260911_11 -> 20260912_12, add notifications
+Running upgrade 20261218_20 -> 20261218_21, add mcp keys: ...
 Starting NEXUS AI API
 ```
+
+On a first deployment every revision from the start runs; the last line names the newest one.
 
 Open the assigned backend URL followed by `/health`.
 
@@ -167,7 +169,9 @@ Expected ending:
 ```text
 PASS API health
 PASS API version and required routes
+PASS API security headers
 PASS frontend HTML
+PASS frontend Content-Security-Policy
 PASS PWA manifest
 PASS service worker
 Deployment smoke checks passed
@@ -182,6 +186,35 @@ successful Alembic upgrade and no `relation does not exist` error.
 
 Do not run `alembic downgrade` against production as a casual test. If migration
 startup fails, stop deployment, preserve the log and follow the rollback guide.
+
+## Updating production: the December 2026 release
+
+Production runs `main`. This release takes it from revision `20260912_12` to `20261218_21` and API 0.21.0.
+Everything below except the merge itself can be checked without touching production.
+
+**What changes in the database:** nine migrations (13 to 21). They only add tables and columns, or let existing columns be empty;
+none deletes or rewrites a row. Migration 14 runs `CREATE EXTENSION IF NOT EXISTS vector`; Neon supports the pgvector extension; confirm it is available on the project before merging.
+Each was rehearsed on a backup of `nexus_dev` with existing rows checked unchanged, and the path 12 -> 21 -> 12 -> 21 runs cleanly on a test database.
+
+**What changes in settings:** `render.yaml` adds `FORWARDED_ALLOW_IPS`, `CLIENT_IP_HEADER=CF-Connecting-IP` and `AI_ENABLED=false`.
+Render applies them only if the service is managed as a Blueprint; otherwise add them in the dashboard. If they are missing, the safe default
+applies: AI stays off (it is refused on a hosted server anyway) and sign-in limits use the address the proxy gives.
+No new secret is needed. The frontend needs no new variable; its policy takes the API address from `VITE_API_BASE_URL`.
+
+**Before merging:**
+1. Take a Neon backup or branch of the production database, and note the time.
+2. Push the branch and open a pull request to `main`. Wait for NEXUS CI to pass on it.
+
+**Merging deploys.** Render rebuilds the API and applies the migrations before it starts; Cloudflare Pages rebuilds the site.
+
+**After deploying:**
+1. The Render log shows `Running upgrade 20261218_20 -> 20261218_21` and no error.
+2. Run the smoke checks (Step 7): seven lines must say PASS.
+3. Sign in, open Today, Money, Work, Learn, Knowledge and Assistant. The Assistant shows that AI is not available on the website, which is expected.
+4. Check that sign-in limits count each visitor separately (the `CF-Connecting-IP` header has not yet been checked on the live site).
+
+**If something fails:** follow `operations-and-rollback.md`. Because the migrations only add, the previous code starts on the new schema, so a code
+rollback does not need a database rollback. Records made by new features in between, such as written-answer quiz questions, may not show correctly in the old code. Never run `alembic downgrade` against production as a test.
 
 ## Step 9 - Phone PWA installation
 
