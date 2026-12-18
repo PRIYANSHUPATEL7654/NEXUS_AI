@@ -119,7 +119,11 @@ Open `http://localhost:8080`. The API remains at `http://127.0.0.1:8000`.
 | Document answers with quotes, meaning search | Measured with the real local models on made-up documents |
 | Learn quizzes and tutor | Measured twice; the second test missed 4 of 12 targets |
 | Document summaries and deadlines | Measured; the second test met all targets |
-| Money AI, Work AI, assistant, approved actions, MCP | Tested with fakes and tried with the real model; not scored |
+| Money AI | Measured once: 5 of 8 targets met; Hindi questions weak |
+| Work AI | Measured once: 5 of 8 targets met; code's schedule can put dates against the document |
+| Assistant | Measured once: 4 of 8 targets met; document questions did not reach the documents, a PAN number was saved |
+| Approved actions | Measured once: every safety target met; right tool for 8 of 12 requests |
+| MCP | Tested with fakes and tried once with a real client; not scored |
 
 Every number and date is calculated by code; the model explains them. Every change
 waits for the owner's approval. The total cost is ₹0. The full story is in the

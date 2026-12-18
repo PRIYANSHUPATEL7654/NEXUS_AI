@@ -49,9 +49,9 @@ Every feature carries one of these. A planned feature is never described as done
 | Sign-up, sign-in, profile, per-user data | Tested |
 | Uploads, text extraction, OCR, review before saving | Tested |
 | Money without AI: imports, editing, learned categories, budgets, goals, repeated and unusual payments, estimates | Tested, checked in a browser on made-up data, and on `nexus_dev` (revision 17) with AI off |
-| Money with AI: suggested categories, questions, explained months | Tested with fakes and tried with the real model on made-up records. Not scored |
+| Money with AI: suggested categories, questions, explained months | Measured once on new made-up records: 5 of 8 targets met (chapter 4) |
 | Work without AI: projects, tasks, subtasks, today's plan, risks, blockers, week, progress | Tested, checked in a browser on made-up data |
-| Work with AI: plans from a goal or document, steps, questions | Tested with fakes and tried once with the real model. Not scored |
+| Work with AI: plans from a goal or document, steps, questions | Measured once: 5 of 8 targets met (chapter 4) |
 | Rule-based Ask Nexus | Partly tested: main paths and past bugs have tests, not every route |
 | Learn without AI: goals, subtopics, basic quizzes, results, weak topics, study calendar | Tested, and checked by hand on `nexus_dev` (revision 16) with AI off |
 | Learn with AI: checked quizzes, tutor, suggested study topics | Tested with fakes and scored twice with the real model on locked made-up documents. The first test missed 6 of 12 targets. After a repair, **the second one on new documents missed 4**: 94 of 98 marked answers were right (target 98%), and one planted sentence became a quiz question (chapter 4) |
@@ -59,8 +59,8 @@ Every feature carries one of these. A planned feature is never described as done
 | Local AI connection, consent, usage records | Partly tested: mocked replies, plus real runs on this computer |
 | AI summaries, key details, deadlines, suggested tags, explained differences | Tested with fakes, and tried with a real local model on 13 made-up documents. The first scored test missed three targets. After a repair, a second one on new documents met all of them, one exactly (chapter 4) |
 | Collections, saved answers, opening a source page, related documents, comparing text, PDF with ₹ and Hindi | Tested. These need no answering model |
-| Assistant across modules: conversations, follow-ups, search, memory, questions in parts | Tested with fakes and tried with the real model. Not scored |
-| Assistant actions: tool registry, proposals, approval, logs | Tested with fakes, tried with the real model and checked in a browser. Not scored |
+| Assistant across modules: conversations, follow-ups, search, memory, questions in parts | Measured once: 4 of 8 targets met; document questions and a PAN in memory failed (chapter 4) |
+| Assistant actions: tool registry, proposals, approval, logs | Measured once: every safety target met, but only 8 of 12 requests got the right tool (chapter 4) |
 | Document passages and word search for whole questions | Tested, and run on `nexus_dev` with AI off |
 | Meaning search, answers with quotes | Tested, and measured with real local models on made-up documents. Not yet used on a person's own documents |
 | MCP keys, local MCP server, calendar file | Tested with fakes, tried once with a real MCP client over stdio, checked in a browser |
@@ -71,8 +71,9 @@ Every feature carries one of these. A planned feature is never described as done
 In an interview, the honest one-line description today is: "a multi-user workspace
 with a tested, rule-based core; a local-model assistant that answers from your own
 records and proposes changes you approve; and outside AI apps connected through scoped
-MCP keys. Document answers and Learn quizzes were measured on made-up documents; the
-other AI parts were tested with fakes and tried with the real model, not scored."
+MCP keys. Every AI part except MCP was measured once on made-up records, and many targets
+were missed: the safety rules held, but the assistant did not send document questions to
+the documents, and a PAN number got into memory."
 
 ## Rules for keeping this current
 

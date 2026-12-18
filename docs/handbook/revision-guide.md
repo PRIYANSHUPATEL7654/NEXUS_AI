@@ -79,10 +79,10 @@ The rules behind every AI feature:
 | --- | --- | --- | --- |
 | Summaries, key details, deadlines, tags | Reads one document | Checks that dates and details are in the text | Measured; second test met every target |
 | Learn quizzes, tutor, study plans | Writes questions and explanations | Checks that the answer is in the source; drops repeats | Measured twice; second test missed 4 of 12 targets |
-| Money categories, questions, explained months | Picks a category, phrases answers | Calculates every total; drops sentences with numbers it did not supply | Tested with fakes, tried once |
-| Work plans | Drafts steps from a goal or document | Dates, estimates, saving only after approval | Tested with fakes, tried once |
-| Assistant | Rewrites follow-ups, chooses which module answers | Lists, totals, memory saved word for word | Tested with fakes, tried once |
-| Actions | Fills a tool's parameters | Validates them, makes a proposal, applies it only after approval | Tested with fakes, tried once |
+| Money categories, questions, explained months | Picks a category, phrases answers | Calculates every total; drops sentences with numbers it did not supply | Measured once: 5 of 8 targets met |
+| Work plans | Drafts steps from a goal or document | Dates, estimates, saving only after approval | Measured once: 5 of 8 met; schedule dates can contradict the document |
+| Assistant | Rewrites follow-ups, chooses which module answers | Lists, totals, memory saved word for word | Measured once: 4 of 8 met; document routing failed |
+| Actions | Fills a tool's parameters | Validates them, makes a proposal, applies it only after approval | Measured once: safety met, right tool 8 of 12 |
 
 The Learn misses to remember:
 - Marked answers were right in 96% of questions (target 98%).
@@ -142,7 +142,9 @@ Targets were never lowered to pass. Every miss is written down.
 
 ## Limits to admit (known limitations)
 
-- Money AI, Work AI, the assistant and actions are not scored yet.
+- Scored once on 18 December 2026, many targets were missed: Money 5 of 8 met, Work 5 of 8, the assistant 4 of 8, actions 3 of 5 (all safety targets met).
+- Two code faults were found: the private-detail check let a PAN number into memory, and the Work schedule can date tasks against the document.
+- Document questions without the word "document" or "lease" did not reach the documents.
 - The scores come from small sets of made-up documents. They do not predict results on real ones.
 - The test laptop is near its memory limit.
 - The Python packages have not been scanned for known vulnerabilities.

@@ -64,7 +64,7 @@ Under the owner's 24-hour plan: built with fake model replies, tried with the re
 | Questions in two or three parts | Built | Fake replies, then the real model |
 | Migration 20 | Applied to `nexus_dev` on 17 December 2026, with 19 | Up, down and up on `nexus_dev_test`; backup restored and both rehearsed on a copy; all 148 old rows kept every value |
 | Approval cards on the assistant screen | Built | Frontend tests, and a delete approved in a browser with the real model |
-| Scored test | Not started | Postponed by the 24-hour plan |
+| Scored test | Done 18 December 2026, see chapter 4 | Real model on new locked made-up records, run once |
 
 ## Phase 7
 
@@ -78,7 +78,7 @@ Under the owner's 24-hour plan: built with fake model replies, tried once with t
 | Migration 19 | Applied to `nexus_dev` on 17 December 2026 | See migration 20 |
 | Assistant screen | Built | Frontend tests |
 | Streaming | Not done | Answers arrive whole, with progress shown while waiting |
-| Scored test | Not started | Postponed by the 24-hour plan |
+| Scored test | Done 18 December 2026, see chapter 4 | Real model on new locked made-up records, run once |
 
 ## Phase 6
 
@@ -90,7 +90,7 @@ Under the owner's 24-hour plan: built with fake model replies, tried once with t
 | AI plan from a goal or a saved document, steps for one task, questions | Built | Fake replies and a pretend Ollama, then one trial with the real model on made-up records, repaired |
 | Migration 18 | Applied to `nexus_dev` on 17 December 2026 | Up, down and up on `nexus_dev_test`; backup restored and rehearsed on a copy; all 148 old rows kept every value |
 | Work screen with tabs | Built | Frontend tests, and checked in a browser with the real model at desktop and phone width |
-| Scored test | Not started | Postponed by the 24-hour plan |
+| Scored test | Done 18 December 2026, see chapter 4 | Real model on new locked made-up records, run once |
 
 ## Phase 5
 
@@ -103,7 +103,7 @@ Under the owner's 24-hour plan: built with fake model replies, tried once with t
 | 5. Questions about money and an explained month | Built, awaiting approval | Fake replies and a pretend Ollama |
 | 6. Try every screen with the real local models | Done, awaiting approval | Real model on made-up records: a repair set run twice, a held-back set run once. Not scored |
 | 7. Back up `nexus_dev` and migrate it to `20261214_17` | Done, awaiting approval | Backup restored and migration rehearsed on the copy. All 144 existing records identical afterwards. Money checked in the browser with AI off |
-| 8. One scored test on locked made-up data | Not started, needs approval | |
+| 8. One scored test on locked made-up data | Done 18 December 2026: 5 of 8 targets met | Real model on 29 new lines and 34 questions, run once |
 
 Targets set before any measurement, with English and Hindi counted separately: date, amount and direction right or clearly refused 98%, wrong date or amount without a warning 0,
 AI category right 90%, AI gives a category when one clearly fits 75%, shop name that is not in the description 0, repeated payments found 90%,

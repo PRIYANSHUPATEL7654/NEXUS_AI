@@ -154,3 +154,11 @@ the cost of deployment stability, privacy or the final test gate.
 - The 2 MB body limit reads the declared size. A body sent without one is still read in full, as before.
 - `CF-Connecting-IP` is set in `render.yaml` but has not been checked on the live service.
 - The Python packages were not scanned for known vulnerabilities in this session; the npm packages were (0 found).
+
+### Found by the scored tests (18 December 2026)
+
+- **Memory kept a PAN number.** The private-detail check misses "my PAN is ABCDE1234F": it needs "PAN card" or "PAN number" and has no pattern for the PAN format. Code fault.
+- **Work schedule against the document.** Tasks without their own date get the next free day from today, even when a task they need has a later date from the document. Code fault.
+- **Document questions reach the documents only when they say so.** The assistant's router is not told which documents exist, and nothing falls back to them.
+- **Hindi Money questions** chose the right calculation 5 times in 8; a Hindi Work goal produced no plan.
+- **Actions:** four of eight change requests got no proposal (starting a task, a project name without quotes, a learning goal, moving a date).

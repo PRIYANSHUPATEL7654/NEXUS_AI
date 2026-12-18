@@ -20,9 +20,15 @@ every calculation and every check, the model never changes data by itself, and t
 site runs without AI. The rule-based features stay as the fallback.
 
 **What would you say is not finished?**
-Money AI, Work AI, the assistant and actions were tried with the real model but not scored.
-The Learn scored test missed 4 of 12 targets. The sign-in token is still in `localStorage`,
-and the Python packages have not been scanned.
+The scored tests missed many targets. The assistant sent no document question to the
+documents unless the question named one, and code let a PAN number into memory. Work's
+schedule can date tasks against the document. Learn missed 4 of 12 targets. The sign-in
+token is still in `localStorage`, and the Python packages have not been scanned.
+
+**What did the scored tests teach you?**
+That trials hide routing faults. In the trial the questions said "my lease", so the router
+found the documents; with "my flat" it chose Money. Locking the records and targets first
+stopped me from explaining the misses away, and every miss is written down with its cause.
 
 **What was the hardest part?**
 Making background work survive a restart. Extraction used to run in memory, so a

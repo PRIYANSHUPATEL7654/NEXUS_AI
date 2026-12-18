@@ -925,3 +925,31 @@ questions, with a new section on hardening and deployment.
 (5 pages) in both forms. Checked by reading the text back: key passages present, no Markdown symbols left. Looked at the cover and page thumbnails, not every page.
 
 **Still open:** the scored tests of Money AI, Work AI, the assistant and actions; the Python package scan; deployment.
+
+## Scored tests of Phases 5 to 8: locked before the run (18 December 2026)
+
+The owner asked for the postponed scored tests. Before any run, the made-up records, questions and targets were written and locked:
+
+| File | SHA-256 |
+| --- | --- |
+| `evaluation/run_scored_phase6_8.py` (Work, assistant and action data, targets, runner) | `62a4f11e5fdfc662bdc438b42c6f79f11255e3f998e1e36517fc46a3237c17ea` |
+| `evaluation/money_trial_data.py` (new `SCORED` set for Money) | `f61579109fba4ce35eaf9d118387bd0640047c1079c85328be00f4ae9731dd78` |
+| `evaluation/run_money_trial.py` (Money runner, unchanged) | `3b8ddf4e0910902ef8aa93eb2a6e66664d5e5736283f59c1ab62ea6dffc6c902` |
+
+The app code is that of commit `5f0d85f` (index hash of `backend/app` `432048f8…`). Money keeps the targets agreed in Phase 5. Work, the assistant and actions had none,
+so theirs were written into the runner now, before any result. The model is `qwen3:4b-instruct` with `qwen3-embedding:0.6b`, on made-up records in `nexus_dev_test` only.
+
+## Scored tests of Phases 5 to 8: results (18 December 2026)
+
+Each part ran once on an empty `nexus_dev_test`, with the locked files above and the app at `5f0d85f`. Full tables and causes are in chapter 4.
+
+| Part | Targets met | Main misses |
+| --- | --- | --- |
+| Money | 5 of 8 | One AI category; questions to the right calculation 16 of 18 in English, 5 of 8 in Hindi; one refusal (its locked expectation was doubtful) |
+| Work | 5 of 8 | Hindi goal gave no plan; one refusal; code's schedule dated 7 tasks against the document |
+| Assistant | 4 of 8 | 0 of 6 document questions reached the documents; 2 of 5 follow-ups rewritten; a PAN number saved to memory |
+| Actions | 3 of 5 | Right tool 8 of 12, right values 4 of 8; every safety target met |
+
+Times: Work plans took 143 to 169 seconds each; assistant and Work questions about 5 to 21 seconds.
+Nothing was repaired after the results. Two faults are in code and can be repaired and tested without a model: the PAN check and the Work schedule.
+Repairs that change the model's instructions (document routing, follow-ups, Hindi) would need a new locked set to be measured fairly.
