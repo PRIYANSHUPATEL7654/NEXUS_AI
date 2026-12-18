@@ -1,6 +1,7 @@
 """Conversations with the assistant and the memory it keeps. Everything here belongs to one owner and only they see it."""
 
 from datetime import datetime, timezone
+from typing import Literal
 
 from fastapi import APIRouter, Depends, HTTPException, Query, Response, status
 from fastapi.encoders import jsonable_encoder
@@ -187,13 +188,18 @@ def owned_action(action_id: int, user_id: int, db: Session) -> AssistantAction:
 
 @router.get("/actions", response_model=list[ActionRead])
 def list_actions(
-    conversation_id: int | None = None, limit: int = Query(default=50, ge=1, le=200),
+    conversation_id: int | None = None, source: Literal["mcp"] | None = None, limit: int = Query(default=50, ge=1, le=200),
     db: Session = Depends(get_db), current_user: User = Depends(get_current_active_user),
 ):
-    """Proposals and what became of them, newest first: the record of every change the assistant made."""
+    """Proposals and what became of them, newest first: the record of every change the assistant made.
+
+    With source=mcp, only those that outside apps proposed through an MCP key.
+    """
     query = select(AssistantAction).where(AssistantAction.user_id == current_user.id)
     if conversation_id is not None:
         query = query.where(AssistantAction.conversation_id == conversation_id)
+    if source == "mcp":
+        query = query.where(AssistantAction.mcp_key_id.is_not(None))
     return list(db.scalars(query.order_by(AssistantAction.id.desc()).limit(limit)))
 
 

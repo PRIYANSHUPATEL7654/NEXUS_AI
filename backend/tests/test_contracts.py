@@ -11,8 +11,8 @@ from app.models import Notification
 class ContractTests(unittest.TestCase):
     def test_models_openapi_and_migration_head(self):
         configure_mappers()
-        self.assertEqual(app.version, "0.20.0")
-        self.assertEqual(ScriptDirectory.from_config(Config("alembic.ini")).get_heads(), ["20261218_20"])
+        self.assertEqual(app.version, "0.21.0")
+        self.assertEqual(ScriptDirectory.from_config(Config("alembic.ini")).get_heads(), ["20261218_21"])
         self.assertEqual(
             {column.name for column in Notification.__table__.columns},
             {"id", "user_id", "kind", "module", "title", "message", "severity", "route", "is_read", "dedupe_key", "created_at", "read_at"},

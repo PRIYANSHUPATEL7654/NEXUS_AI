@@ -90,7 +90,7 @@ parsing make mistakes, so a human check sits between extraction and saved data.
 
 ## Database
 
-PostgreSQL has 34 application tables. The main relationships:
+PostgreSQL has 39 application tables (counted from the models on 18 December 2026). The main relationships:
 
 ```mermaid
 erDiagram
@@ -164,13 +164,17 @@ Revision `20261218_19` is for the assistant. It adds three new tables: conversat
 It changes no existing table. Going back is refused while any conversation or memory entry exists. It was tested up, down and up
 on `nexus_dev_test`, and applied to `nexus_dev` on 17 December 2026.
 
-The newest, `20261218_20`, adds one table, `assistant_actions`: each change the assistant proposed, what it would change, the values it
+Revision `20261218_20` adds one table, `assistant_actions`: each change the assistant proposed, what it would change, the values it
 started from, and what became of it. Going back is refused while any exists. Tested up, down and up on `nexus_dev_test`, and applied to `nexus_dev` on 17 December 2026.
+
+The newest, `20261218_21`, adds the table `mcp_keys` (hashes of keys for outside apps, their scope and dates) and a column
+`assistant_actions.mcp_key_id` that is empty for every existing row. Going back is refused while any key exists.
+Tested up, down and up on `nexus_dev_test`. **Not yet applied to `nexus_dev`.**
 **Production has not been migrated.**
 
 ## API overview
 
-131 paths, documented automatically at `/docs` by FastAPI.
+139 paths, documented automatically at `/docs` by FastAPI.
 
 | Group | Examples | Purpose |
 | --- | --- | --- |
@@ -182,6 +186,9 @@ started from, and what became of it. Going back is refused while any exists. Tes
 | `/money` | `transactions`, `imports/{id}/approve`, `budgets`, `goals`, `findings`, `merchants` | Money |
 | `/work` | `projects`, `tasks`, `imports/from-job/{id}` | Work |
 | `/intelligence` | `daily-brief`, `ask`, `search` | Rule-based answers |
+| `/assistant` | `conversations`, `memory`, `tools`, `actions/{id}/approve` | Assistant, memory and approved changes |
+| `/integrations` | `mcp-keys`, `mcp-keys/{id}/revoke`, `mcp-activity`, `calendar.ics` | Keys for outside apps, their log, the calendar file (signed in) |
+| `/mcp` | `tools`, `tools/{name}/run`, `tools/{name}/propose`, `actions/{id}` | What an outside app may do with an MCP key, and nothing else |
 | `/notifications` | `sync`, `unread-count` | In-app notices |
 | `/ai` | `status`, `consent`, `documents/ask`, `documents/{id}/summary`, `topics/{id}/quiz`, `topics/{id}/tutor`, `goals/{id}/plan`, `money/categories`, `money/ask`, `jobs/{id}/cancel`, `usage` | Local AI |
 | `/health` | `/health`, `/health/ready` | Is it running; is the database reachable |

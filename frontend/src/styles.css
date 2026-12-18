@@ -259,3 +259,26 @@ textarea { resize: vertical; line-height: 1.5; }
 .action-card { display: grid; gap: 8px; margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--line); }
 .action-card.destructive { border-top-color: #f3c3ca; }.action-card label { font-weight: 600; font-size: .9rem; }
 .action-outcome { margin: 8px 0 0; font-weight: 600; }.outcome-done { color: #18794e; }.outcome-failed,.outcome-expired { color: #a12d3c; }.outcome-rejected { color: var(--muted); }
+
+/* Connections: MCP keys, what apps did with them, and the calendar file. */
+.connections-panel { display: grid; gap: 10px; margin-top: 18px; }
+.connections-panel h3 { margin: 14px 0 0; font-size: 15px; }
+.connections-panel > p { margin: 0; color: var(--muted); line-height: 1.5; }
+.connections-panel > button { justify-self: start; }
+.key-form { display: grid; grid-template-columns: minmax(160px, 1fr) minmax(200px, 1.4fr) 120px auto; gap: 10px; align-items: start; }
+.key-form label { margin: 0; }
+.key-form > button { margin-top: 22px; }
+.key-form small { display: block; margin-top: 4px; color: var(--muted); font-weight: 400; }
+.key-reveal { display: block; margin: 8px 0; padding: 8px 10px; overflow-wrap: anywhere; background: #fff; border: 1px solid #f0d99e; border-radius: 8px; user-select: all; }
+.key-list, .proposal-list, .activity-list { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.key-item, .proposal-list > li { display: grid; gap: 4px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; overflow-wrap: anywhere; }
+.key-item small, .proposal-list small, .activity-list small { color: var(--muted); }
+.key-item .text-button { justify-self: start; padding-left: 0; }
+.key-revoked, .key-expired { opacity: .65; }
+.proposal-list ul { margin: 4px 0; padding-left: 20px; }
+.activity-list li { display: flex; justify-content: space-between; gap: 12px; padding: 6px 0; border-top: 1px solid #edf0f4; overflow-wrap: anywhere; }
+.activity-failed span { color: #9d2634; }
+.danger-text { color: #b42336 !important; }
+.status-active { color: #25603c; background: #eaf8ef; }
+.status-revoked, .status-expired { color: #6b7385; background: #f2f5f9; }
+@media (max-width: 760px) { .key-form { grid-template-columns: 1fr; } .key-form > button { margin-top: 0; } .activity-list li { flex-direction: column; gap: 2px; } }

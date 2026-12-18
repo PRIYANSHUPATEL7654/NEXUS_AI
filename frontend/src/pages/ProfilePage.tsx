@@ -2,6 +2,7 @@ import { useEffect, useState, type FormEvent } from "react";
 
 import { API_BASE_URL, api, ApiError } from "../api/client";
 import { useAuth } from "../auth/AuthContext";
+import { ConnectionsPanel } from "../components/ConnectionsPanel";
 import { LocalAiPanel } from "../components/LocalAiPanel";
 import { browserTimezone } from "../lib/dates";
 import type { UserProfile } from "../types";
@@ -57,6 +58,7 @@ export function ProfilePage() {
       </form>
     </div>}
     {token&&<LocalAiPanel token={token}/>}
+    {token&&<ConnectionsPanel token={token}/>}
     <section className="panel install-guide"><h2>Install NEXUS AI</h2><p>In Chrome or Edge on Windows, use the install icon in the address bar. On Android, open the browser menu and choose <strong>Install app</strong> or <strong>Add to Home screen</strong>. Installation requires the production site to use HTTPS; localhost is allowed during development.</p></section>
   </section>;
 }

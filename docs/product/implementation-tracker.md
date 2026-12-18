@@ -15,7 +15,7 @@ been run and its owner has approved it.
 | 6 | Work AI features | Built, tested with fakes and tried once with the real model (24-hour plan, not scored). See below |
 | 7 | Conversational assistant and memory | Built under the 24-hour plan, not scored |
 | 8 | Tool registry and approved actions | Built under the 24-hour plan, not scored |
-| 9 | External integrations | Not started |
+| 9 | External integrations: MCP keys and server, calendar file | Built under the 24-hour plan, not scored. Migration 21 not yet applied to `nexus_dev` |
 | 10 | UI/UX and dashboard | Not started |
 | 11 | Hardening and deployment | Not started |
 | 12 | Final audit and README | Not started |
@@ -23,6 +23,19 @@ been run and its owner has approved it.
 Permanent rules: the total cost stays at ₹0, AI runs only through Ollama on the owner's
 computer with no outside fallback, and the [technical handbook](../handbook/README.md)
 is updated at every milestone.
+
+## Phase 9
+
+Under the owner's 24-hour plan. No model is involved. The owner approved the new kind of key (an authentication change) and chose the calendar file over Google Calendar sync.
+
+| Step | Status | How it was tested |
+| --- | --- | --- |
+| MCP keys: shown once, hash stored, read or propose scope, 1 to 90 days, stop at once, 120 calls an hour, 10 working keys | Built | Automated tests: wrong token kinds, revoked, expired, inactive owner, limits, another owner |
+| `/mcp` endpoints: list tools, run read tools, propose changes, check a proposal; every call logged | Built | Automated tests; a key cannot approve |
+| Local MCP server (`backend/mcp_server`) | Built | A real MCP client in-process with a faked API, then a real client starting the server as a process against a real NEXUS on the test database |
+| Calendar file (`/integrations/calendar.ics`) | Built | Automated tests: open dates of the owner only, escaping, folding |
+| Profile → Connections: keys, proposals from apps, activity, calendar download | Built | Frontend tests and a browser check |
+| Migration 21 | Written | Up, down (refused while keys exist) and up on `nexus_dev_test`; not applied to `nexus_dev` |
 
 ## Phase 8
 

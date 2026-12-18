@@ -8,8 +8,8 @@ identity, file/import pipeline and ownership model.
 ## MVP checkpoint
 
 ```text
-API version: 0.20.0
-Alembic head: 20261218_20
+API version: 0.21.0
+Alembic head: 20261218_21
 Primary client: responsive installable React PWA
 Payment requirement: none
 ```
@@ -24,6 +24,8 @@ Payment requirement: none
   repeated and unusual payments, estimates, questions about your records and CSV export.
 - **Work** - projects, tasks, document-to-plan drafts and low/high estimates.
 - **Intelligence** - owned cross-module search and audited read-only tools.
+- **Connections** - scoped MCP keys so an AI app on your computer can read your records or
+  propose changes you approve, a local MCP server, and a calendar (.ics) file of your dates.
 - **Notifications** - owned import-review, import-failure and overdue-task
   notices.
 

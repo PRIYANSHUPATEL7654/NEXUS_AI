@@ -11,7 +11,7 @@ export type AssistantResult = {
   parts?: { area: AssistantArea; question: string; result: AssistantResult }[];
 };
 export type AssistantAction = {
-  id: number; conversation_id: number | null; tool: string; access: "write" | "delete"; summary: string; changes: string[];
+  id: number; conversation_id: number | null; mcp_key_id?: number | null; tool: string; access: "write" | "delete"; summary: string; changes: string[];
   before: { title?: string }; status: "proposed" | "done" | "rejected" | "failed" | "expired"; result: Record<string, unknown>;
   created_at: string; decided_at: string | null;
 };

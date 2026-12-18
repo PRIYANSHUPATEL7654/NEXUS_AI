@@ -84,6 +84,7 @@ class ToolRun(BaseModel):
 class ActionRead(BaseModel):
     id: int
     conversation_id: int | None
+    mcp_key_id: int | None = None
     tool: str
     access: Literal["write", "delete"]
     summary: str

@@ -833,3 +833,27 @@ Approved by the owner. No model was run.
   148 of 149 rows kept every old value; the only changed row is the revision number. `alembic check` is clean.
 - **With AI off:** the trial account signed in; conversations, Memory, proposals and the 12 tools answered; a message gave 503 ("Local AI is turned off") and was not kept;
   one test conversation was made and deleted and one read tool run was logged. Nothing else changed.
+
+## Phase 9: MCP keys, a local MCP server and the calendar file (18 December 2026)
+
+The owner approved a new kind of key for outside apps (an authentication change) and chose a calendar file over Google Calendar sync, which would need a Google Cloud OAuth client and accepting Google's terms.
+
+**Built:**
+- Migration `20261218_21`: table `mcp_keys`, and `assistant_actions.mcp_key_id` so a proposal shows which key made it. API 0.21.0.
+- `services/mcp_keys.py`: keys shown once, stored as SHA-256 hashes, scope read or propose, 1 to 90 days, stop at once, 120 calls an hour, 10 working keys.
+- `routers/mcp.py` (key only): list tools, run a read tool, propose a change, check a proposal. `routers/integrations.py` (signed in): keys, activity, `calendar.ics`.
+- `ai/tools.py`: `run_read` and `save_proposal` record which key asked. `GET /assistant/actions?source=mcp`.
+- `backend/mcp_server/nexus_mcp.py`: an MCP server over stdin and stdout that calls the API with the key. Changes are offered only as `propose_…` tools; results are wrapped as data.
+- `services/calendar_file.py`: due dates, goals and planned study as all-day events, titles and dates only.
+- Profile → Connections in the web app: make and stop keys, approve app proposals, recent activity, download the calendar file.
+- The `mcp` package (MIT licence, free) is an optional extra, so the hosted backend does not install it.
+
+**Tests:** 16 new backend tests (`tests/test_mcp.py`, `tests/test_mcp_server.py`); 450 in all pass. Two guards were removed once each (revoked keys, the propose scope) and a test failed each time.
+11 frontend groups pass; typecheck and build pass. Migration 21 went up, down (refused while a key existed) and up on `nexus_dev_test`; `alembic check` is clean.
+A real MCP client ran the server as a process against a real NEXUS twice, and the Connections screen was checked in a browser (chapter 4).
+
+**My faults:** the notice was repeated in every MCP result, and the access labels were cut off in the menu. Both repaired. The handbook still said 34 tables and 131 paths; it now says 39 and 139.
+
+**Fault on the way:** Docker Desktop and the `nexus-dev-db` container were stopped after a restart, so the first test run could not reach the test database. I started both; no container or volume was changed.
+
+**Not done:** migration 21 is not applied to `nexus_dev`; nothing committed or pushed.

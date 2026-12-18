@@ -157,21 +157,25 @@ def log(db: Session, user_id: int, operation: str, tool: str, ok: bool, request:
     ))
 
 
-def run_read(db: Session, user: User, name: str, values: dict[str, Any]) -> dict[str, Any]:
-    """Run a read tool for its owner and log it. Write tools are refused here: they must go through a proposal."""
+def run_read(db: Session, user: User, name: str, values: dict[str, Any], operation: str = "tool", extra: dict[str, Any] | None = None) -> dict[str, Any]:
+    """Run a read tool for its owner and log it. Write tools are refused here: they must go through a proposal.
+
+    operation and extra say who asked, for example an MCP key, so the log shows it.
+    """
+    extra = extra or {}
     tool = REGISTRY.get(name)
     if tool is None or tool.access != "read":
         # Logged too: running a tool that writes without a proposal is an attempt to skip approval.
-        log(db, user.id, "tool", name[:80], False, {"keys": sorted(values)}, {"error": "not a read tool"})
+        log(db, user.id, operation, name[:80], False, {"keys": sorted(values), **extra}, {"error": "not a read tool"})
         db.commit()
         raise ToolError("Unknown tool, or one that changes records and needs a proposal.")
     try:
         result = tool.run(db, user, tool.schema.model_validate(values))
     except (ValidationError, ToolError, LookupError, ValueError) as error:
-        log(db, user.id, "tool", name, False, {"keys": sorted(values)}, {"error": str(error)[:300]})
+        log(db, user.id, operation, name, False, {"keys": sorted(values), **extra}, {"error": str(error)[:300]})
         db.commit()
         raise ToolError(str(error) if isinstance(error, ToolError) else "The tool's input is not valid.") from error
-    log(db, user.id, "tool", name, True, {"keys": sorted(values)}, {"result_keys": sorted(result)})
+    log(db, user.id, operation, name, True, {"keys": sorted(values), **extra}, {"result_keys": sorted(result)})
     db.commit()
     return result
 
@@ -275,9 +279,9 @@ def propose(db: Session, user: User, name: str, values: dict[str, Any]) -> Propo
                     summary=f"Change the task “{task.title}”", changes=changes)
 
 
-def save_proposal(db: Session, user_id: int, conversation_id: int | None, proposal: Proposal) -> AssistantAction:
+def save_proposal(db: Session, user_id: int, conversation_id: int | None, proposal: Proposal, mcp_key_id: int | None = None) -> AssistantAction:
     action = AssistantAction(
-        user_id=user_id, conversation_id=conversation_id, tool=proposal.tool, access=proposal.access,
+        user_id=user_id, conversation_id=conversation_id, mcp_key_id=mcp_key_id, tool=proposal.tool, access=proposal.access,
         arguments=jsonable_encoder(proposal.arguments), before=jsonable_encoder(proposal.before),
         summary=proposal.summary[:300], changes=proposal.changes,
     )

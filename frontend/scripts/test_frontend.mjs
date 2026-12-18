@@ -466,6 +466,35 @@ async function testAssistant() {
   assert.match(mine, /class="chat-turn mine"><p>Hi &lt;script&gt;<\/p>/);
 }
 
+async function testConnections() {
+  const calls = [];
+  globalThis.fetch = async (url, options = {}) => {
+    const address = new URL(url);
+    calls.push([options.method || "GET", address.pathname + address.search, options.body && JSON.parse(options.body)]);
+    return new Response(JSON.stringify([]), { status: 200 });
+  };
+  const { integrationsApi } = await bundle("src/api/integrations.ts", "integrations-api");
+  await integrationsApi.keys("t");
+  await integrationsApi.createKey("t", "Desktop app", "propose", 30);
+  await integrationsApi.revokeKey("t", 3);
+  await integrationsApi.activity("t");
+  await integrationsApi.proposals("t");
+  assert.deepEqual(calls, [
+    ["GET", "/integrations/mcp-keys", undefined],
+    ["POST", "/integrations/mcp-keys", { name: "Desktop app", scope: "propose", days: 30 }],
+    ["POST", "/integrations/mcp-keys/3/revoke", undefined],
+    ["GET", "/integrations/mcp-activity?limit=20", undefined],
+    ["GET", "/assistant/actions?source=mcp&limit=20", undefined],
+  ]);
+  const { ConnectionsPanel } = await bundle("src/components/ConnectionsPanel.tsx", "connections-panel");
+  const html = renderToStaticMarkup(React.createElement(ConnectionsPanel, { token: "t" }));
+  assert.match(html, /Download calendar file \(\.ics\)/);
+  assert.match(html, /Nothing changes until you approve it below/);
+  assert.match(html, /<option value="read" selected="">Read only<\/option>/);
+  assert.match(html, /The app can look up your records\./);
+  assert.doesNotMatch(html, /nxk_/, "no key is shown before one is made");
+}
+
 try {
   await testApiClient();
   console.log("PASS frontend API client contracts and validation errors");
@@ -487,7 +516,9 @@ try {
   console.log("PASS frontend work insights, AI plans and plan review");
   await testAssistant();
   console.log("PASS frontend assistant conversations, memory, answers and approvals");
-  console.log("10 frontend test groups passed");
+  await testConnections();
+  console.log("PASS frontend connections: MCP keys, app proposals and the calendar file");
+  console.log("11 frontend test groups passed");
 } finally {
   fs.rmSync(outputRoot, { recursive: true, force: true });
 }

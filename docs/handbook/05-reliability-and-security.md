@@ -75,6 +75,11 @@ it also cannot cancel a token early. That is why it lasts only 30 minutes.
 **Known weakness:** the token is in `localStorage`, which a script injected into the page
 could read. A safer cookie-based design is planned for Phase 11.
 
+**MCP keys (Phase 9):** an outside app uses a separate key, not the sign-in token. It is
+shown once, stored only as a SHA-256 hash, limited to "read" or "read and propose", lasts
+1 to 90 days, can be stopped at once, and works only on `/mcp`. It can never approve a change.
+Each key is limited to 120 calls an hour, and every call is logged with the key's id.
+
 **Isolation between users:** every query includes `user_id`. Other people's records return
 404 rather than 403, because 403 would confirm that the record exists.
 

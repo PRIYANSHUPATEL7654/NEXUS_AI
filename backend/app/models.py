@@ -47,6 +47,7 @@ class User(Base):
     conversations: Mapped[list["Conversation"]] = relationship(back_populates="user", cascade="all, delete-orphan", passive_deletes=True)
     memory_entries: Mapped[list["MemoryEntry"]] = relationship(back_populates="user", cascade="all, delete-orphan", passive_deletes=True)
     assistant_actions: Mapped[list["AssistantAction"]] = relationship(back_populates="user", cascade="all, delete-orphan", passive_deletes=True)
+    mcp_keys: Mapped[list["McpKey"]] = relationship(back_populates="user", cascade="all, delete-orphan", passive_deletes=True)
     notifications: Mapped[list["Notification"]] = relationship(back_populates="user", cascade="all, delete-orphan", passive_deletes=True)
     background_jobs: Mapped[list["BackgroundJob"]] = relationship(back_populates="user", cascade="all, delete-orphan", passive_deletes=True)
     ai_usage_events: Mapped[list["AIUsageEvent"]] = relationship(back_populates="user", cascade="all, delete-orphan", passive_deletes=True)
@@ -801,6 +802,8 @@ class AssistantAction(Base):
     id: Mapped[int] = mapped_column(primary_key=True)
     user_id: Mapped[int] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"), nullable=False, index=True)
     conversation_id: Mapped[int | None] = mapped_column(ForeignKey("conversations.id", ondelete="SET NULL"), nullable=True, index=True)
+    # Set when an outside app proposed the change through an MCP key. The owner still approves it in NEXUS.
+    mcp_key_id: Mapped[int | None] = mapped_column(ForeignKey("mcp_keys.id", ondelete="SET NULL"), nullable=True, index=True)
     tool: Mapped[str] = mapped_column(String(60), nullable=False)
     access: Mapped[str] = mapped_column(String(20), nullable=False)
     # Ids found by code from the owner's records, never from the model, and the values the change starts from.
@@ -814,6 +817,28 @@ class AssistantAction(Base):
     decided_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
 
     user: Mapped[User] = relationship(back_populates="assistant_actions")
+
+
+class McpKey(Base):
+    """A key an outside app uses to reach NEXUS's tools. Only its hash is kept. It reads, or reads and proposes changes."""
+
+    __tablename__ = "mcp_keys"
+    __table_args__ = (
+        CheckConstraint("scope IN ('read', 'propose')", name="ck_mcp_keys_scope"),
+    )
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    user_id: Mapped[int] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"), nullable=False, index=True)
+    name: Mapped[str] = mapped_column(String(80), nullable=False)
+    prefix: Mapped[str] = mapped_column(String(16), nullable=False)
+    token_hash: Mapped[str] = mapped_column(String(64), nullable=False, unique=True)
+    scope: Mapped[str] = mapped_column(String(20), nullable=False)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now(), nullable=False)
+    expires_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False)
+    last_used_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
+    revoked_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
+
+    user: Mapped[User] = relationship(back_populates="mcp_keys")
 
 
 class Notification(Base):

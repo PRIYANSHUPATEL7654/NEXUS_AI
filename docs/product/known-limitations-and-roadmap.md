@@ -103,7 +103,7 @@ the cost of deployment stability, privacy or the final test gate.
 - Old repeated questions stay until you delete them.
 - Coding answers are never run. You mark them yourself.
 - A suggested list of topics is lost when you choose another goal or leave the page before it arrives.
-- One goal has one study plan. Plans create no reminders or calendar events yet (Phase 9).
+- One goal has one study plan. Planned sessions can be downloaded in the calendar file (Phase 9), but there are no reminders.
 
 ### Money (Phase 5)
 
@@ -136,3 +136,13 @@ the cost of deployment stability, privacy or the final test gate.
 - Answers to work questions are not saved. A question about one project needs its exact name.
 - Splitting a task needs local AI. The screen cannot yet add a subtask by hand (the API can).
 - Work days are Monday to Friday for everyone. Other weeks cannot be set yet.
+
+### Outside apps and the calendar (Phase 9)
+
+- **Tested with fakes and one real MCP client, not scored.** No outside AI app has been tried against it by the owner yet.
+- The MCP server runs only on the owner's computer over stdin and stdout. There is no hosted MCP endpoint and no OAuth sign-in for MCP; the owner pastes a key into their app's settings.
+- A key is a secret. Anyone who has it can read the owner's records until it expires or is stopped. NEXUS shows when each key was last used.
+- An outside app cannot approve its own proposals. The owner must open Profile → Connections to approve them, and they expire after 24 hours.
+- The calendar is a file to download and import again, not a live feed, so it does not update by itself. Removed tasks stay in the outside calendar until removed there.
+- Calendar events are all-day events with titles only. Times, reminders and amounts are not included.
+- There is no Google Calendar sync: it would need a Google Cloud OAuth client and accepting Google's terms.

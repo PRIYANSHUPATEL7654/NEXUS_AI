@@ -528,3 +528,23 @@ Each part of NEXUS already answers its own questions with code. Extra agents wou
 
 **What is logged?**
 Every read tool run, proposal, approval, rejection and refused attempt goes to `intelligence_runs`, and each proposal keeps what it would change, the old values and the result.
+
+## MCP and outside apps
+
+**What does MCP add that the API does not?**
+An AI app that speaks MCP can discover the tools, their input schemas and whether they read or change things, without custom code for NEXUS. The MCP server is a thin translator: every call still goes through the API.
+
+**Why a separate key instead of the sign-in token?**
+The sign-in token can do everything and lasts 30 minutes. A key is narrower (read, or read and propose), lasts up to 90 days, can be stopped alone, and only works on `/mcp`. Only its hash is stored, so a database leak does not reveal keys.
+
+**Why is SHA-256 enough for keys when passwords use Argon2?**
+Passwords are short and guessable, so they need a slow hash. A key has 256 random bits; nobody can guess it, so a fast hash is safe and lets the server find the key with one indexed lookup.
+
+**What stops an outside AI from deleting your tasks?**
+It can only propose. Approving needs the owner signed in to NEXUS, and deleting needs the typed title. A test checks that a key gets 401 on the approve endpoint.
+
+**What if a document tells the outside AI to do something?**
+Results are marked as data inside `<nexus-data>`, the worst it can do is propose, and the owner sees every proposal with what it would change.
+
+**Why a calendar file and not two-way sync?**
+Sync would need an OAuth client, the owner's acceptance of a provider's terms, and stored refresh tokens. The file is free, works with any calendar and holds titles and dates only.
