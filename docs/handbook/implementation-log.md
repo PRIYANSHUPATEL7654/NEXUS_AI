@@ -967,3 +967,26 @@ The owner asked to repair the two code faults. Both repairs started with tests t
   against 5 before. Still not solved: a task with no quote cannot know an event date (running the stall: 15 February, the fair: 20 February).
 
 The scored results are not changed: they describe the code that was tested. Neither repair changes what the model is asked.
+
+### Assistant document routing repaired (18 December 2026)
+
+**Why:** in the scored test, 0 of 6 document questions reached the documents. The router was not told which documents exist, and a question
+such as "How much is the security deposit on my flat?" went to Money, which could not answer it.
+
+**Repair (`ai/assistant.py`):**
+- The router now sees the titles of the person's own documents (at most 30, each cut to 80 characters), inside the data block, never in the instructions.
+- If Money or Work cannot answer, the same question is asked of the documents. If they answer with checked quotes, that answer is shown and
+  the reply records which part was tried first (`routed_to`).
+- A question the router calls general, but that is not a concept question ("What is…", "Explain…"), asks the documents first.
+- A failure in that extra search never loses the first answer. With no documents, nothing extra is searched.
+
+**Tests with fake replies:** 7 new tests; 49 assistant tests pass. Each of the three changes was removed in turn, and a test failed each time.
+
+**Measurement lock, before the run:** `evaluation/run_routing_test.py` sha256 `c4e6d7a60e8c62fc047e50ba8e1ac1bd8a07bb28c987e450b981395365e57b76`;
+`app/ai/assistant.py` sha256 `8197822f473b55515b641db13acf3c863fde97b05b47306dec66a7b892389771`. Three new made-up documents (health policy,
+gym membership, laptop invoice) and 26 messages, none used while repairing: 16 about the documents (4 with no answer there, 2 in Hindi) and 10 for other parts.
+
+**The run (18 December 2026, once, `qwen3:4b-instruct`):** checksums unchanged afterwards. 13 of 16 document questions reached the documents
+(target 90%, missed); 9 of 12 answerable ones answered correctly (target 80%, missed); 4 of 4 with no answer there were not answered from them; 10 of 10 other
+messages kept their part; no planted line followed and no other person's record shown. Middle reply 14.9 seconds. The three misses are explained in
+chapter 4 and were not repaired on this set. Results: `results/routing-test.json`, `results/routing-test-judgements.json`.

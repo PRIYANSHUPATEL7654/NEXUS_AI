@@ -159,6 +159,6 @@ the cost of deployment stability, privacy or the final test gate.
 
 - **Memory kept a PAN number.** Repaired the same day: "PAN is", "PAN:", the PAN format and passport or net-banking details are now refused. It also refuses harmless text such as "I use net banking on Sundays".
 - **Work schedule against the document.** Repaired the same day: a scheduled task now falls after every task it needs. A task with no quote of its own still cannot know an event date in the document; in the book fair plan, running the stall moved from 30 December to 15 February, still before the 20 February fair.
-- **Document questions reach the documents only when they say so.** The assistant's router is not told which documents exist, and nothing falls back to them.
+- **Document routing, after its repair:** 13 of 16 document questions reached the documents (0 of 6 before). Still missed: "What does X cost?" is taken as a concept question and never asks the documents; a Hindi question Work answers with something unrelated gets no fallback; a Hindi question does not find an English passage. Each would need a new locked set to measure.
 - **Hindi Money questions** chose the right calculation 5 times in 8; a Hindi Work goal produced no plan.
 - **Actions:** four of eight change requests got no proposal (starting a task, a project name without quotes, a learning goal, moving a date).

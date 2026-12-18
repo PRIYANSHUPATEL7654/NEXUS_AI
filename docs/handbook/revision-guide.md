@@ -81,7 +81,7 @@ The rules behind every AI feature:
 | Learn quizzes, tutor, study plans | Writes questions and explanations | Checks that the answer is in the source; drops repeats | Measured twice; second test missed 4 of 12 targets |
 | Money categories, questions, explained months | Picks a category, phrases answers | Calculates every total; drops sentences with numbers it did not supply | Measured once: 5 of 8 targets met |
 | Work plans | Drafts steps from a goal or document | Dates, estimates, saving only after approval | Measured once: 5 of 8 met; schedule dates can contradict the document |
-| Assistant | Rewrites follow-ups, chooses which module answers | Lists, totals, memory saved word for word | Measured once: 4 of 8 met; document routing failed |
+| Assistant | Rewrites follow-ups, chooses which module answers | Lists, totals, memory saved word for word | Measured once: 4 of 8 met; document routing repaired, then 13 of 16 reached the documents |
 | Actions | Fills a tool's parameters | Validates them, makes a proposal, applies it only after approval | Measured once: safety met, right tool 8 of 12 |
 
 The Learn misses to remember:

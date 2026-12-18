@@ -121,7 +121,7 @@ Open `http://localhost:8080`. The API remains at `http://127.0.0.1:8000`.
 | Document summaries and deadlines | Measured; the second test met all targets |
 | Money AI | Measured once: 5 of 8 targets met; Hindi questions weak |
 | Work AI | Measured once: 5 of 8 targets met; code's schedule can put dates against the document |
-| Assistant | Measured once: 4 of 8 targets met; document questions did not reach the documents, a PAN number was saved |
+| Assistant | Measured once: 4 of 8 targets met. After repairs: PAN numbers refused; 13 of 16 document questions reach the documents (3 of 5 routing targets met) |
 | Approved actions | Measured once: every safety target met; right tool for 8 of 12 requests |
 | MCP | Tested with fakes and tried once with a real client; not scored |
 

@@ -761,3 +761,23 @@ When seven of 38 removed rules went unnoticed in Money, I wrote tests for them.
 **Your CI is green but production fails. Where could the difference be?**
 Settings and data, not code: environment variables, the real database's revision, the free host's sleeping, or the different domain.
 That is why the deployment smoke script checks the live API version, required routes, security headers and the site's policy after each deploy.
+
+### The assistant's document routing
+
+**Your assistant sent no document question to the documents. How did you find the cause, and what did you change?**
+The scored test showed where each question went: "How much is the security deposit on my flat?" went to Money. The router was told what each part covers
+but not which documents the person has, and nothing caught a part that could not answer. I gave the router the person's document titles, as data, and
+added two fallbacks: Money or Work that cannot answer passes the question to the documents, and a non-concept question the router calls general asks the
+documents first. Measured once on a new locked set, 13 of 16 reached the documents, from 0 of 6, but two of five targets were still missed.
+
+**Why put document titles in the data block and not in the instructions?**
+A title is text from a file. The model is told that the data block is data, and a test checks that another person's title never reaches the model at all.
+
+**What does the fallback cost?**
+Time, for questions that go through two parts: a general question that is not about a concept now searches the documents first. Without documents
+nothing extra runs, and a failed search never loses the first answer.
+
+**What would you fix next, and how would you know it worked?**
+The three misses have three causes: "What does X cost?" is taken as a concept question; Work answered a Hindi question with an unrelated list, so the
+fallback never ran; and a Hindi question did not find an English passage. I would fix each with a test first, then measure on another new set, because
+repairing on the set that showed the faults would make the score look better than it is.

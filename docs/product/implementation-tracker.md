@@ -79,6 +79,7 @@ Under the owner's 24-hour plan: built with fake model replies, tried once with t
 | Assistant screen | Built | Frontend tests |
 | Streaming | Not done | Answers arrive whole, with progress shown while waiting |
 | Scored test | Done 18 December 2026, see chapter 4 | Real model on new locked made-up records, run once |
+| Document routing repair | Done 18 December 2026: 13 of 16 reach the documents, 3 of 5 targets met | 7 tests with fakes; real model once on a new locked set of 26 messages |
 
 ## Phase 6
 

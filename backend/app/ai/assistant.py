@@ -119,7 +119,16 @@ def _history(messages: list[ConversationMessage]) -> str:
     return "\n".join(lines)
 
 
-def _understand(job, message: str, history: str, memory: list[str], previous: str | None) -> Understood:
+# Titles shown to the router. They are the owner's own, but a title is still text from a file, so it stays in the data block.
+MAX_TITLES = 30
+
+
+def title_list(titles: list[str]) -> str:
+    cleaned = [" ".join(title.split())[:80] for title in titles if title and title.strip()]
+    return "\n".join(f"- {title}" for title in cleaned[:MAX_TITLES]) or "- none"
+
+
+def _understand(job, message: str, history: str, memory: list[str], previous: str | None, documents: list[str] | None = None) -> Understood:
     remembered = "\n".join(f"- {item}" for item in memory) or "- nothing"
     # In the trial the model copied every follow-up unchanged when the rewrite was only described in the instructions.
     # With the two questions side by side and an example on other words, it has something concrete to combine.
@@ -132,16 +141,28 @@ def _understand(job, message: str, history: str, memory: list[str], previous: st
     return run_structured(
         job.user_id, "assistant",
         "You route a person's message in NEXUS, their private workspace, to the part that can answer it.\n"
-        "documents: what their saved documents, notes or files say. money: their spending, income, budgets, savings goals, transactions. "
+        "documents: what their saved documents, notes or files say, including anything one of their documents covers, such as a flat, a warranty, "
+        "a policy or a course, even when the message does not say 'document'. money: their spending, income, budgets, savings goals, transactions. "
         "work: their tasks, projects, deadlines, what to work on, what is blocked. learn: their learning goals, topics, weak areas, quizzes, revision. "
         "brief: an overview of their day across everything. general: a general question that is not about their own records, such as an explanation of a concept. "
         "action: requests to create, change, complete or delete a project, task or learning goal. "
         "not_possible: requests to send, pay, buy or book something, and anything else.\n"
         "Give the message as one complete question in the person's language. Do not answer it. "
         "Only if the message also asks about a second or third part of NEXUS, put each of those in more.",
-        f"Earlier turns:\n{history or '(none)'}\n\nThings the person asked NEXUS to keep in mind:\n{remembered}",
+        f"Earlier turns:\n{history or '(none)'}\n\nThings the person asked NEXUS to keep in mind:\n{remembered}"
+        f"\n\nTitles of the person's saved documents:\n{title_list(documents or [])}",
         Understood, question,
     )
+
+
+def tries_documents_first(message: str, area: str) -> bool:
+    """A general answer cannot see the person's records, so a question that is not about a concept asks the documents first."""
+    return area == "general" and not _CONCEPT.search(message)
+
+
+def falls_back_to_documents(area: str, result: dict[str, Any]) -> bool:
+    """Money or Work could not answer: the documents may. In the scored test "How much is the security deposit on my flat?" went to Money."""
+    return area in {"money", "work"} and not result.get("answered")
 
 
 _DOCUMENT_WORDS = re.compile(r"\b(?:documents?|pdfs?|files?|notes?|contracts?|agreements?|lease|policy|policies)\b|दस्तावेज़|फ़ाइल", re.IGNORECASE)
@@ -244,7 +265,8 @@ def _run(job: BackgroundJob) -> dict[str, Any]:
             raise jobs.JobError("This conversation no longer exists.")
         earlier = [item for item in conversation.messages if item.id < int(job.payload["message_id"])]
         memory = list(db.scalars(select(MemoryEntry.text).where(MemoryEntry.user_id == job.user_id, MemoryEntry.status == "active").order_by(MemoryEntry.id)))
-        titles = title_words(list(db.scalars(select(KnowledgeDocument.title).where(KnowledgeDocument.user_id == job.user_id))))
+        document_titles = list(db.scalars(select(KnowledgeDocument.title).where(KnowledgeDocument.user_id == job.user_id).order_by(KnowledgeDocument.id.desc())))
+        titles = title_words(document_titles)
         user = db.get(User, job.user_id)
         today, currency = user_today(user), user.profile.preferred_currency if user.profile else "INR"
     remember = memory_request(message)
@@ -258,7 +280,7 @@ def _run(job: BackgroundJob) -> dict[str, Any]:
         else:
             asked = [item.content for item in earlier if item.role == "user"]
             answered = [item.details.get("area") for item in earlier if item.role == "assistant"]
-            understood = _understand(job, message, _history(earlier), memory, asked[-1] if asked else None)
+            understood = _understand(job, message, _history(earlier), memory, asked[-1] if asked else None, document_titles)
             understood.area = corrected_area(message, understood.area, answered[-1] if answered else None, titles)
             understood.question = kept_question(message, understood.question, asked[-1] if asked else None, understood.area)
             if understood.area == "not_possible" and _NEVER.search(understood.question):
@@ -267,13 +289,23 @@ def _run(job: BackgroundJob) -> dict[str, Any]:
         halves = None if others or understood.area not in RECORDS or remember is not None else two_questions(message)
         if halves:
             # In the trial the model never filled in the second part, so code splits "X and how much Y?" and asks about each half.
-            first, second = (_understand(job, half, "", memory, None) for half in halves)
+            first, second = (_understand(job, half, "", memory, None, document_titles) for half in halves)
             first.area, second.area = corrected_area(halves[0], first.area, None, titles), corrected_area(halves[1], second.area, None, titles)
             if first.area in RECORDS and second.area in RECORDS and first.area != second.area:
                 understood = Understood(area=first.area, question=halves[0])
                 others = [Part(area=second.area, question=halves[1])]
         jobs.report_progress(job, 1, 2)
-        result = _answer(job, understood, today, currency, memory, remember)
+        fell_back = None
+        if remember is None and not others and document_titles and tries_documents_first(message, understood.area):
+            found = _documents_if_answered(job, understood.question)
+            if found:
+                result, fell_back, understood.area = found, understood.area, "documents"
+        if fell_back is None:
+            result = _answer(job, understood, today, currency, memory, remember)
+        if remember is None and not others and document_titles and falls_back_to_documents(understood.area, result):
+            found = _documents_if_answered(job, understood.question)
+            if found:
+                result, fell_back, understood.area = found, understood.area, "documents"
         if others:
             result = {"answered": True, "title": "", "lines": [], "parts": [
                 {"area": understood.area, "question": understood.question, "result": result},
@@ -288,6 +320,8 @@ def _run(job: BackgroundJob) -> dict[str, Any]:
         if conversation is None:
             raise jobs.JobError("This conversation no longer exists.")
         details = {"area": understood.area, "understood": understood.question}
+        if fell_back:
+            details["routed_to"] = fell_back
         if remember is not None:
             kept = _remember(db, job.user_id, conversation_id, remember)
             details.update(area="memory", memory=kept)
@@ -303,6 +337,15 @@ def _run(job: BackgroundJob) -> dict[str, Any]:
         conversation.updated_at = datetime.now(timezone.utc)
         db.commit()
         return {"message_id": answer.id, "area": understood.area}
+
+
+def _documents_if_answered(job, question: str) -> dict[str, Any] | None:
+    """Ask the documents on the side. A failure here must not lose the answer the person would otherwise get."""
+    try:
+        found = documents._run_question(_part(job, {"question": question}))
+    except (AIError, jobs.JobError):
+        return None
+    return found if found.get("answered") else None
 
 
 def _answer(job, understood: Understood, today: date, currency: str, memory: list[str], remember: str | None) -> dict[str, Any]:
