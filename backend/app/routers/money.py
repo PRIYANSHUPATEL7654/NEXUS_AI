@@ -1,36 +1,43 @@
 import csv
 import io
-from collections import defaultdict
 from datetime import date, datetime, timezone
 from decimal import Decimal
 
 from fastapi import APIRouter, Depends, HTTPException, Query, Response, status
 from fastapi.responses import StreamingResponse
-from sqlalchemy import select
+from sqlalchemy import or_, select
+from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session, selectinload
 
 from ..database import get_db
-from ..models import ImportJob, MoneyImportBatch, MoneyTransaction, MoneyTransactionDraft, StoredFile, User
+from ..models import ImportJob, MoneyImportBatch, MoneyMerchant, MoneyTransaction, MoneyTransactionDraft, StoredFile, User
 from ..money_schemas import (
-    ManualTransactionCreate, MoneyAnalyticsResponse, MoneyBatchApprovalResponse,
+    ManualTransactionCreate, MerchantRuleResponse, MoneyAnalyticsResponse, MoneyBatchApprovalResponse,
     MoneyBatchApprove, MoneyBatchDetail, MoneyBatchResponse, MoneyDraftResponse,
     MoneyDraftUpdate, MoneyFileImportCreate, MoneyTransactionResponse,
-    PastedTransactionImportCreate,
+    MoneyTransactionUpdate, PastedTransactionImportCreate,
 )
 from ..security import get_current_active_user
 from ..services.file_storage import resolve_storage_path
-from ..services.money_duplicates import find_possible_duplicate, transaction_fingerprint
+from ..services.money_duplicates import mark_duplicates, transaction_fingerprint
 from ..services.money_file_parser import parse_money_file
+from ..services.money_merchants import Merchants, apply_rules, remember
+from ..services.money_totals import add_up, spending, totals_by_month
 from ..services.transaction_parser import parse_transaction_text
+from ..services.user_time import user_today
+from ..services.written_money import LARGE_AMOUNT
 
 
 router = APIRouter(prefix="/money", tags=["Money"])
 
 
-def owned_batch(batch_id: int, user_id: int, db: Session, with_drafts: bool = False) -> MoneyImportBatch:
+def owned_batch(batch_id: int, user_id: int, db: Session, with_drafts: bool = False, lock: bool = False) -> MoneyImportBatch:
     statement = select(MoneyImportBatch).where(MoneyImportBatch.id == batch_id, MoneyImportBatch.user_id == user_id)
     if with_drafts:
         statement = statement.options(selectinload(MoneyImportBatch.drafts))
+    if lock:
+        # Serialize approval and cancellation so one batch cannot be applied twice.
+        statement = statement.with_for_update()
     batch = db.scalar(statement)
     if batch is None:
         raise HTTPException(status_code=404, detail="Money import batch not found")
@@ -62,20 +69,28 @@ def batch_detail(batch: MoneyImportBatch, drafts: list[MoneyTransactionDraft]) -
     }
 
 
-def duplicate_fields(db: Session, user_id: int, item, seen: set[str]) -> tuple[bool, int | None, list[str]]:
-    fingerprint = transaction_fingerprint(item.transaction_date, item.amount, item.transaction_type, item.description)
-    warnings = list(item.warnings)
-    if fingerprint in seen:
-        warnings.append("Possible duplicate inside this import batch")
-        return True, None, warnings
-    seen.add(fingerprint)
-    existing = find_possible_duplicate(
-        db, user_id, item.transaction_date, item.amount, item.transaction_type, item.description
-    )
-    if existing is not None:
-        warnings.append(f"Possible duplicate of existing transaction ID {existing.id}")
-        return True, existing.id, warnings
-    return False, None, warnings
+def owned_transaction(transaction_id: int, user_id: int, db: Session) -> MoneyTransaction:
+    transaction = db.scalar(select(MoneyTransaction).where(MoneyTransaction.id == transaction_id, MoneyTransaction.user_id == user_id))
+    if transaction is None:
+        raise HTTPException(status_code=404, detail="Transaction not found")
+    return transaction
+
+
+def new_drafts(db: Session, batch: MoneyImportBatch, items: list, place=None) -> list[MoneyTransactionDraft]:
+    """Turn parsed entries into drafts with the owner's categories and duplicate warnings."""
+    drafts = [MoneyTransactionDraft(
+        user_id=batch.user_id, batch_id=batch.id, transaction_date=item.transaction_date, description=item.description,
+        amount=item.amount, transaction_type=item.transaction_type, category=item.category, confidence=item.confidence,
+        warnings=list(item.warnings), source_location=f"Pasted entry {number}" if place is None else place(item),
+    ) for number, item in enumerate(items, start=1)]
+    apply_rules(Merchants(db, batch.user_id), drafts)
+    mark_duplicates(db, batch.user_id, drafts)
+    db.add_all(drafts)
+    return drafts
+
+
+def ordered_drafts(batch: MoneyImportBatch) -> list[MoneyTransactionDraft]:
+    return sorted(batch.drafts, key=lambda draft: draft.id)
 
 
 @router.post("/transactions", response_model=MoneyTransactionResponse, status_code=status.HTTP_201_CREATED)
@@ -84,6 +99,7 @@ def create_manual_transaction(payload: ManualTransactionCreate, db: Session = De
     transaction = MoneyTransaction(
         user_id=current_user.id,
         source="manual",
+        category_source="user",
         fingerprint=transaction_fingerprint(
             values["transaction_date"], values["amount"], values["transaction_type"], values["description"]
         ),
@@ -129,6 +145,8 @@ def list_transactions(
     category: str | None = None,
     date_from: date | None = None,
     date_to: date | None = None,
+    q: str = Query(default="", max_length=100),
+    to_check: bool = False,
     skip: int = Query(default=0, ge=0),
     limit: int = Query(default=50, ge=1, le=200),
     db: Session = Depends(get_db),
@@ -145,15 +163,55 @@ def list_transactions(
         statement = statement.where(MoneyTransaction.transaction_date >= date_from)
     if date_to:
         statement = statement.where(MoneyTransaction.transaction_date <= date_to)
+    if q.strip():
+        statement = statement.where(or_(
+            MoneyTransaction.description.icontains(q.strip(), autoescape=True), MoneyTransaction.merchant.icontains(q.strip(), autoescape=True),
+        ))
+    if to_check:
+        # Earlier imports could read a wrong date or amount. These two kinds can still be recognised.
+        statement = statement.where(or_(MoneyTransaction.transaction_date > user_today(current_user), MoneyTransaction.amount >= LARGE_AMOUNT))
     return list(db.scalars(statement.order_by(MoneyTransaction.transaction_date.desc(), MoneyTransaction.id.desc()).offset(skip).limit(limit)).all())
+
+
+@router.patch("/transactions/{transaction_id}", response_model=MoneyTransactionResponse)
+def update_transaction(
+    transaction_id: int, payload: MoneyTransactionUpdate, db: Session = Depends(get_db), current_user: User = Depends(get_current_active_user),
+):
+    transaction = owned_transaction(transaction_id, current_user.id, db)
+    changed = {field: value for field, value in payload.model_dump(exclude_unset=True).items() if getattr(transaction, field) != value}
+    for field, value in changed.items():
+        setattr(transaction, field, value)
+    if changed:
+        transaction.fingerprint = transaction_fingerprint(
+            transaction.transaction_date, transaction.amount, transaction.transaction_type, transaction.description,
+        )
+        transaction.updated_at = datetime.now(timezone.utc)
+    if "category" in changed:
+        transaction.category_source = "user"
+        remember(db, current_user.id, transaction.merchant, transaction.description, category=transaction.category)
+    db.commit()
+    db.refresh(transaction)
+    return transaction
 
 
 @router.delete("/transactions/{transaction_id}", status_code=status.HTTP_204_NO_CONTENT)
 def delete_transaction(transaction_id: int, db: Session = Depends(get_db), current_user: User = Depends(get_current_active_user)):
-    transaction = db.scalar(select(MoneyTransaction).where(MoneyTransaction.id == transaction_id, MoneyTransaction.user_id == current_user.id))
-    if transaction is None:
-        raise HTTPException(status_code=404, detail="Transaction not found")
-    db.delete(transaction)
+    db.delete(owned_transaction(transaction_id, current_user.id, db))
+    db.commit()
+    return Response(status_code=204)
+
+
+@router.get("/merchants", response_model=list[MerchantRuleResponse])
+def list_merchants(db: Session = Depends(get_db), current_user: User = Depends(get_current_active_user)):
+    return list(db.scalars(select(MoneyMerchant).where(MoneyMerchant.user_id == current_user.id).order_by(MoneyMerchant.name, MoneyMerchant.id)))
+
+
+@router.delete("/merchants/{merchant_id}", status_code=status.HTTP_204_NO_CONTENT)
+def forget_merchant(merchant_id: int, db: Session = Depends(get_db), current_user: User = Depends(get_current_active_user)):
+    merchant = db.scalar(select(MoneyMerchant).where(MoneyMerchant.id == merchant_id, MoneyMerchant.user_id == current_user.id))
+    if merchant is None:
+        raise HTTPException(status_code=404, detail="Merchant not found")
+    db.delete(merchant)
     db.commit()
     return Response(status_code=204)
 
@@ -161,7 +219,7 @@ def delete_transaction(transaction_id: int, db: Session = Depends(get_db), curre
 @router.post("/imports/pasted-text", response_model=MoneyBatchDetail, status_code=status.HTTP_201_CREATED)
 def import_pasted_text(payload: PastedTransactionImportCreate, db: Session = Depends(get_db), current_user: User = Depends(get_current_active_user)):
     try:
-        parsed = parse_transaction_text(payload.text)
+        parsed = parse_transaction_text(payload.text, user_today(current_user), payload.default_currency)
     except ValueError as error:
         raise HTTPException(status_code=422, detail=str(error)) from error
     batch = MoneyImportBatch(
@@ -171,19 +229,7 @@ def import_pasted_text(payload: PastedTransactionImportCreate, db: Session = Dep
     )
     db.add(batch)
     db.flush()
-    seen: set[str] = set()
-    drafts: list[MoneyTransactionDraft] = []
-    for index, item in enumerate(parsed.transactions, start=1):
-        is_duplicate, duplicate_id, warnings = duplicate_fields(db, current_user.id, item, seen)
-        drafts.append(MoneyTransactionDraft(
-            user_id=current_user.id, batch_id=batch.id,
-            transaction_date=item.transaction_date, description=item.description,
-            amount=item.amount, transaction_type=item.transaction_type,
-            category=item.category, confidence=item.confidence, warnings=warnings,
-            source_location=f"Pasted entry {index}", possible_duplicate=is_duplicate,
-            duplicate_transaction_id=duplicate_id,
-        ))
-    db.add_all(drafts)
+    drafts = new_drafts(db, batch, parsed.transactions)
     db.commit()
     db.refresh(batch)
     for draft in drafts:
@@ -206,13 +252,15 @@ def import_money_file(
     if job.status != "awaiting_review":
         raise HTTPException(status_code=409, detail="File extraction must be awaiting review")
     existing_batch = db.scalar(select(MoneyImportBatch).where(MoneyImportBatch.import_job_id == job.id))
+    if existing_batch is not None and existing_batch.status == "awaiting_review":
+        return batch_detail(existing_batch, ordered_drafts(existing_batch))
     if existing_batch is not None:
         raise HTTPException(status_code=409, detail=f"Money batch already exists. Batch ID: {existing_batch.id}")
     stored_file = db.scalar(select(StoredFile).where(StoredFile.id == job.file_id, StoredFile.user_id == current_user.id))
     if stored_file is None:
         raise HTTPException(status_code=404, detail="Source file not found")
     try:
-        parsed = parse_money_file(resolve_storage_path(stored_file.storage_path), stored_file.extension)
+        parsed = parse_money_file(resolve_storage_path(stored_file.storage_path), stored_file.extension, user_today(current_user), payload.default_currency)
     except ValueError as error:
         raise HTTPException(status_code=422, detail=str(error)) from error
 
@@ -222,20 +270,12 @@ def import_money_file(
         default_currency=payload.default_currency, warnings=job.warnings + parsed.warnings,
     )
     db.add(batch)
-    db.flush()
-    seen: set[str] = set()
-    drafts: list[MoneyTransactionDraft] = []
-    for item in parsed.transactions:
-        is_duplicate, duplicate_id, warnings = duplicate_fields(db, current_user.id, item, seen)
-        drafts.append(MoneyTransactionDraft(
-            user_id=current_user.id, batch_id=batch.id,
-            transaction_date=item.transaction_date, description=item.description,
-            amount=item.amount, transaction_type=item.transaction_type,
-            category=item.category, confidence=item.confidence, warnings=warnings,
-            source_location=item.source_location, possible_duplicate=is_duplicate,
-            duplicate_transaction_id=duplicate_id,
-        ))
-    db.add_all(drafts)
+    try:
+        db.flush()
+    except IntegrityError as error:
+        db.rollback()
+        raise HTTPException(status_code=409, detail="This file is already being imported") from error
+    drafts = new_drafts(db, batch, parsed.transactions, lambda item: item.source_location)
     db.commit()
     db.refresh(batch)
     for draft in drafts:
@@ -256,7 +296,7 @@ def list_money_imports(batch_status: str | None = Query(default=None, alias="sta
 @router.get("/imports/{batch_id}", response_model=MoneyBatchDetail)
 def read_money_import(batch_id: int, db: Session = Depends(get_db), current_user: User = Depends(get_current_active_user)):
     batch = owned_batch(batch_id, current_user.id, db, with_drafts=True)
-    return batch_detail(batch, list(batch.drafts))
+    return batch_detail(batch, ordered_drafts(batch))
 
 
 @router.patch("/imports/drafts/{draft_id}", response_model=MoneyDraftResponse)
@@ -264,16 +304,16 @@ def update_draft(draft_id: int, payload: MoneyDraftUpdate, db: Session = Depends
     draft = owned_draft(draft_id, current_user.id, db)
     if draft.batch.status != "awaiting_review":
         raise HTTPException(status_code=409, detail="Only awaiting-review drafts can be changed")
-    for field, value in payload.model_dump(exclude_unset=True).items():
+    changed = {field: value for field, value in payload.model_dump(exclude_unset=True).items() if getattr(draft, field) != value}
+    for field, value in changed.items():
         setattr(draft, field, value)
-    duplicate = find_possible_duplicate(
-        db, current_user.id, draft.transaction_date, draft.amount,
-        draft.transaction_type, draft.description,
-    )
-    draft.possible_duplicate = duplicate is not None
-    draft.duplicate_transaction_id = duplicate.id if duplicate else None
+    if "category" in changed:
+        draft.category_source = "user"
+        remember(db, current_user.id, draft.merchant, draft.description, category=draft.category)
     draft.confidence = Decimal("1.000")
-    draft.warnings = ([f"Possible duplicate of existing transaction ID {duplicate.id}"] if duplicate else [])
+    # The owner has read the other warnings. Duplicates are looked for again, because a change can end or start one.
+    draft.warnings = []
+    mark_duplicates(db, current_user.id, ordered_drafts(draft.batch))
     db.commit()
     db.refresh(draft)
     return draft
@@ -284,14 +324,16 @@ def delete_draft(draft_id: int, db: Session = Depends(get_db), current_user: Use
     draft = owned_draft(draft_id, current_user.id, db)
     if draft.batch.status != "awaiting_review":
         raise HTTPException(status_code=409, detail="Only awaiting-review drafts can be deleted")
-    db.delete(draft)
+    batch = draft.batch
+    batch.drafts.remove(draft)
+    mark_duplicates(db, current_user.id, ordered_drafts(batch))
     db.commit()
     return Response(status_code=204)
 
 
 @router.post("/imports/{batch_id}/approve", response_model=MoneyBatchApprovalResponse)
 def approve_batch(batch_id: int, payload: MoneyBatchApprove, db: Session = Depends(get_db), current_user: User = Depends(get_current_active_user)):
-    batch = owned_batch(batch_id, current_user.id, db, with_drafts=True)
+    batch = owned_batch(batch_id, current_user.id, db, with_drafts=True, lock=True)
     if batch.status != "awaiting_review":
         raise HTTPException(status_code=409, detail="Only awaiting-review batches can be approved")
     if not batch.drafts:
@@ -310,7 +352,8 @@ def approve_batch(batch_id: int, payload: MoneyBatchApprove, db: Session = Depen
         fingerprint=transaction_fingerprint(
             draft.transaction_date, draft.amount, draft.transaction_type, draft.description
         ),
-    ) for draft in batch.drafts]
+        merchant=draft.merchant, category_source=draft.category_source,
+    ) for draft in ordered_drafts(batch)]
     db.add_all(transactions)
     batch.status = "approved"
     batch.approved_at = datetime.now(timezone.utc)
@@ -332,7 +375,7 @@ def approve_batch(batch_id: int, payload: MoneyBatchApprove, db: Session = Depen
 
 @router.post("/imports/{batch_id}/cancel", response_model=MoneyBatchResponse)
 def cancel_batch(batch_id: int, db: Session = Depends(get_db), current_user: User = Depends(get_current_active_user)):
-    batch = owned_batch(batch_id, current_user.id, db, with_drafts=True)
+    batch = owned_batch(batch_id, current_user.id, db, with_drafts=True, lock=True)
     if batch.status != "awaiting_review":
         raise HTTPException(status_code=409, detail="Only awaiting-review batches can be cancelled")
     for draft in list(batch.drafts):
@@ -360,42 +403,21 @@ def money_analytics(
     current_user: User = Depends(get_current_active_user),
 ):
     currency = currency.upper()
-    statement = select(MoneyTransaction).where(
-        MoneyTransaction.user_id == current_user.id,
-        MoneyTransaction.currency == currency,
-    )
-    if date_from:
-        statement = statement.where(MoneyTransaction.transaction_date >= date_from)
-    if date_to:
-        statement = statement.where(MoneyTransaction.transaction_date <= date_to)
-    transactions = list(db.scalars(statement.order_by(MoneyTransaction.transaction_date)).all())
-    income = sum((item.amount for item in transactions if item.transaction_type == "income"), Decimal("0"))
-    expenses = sum((item.amount for item in transactions if item.transaction_type == "expense"), Decimal("0"))
-    categories: dict[str, list[Decimal | int]] = defaultdict(lambda: [Decimal("0"), 0])
-    months: dict[str, list[Decimal]] = defaultdict(lambda: [Decimal("0"), Decimal("0")])
-    for item in transactions:
-        if item.transaction_type == "expense":
-            categories[item.category][0] += item.amount
-            categories[item.category][1] += 1
-            months[item.transaction_date.strftime("%Y-%m")][1] += item.amount
-        else:
-            months[item.transaction_date.strftime("%Y-%m")][0] += item.amount
-    category_breakdown = [
-        {"category": category, "total": values[0], "transaction_count": values[1]}
-        for category, values in sorted(categories.items(), key=lambda pair: pair[1][0], reverse=True)
-    ]
-    monthly_trend = [
-        {"month": month, "income": values[0], "expenses": values[1], "net": values[0] - values[1]}
-        for month, values in sorted(months.items())
-    ]
-    largest = sorted(
-        (item for item in transactions if item.transaction_type == "expense"),
-        key=lambda item: item.amount,
-        reverse=True,
-    )[:5]
+    months = totals_by_month(db, current_user.id, currency, date_from, date_to)
+    whole = add_up(months)
+    largest = db.scalars(select(MoneyTransaction).where(*spending(current_user.id, currency, date_from, date_to)).order_by(
+        MoneyTransaction.amount.desc(), MoneyTransaction.id,
+    ).limit(5)).all()
     return {
         "date_from": date_from, "date_to": date_to, "currency": currency,
-        "income_total": income, "expense_total": expenses, "net_total": income - expenses,
-        "transaction_count": len(transactions), "category_breakdown": category_breakdown,
-        "monthly_trend": monthly_trend, "largest_expenses": largest,
+        "income_total": whole.income, "expense_total": whole.expenses, "net_total": whole.net,
+        "transfers_in": whole.transfers_in, "transfers_out": whole.transfers_out, "transaction_count": whole.count,
+        "category_breakdown": [
+            {"category": category, "total": amount, "transaction_count": whole.category_counts[category]}
+            for category, amount in sorted(whole.categories.items(), key=lambda pair: (-pair[1], pair[0]))
+        ],
+        "monthly_trend": [
+            {"month": month, "income": part.income, "expenses": part.expenses, "net": part.net} for month, part in months.items()
+        ],
+        "largest_expenses": largest,
     }

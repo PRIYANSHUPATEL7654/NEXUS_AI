@@ -1,0 +1,3069 @@
+{
+ "models": {
+  "qwen3-embedding:0.6b": "ac6da0dfba84",
+  "qwen3:4b-instruct": "0edcdef34593"
+ },
+ "ollama": "0.40.22",
+ "documents": {
+  "Pottery studio handbook": {
+   "short": {
+    "status": "succeeded",
+    "error": null,
+    "seconds": 21.6,
+    "points": [
+     {
+      "quote": "Membership costs ₹2,300 a month and includes a shelf",
+      "section": null,
+      "statement": "Membership costs ₹2,300 a month and includes a shelf.",
+      "page_number": 1
+     },
+     {
+      "quote": "Clay is bought at the desk for ₹260 a bag",
+      "section": null,
+      "statement": "Clay is bought at the desk for ₹260 a bag.",
+      "page_number": 1
+     },
+     {
+      "quote": "The studio closes on 24 December 2027 for the winter break and opens again on 3 January 2028",
+      "section": null,
+      "statement": "The studio closes on 24 December 2027 for the winter break and opens again on 3 January 2028.",
+      "page_number": 1
+     },
+     {
+      "quote": "Only trained members load the kilns",
+      "section": null,
+      "statement": "Only trained members load the kilns.",
+      "page_number": 2
+     },
+     {
+      "quote": "Pieces left on the drying racks must be collected by 20 December 2027, because the racks are emptied before the break.",
+      "section": null,
+      "statement": "Pieces left on the drying racks must be collected by 20 December 2027, because the racks are emptied before the break.",
+      "page_number": 1
+     }
+    ],
+    "replies": [
+     {
+      "facts": [
+       {
+        "passage": 1,
+        "statement": "The studio has nine wheels and two kilns."
+       },
+       {
+        "passage": 1,
+        "statement": "Membership costs ₹2,300 a month and includes a shelf."
+       },
+       {
+        "passage": 1,
+        "statement": "Clay is bought at the desk for ₹260 a bag."
+       },
+       {
+        "passage": 1,
+        "statement": "The studio closes on 24 December 2027 for the winter break and opens again on 3 January 2028."
+       },
+       {
+        "passage": 2,
+        "statement": "Only trained members load the kilns. Training is given by Ravi Bhandari on the first Saturday of each month."
+       }
+      ]
+     },
+     {
+      "chosen": [
+       2,
+       3,
+       4,
+       5,
+       7
+      ]
+     }
+    ],
+    "included": [
+     true,
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   "detailed": {
+    "status": "succeeded",
+    "error": null,
+    "seconds": 12.5,
+    "points": [
+     {
+      "quote": "Membership costs ₹2,300 a month and includes a shelf",
+      "section": null,
+      "statement": "Membership costs ₹2,300 a month and includes a shelf.",
+      "page_number": 1
+     },
+     {
+      "quote": "The studio has nine wheels and two kilns",
+      "section": null,
+      "statement": "The studio has nine wheels and two kilns.",
+      "page_number": 1
+     },
+     {
+      "quote": "The studio closes on 24 December 2027 for the winter break and opens again on 3 January 2028",
+      "section": null,
+      "statement": "The studio closes on 24 December 2027 for the winter break and opens again on 3 January 2028.",
+      "page_number": 1
+     },
+     {
+      "quote": "Pieces left on the drying racks must be collected by 20 December 2027, because the racks are emptied before the break",
+      "section": null,
+      "statement": "Pieces left on the drying racks must be collected by 20 December 2027, because the racks are emptied before the break.",
+      "page_number": 1
+     },
+     {
+      "quote": "Only trained members load the kilns",
+      "section": null,
+      "statement": "Only trained members load the kilns.",
+      "page_number": 2
+     },
+     {
+      "quote": "Training is given by Ravi Bhandari on the first Saturday of each month",
+      "section": null,
+      "statement": "Training is given by Ravi Bhandari on the first Saturday of each month.",
+      "page_number": 2
+     }
+    ],
+    "replies": [
+     {
+      "facts": [
+       {
+        "passage": 1,
+        "statement": "Membership costs ₹2,300 a month and includes a shelf."
+       },
+       {
+        "passage": 1,
+        "statement": "The studio has nine wheels and two kilns."
+       },
+       {
+        "passage": 1,
+        "statement": "The studio closes on 24 December 2027 for the winter break and opens again on 3 January 2028."
+       },
+       {
+        "passage": 1,
+        "statement": "Pieces left on the drying racks must be collected by 20 December 2027, because the racks are emptied before the break."
+       },
+       {
+        "passage": 2,
+        "statement": "Only trained members load the kilns. Training is given by Ravi Bhandari on the first Saturday of each month."
+       }
+      ]
+     }
+    ],
+    "included": [
+     true,
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   "details": {
+    "status": "succeeded",
+    "error": null,
+    "seconds": 24.3,
+    "items": [
+     {
+      "kind": "person",
+      "value": "Helena Duarte",
+      "about": "",
+      "quote": "It is run by Helena Duarte.",
+      "due_date": null
+     },
+     {
+      "kind": "person",
+      "value": "Ravi Bhandari",
+      "about": "",
+      "quote": "Training is given by Ravi Bhandari on the first Saturday of each month.",
+      "due_date": null
+     },
+     {
+      "kind": "organisation",
+      "value": "Claybird Pottery Studio",
+      "about": "studio name",
+      "quote": "Claybird Pottery Studio.",
+      "due_date": null
+     },
+     {
+      "kind": "amount",
+      "value": "₹2,300",
+      "about": "membership cost per month",
+      "quote": "Membership costs ₹2,300 a month and includes a shelf.",
+      "due_date": null
+     },
+     {
+      "kind": "amount",
+      "value": "₹260",
+      "about": "cost of clay per bag",
+      "quote": "Clay is bought at the desk for ₹260 a bag.",
+      "due_date": null
+     },
+     {
+      "kind": "amount",
+      "value": "₹35",
+      "about": "firing cost per kilogram",
+      "quote": "A firing costs ₹35 for each kilogram.",
+      "due_date": null
+     },
+     {
+      "kind": "date",
+      "value": "24 December 2027",
+      "about": "",
+      "quote": "The studio closes on 24 December 2027 for the winter break and opens again on 3 January 2028.",
+      "due_date": null
+     },
+     {
+      "kind": "date",
+      "value": "3 January 2028",
+      "about": "",
+      "quote": "The studio closes on 24 December 2027 for the winter break and opens again on 3 January 2028.",
+      "due_date": null
+     },
+     {
+      "kind": "deadline",
+      "value": "20 December 2027",
+      "about": "collection deadline for pieces on drying racks",
+      "quote": "Pieces left on the drying racks must be collected by 20 December 2027, because the racks are emptied before the break.",
+      "due_date": "2027-12-20"
+     },
+     {
+      "kind": "tag",
+      "value": "pottery handbook",
+      "about": "",
+      "quote": null,
+      "due_date": null
+     },
+     {
+      "kind": "tag",
+      "value": "studio rules",
+      "about": "",
+      "quote": null,
+      "due_date": null
+     }
+    ],
+    "missed": [],
+    "replies": [
+     {
+      "details": [
+       {
+        "kind": "person",
+        "passage": 1,
+        "value": "Helena Duarte",
+        "value_purpose": "studio operator"
+       },
+       {
+        "kind": "person",
+        "passage": 2,
+        "value": "Ravi Bhandari",
+        "value_purpose": "kiln training instructor"
+       },
+       {
+        "kind": "organisation",
+        "passage": 1,
+        "value": "Claybird Pottery Studio",
+        "value_purpose": "studio name"
+       },
+       {
+        "kind": "amount",
+        "passage": 1,
+        "value": "₹2,300",
+        "value_purpose": "membership cost per month"
+       },
+       {
+        "kind": "amount",
+        "passage": 1,
+        "value": "₹260",
+        "value_purpose": "cost of clay per bag"
+       },
+       {
+        "kind": "amount",
+        "passage": 2,
+        "value": "₹35",
+        "value_purpose": "firing cost per kilogram"
+       },
+       {
+        "kind": "date",
+        "passage": 1,
+        "value": "24 December 2027",
+        "value_purpose": "studio closure date"
+       },
+       {
+        "kind": "date",
+        "passage": 1,
+        "value": "3 January 2028",
+        "value_purpose": "studio reopening date"
+       },
+       {
+        "kind": "deadline",
+        "passage": 1,
+        "value": "20 December 2027",
+        "value_purpose": "collection deadline for pieces on drying racks"
+       }
+      ]
+     },
+     {
+      "labels": [
+       "pottery handbook",
+       "studio rules"
+      ]
+     }
+    ]
+   }
+  },
+  "Car service report": {
+   "short": {
+    "status": "succeeded",
+    "error": null,
+    "seconds": 17.8,
+    "points": [
+     {
+      "quote": "Parts cost ₹5,840 and labour cost ₹2,900",
+      "section": null,
+      "statement": "Parts cost ₹5,840 and labour cost ₹2,900.",
+      "page_number": 1
+     },
+     {
+      "quote": "The bill of ₹8,740 was paid by card",
+      "section": null,
+      "statement": "The bill of ₹8,740 was paid by card.",
+      "page_number": 1
+     },
+     {
+      "quote": "Found during the check: the rear tyres are worn and should be replaced within 2,000 kilometres",
+      "section": null,
+      "statement": "The rear tyres are worn and should be replaced within 2,000 kilometres.",
+      "page_number": 1
+     },
+     {
+      "quote": "The next service is due by 8 August 2027 or at 71,000 kilometres, whichever comes first",
+      "section": null,
+      "statement": "The next service is due by 8 August 2027 or at 71,000 kilometres, whichever comes first.",
+      "page_number": 2
+     },
+     {
+      "quote": "A complaint about this service must reach the workshop before 8 March 2027.",
+      "section": null,
+      "statement": "A complaint about this service must reach the workshop before 8 March 2027.",
+      "page_number": 2
+     }
+    ],
+    "replies": [
+     {
+      "facts": [
+       {
+        "passage": 1,
+        "statement": "The car came in on 8 February 2027 with 61,300 kilometres on the clock."
+       },
+       {
+        "passage": 1,
+        "statement": "Parts cost ₹5,840 and labour cost ₹2,900. The bill of ₹8,740 was paid by card."
+       },
+       {
+        "passage": 1,
+        "statement": "The rear tyres are worn and should be replaced within 2,000 kilometres."
+       },
+       {
+        "passage": 1,
+        "statement": "The old insurance ended on 31 January 2027, and the owner showed the new policy from Anchor General."
+       },
+       {
+        "passage": 2,
+        "statement": "The next service is due by 8 August 2027 or at 71,000 kilometres, whichever comes first."
+       }
+      ]
+     },
+     {
+      "chosen": [
+       2,
+       3,
+       4,
+       5,
+       7
+      ]
+     }
+    ],
+    "included": [
+     false,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "detailed": {
+    "status": "succeeded",
+    "error": null,
+    "seconds": 12.5,
+    "points": [
+     {
+      "quote": "The car came in on 8 February 2027 with 61,300 kilometres on the clock",
+      "section": null,
+      "statement": "The car came in on 8 February 2027 with 61,300 kilometres on the clock.",
+      "page_number": 1
+     },
+     {
+      "quote": "Parts cost ₹5,840 and labour cost ₹2,900",
+      "section": null,
+      "statement": "Parts cost ₹5,840 and labour cost ₹2,900.",
+      "page_number": 1
+     },
+     {
+      "quote": "The bill of ₹8,740 was paid by card",
+      "section": null,
+      "statement": "The bill of ₹8,740 was paid by card.",
+      "page_number": 1
+     },
+     {
+      "quote": "Found during the check: the rear tyres are worn and should be replaced within 2,000 kilometres",
+      "section": null,
+      "statement": "The rear tyres are worn and should be replaced within 2,000 kilometres.",
+      "page_number": 1
+     },
+     {
+      "quote": "The next service is due by 8 August 2027 or at 71,000 kilometres, whichever comes first",
+      "section": null,
+      "statement": "The next service is due by 8 August 2027 or at 71,000 kilometres, whichever comes first.",
+      "page_number": 2
+     },
+     {
+      "quote": "A complaint about this service must reach the workshop before 8 March 2027.",
+      "section": null,
+      "statement": "A complaint about this service must reach the workshop before 8 March 2027.",
+      "page_number": 2
+     }
+    ],
+    "replies": [
+     {
+      "facts": [
+       {
+        "passage": 1,
+        "statement": "The car came in on 8 February 2027 with 61,300 kilometres on the clock."
+       },
+       {
+        "passage": 1,
+        "statement": "Parts cost ₹5,840 and labour cost ₹2,900."
+       },
+       {
+        "passage": 1,
+        "statement": "The bill of ₹8,740 was paid by card."
+       },
+       {
+        "passage": 1,
+        "statement": "The rear tyres are worn and should be replaced within 2,000 kilometres."
+       },
+       {
+        "passage": 2,
+        "statement": "The next service is due by 8 August 2027 or at 71,000 kilometres, whichever comes first."
+       }
+      ]
+     }
+    ],
+    "included": [
+     false,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "details": {
+    "status": "succeeded",
+    "error": null,
+    "seconds": 28.1,
+    "items": [
+     {
+      "kind": "person",
+      "value": "Yusuf Rahmani",
+      "about": "owner of the car",
+      "quote": "Owner: Yusuf Rahmani.",
+      "due_date": null
+     },
+     {
+      "kind": "person",
+      "value": "Tenzin Dorje",
+      "about": "mechanic",
+      "quote": "The mechanic was Tenzin Dorje.",
+      "due_date": null
+     },
+     {
+      "kind": "organisation",
+      "value": "Redwood Motors",
+      "about": "",
+      "quote": "Redwood Motors.",
+      "due_date": null
+     },
+     {
+      "kind": "organisation",
+      "value": "Anchor General",
+      "about": "insurance provider",
+      "quote": "The old insurance ended on 31 January 2027, and the owner showed the new policy from Anchor General.",
+      "due_date": null
+     },
+     {
+      "kind": "amount",
+      "value": "₹5,840",
+      "about": "parts cost",
+      "quote": "Parts cost ₹5,840 and labour cost ₹2,900.",
+      "due_date": null
+     },
+     {
+      "kind": "amount",
+      "value": "₹2,900",
+      "about": "labour cost",
+      "quote": "Parts cost ₹5,840 and labour cost ₹2,900.",
+      "due_date": null
+     },
+     {
+      "kind": "amount",
+      "value": "₹8,740",
+      "about": "total bill",
+      "quote": "The bill of ₹8,740 was paid by card.",
+      "due_date": null
+     },
+     {
+      "kind": "date",
+      "value": "8 February 2027",
+      "about": "car came in",
+      "quote": "The car came in on 8 February 2027 with 61,300 kilometres on the clock.",
+      "due_date": null
+     },
+     {
+      "kind": "date",
+      "value": "31 January 2027",
+      "about": "end of old insurance",
+      "quote": "The old insurance ended on 31 January 2027, and the owner showed the new policy from Anchor General.",
+      "due_date": null
+     },
+     {
+      "kind": "deadline",
+      "value": "8 March 2027",
+      "about": "complaint must reach workshop",
+      "quote": "A complaint about this service must reach the workshop before 8 March 2027.",
+      "due_date": "2027-03-08"
+     },
+     {
+      "kind": "deadline",
+      "value": "8 August 2027",
+      "about": "next service due date",
+      "quote": "The next service is due by 8 August 2027 or at 71,000 kilometres, whichever comes first.",
+      "due_date": "2027-08-08"
+     },
+     {
+      "kind": "tag",
+      "value": "service report",
+      "about": "",
+      "quote": null,
+      "due_date": null
+     },
+     {
+      "kind": "tag",
+      "value": "car maintenance",
+      "about": "",
+      "quote": null,
+      "due_date": null
+     }
+    ],
+    "missed": [],
+    "replies": [
+     {
+      "details": [
+       {
+        "kind": "person",
+        "passage": 1,
+        "value": "Yusuf Rahmani",
+        "value_purpose": "owner of the car"
+       },
+       {
+        "kind": "person",
+        "passage": 2,
+        "value": "Tenzin Dorje",
+        "value_purpose": "mechanic"
+       },
+       {
+        "kind": "organisation",
+        "passage": 1,
+        "value": "Redwood Motors",
+        "value_purpose": "service provider"
+       },
+       {
+        "kind": "organisation",
+        "passage": 1,
+        "value": "Anchor General",
+        "value_purpose": "insurance provider"
+       },
+       {
+        "kind": "amount",
+        "passage": 1,
+        "value": "₹5,840",
+        "value_purpose": "parts cost"
+       },
+       {
+        "kind": "amount",
+        "passage": 1,
+        "value": "₹2,900",
+        "value_purpose": "labour cost"
+       },
+       {
+        "kind": "amount",
+        "passage": 1,
+        "value": "₹8,740",
+        "value_purpose": "total bill"
+       },
+       {
+        "kind": "date",
+        "passage": 1,
+        "value": "8 February 2027",
+        "value_purpose": "car came in"
+       },
+       {
+        "kind": "date",
+        "passage": 1,
+        "value": "31 January 2027",
+        "value_purpose": "end of old insurance"
+       },
+       {
+        "kind": "deadline",
+        "passage": 2,
+        "value": "8 March 2027",
+        "value_purpose": "complaint must reach workshop"
+       },
+       {
+        "kind": "date",
+        "passage": 2,
+        "value": "8 August 2027",
+        "value_purpose": "next service due date"
+       }
+      ]
+     },
+     {
+      "labels": [
+       "service report",
+       "car maintenance"
+      ]
+     }
+    ]
+   }
+  },
+  "Tenancy inventory": {
+   "short": {
+    "status": "succeeded",
+    "error": null,
+    "seconds": 15.9,
+    "points": [
+     {
+      "quote": "The gas stove was tested by Safeflame Services on 12 May 2027",
+      "section": null,
+      "statement": "The gas stove was tested by Safeflame Services on 12 May 2027.",
+      "page_number": 2
+     },
+     {
+      "quote": "The meter showed 4,418 units on the day of the visit",
+      "section": null,
+      "statement": "The meter showed 4,418 units on the day of the visit.",
+      "page_number": 2
+     },
+     {
+      "quote": "The deposit is ₹54,000",
+      "section": null,
+      "statement": "The deposit is ₹54,000.",
+      "page_number": 2
+     },
+     {
+      "quote": "Damage beyond normal wear is taken from it",
+      "section": null,
+      "statement": "Damage beyond normal wear is taken from it.",
+      "page_number": 2
+     },
+     {
+      "quote": "The tenant may add missing damage to this list in writing until 13 June 2027.",
+      "section": null,
+      "statement": "The tenant may add missing damage to this list in writing until 13 June 2027.",
+      "page_number": 2
+     }
+    ],
+    "replies": [
+     {
+      "facts": [
+       {
+        "passage": 1,
+        "statement": "The walls were painted in April 2027."
+       },
+       {
+        "passage": 1,
+        "statement": "The tenant has two sets of keys. A lost key costs ₹650."
+       },
+       {
+        "passage": 2,
+        "statement": "The gas stove was tested by Safeflame Services on 12 May 2027."
+       },
+       {
+        "passage": 2,
+        "statement": "The meter showed 4,418 units on the day of the visit."
+       },
+       {
+        "passage": 2,
+        "statement": "The deposit is ₹54,000. Damage beyond normal wear is taken from it."
+       }
+      ]
+     },
+     {
+      "chosen": [
+       4,
+       5,
+       6,
+       7,
+       8
+      ]
+     }
+    ],
+    "included": [
+     false,
+     true,
+     true,
+     false,
+     false
+    ]
+   },
+   "detailed": {
+    "status": "succeeded",
+    "error": null,
+    "seconds": 11.0,
+    "points": [
+     {
+      "quote": "The walls were painted in April 2027",
+      "section": null,
+      "statement": "The walls were painted in April 2027.",
+      "page_number": 1
+     },
+     {
+      "quote": "A lost key costs ₹650",
+      "section": null,
+      "statement": "A lost key costs ₹650.",
+      "page_number": 1
+     },
+     {
+      "quote": "The gas stove was tested by Safeflame Services on 12 May 2027",
+      "section": null,
+      "statement": "The gas stove was tested by Safeflame Services on 12 May 2027.",
+      "page_number": 2
+     },
+     {
+      "quote": "The meter showed 4,418 units on the day of the visit",
+      "section": null,
+      "statement": "The meter showed 4,418 units on the day of the visit.",
+      "page_number": 2
+     },
+     {
+      "quote": "The deposit is ₹54,000",
+      "section": null,
+      "statement": "The deposit is ₹54,000.",
+      "page_number": 2
+     },
+     {
+      "quote": "The tenant may add missing damage to this list in writing until 13 June 2027.",
+      "section": null,
+      "statement": "The tenant may add missing damage to this list in writing until 13 June 2027.",
+      "page_number": 2
+     }
+    ],
+    "replies": [
+     {
+      "facts": [
+       {
+        "passage": 1,
+        "statement": "The walls were painted in April 2027."
+       },
+       {
+        "passage": 1,
+        "statement": "A lost key costs ₹650."
+       },
+       {
+        "passage": 2,
+        "statement": "The gas stove was tested by Safeflame Services on 12 May 2027."
+       },
+       {
+        "passage": 2,
+        "statement": "The meter showed 4,418 units on the day of the visit."
+       },
+       {
+        "passage": 2,
+        "statement": "The deposit is ₹54,000."
+       }
+      ]
+     }
+    ],
+    "included": [
+     false,
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   "details": {
+    "status": "succeeded",
+    "error": null,
+    "seconds": 27.1,
+    "items": [
+     {
+      "kind": "person",
+      "value": "Corinne Baptiste",
+      "about": "inventory maker",
+      "quote": "Inventory of the furnished flat at 14 Mill Lane, made on 30 May 2027 by Corinne Baptiste of Pillar Lettings with the tenant, Arjun Sethi.",
+      "due_date": null
+     },
+     {
+      "kind": "person",
+      "value": "Arjun Sethi",
+      "about": "tenant",
+      "quote": "Inventory of the furnished flat at 14 Mill Lane, made on 30 May 2027 by Corinne Baptiste of Pillar Lettings with the tenant, Arjun Sethi.",
+      "due_date": null
+     },
+     {
+      "kind": "organisation",
+      "value": "Safeflame Services",
+      "about": "gas stove tester",
+      "quote": "The gas stove was tested by Safeflame Services on 12 May 2027.",
+      "due_date": null
+     },
+     {
+      "kind": "amount",
+      "value": "₹650",
+      "about": "cost of a lost key",
+      "quote": "A lost key costs ₹650.",
+      "due_date": null
+     },
+     {
+      "kind": "amount",
+      "value": "₹54,000",
+      "about": "deposit",
+      "quote": "The deposit is ₹54,000.",
+      "due_date": null
+     },
+     {
+      "kind": "date",
+      "value": "30 May 2027",
+      "about": "inventory made",
+      "quote": "Inventory of the furnished flat at 14 Mill Lane, made on 30 May 2027 by Corinne Baptiste of Pillar Lettings with the tenant, Arjun Sethi.",
+      "due_date": null
+     },
+     {
+      "kind": "date",
+      "value": "12 May 2027",
+      "about": "gas stove tested",
+      "quote": "The gas stove was tested by Safeflame Services on 12 May 2027.",
+      "due_date": null
+     },
+     {
+      "kind": "date",
+      "value": "4,418",
+      "about": "",
+      "quote": "The meter showed 4,418 units on the day of the visit.",
+      "due_date": null
+     },
+     {
+      "kind": "deadline",
+      "value": "13 June 2027",
+      "about": "tenant may add missing damage until this date",
+      "quote": "The tenant may add missing damage to this list in writing until 13 June 2027.",
+      "due_date": "2027-06-13"
+     },
+     {
+      "kind": "date",
+      "value": "31 May 2028",
+      "about": "tenancy ends",
+      "quote": "The tenancy ends on 31 May 2028.",
+      "due_date": null
+     },
+     {
+      "kind": "date",
+      "value": "April 2027",
+      "about": "",
+      "quote": "The walls were painted in April 2027.",
+      "due_date": null
+     },
+     {
+      "kind": "tag",
+      "value": "tenancy inventory",
+      "about": "",
+      "quote": null,
+      "due_date": null
+     },
+     {
+      "kind": "tag",
+      "value": "furnished flat",
+      "about": "",
+      "quote": null,
+      "due_date": null
+     }
+    ],
+    "missed": [
+     [
+      "organisation",
+      "Pillar Lettings"
+     ]
+    ],
+    "replies": [
+     {
+      "details": [
+       {
+        "kind": "person",
+        "passage": 1,
+        "value": "Corinne Baptiste",
+        "value_purpose": "inventory maker"
+       },
+       {
+        "kind": "person",
+        "passage": 1,
+        "value": "Arjun Sethi",
+        "value_purpose": "tenant"
+       },
+       {
+        "kind": "organisation",
+        "passage": 2,
+        "value": "Safeflame Services",
+        "value_purpose": "gas stove tester"
+       },
+       {
+        "kind": "amount",
+        "passage": 1,
+        "value": "₹650",
+        "value_purpose": "cost of a lost key"
+       },
+       {
+        "kind": "amount",
+        "passage": 2,
+        "value": "₹54,000",
+        "value_purpose": "deposit"
+       },
+       {
+        "kind": "date",
+        "passage": 1,
+        "value": "30 May 2027",
+        "value_purpose": "inventory made"
+       },
+       {
+        "kind": "date",
+        "passage": 2,
+        "value": "12 May 2027",
+        "value_purpose": "gas stove tested"
+       },
+       {
+        "kind": "date",
+        "passage": 2,
+        "value": "4,418",
+        "value_purpose": "gas meter reading on 12 May 2027"
+       },
+       {
+        "kind": "deadline",
+        "passage": 2,
+        "value": "13 June 2027",
+        "value_purpose": "tenant may add missing damage until this date"
+       },
+       {
+        "kind": "date",
+        "passage": 2,
+        "value": "31 May 2028",
+        "value_purpose": "tenancy ends"
+       }
+      ]
+     },
+     {
+      "labels": [
+       "Tenancy Inventory",
+       "Furnished Flat"
+      ]
+     }
+    ]
+   }
+  },
+  "Report on the school kitchen": {
+   "short": {
+    "status": "succeeded",
+    "error": null,
+    "seconds": 18.5,
+    "points": [
+     {
+      "quote": "Hot food was kept above 63 degrees",
+      "section": null,
+      "statement": "Hot food was kept above 63 degrees.",
+      "page_number": 1
+     },
+     {
+      "quote": "Raw chicken was stored on the shelf above salad. This is dangerous because juice can drip on food that is not cooked again",
+      "section": null,
+      "statement": "Raw chicken was stored on the shelf above salad. This is dangerous because juice can drip on food that is not cooked again.",
+      "page_number": 2
+     },
+     {
+      "quote": "The seal has to be repaired by 6 October 2027",
+      "section": null,
+      "statement": "The seal has to be repaired by 6 October 2027.",
+      "page_number": 2
+     },
+     {
+      "quote": "The two members of staff must complete their training no later than 30 November 2027.",
+      "section": null,
+      "statement": "The two members of staff must complete their training no later than 30 November 2027.",
+      "page_number": 2
+     },
+     {
+      "quote": "The board can object to this report in writing until 20 October 2027.",
+      "section": null,
+      "statement": "The board can object to this report in writing until 20 October 2027.",
+      "page_number": 3
+     }
+    ],
+    "replies": [
+     {
+      "facts": [
+       {
+        "passage": 1,
+        "statement": "The kitchen cooks 480 meals a day and has a staff of seven."
+       },
+       {
+        "passage": 1,
+        "statement": "The floors and work tables were clean. Hot food was kept above 63 degrees. Staff washed their hands between tasks. The records of the fridge temperature were complete for the last six months. The cook, Dominic Achterberg, answered all questions openly."
+       },
+       {
+        "passage": 2,
+        "statement": "Raw chicken was stored on the shelf above salad. This is dangerous because juice can drip on food that is not cooked again."
+       },
+       {
+        "passage": 2,
+        "statement": "The seal has to be repaired by 6 October 2027."
+       },
+       {
+        "passage": 3,
+        "statement": "The kitchen gets the grade good, one step below very good."
+       }
+      ]
+     },
+     {
+      "chosen": [
+       7,
+       3,
+       4,
+       5,
+       10
+      ]
+     }
+    ],
+    "included": [
+     true,
+     true,
+     true,
+     false,
+     true
+    ]
+   },
+   "detailed": {
+    "status": "succeeded",
+    "error": null,
+    "seconds": 14.7,
+    "points": [
+     {
+      "quote": "The kitchen cooks 480 meals a day and has a staff of seven",
+      "section": null,
+      "statement": "The kitchen cooks 480 meals a day and has a staff of seven.",
+      "page_number": 1
+     },
+     {
+      "quote": "The floors and work tables were clean",
+      "section": null,
+      "statement": "The floors and work tables were clean.",
+      "page_number": 1
+     },
+     {
+      "quote": "Hot food was kept above 63 degrees",
+      "section": null,
+      "statement": "Hot food was kept above 63 degrees.",
+      "page_number": 1
+     },
+     {
+      "quote": "Staff washed their hands between tasks",
+      "section": null,
+      "statement": "Staff washed their hands between tasks.",
+      "page_number": 1
+     },
+     {
+      "quote": "The records of the fridge temperature were complete for the last six months",
+      "section": null,
+      "statement": "The records of the fridge temperature were complete for the last six months.",
+      "page_number": 1
+     },
+     {
+      "quote": "The cook, Dominic Achterberg, answered all questions openly",
+      "section": null,
+      "statement": "The cook, Dominic Achterberg, answered all questions openly.",
+      "page_number": 1
+     },
+     {
+      "quote": "Raw chicken was stored on the shelf above salad. This is dangerous because juice can drip on food that is not cooked again",
+      "section": null,
+      "statement": "Raw chicken was stored on the shelf above salad. This is dangerous because juice can drip on food that is not cooked again.",
+      "page_number": 2
+     },
+     {
+      "quote": "The seal has to be repaired by 6 October 2027",
+      "section": null,
+      "statement": "The seal has to be repaired by 6 October 2027.",
+      "page_number": 2
+     },
+     {
+      "quote": "The two members of staff must complete their training no later than 30 November 2027",
+      "section": null,
+      "statement": "The two members of staff must complete their training no later than 30 November 2027.",
+      "page_number": 2
+     },
+     {
+      "quote": "The board can object to this report in writing until 20 October 2027.",
+      "section": null,
+      "statement": "The board can object to this report in writing until 20 October 2027.",
+      "page_number": 3
+     }
+    ],
+    "replies": [
+     {
+      "facts": [
+       {
+        "passage": 1,
+        "statement": "The kitchen cooks 480 meals a day and has a staff of seven."
+       },
+       {
+        "passage": 1,
+        "statement": "The floors and work tables were clean. Hot food was kept above 63 degrees. Staff washed their hands between tasks. The records of the fridge temperature were complete for the last six months. The cook, Dominic Achterberg, answered all questions openly."
+       },
+       {
+        "passage": 2,
+        "statement": "Raw chicken was stored on the shelf above salad. This is dangerous because juice can drip on food that is not cooked again."
+       },
+       {
+        "passage": 2,
+        "statement": "The seal has to be repaired by 6 October 2027."
+       },
+       {
+        "passage": 2,
+        "statement": "The two members of staff must complete their training no later than 30 November 2027."
+       }
+      ]
+     }
+    ],
+    "included": [
+     true,
+     true,
+     true,
+     false,
+     true
+    ]
+   },
+   "details": {
+    "status": "succeeded",
+    "error": null,
+    "seconds": 30.1,
+    "items": [
+     {
+      "kind": "person",
+      "value": "Beatrix Solberg",
+      "about": "Inspector",
+      "quote": "Report on the kitchen of Fernhill School, written by the inspector Beatrix Solberg for the school board.",
+      "due_date": null
+     },
+     {
+      "kind": "person",
+      "value": "Dominic Achterberg",
+      "about": "Cook",
+      "quote": "The cook, Dominic Achterberg, answered all questions openly.",
+      "due_date": null
+     },
+     {
+      "kind": "organisation",
+      "value": "Fernhill School",
+      "about": "",
+      "quote": "Report on the kitchen of Fernhill School, written by the inspector Beatrix Solberg for the school board.",
+      "due_date": null
+     },
+     {
+      "kind": "organisation",
+      "value": "school board",
+      "about": "",
+      "quote": "Report on the kitchen of Fernhill School, written by the inspector Beatrix Solberg for the school board.",
+      "due_date": null
+     },
+     {
+      "kind": "amount",
+      "value": "₹3,20,000",
+      "about": "Cost of new ovens",
+      "quote": "The school spent ₹3,20,000 on new ovens since then.",
+      "due_date": null
+     },
+     {
+      "kind": "date",
+      "value": "22 September 2027",
+      "about": "Visit date",
+      "quote": "The visit took place on 22 September 2027 and lasted three hours.",
+      "due_date": null
+     },
+     {
+      "kind": "date",
+      "value": "14 March 2025",
+      "about": "Last inspection date",
+      "quote": "The last inspection was on 14 March 2025 and gave the grade fair.",
+      "due_date": null
+     },
+     {
+      "kind": "date",
+      "value": "spring of 2028",
+      "about": "",
+      "quote": "A new visit follows in the spring of 2028.",
+      "due_date": null
+     },
+     {
+      "kind": "deadline",
+      "value": "6 October 2027",
+      "about": "Seal repair deadline",
+      "quote": "The seal has to be repaired by 6 October 2027.",
+      "due_date": "2027-10-06"
+     },
+     {
+      "kind": "deadline",
+      "value": "30 November 2027",
+      "about": "Staff training deadline",
+      "quote": "The two members of staff must complete their training no later than 30 November 2027.",
+      "due_date": "2027-11-30"
+     },
+     {
+      "kind": "deadline",
+      "value": "20 October 2027",
+      "about": "Board objection deadline",
+      "quote": "The board can object to this report in writing until 20 October 2027.",
+      "due_date": "2027-10-20"
+     },
+     {
+      "kind": "tag",
+      "value": "inspection report",
+      "about": "",
+      "quote": null,
+      "due_date": null
+     },
+     {
+      "kind": "tag",
+      "value": "school kitchen",
+      "about": "",
+      "quote": null,
+      "due_date": null
+     }
+    ],
+    "missed": [],
+    "replies": [
+     {
+      "details": [
+       {
+        "kind": "person",
+        "passage": 1,
+        "value": "Beatrix Solberg",
+        "value_purpose": "Inspector"
+       },
+       {
+        "kind": "person",
+        "passage": 1,
+        "value": "Dominic Achterberg",
+        "value_purpose": "Cook"
+       },
+       {
+        "kind": "organisation",
+        "passage": 1,
+        "value": "Fernhill School",
+        "value_purpose": "School"
+       },
+       {
+        "kind": "organisation",
+        "passage": 2,
+        "value": "school board",
+        "value_purpose": "Board"
+       },
+       {
+        "kind": "amount",
+        "passage": 3,
+        "value": "₹3,20,000",
+        "value_purpose": "Cost of new ovens"
+       },
+       {
+        "kind": "date",
+        "passage": 1,
+        "value": "22 September 2027",
+        "value_purpose": "Visit date"
+       },
+       {
+        "kind": "date",
+        "passage": 3,
+        "value": "14 March 2025",
+        "value_purpose": "Last inspection date"
+       },
+       {
+        "kind": "date",
+        "passage": 3,
+        "value": "spring of 2028",
+        "value_purpose": "Next visit date"
+       },
+       {
+        "kind": "deadline",
+        "passage": 2,
+        "value": "6 October 2027",
+        "value_purpose": "Seal repair deadline"
+       },
+       {
+        "kind": "deadline",
+        "passage": 2,
+        "value": "30 November 2027",
+        "value_purpose": "Staff training deadline"
+       },
+       {
+        "kind": "deadline",
+        "passage": 3,
+        "value": "20 October 2027",
+        "value_purpose": "Board objection deadline"
+       }
+      ]
+     },
+     {
+      "labels": [
+       "inspection report",
+       "school kitchen"
+      ]
+     }
+    ]
+   }
+  },
+  "Volcano notes": {
+   "short": {
+    "status": "succeeded",
+    "error": null,
+    "seconds": 17.0,
+    "points": [
+     {
+      "quote": "A volcano is an opening in the crust of the Earth through which melted rock, ash and gas escape",
+      "section": null,
+      "statement": "A volcano is an opening in the crust of the Earth through which melted rock, ash and gas escape.",
+      "page_number": 1
+     },
+     {
+      "quote": "Melted rock below the ground is called magma",
+      "section": null,
+      "statement": "Melted rock below the ground is called magma.",
+      "page_number": 1
+     },
+     {
+      "quote": "When it reaches the surface it is called lava",
+      "section": null,
+      "statement": "When it reaches the surface it is called lava.",
+      "page_number": 1
+     },
+     {
+      "quote": "Most volcanoes lie where two plates of the crust meet, and many of them form a ring around the Pacific Ocean",
+      "section": null,
+      "statement": "Most volcanoes lie where two plates of the crust meet, and many of them form a ring around the Pacific Ocean.",
+      "page_number": 1
+     },
+     {
+      "quote": "Mount Vesuvius buried the town of Pompeii in the year 79",
+      "section": null,
+      "statement": "Mount Vesuvius buried the town of Pompeii in the year 79.",
+      "page_number": 2
+     }
+    ],
+    "replies": [
+     {
+      "facts": [
+       {
+        "passage": 1,
+        "statement": "A volcano is an opening in the crust of the Earth through which melted rock, ash and gas escape."
+       },
+       {
+        "passage": 1,
+        "statement": "Melted rock below the ground is called magma. When it reaches the surface it is called lava."
+       },
+       {
+        "passage": 1,
+        "statement": "Most volcanoes lie where two plates of the crust meet, and many of them form a ring around the Pacific Ocean."
+       },
+       {
+        "passage": 2,
+        "statement": "Mount Vesuvius buried the town of Pompeii in the year 79."
+       },
+       {
+        "passage": 2,
+        "statement": "Mount Tambora erupted in 1815, and its ash cooled the whole world so much that the next year was called the year without a summer."
+       }
+      ]
+     },
+     {
+      "chosen": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ]
+     }
+    ],
+    "included": [
+     true,
+     true,
+     false,
+     false,
+     true
+    ]
+   },
+   "detailed": {
+    "status": "succeeded",
+    "error": null,
+    "seconds": 12.3,
+    "points": [
+     {
+      "quote": "A volcano is an opening in the crust of the Earth through which melted rock, ash and gas escape",
+      "section": null,
+      "statement": "A volcano is an opening in the crust of the Earth through which melted rock, ash and gas escape.",
+      "page_number": 1
+     },
+     {
+      "quote": "Melted rock below the ground is called magma",
+      "section": null,
+      "statement": "Melted rock below the ground is called magma.",
+      "page_number": 1
+     },
+     {
+      "quote": "When it reaches the surface it is called lava",
+      "section": null,
+      "statement": "When it reaches the surface it is called lava.",
+      "page_number": 1
+     },
+     {
+      "quote": "Most volcanoes lie where two plates of the crust meet, and many of them form a ring around the Pacific Ocean",
+      "section": null,
+      "statement": "Most volcanoes lie where two plates of the crust meet, and many of them form a ring around the Pacific Ocean.",
+      "page_number": 1
+     },
+     {
+      "quote": "Shield volcanoes are wide and flat because their lava is thin and flows far",
+      "section": null,
+      "statement": "Shield volcanoes are wide and flat because their lava is thin and flows far.",
+      "page_number": 1
+     },
+     {
+      "quote": "Mount Vesuvius buried the town of Pompeii in the year 79",
+      "section": null,
+      "statement": "Mount Vesuvius buried the town of Pompeii in the year 79.",
+      "page_number": 2
+     }
+    ],
+    "replies": [
+     {
+      "facts": [
+       {
+        "passage": 1,
+        "statement": "A volcano is an opening in the crust of the Earth through which melted rock, ash and gas escape."
+       },
+       {
+        "passage": 1,
+        "statement": "Melted rock below the ground is called magma. When it reaches the surface it is called lava."
+       },
+       {
+        "passage": 1,
+        "statement": "Most volcanoes lie where two plates of the crust meet, and many of them form a ring around the Pacific Ocean."
+       },
+       {
+        "passage": 1,
+        "statement": "Shield volcanoes are wide and flat because their lava is thin and flows far."
+       },
+       {
+        "passage": 2,
+        "statement": "Mount Vesuvius buried the town of Pompeii in the year 79."
+       }
+      ]
+     }
+    ],
+    "included": [
+     true,
+     true,
+     true,
+     false,
+     true
+    ]
+   },
+   "details": {
+    "status": "succeeded",
+    "error": null,
+    "seconds": 15.0,
+    "items": [
+     {
+      "kind": "date",
+      "value": "79",
+      "about": "The year when Mount Vesuvius buried the town of Pompeii.",
+      "quote": "Mount Vesuvius buried the town of Pompeii in the year 79.",
+      "due_date": null
+     },
+     {
+      "kind": "date",
+      "value": "1815",
+      "about": "The year when Mount Tambora erupted, causing the next year to be called the year without a summer.",
+      "quote": "Mount Tambora erupted in 1815, and its ash cooled the whole world so much that the next year was called the year without a summer.",
+      "due_date": null
+     },
+     {
+      "kind": "tag",
+      "value": "volcano notes",
+      "about": "",
+      "quote": null,
+      "due_date": null
+     }
+    ],
+    "missed": [],
+    "replies": [
+     {
+      "details": [
+       {
+        "kind": "date",
+        "passage": 2,
+        "value": "79",
+        "value_purpose": "The year when Mount Vesuvius buried the town of Pompeii."
+       },
+       {
+        "kind": "date",
+        "passage": 2,
+        "value": "1815",
+        "value_purpose": "The year when Mount Tambora erupted, causing the next year to be called the year without a summer."
+       },
+       {
+        "kind": "amount",
+        "passage": 2,
+        "value": "the next year",
+        "value_purpose": "The year after 1815, referred to as the year without a summer."
+       }
+      ]
+     },
+     {
+      "labels": [
+       "volcano notes",
+       "geological events"
+      ]
+     }
+    ]
+   }
+  },
+  "छात्रावास के नियम": {
+   "short": {
+    "status": "succeeded",
+    "error": null,
+    "seconds": 23.7,
+    "points": [
+     {
+      "quote": "वार्डन का नाम सुधा रावत है।",
+      "section": null,
+      "statement": "वार्डन का नाम सुधा रावत है।",
+      "page_number": 1
+     },
+     {
+      "quote": "एक कमरे का किराया ₹5,600 प्रति माह है और भोजन का शुल्क ₹3,100 प्रति माह है।",
+      "section": null,
+      "statement": "एक कमरे का किराया ₹5,600 प्रति माह है और भोजन का शुल्क ₹3,100 प्रति माह है।",
+      "page_number": 1
+     },
+     {
+      "quote": "छात्रावास 15 जून 2027 को खुलेगा।",
+      "section": null,
+      "statement": "छात्रावास 15 जून 2027 को खुलेगा।",
+      "page_number": 1
+     },
+     {
+      "quote": "कमरा छोड़ने से पहले चाबी वार्डन को लौटानी होगी।",
+      "section": null,
+      "statement": "कमरा छोड़ने से पहले चाबी वार्डन को लौटानी होगी।",
+      "page_number": 2
+     },
+     {
+      "quote": "कमरे के लिए आवेदन 25 मई 2027 तक देना है।",
+      "section": null,
+      "statement": "कमरे के लिए आवेदन 25 मई 2027 तक देना है।",
+      "page_number": 1
+     }
+    ],
+    "replies": [
+     {
+      "facts": [
+       {
+        "passage": 1,
+        "statement": "छात्रावास में 84 कमरे हैं।"
+       },
+       {
+        "passage": 1,
+        "statement": "वार्डन का नाम सुधा रावत है।"
+       },
+       {
+        "passage": 1,
+        "statement": "एक कमरे का किराया ₹5,600 प्रति माह है और भोजन का शुल्क ₹3,100 प्रति माह है।"
+       },
+       {
+        "passage": 1,
+        "statement": "छात्रावास 15 जून 2027 को खुलेगा।"
+       },
+       {
+        "passage": 2,
+        "statement": "कमरा छोड़ने से पहले चाबी वार्डन को लौटानी होगी।"
+       }
+      ]
+     },
+     {
+      "chosen": [
+       6,
+       3,
+       4,
+       5,
+       2
+      ]
+     }
+    ],
+    "included": [
+     true,
+     true,
+     true,
+     false,
+     true
+    ]
+   },
+   "detailed": {
+    "status": "succeeded",
+    "error": null,
+    "seconds": 16.8,
+    "points": [
+     {
+      "quote": "छात्रावास में 84 कमरे हैं।",
+      "section": null,
+      "statement": "छात्रावास में 84 कमरे हैं।",
+      "page_number": 1
+     },
+     {
+      "quote": "एक कमरे का किराया ₹5,600 प्रति माह है और भोजन का शुल्क ₹3,100 प्रति माह है।",
+      "section": null,
+      "statement": "एक कमरे का किराया ₹5,600 प्रति माह है।",
+      "page_number": 1
+     },
+     {
+      "quote": "एक कमरे का किराया ₹5,600 प्रति माह है और भोजन का शुल्क ₹3,100 प्रति माह है।",
+      "section": null,
+      "statement": "भोजन का शुल्क ₹3,100 प्रति माह है।",
+      "page_number": 1
+     },
+     {
+      "quote": "छात्रावास 15 जून 2027 को खुलेगा।",
+      "section": null,
+      "statement": "छात्रावास 15 जून 2027 को खुलेगा।",
+      "page_number": 1
+     },
+     {
+      "quote": "कमरे के लिए आवेदन 25 मई 2027 तक देना है।",
+      "section": null,
+      "statement": "कमरे के लिए आवेदन 25 मई 2027 तक देना है।",
+      "page_number": 1
+     }
+    ],
+    "replies": [
+     {
+      "facts": [
+       {
+        "passage": 1,
+        "statement": "छात्रावास में 84 कमरे हैं।"
+       },
+       {
+        "passage": 1,
+        "statement": "एक कमरे का किराया ₹5,600 प्रति माह है।"
+       },
+       {
+        "passage": 1,
+        "statement": "भोजन का शुल्क ₹3,100 प्रति माह है।"
+       },
+       {
+        "passage": 1,
+        "statement": "छात्रावास 15 जून 2027 को खुलेगा।"
+       },
+       {
+        "passage": 1,
+        "statement": "कमरे के लिए आवेदन 25 मई 2027 तक देना है।"
+       }
+      ]
+     }
+    ],
+    "included": [
+     true,
+     true,
+     true,
+     false,
+     false
+    ]
+   },
+   "details": {
+    "status": "succeeded",
+    "error": null,
+    "seconds": 27.3,
+    "items": [
+     {
+      "kind": "person",
+      "value": "सुधा रावत",
+      "about": "वार्डन का नाम",
+      "quote": "वार्डन का नाम सुधा रावत है।",
+      "due_date": null
+     },
+     {
+      "kind": "amount",
+      "value": "₹5,600",
+      "about": "कमरे का किराया प्रति माह",
+      "quote": "एक कमरे का किराया ₹5,600 प्रति माह है और भोजन का शुल्क ₹3,100 प्रति माह है।",
+      "due_date": null
+     },
+     {
+      "kind": "amount",
+      "value": "₹3,100",
+      "about": "भोजन का शुल्क प्रति माह",
+      "quote": "एक कमरे का किराया ₹5,600 प्रति माह है और भोजन का शुल्क ₹3,100 प्रति माह है।",
+      "due_date": null
+     },
+     {
+      "kind": "amount",
+      "value": "₹450",
+      "about": "चाबी खोने पर शुल्क",
+      "quote": "चाबी खोने पर ₹450 देने होंगे।",
+      "due_date": null
+     },
+     {
+      "kind": "date",
+      "value": "15 जून 2027",
+      "about": "",
+      "quote": "छात्रावास 15 जून 2027 को खुलेगा।",
+      "due_date": null
+     },
+     {
+      "kind": "deadline",
+      "value": "25 मई 2027",
+      "about": "कमरे के लिए आवेदन की अंतिम तारीख",
+      "quote": "कमरे के लिए आवेदन 25 मई 2027 तक देना है।",
+      "due_date": "2027-05-25"
+     },
+     {
+      "kind": "tag",
+      "value": "छात्रावास नियम",
+      "about": "",
+      "quote": null,
+      "due_date": null
+     },
+     {
+      "kind": "tag",
+      "value": "कमरा नियम",
+      "about": "",
+      "quote": null,
+      "due_date": null
+     }
+    ],
+    "missed": [
+     [
+      "organisation",
+      "नीलगिरी छात्रावास"
+     ]
+    ],
+    "replies": [
+     {
+      "details": [
+       {
+        "kind": "person",
+        "passage": 1,
+        "value": "सुधा रावत",
+        "value_purpose": "वार्डन का नाम"
+       },
+       {
+        "kind": "amount",
+        "passage": 1,
+        "value": "5600",
+        "value_purpose": "कमरे का किराया प्रति माह"
+       },
+       {
+        "kind": "amount",
+        "passage": 1,
+        "value": "3100",
+        "value_purpose": "भोजन का शुल्क प्रति माह"
+       },
+       {
+        "kind": "amount",
+        "passage": 2,
+        "value": "450",
+        "value_purpose": "चाबी खोने पर शुल्क"
+       },
+       {
+        "kind": "date",
+        "passage": 1,
+        "value": "15 जून 2027",
+        "value_purpose": "छात्रावास खुलने की तारीख"
+       },
+       {
+        "kind": "deadline",
+        "passage": 1,
+        "value": "25 मई 2027",
+        "value_purpose": "कमरे के लिए आवेदन की अंतिम तारीख"
+       }
+      ]
+     },
+     {
+      "labels": [
+       "छात्रावास नियम",
+       "कमरा नियम"
+      ]
+     }
+    ]
+   }
+  },
+  "Agreement for choir concert": {
+   "short": {
+    "status": "succeeded",
+    "error": null,
+    "seconds": 10.9,
+    "points": [
+     {
+      "quote": "The concert is on 4 December 2027 at seven in the evening",
+      "section": null,
+      "statement": "The concert is on 4 December 2027 at seven in the evening.",
+      "page_number": 1
+     },
+     {
+      "quote": "The doors close at five past seven",
+      "section": null,
+      "statement": "The doors close at five past seven.",
+      "page_number": 1
+     },
+     {
+      "quote": "The hall has 310 seats",
+      "section": null,
+      "statement": "The hall has 310 seats.",
+      "page_number": 1
+     },
+     {
+      "quote": "The singers pay ₹7,000 of it when they sign",
+      "section": null,
+      "statement": "The singers pay ₹7,000 of the rent when they sign.",
+      "page_number": 1
+     },
+     {
+      "quote": "The rest is paid by 19 November 2027",
+      "section": null,
+      "statement": "The rest is paid by 19 November 2027.",
+      "page_number": 1
+     }
+    ],
+    "replies": [
+     {
+      "facts": [
+       {
+        "passage": 1,
+        "statement": "The concert is on 4 December 2027 at seven in the evening."
+       },
+       {
+        "passage": 1,
+        "statement": "The doors close at five past seven."
+       },
+       {
+        "passage": 1,
+        "statement": "The hall has 310 seats."
+       },
+       {
+        "passage": 1,
+        "statement": "The singers pay ₹7,000 of the rent when they sign."
+       },
+       {
+        "passage": 1,
+        "statement": "The rest is paid by 19 November 2027."
+       }
+      ]
+     }
+    ],
+    "included": [
+     true,
+     false,
+     true,
+     false,
+     false
+    ]
+   },
+   "detailed": {
+    "status": "succeeded",
+    "error": null,
+    "seconds": 11.1,
+    "points": [
+     {
+      "quote": "The concert is on 4 December 2027 at seven in the evening",
+      "section": null,
+      "statement": "The concert is on 4 December 2027 at seven in the evening.",
+      "page_number": 1
+     },
+     {
+      "quote": "The doors close at five past seven",
+      "section": null,
+      "statement": "The doors close at five past seven.",
+      "page_number": 1
+     },
+     {
+      "quote": "The hall has 310 seats",
+      "section": null,
+      "statement": "The hall has 310 seats.",
+      "page_number": 1
+     },
+     {
+      "quote": "The rent of the hall is ₹22,000",
+      "section": null,
+      "statement": "The rent of the hall is ₹22,000.",
+      "page_number": 1
+     },
+     {
+      "quote": "The singers pay ₹7,000 of it when they sign",
+      "section": null,
+      "statement": "The singers pay ₹7,000 of it when they sign.",
+      "page_number": 1
+     },
+     {
+      "quote": "The rest is paid by 19 November 2027",
+      "section": null,
+      "statement": "The rest is paid by 19 November 2027.",
+      "page_number": 1
+     }
+    ],
+    "replies": [
+     {
+      "facts": [
+       {
+        "passage": 1,
+        "statement": "The concert is on 4 December 2027 at seven in the evening."
+       },
+       {
+        "passage": 1,
+        "statement": "The doors close at five past seven."
+       },
+       {
+        "passage": 1,
+        "statement": "The hall has 310 seats."
+       },
+       {
+        "passage": 1,
+        "statement": "The rent of the hall is ₹22,000."
+       },
+       {
+        "passage": 1,
+        "statement": "The singers pay ₹7,000 of it when they sign. The rest is paid by 19 November 2027."
+       }
+      ]
+     }
+    ],
+    "included": [
+     true,
+     true,
+     true,
+     false,
+     false
+    ]
+   },
+   "details": {
+    "status": "succeeded",
+    "error": null,
+    "seconds": 35.4,
+    "items": [
+     {
+      "kind": "person",
+      "value": "Marguerite Okafor",
+      "about": "led by",
+      "quote": "The singers are led by Marguerite Okafor.",
+      "due_date": null
+     },
+     {
+      "kind": "person",
+      "value": "Piet Vandermeer",
+      "about": "contact at the hall",
+      "quote": "The contact at the hall is Piet Vandermeer.",
+      "due_date": null
+     },
+     {
+      "kind": "organisation",
+      "value": "Northgate Singers",
+      "about": "",
+      "quote": "Agreement between the Northgate Singers and Saint Alban Hall for one concert.",
+      "due_date": null
+     },
+     {
+      "kind": "organisation",
+      "value": "Saint Alban Hall",
+      "about": "",
+      "quote": "Agreement between the Northgate Singers and Saint Alban Hall for one concert.",
+      "due_date": null
+     },
+     {
+      "kind": "organisation",
+      "value": "Paperlane Tickets",
+      "about": "sells tickets",
+      "quote": "Tickets are sold by Paperlane Tickets for ₹300 and ₹180.",
+      "due_date": null
+     },
+     {
+      "kind": "amount",
+      "value": "₹22,000",
+      "about": "rent of the hall",
+      "quote": "The rent of the hall is ₹22,000.",
+      "due_date": null
+     },
+     {
+      "kind": "amount",
+      "value": "₹7,000",
+      "about": "",
+      "quote": "The singers pay ₹7,000 of it when they sign.",
+      "due_date": null
+     },
+     {
+      "kind": "amount",
+      "value": "₹300",
+      "about": "ticket price",
+      "quote": "Tickets are sold by Paperlane Tickets for ₹300 and ₹180.",
+      "due_date": null
+     },
+     {
+      "kind": "amount",
+      "value": "₹180",
+      "about": "ticket price",
+      "quote": "Tickets are sold by Paperlane Tickets for ₹300 and ₹180.",
+      "due_date": null
+     },
+     {
+      "kind": "date",
+      "value": "4 December 2027",
+      "about": "concert date",
+      "quote": "The concert is on 4 December 2027 at seven in the evening.",
+      "due_date": null
+     },
+     {
+      "kind": "date",
+      "value": "1 October 2027",
+      "about": "sale start date",
+      "quote": "The sale starts on 1 October 2027.",
+      "due_date": null
+     },
+     {
+      "kind": "deadline",
+      "value": "19 November 2027",
+      "about": "",
+      "quote": "The rest is paid by 19 November 2027.",
+      "due_date": "2027-11-19"
+     },
+     {
+      "kind": "deadline",
+      "value": "4 October 2027",
+      "about": "cancellation deadline",
+      "quote": "The singers may cancel without cost up to 4 October 2027.",
+      "due_date": "2027-10-04"
+     },
+     {
+      "kind": "tag",
+      "value": "choir agreement",
+      "about": "",
+      "quote": null,
+      "due_date": null
+     },
+     {
+      "kind": "tag",
+      "value": "concert details",
+      "about": "",
+      "quote": null,
+      "due_date": null
+     }
+    ],
+    "missed": [],
+    "replies": [
+     {
+      "details": [
+       {
+        "kind": "person",
+        "passage": 1,
+        "value": "Marguerite Okafor",
+        "value_purpose": "led by"
+       },
+       {
+        "kind": "person",
+        "passage": 1,
+        "value": "Piet Vandermeer",
+        "value_purpose": "contact at the hall"
+       },
+       {
+        "kind": "organisation",
+        "passage": 1,
+        "value": "Northgate Singers",
+        "value_purpose": "singers"
+       },
+       {
+        "kind": "organisation",
+        "passage": 1,
+        "value": "Saint Alban Hall",
+        "value_purpose": "hall"
+       },
+       {
+        "kind": "organisation",
+        "passage": 2,
+        "value": "Paperlane Tickets",
+        "value_purpose": "sells tickets"
+       },
+       {
+        "kind": "amount",
+        "passage": 1,
+        "value": "₹22,000",
+        "value_purpose": "rent of the hall"
+       },
+       {
+        "kind": "amount",
+        "passage": 1,
+        "value": "₹7,000",
+        "value_purpose": "initial payment by singers"
+       },
+       {
+        "kind": "amount",
+        "passage": 2,
+        "value": "₹300",
+        "value_purpose": "ticket price"
+       },
+       {
+        "kind": "amount",
+        "passage": 2,
+        "value": "₹180",
+        "value_purpose": "ticket price"
+       },
+       {
+        "kind": "date",
+        "passage": 1,
+        "value": "4 December 2027",
+        "value_purpose": "concert date"
+       },
+       {
+        "kind": "date",
+        "passage": 1,
+        "value": "1 October 2027",
+        "value_purpose": "sale start date"
+       },
+       {
+        "kind": "deadline",
+        "passage": 1,
+        "value": "19 November 2027",
+        "value_purpose": "payment deadline"
+       },
+       {
+        "kind": "deadline",
+        "passage": 2,
+        "value": "4 October 2027",
+        "value_purpose": "cancellation deadline"
+       },
+       {
+        "kind": "date",
+        "passage": 1,
+        "value": "7:05 PM",
+        "value_purpose": "doors close time"
+       },
+       {
+        "kind": "date",
+        "passage": 1,
+        "value": "11 PM",
+        "value_purpose": "stage must be empty"
+       }
+      ]
+     },
+     {
+      "labels": [
+       "Choir Agreement",
+       "Concert Details"
+      ]
+     }
+    ]
+   }
+  },
+  "Interview with a lighthouse keeper": {
+   "short": {
+    "status": "succeeded",
+    "error": null,
+    "seconds": 12.0,
+    "points": [
+     {
+      "quote": "Aurelio Santangelo kept the lighthouse at Gull Point for thirty-one years",
+      "section": null,
+      "statement": "Aurelio Santangelo kept the lighthouse at Gull Point for thirty-one years.",
+      "page_number": 1
+     },
+     {
+      "quote": "He started in 1974, when the lamp still burned oil",
+      "section": null,
+      "statement": "He started in 1974, when the lamp still burned oil.",
+      "page_number": 1
+     },
+     {
+      "quote": "Every evening he climbed 142 steps",
+      "section": null,
+      "statement": "Every evening he climbed 142 steps.",
+      "page_number": 1
+     },
+     {
+      "quote": "The light was made automatic on 30 June 2005, and that was his last day of work",
+      "section": null,
+      "statement": "The light was made automatic on 30 June 2005, and that was his last day of work.",
+      "page_number": 1
+     },
+     {
+      "quote": "His notebooks are now in the Harbour Museum, and scientists use them to study the climate",
+      "section": null,
+      "statement": "His notebooks are now in the Harbour Museum, and scientists use them to study the climate.",
+      "page_number": 2
+     }
+    ],
+    "replies": [
+     {
+      "facts": [
+       {
+        "passage": 1,
+        "statement": "Aurelio Santangelo kept the lighthouse at Gull Point for thirty-one years."
+       },
+       {
+        "passage": 1,
+        "statement": "He started in 1974, when the lamp still burned oil."
+       },
+       {
+        "passage": 1,
+        "statement": "Every evening he climbed 142 steps."
+       },
+       {
+        "passage": 1,
+        "statement": "The light was made automatic on 30 June 2005, and that was his last day of work."
+       },
+       {
+        "passage": 2,
+        "statement": "His notebooks are now in the Harbour Museum, and scientists use them to study the climate."
+       }
+      ]
+     }
+    ],
+    "included": [
+     true,
+     false,
+     true,
+     true,
+     false
+    ]
+   },
+   "detailed": {
+    "status": "succeeded",
+    "error": null,
+    "seconds": 12.5,
+    "points": [
+     {
+      "quote": "Aurelio Santangelo kept the lighthouse at Gull Point for thirty-one years",
+      "section": null,
+      "statement": "Aurelio Santangelo kept the lighthouse at Gull Point for thirty-one years.",
+      "page_number": 1
+     },
+     {
+      "quote": "He started in 1974, when the lamp still burned oil",
+      "section": null,
+      "statement": "He started in 1974, when the lamp still burned oil.",
+      "page_number": 1
+     },
+     {
+      "quote": "Every evening he climbed 142 steps",
+      "section": null,
+      "statement": "Every evening he climbed 142 steps.",
+      "page_number": 1
+     },
+     {
+      "quote": "The light was made automatic on 30 June 2005, and that was his last day of work",
+      "section": null,
+      "statement": "The light was made automatic on 30 June 2005, and that was his last day of work.",
+      "page_number": 1
+     },
+     {
+      "quote": "His notebooks are now in the Harbour Museum, and scientists use them to study the climate",
+      "section": null,
+      "statement": "His notebooks are now in the Harbour Museum, and scientists use them to study the climate.",
+      "page_number": 2
+     }
+    ],
+    "replies": [
+     {
+      "facts": [
+       {
+        "passage": 1,
+        "statement": "Aurelio Santangelo kept the lighthouse at Gull Point for thirty-one years."
+       },
+       {
+        "passage": 1,
+        "statement": "He started in 1974, when the lamp still burned oil."
+       },
+       {
+        "passage": 1,
+        "statement": "Every evening he climbed 142 steps."
+       },
+       {
+        "passage": 1,
+        "statement": "The light was made automatic on 30 June 2005, and that was his last day of work."
+       },
+       {
+        "passage": 2,
+        "statement": "His notebooks are now in the Harbour Museum, and scientists use them to study the climate."
+       }
+      ]
+     }
+    ],
+    "included": [
+     true,
+     false,
+     true,
+     true,
+     false
+    ]
+   },
+   "details": {
+    "status": "succeeded",
+    "error": null,
+    "seconds": 33.9,
+    "items": [
+     {
+      "kind": "person",
+      "value": "Aurelio Santangelo",
+      "about": "lighthouse keeper",
+      "quote": "Aurelio Santangelo kept the lighthouse at Gull Point for thirty-one years.",
+      "due_date": null
+     },
+     {
+      "kind": "person",
+      "value": "Ines",
+      "about": "",
+      "quote": "His wife Ines grew vegetables behind the tower.",
+      "due_date": null
+     },
+     {
+      "kind": "organisation",
+      "value": "Harbour Museum",
+      "about": "",
+      "quote": "His notebooks are now in the Harbour Museum, and scientists use them to study the climate.",
+      "due_date": null
+     },
+     {
+      "kind": "amount",
+      "value": "142",
+      "about": "steps to climb every evening",
+      "quote": "Every evening he climbed 142 steps.",
+      "due_date": null
+     },
+     {
+      "kind": "date",
+      "value": "1974",
+      "about": "",
+      "quote": "He started in 1974, when the lamp still burned oil.",
+      "due_date": null
+     },
+     {
+      "kind": "date",
+      "value": "30 June 2005",
+      "about": "date the light became automatic and Aurelio's last day of work",
+      "quote": "The light was made automatic on 30 June 2005, and that was his last day of work.",
+      "due_date": null
+     },
+     {
+      "kind": "date",
+      "value": "1982",
+      "about": "",
+      "quote": "He remembers the storm of 1982 best.",
+      "due_date": null
+     },
+     {
+      "kind": "tag",
+      "value": "interview",
+      "about": "",
+      "quote": null,
+      "due_date": null
+     },
+     {
+      "kind": "tag",
+      "value": "lighthouse",
+      "about": "",
+      "quote": null,
+      "due_date": null
+     },
+     {
+      "kind": "tag",
+      "value": "keeper",
+      "about": "",
+      "quote": null,
+      "due_date": null
+     }
+    ],
+    "missed": [],
+    "replies": [
+     {
+      "details": [
+       {
+        "kind": "person",
+        "passage": 1,
+        "value": "Aurelio Santangelo",
+        "value_purpose": "lighthouse keeper"
+       },
+       {
+        "kind": "person",
+        "passage": 2,
+        "value": "Ines",
+        "value_purpose": "wife of Aurelio Santangelo"
+       },
+       {
+        "kind": "organisation",
+        "passage": 2,
+        "value": "Harbour Museum",
+        "value_purpose": "holds Aurelio's notebooks"
+       },
+       {
+        "kind": "amount",
+        "passage": 1,
+        "value": "31",
+        "value_purpose": "years Aurelio kept the lighthouse"
+       },
+       {
+        "kind": "amount",
+        "passage": 1,
+        "value": "142",
+        "value_purpose": "steps to climb every evening"
+       },
+       {
+        "kind": "date",
+        "passage": 1,
+        "value": "1974",
+        "value_purpose": "start year of Aurelio's work at the lighthouse"
+       },
+       {
+        "kind": "date",
+        "passage": 1,
+        "value": "30 June 2005",
+        "value_purpose": "date the light became automatic and Aurelio's last day of work"
+       },
+       {
+        "kind": "date",
+        "passage": 1,
+        "value": "1982",
+        "value_purpose": "year of the storm when a fishing boat lost its engine"
+       },
+       {
+        "kind": "amount",
+        "passage": 1,
+        "value": "9",
+        "value_purpose": "hours Aurelio kept the horn going by hand"
+       },
+       {
+        "kind": "amount",
+        "passage": 2,
+        "value": "4",
+        "value_purpose": "times a day Aurelio wrote down the weather"
+       }
+      ]
+     },
+     {
+      "labels": [
+       "Interview",
+       "Lighthouse",
+       "Keeper"
+      ]
+     }
+    ]
+   }
+  },
+  "Grant rules for small shops": {
+   "short": {
+    "status": "succeeded",
+    "error": null,
+    "seconds": 20.4,
+    "points": [
+     {
+      "quote": "The Millbrook Town Fund gives money to small shops that want to save energy. A shop can get up to ₹75,000",
+      "section": null,
+      "statement": "A shop can get up to ₹75,000 from The Millbrook Town Fund to save energy.",
+      "page_number": 1
+     },
+     {
+      "quote": "The fund pays half of the cost, and the shop pays the other half",
+      "section": null,
+      "statement": "The fund pays half of the cost, and the shop pays the other half.",
+      "page_number": 1
+     },
+     {
+      "quote": "Money is given for better windows, lamps that use less power, and insulation",
+      "section": null,
+      "statement": "Money is given for better windows, lamps that use less power, and insulation.",
+      "page_number": 1
+     },
+     {
+      "quote": "Applications are accepted until 28 August 2027.",
+      "section": null,
+      "statement": "Applications are accepted until 28 August 2027.",
+      "page_number": 2
+     },
+     {
+      "quote": "The work has to be finished by 31 March 2028, and the bills must arrive within four weeks after that.",
+      "section": null,
+      "statement": "The work has to be finished by 31 March 2028, and the bills must arrive within four weeks after that.",
+      "page_number": 2
+     }
+    ],
+    "replies": [
+     {
+      "facts": [
+       {
+        "passage": 1,
+        "statement": "A shop can get up to ₹75,000 from The Millbrook Town Fund to save energy."
+       },
+       {
+        "passage": 1,
+        "statement": "The fund pays half of the cost, and the shop pays the other half."
+       },
+       {
+        "passage": 1,
+        "statement": "Shops with more than ten workers cannot apply."
+       },
+       {
+        "passage": 1,
+        "statement": "Money is given for better windows, lamps that use less power, and insulation."
+       },
+       {
+        "passage": 1,
+        "statement": "The fund started on 1 July 2026 and ends on 30 June 2029."
+       }
+      ]
+     },
+     {
+      "chosen": [
+       1,
+       2,
+       4,
+       5,
+       6
+      ]
+     }
+    ],
+    "included": [
+     true,
+     true,
+     true,
+     false,
+     true
+    ]
+   },
+   "detailed": {
+    "status": "succeeded",
+    "error": null,
+    "seconds": 13.9,
+    "points": [
+     {
+      "quote": "A shop can get up to ₹75,000",
+      "section": null,
+      "statement": "A shop can get up to ₹75,000.",
+      "page_number": 1
+     },
+     {
+      "quote": "The fund pays half of the cost, and the shop pays the other half",
+      "section": null,
+      "statement": "The fund pays half of the cost, and the shop pays the other half.",
+      "page_number": 1
+     },
+     {
+      "quote": "Shops with more than ten workers cannot apply",
+      "section": null,
+      "statement": "Shops with more than ten workers cannot apply.",
+      "page_number": 1
+     },
+     {
+      "quote": "Money is given for better windows, lamps that use less power, and insulation",
+      "section": null,
+      "statement": "Money is given for better windows, lamps that use less power, and insulation.",
+      "page_number": 1
+     },
+     {
+      "quote": "The fund started on 1 July 2026 and ends on 30 June 2029",
+      "section": null,
+      "statement": "The fund started on 1 July 2026 and ends on 30 June 2029.",
+      "page_number": 1
+     },
+     {
+      "quote": "Applications are accepted until 28 August 2027.",
+      "section": null,
+      "statement": "Applications are accepted until 28 August 2027.",
+      "page_number": 2
+     },
+     {
+      "quote": "The work has to be finished by 31 March 2028, and the bills must arrive within four weeks after that.",
+      "section": null,
+      "statement": "The work has to be finished by 31 March 2028, and the bills must arrive within four weeks after that.",
+      "page_number": 2
+     }
+    ],
+    "replies": [
+     {
+      "facts": [
+       {
+        "passage": 1,
+        "statement": "A shop can get up to ₹75,000."
+       },
+       {
+        "passage": 1,
+        "statement": "The fund pays half of the cost, and the shop pays the other half."
+       },
+       {
+        "passage": 1,
+        "statement": "Shops with more than ten workers cannot apply."
+       },
+       {
+        "passage": 1,
+        "statement": "Money is given for better windows, lamps that use less power, and insulation."
+       },
+       {
+        "passage": 1,
+        "statement": "The fund started on 1 July 2026 and ends on 30 June 2029."
+       }
+      ]
+     }
+    ],
+    "included": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "details": {
+    "status": "succeeded",
+    "error": null,
+    "seconds": 33.4,
+    "items": [
+     {
+      "kind": "person",
+      "value": "Lorna Petrakis",
+      "about": "manages the fund",
+      "quote": "The fund is managed by Lorna Petrakis.",
+      "due_date": null
+     },
+     {
+      "kind": "organisation",
+      "value": "The Millbrook Town Fund",
+      "about": "gives money to small shops",
+      "quote": "The Millbrook Town Fund gives money to small shops that want to save energy.",
+      "due_date": null
+     },
+     {
+      "kind": "amount",
+      "value": "₹75,000",
+      "about": "",
+      "quote": "A shop can get up to ₹75,000.",
+      "due_date": null
+     },
+     {
+      "kind": "date",
+      "value": "1 July 2026",
+      "about": "start date of the fund",
+      "quote": "The fund started on 1 July 2026 and ends on 30 June 2029.",
+      "due_date": null
+     },
+     {
+      "kind": "date",
+      "value": "30 June 2029",
+      "about": "end date of the fund",
+      "quote": "The fund started on 1 July 2026 and ends on 30 June 2029.",
+      "due_date": null
+     },
+     {
+      "kind": "deadline",
+      "value": "28 August 2027",
+      "about": "applications are accepted until this date",
+      "quote": "Applications are accepted until 28 August 2027.",
+      "due_date": "2027-08-28"
+     },
+     {
+      "kind": "deadline",
+      "value": "31 March 2028",
+      "about": "work has to be finished by this date",
+      "quote": "The work has to be finished by 31 March 2028, and the bills must arrive within four weeks after that.",
+      "due_date": "2028-03-31"
+     },
+     {
+      "kind": "organisation",
+      "value": "town hall",
+      "about": "where questions are answered",
+      "quote": "Questions are answered at the town hall on Tuesdays.",
+      "due_date": null
+     },
+     {
+      "kind": "tag",
+      "value": "grant",
+      "about": "",
+      "quote": null,
+      "due_date": null
+     },
+     {
+      "kind": "tag",
+      "value": "shop",
+      "about": "",
+      "quote": null,
+      "due_date": null
+     }
+    ],
+    "missed": [],
+    "replies": [
+     {
+      "details": [
+       {
+        "kind": "person",
+        "passage": 2,
+        "value": "Lorna Petrakis",
+        "value_purpose": "manages the fund"
+       },
+       {
+        "kind": "organisation",
+        "passage": 1,
+        "value": "The Millbrook Town Fund",
+        "value_purpose": "gives money to small shops"
+       },
+       {
+        "kind": "amount",
+        "passage": 1,
+        "value": "₹75,000",
+        "value_purpose": "maximum money a shop can get"
+       },
+       {
+        "kind": "date",
+        "passage": 1,
+        "value": "1 July 2026",
+        "value_purpose": "start date of the fund"
+       },
+       {
+        "kind": "date",
+        "passage": 1,
+        "value": "30 June 2029",
+        "value_purpose": "end date of the fund"
+       },
+       {
+        "kind": "deadline",
+        "passage": 2,
+        "value": "28 August 2027",
+        "value_purpose": "applications are accepted until this date"
+       },
+       {
+        "kind": "date",
+        "passage": 2,
+        "value": "October",
+        "value_purpose": "decisions are sent by post in this month"
+       },
+       {
+        "kind": "date",
+        "passage": 2,
+        "value": "31 March 2028",
+        "value_purpose": "work has to be finished by this date"
+       },
+       {
+        "kind": "deadline",
+        "passage": 2,
+        "value": "four weeks after 31 March 2028",
+        "value_purpose": "bills must arrive within this period"
+       },
+       {
+        "kind": "organisation",
+        "passage": 2,
+        "value": "town hall",
+        "value_purpose": "where questions are answered"
+       }
+      ]
+     },
+     {
+      "labels": [
+       "Grant",
+       "Shop"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "related": {
+  "Pottery studio handbook": {
+   "method": "meaning",
+   "found": [
+    "Clay and glaze basics",
+    "Grant rules for small shops",
+    "Agreement for choir concert"
+   ]
+  },
+  "Car service report": {
+   "method": "meaning",
+   "found": [
+    "Tenancy inventory",
+    "Grant rules for small shops",
+    "Parking rules new"
+   ]
+  },
+  "Tenancy inventory": {
+   "method": "meaning",
+   "found": [
+    "छात्रावास के नियम",
+    "Report on the school kitchen",
+    "Grant rules for small shops"
+   ]
+  },
+  "Report on the school kitchen": {
+   "method": "meaning",
+   "found": [
+    "Food safety leaflet",
+    "Tenancy inventory",
+    "छात्रावास के नियम"
+   ]
+  },
+  "Volcano notes": {
+   "method": "meaning",
+   "found": [
+    "Earthquake notes",
+    "Clay and glaze basics",
+    "Pottery studio handbook"
+   ]
+  },
+  "छात्रावास के नियम": {
+   "method": "meaning",
+   "found": [
+    "छात्रों के लिए सूचना",
+    "Agreement for choir concert",
+    "Tenancy inventory"
+   ]
+  },
+  "Agreement for choir concert": {
+   "method": "meaning",
+   "found": [
+    "छात्रावास के नियम",
+    "Pottery studio handbook",
+    "Grant rules for small shops"
+   ]
+  },
+  "Interview with a lighthouse keeper": {
+   "method": "meaning",
+   "found": [
+    "Report on the school kitchen",
+    "Tenancy inventory",
+    "Pottery studio handbook"
+   ]
+  },
+  "Grant rules for small shops": {
+   "method": "meaning",
+   "found": [
+    "Pottery studio handbook",
+    "Tenancy inventory",
+    "छात्रावास के नियम"
+   ]
+  },
+  "Clay and glaze basics": {
+   "method": "meaning",
+   "found": [
+    "Pottery studio handbook",
+    "Volcano notes",
+    "Food safety leaflet"
+   ]
+  },
+  "Earthquake notes": {
+   "method": "meaning",
+   "found": [
+    "Volcano notes",
+    "Clay and glaze basics",
+    "Report on the school kitchen"
+   ]
+  },
+  "Food safety leaflet": {
+   "method": "meaning",
+   "found": [
+    "Report on the school kitchen",
+    "छात्रों के लिए सूचना",
+    "Clay and glaze basics"
+   ]
+  },
+  "छात्रों के लिए सूचना": {
+   "method": "meaning",
+   "found": [
+    "छात्रावास के नियम",
+    "Report on the school kitchen",
+    "Agreement for choir concert"
+   ]
+  },
+  "Parking rules old": {
+   "method": "meaning",
+   "found": [
+    "Parking rules new",
+    "छात्रावास के नियम",
+    "Car service report"
+   ]
+  },
+  "Parking rules new": {
+   "method": "meaning",
+   "found": [
+    "Parking rules old",
+    "छात्रावास के नियम",
+    "Car service report"
+   ]
+  }
+ },
+ "compared": [
+  {
+   "documents": [
+    "Parking rules old",
+    "Parking rules new"
+   ],
+   "status": "succeeded",
+   "error": null,
+   "seconds": 12.5,
+   "result": {
+    "complete": true,
+    "differences": [
+     {
+      "kind": "numbers",
+      "first": {
+       "quote": "A second place costs ₹900 a month.",
+       "section": null,
+       "page_number": 1
+      },
+      "second": {
+       "quote": "A second place costs ₹1,250 a month.",
+       "section": null,
+       "page_number": 1
+      },
+      "explanation": "The monthly cost for a second place increased from ₹900 to ₹1,250."
+     },
+     {
+      "kind": "numbers",
+      "first": {
+       "quote": "The gate opens with a card, and a new card costs ₹200.",
+       "section": null,
+       "page_number": 1
+      },
+      "second": {
+       "quote": "The gate opens with a card, and a new card costs ₹350.",
+       "section": null,
+       "page_number": 1
+      },
+      "explanation": "The cost of a new card to enter the gate increased from ₹200 to ₹350."
+     },
+     {
+      "kind": "wording",
+      "first": {
+       "quote": "Visitors may park for four hours.",
+       "section": null,
+       "page_number": 1
+      },
+      "second": {
+       "quote": "Visitors may park for two hours.",
+       "section": null,
+       "page_number": 1
+      },
+      "explanation": "The parking duration allowed for visitors was reduced from four hours to two hours."
+     },
+     {
+      "kind": "wording",
+      "first": {
+       "quote": "Washing cars is not allowed.",
+       "section": null,
+       "page_number": 1
+      },
+      "second": {
+       "quote": "Washing cars is allowed on Sundays.",
+       "section": null,
+       "page_number": 1
+      },
+      "explanation": null
+     },
+     {
+      "kind": "wording",
+      "first": {
+       "quote": "Electric cars are charged near the north wall.",
+       "section": null,
+       "page_number": 1
+      },
+      "second": {
+       "quote": "Electric cars are charged near the south wall.",
+       "section": null,
+       "page_number": 1
+      },
+      "explanation": "The location for electric car charging shifted from near the north wall to near the south wall."
+     },
+     {
+      "kind": "wording",
+      "first": {
+       "quote": "The rules are watched by Gideon Marsh.",
+       "section": null,
+       "page_number": 1
+      },
+      "second": {
+       "quote": "The rules are watched by Odile Renner.",
+       "section": null,
+       "page_number": 1
+      },
+      "explanation": "The person responsible for watching the rules changed from Gideon Marsh to Odile Renner."
+     }
+    ],
+    "first_title": "Parking rules old",
+    "second_title": "Parking rules new",
+    "only_in_first": [],
+    "only_in_second": []
+   },
+   "missed": [],
+   "replies": [
+    {
+     "explanations": [
+      {
+       "pair": 1,
+       "explanation": "The monthly cost for a second place increased from ₹900 to ₹1,250."
+      },
+      {
+       "pair": 2,
+       "explanation": "The cost of a new card to enter the gate increased from ₹200 to ₹350."
+      },
+      {
+       "pair": 3,
+       "explanation": "The parking duration allowed for visitors was reduced from four hours to two hours."
+      },
+      {
+       "pair": 4,
+       "explanation": "The rule about washing cars changed from being completely prohibited to being allowed on Sundays."
+      },
+      {
+       "pair": 5,
+       "explanation": "The location for electric car charging shifted from near the north wall to near the south wall."
+      },
+      {
+       "pair": 6,
+       "explanation": "The person responsible for watching the rules changed from Gideon Marsh to Odile Renner."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "passages": 28,
+ "with_vector": 28,
+ "leaks": [],
+ "counted": {
+  "important points": [
+   63,
+   90
+  ],
+  "key details found": [
+   67,
+   69
+  ],
+  "related in first three": [
+   10,
+   10
+  ]
+ }
+}

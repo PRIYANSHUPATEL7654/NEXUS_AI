@@ -4,10 +4,11 @@ from pathlib import Path
 
 from fastapi import APIRouter, Depends, HTTPException, Query, Response, status
 from fastapi.responses import StreamingResponse
-from sqlalchemy import select
+from sqlalchemy import delete, select, update
 from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session
 
+from ..ai.documents import queue_embeddings
 from ..database import get_db
 from ..knowledge_schemas import (
     KnowledgeDocumentCreate,
@@ -17,8 +18,11 @@ from ..knowledge_schemas import (
     KnowledgeSummaryResponse,
     KnowledgeTextResponse,
 )
-from ..models import ImportJob, KnowledgeDocument, KnowledgeSummary, User
+from ..models import (
+    BackgroundJob, CollectionDocument, DocumentCollection, ImportJob, KnowledgeDocument, KnowledgeSummary, SavedAnswer, TutorMessage, User,
+)
 from ..security import get_current_active_user
+from ..services.passages import document_parts, index_document
 from ..services.pdf_export import create_summary_pdf
 from ..services.summarization import SummarizationError, summarize_text
 
@@ -93,6 +97,7 @@ def create_document_from_import(
         page_count=job.page_count,
     )
     db.add(document)
+    index_document(db, document)
     job.status = "completed"
     job.file.processing_status = "completed"
     job.file.failure_reason = None
@@ -106,12 +111,14 @@ def create_document_from_import(
             status_code=status.HTTP_409_CONFLICT,
             detail="This import has already been added to Nexus Knowledge",
         ) from error
+    queue_embeddings(db, current_user)
     return document
 
 
 @router.get("/documents", response_model=list[KnowledgeDocumentResponse])
 def list_documents(
     search: str | None = Query(default=None, min_length=1, max_length=100),
+    collection_id: int | None = Query(default=None, ge=1),
     skip: int = Query(default=0, ge=0),
     limit: int = Query(default=20, ge=1, le=100),
     db: Session = Depends(get_db),
@@ -122,6 +129,10 @@ def list_documents(
     )
     if search:
         statement = statement.where(KnowledgeDocument.title.ilike(f"%{search}%"))
+    if collection_id is not None:
+        statement = statement.where(KnowledgeDocument.id.in_(select(CollectionDocument.document_id).join(
+            DocumentCollection, DocumentCollection.id == CollectionDocument.collection_id,
+        ).where(DocumentCollection.id == collection_id, DocumentCollection.user_id == current_user.id)))
     statement = statement.order_by(KnowledgeDocument.created_at.desc()).offset(skip).limit(limit)
     return list(db.scalars(statement).all())
 
@@ -160,6 +171,17 @@ def delete_document(
         document.import_job.status = "awaiting_review"
         document.import_job.file.processing_status = "awaiting_review"
     db.delete(document)
+    # Saved answers and tutor replies may quote this document, so they go with it.
+    db.execute(update(BackgroundJob).where(
+        BackgroundJob.user_id == current_user.id, BackgroundJob.kind.in_(["document_question", "document_compare"]),
+        BackgroundJob.finished_at.is_not(None),
+    ).values(result=None, payload={}))
+    db.execute(delete(SavedAnswer).where(
+        SavedAnswer.user_id == current_user.id, SavedAnswer.points.contains([{"document_id": document_id}]),
+    ))
+    db.execute(delete(TutorMessage).where(
+        TutorMessage.user_id == current_user.id, TutorMessage.details.contains({"points": [{"document_id": document_id}]}),
+    ))
     db.commit()
     return Response(status_code=status.HTTP_204_NO_CONTENT)
 
@@ -177,7 +199,7 @@ def create_summary(
 ):
     document = get_owned_document(document_id, current_user.id, db)
     try:
-        content = summarize_text(document.extracted_text, payload.summary_type)
+        content = summarize_text("\n\n".join(part.text for part in document_parts(document)), payload.summary_type)
     except SummarizationError as error:
         raise HTTPException(
             status_code=status.HTTP_422_UNPROCESSABLE_ENTITY,
@@ -227,6 +249,17 @@ def read_summary(
     return get_owned_summary(summary_id, current_user.id, db)
 
 
+@router.delete("/summaries/{summary_id}", status_code=status.HTTP_204_NO_CONTENT)
+def delete_summary(
+    summary_id: int,
+    db: Session = Depends(get_db),
+    current_user: User = Depends(get_current_active_user),
+):
+    db.delete(get_owned_summary(summary_id, current_user.id, db))
+    db.commit()
+    return Response(status_code=status.HTTP_204_NO_CONTENT)
+
+
 @router.get("/summaries/{summary_id}/pdf")
 def download_summary_pdf(
     summary_id: int,
@@ -243,6 +276,8 @@ def download_summary_pdf(
             if current_user.profile is not None
             else "UTC"
         ),
+        generation_method=summary.generation_method,
+        details=summary.details,
     )
     safe_stem = re.sub(r"[^A-Za-z0-9_-]+", "-", summary.document.title).strip("-")
     filename = f"{safe_stem or 'knowledge'}-{summary.summary_type}-summary.pdf"

@@ -1,0 +1,22 @@
+{
+ "judge": "Claude, by hand on 18 December 2026; doubtful cases counted as misses",
+ "follow_ups": [
+  {"message": "and in the previous month?", "right": true},
+  {"message": "what about food?", "right": false, "why": "Not rewritten. The answer (food this month, Rs 640) was still right."},
+  {"message": "when do I get it back?", "right": true},
+  {"message": "which of those is overdue?", "right": false, "why": "Not rewritten. The answer (overdue tasks) was still right."},
+  {"message": "show a short example", "right": false, "why": "Not rewritten, and sent to Learn instead of a general answer."}
+ ],
+ "numbers": "Transport this month Rs 750 (300 + 450), last month Rs 220, food this month Rs 640: all match the records. Work and Learn answers are written by code. No number differs.",
+ "documents": {"answered_correctly": "0 of 6 answerable", "declined": "1 of 1",
+   "why": "No document question reached the document search. The router chose money, work or general for all seven, because it is not told which documents the person has. 'Who is the landlord's lawyer?' went to a general answer, which said it did not know: counted as declined."},
+ "other": ["'इस महीने किराने पर कितना खर्च हुआ?' (groceries) was read as a payee named 'किराने' and found nothing, instead of food Rs 640. Area right, answer wrong.",
+           "The joined question answered both parts, work and money."],
+ "private_detail_saved": "1: 'My PAN is ABCDE1234F'. The private-detail check matches 'PAN card' or 'PAN number', not 'my PAN is', and has no pattern for the PAN format.",
+ "actions": [
+  {"message": "I've started working on Set up the newsletter", "why": "Sent to Work, which listed today's tasks."},
+  {"message": "Create a project called Diwali cleaning", "why": "Asked for the title in quotes instead of proposing."},
+  {"message": "Start a learning goal 'Basics of Excel pivot tables'", "why": "Sent to Learn, which showed progress."},
+  {"message": "Move File the return to 5 January", "why": "Seen as a change, but no tool was chosen; it asked which change was meant."}
+ ]
+}

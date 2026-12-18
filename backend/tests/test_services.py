@@ -4,6 +4,7 @@ from datetime import date
 from pathlib import Path
 
 from app.services.intelligence import TOOL_REGISTRY, infer_intent
+from app.services.passages import Passage
 from app.services.quiz_generation import generate_quiz, quiz_readiness
 from app.services.summarization import summarize_text
 from app.services.transaction_parser import parse_transaction_text
@@ -47,12 +48,25 @@ class ServiceTests(unittest.TestCase):
             "Alembic records ordered database schema migrations. "
             "React renders component state into accessible user interfaces."
         )
-        self.assertTrue(quiz_readiness(text).ready)
-        questions = generate_quiz(text, 3)
+        self.assertTrue(quiz_readiness([Passage(text)]).ready)
+        questions = generate_quiz([Passage(text)], 3)
         self.assertGreaterEqual(len(questions), 1)
         self.assertTrue(all(len(item.options) == 4 for item in questions))
         self.assertTrue(summarize_text(text, "short").startswith("Short Summary"))
         self.assertTrue(summarize_text(text, "revision_notes").startswith("Revision Notes"))
+
+    def test_basic_summary_keeps_short_forms_in_their_sentence(self):
+        sentences = [
+            "The monthly rent is Rs. 21,500 and is due on the fifth day.",
+            "Please ask Dr. Rao about the signed medical form today.",
+            "The flat is No. 14 on the second floor of the building.",
+            "Can the tenant keep a pet here? No. Ask the owner in writing first.",
+        ]
+        notes = summarize_text(" ".join(sentences), "revision_notes")
+        for sentence in sentences[:3]:
+            self.assertIn(f"• {sentence}", notes.split("\n"))
+        for sentence in ("Can the tenant keep a pet here?", "Ask the owner in writing first."):
+            self.assertIn(f"• {sentence}", notes.split("\n"), "a plain No. still ends a sentence")
 
     def test_intelligence_intent_fixtures_and_registry(self):
         samples = json.loads((FIXTURES / "intelligence_intents.json").read_text(encoding="utf-8"))

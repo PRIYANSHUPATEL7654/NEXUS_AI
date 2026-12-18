@@ -1,0 +1,2221 @@
+{
+ "topics": {
+  "Greenhouse notes": {
+   "quizzes": [
+    {
+     "asked": {
+      "question_count": 4,
+      "difficulty": "medium",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 4,
+      "asked": 4,
+      "no_code": false,
+      "removed": 2,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 68.6
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "easy",
+      "kinds": [
+       "true_false"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 1,
+      "asked": 3,
+      "no_code": false,
+      "removed": 8,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 58.5
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "medium",
+      "kinds": [
+       "short_answer"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 2,
+      "asked": 3,
+      "no_code": false,
+      "removed": 5,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 53.5
+    },
+    {
+     "asked": {
+      "question_count": 2,
+      "difficulty": "hard",
+      "kinds": [
+       "scenario"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 2,
+      "asked": 2,
+      "no_code": false,
+      "removed": 4,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 69.5
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "hard",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 2,
+      "asked": 3,
+      "no_code": false,
+      "removed": 6,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 98.6
+    }
+   ],
+   "tutor": [
+    {
+     "asked": {
+      "action": "explain_simple"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 2
+     },
+     "error": null,
+     "seconds": 29.9
+    },
+    {
+     "asked": {
+      "action": "explain_technical"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 4
+     },
+     "error": null,
+     "seconds": 31.6
+    },
+    {
+     "asked": {
+      "action": "example"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 6
+     },
+     "error": null,
+     "seconds": 32.6
+    },
+    {
+     "asked": {
+      "action": "exercise"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 8
+     },
+     "error": null,
+     "seconds": 30.6
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "Why should I water the soil and not the leaves?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 10
+     },
+     "error": null,
+     "seconds": 11.4
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "Can you say that in other words?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 12
+     },
+     "error": null,
+     "seconds": 17.7
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "Which planet is the largest?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 14
+     },
+     "error": null,
+     "seconds": 16.6
+    },
+    {
+     "asked": {
+      "action": "explain_mistake",
+      "question_id": 8
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 16
+     },
+     "error": null,
+     "seconds": 8.2
+    }
+   ],
+   "questions": [
+    {
+     "id": 10,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "A gardener observes a sudden increase in whitefly on her plants during a warm week. She has a small wasp that kills whitefly eggs. What should she do to ensure this natural method works?",
+     "options": [
+      "Ensure the greenhouse is warmer than 18 degrees",
+      "Increase the amount of yellow sticky cards to monitor whitefly",
+      "Plant marigolds near the door to repel insects",
+      "Use a chemical spray to kill the whitefly immediately"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T12:29:01.533001Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 1,
+      "question_id": 10,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Encarsia works only when the greenhouse is warmer than 18 degrees.\"",
+      "quote": "Encarsia works only when the greenhouse is warmer than 18 degrees.",
+      "document_id": 2,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-13T12:29:02.095556Z"
+     }
+    },
+    {
+     "id": 11,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "A greenhouse is kept at 24 degrees during winter. The gardener wants to reduce heat loss. What is the best action to take?",
+     "options": [
+      "Put a layer of bubble wrap on the inside of the glass",
+      "Add more plants to increase insulation",
+      "Close the roof windows completely to trap heat",
+      "Move the greenhouse to a sunnier location"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T12:29:01.533001Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 2,
+      "question_id": 11,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"In winter, a layer of bubble wrap on the inside of the glass reduces heat loss by about one third.\"",
+      "quote": "In winter, a layer of bubble wrap on the inside of the glass reduces heat loss by about one third.",
+      "document_id": 2,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T12:29:02.139104Z"
+     }
+    },
+    {
+     "id": 8,
+     "topic_id": 1,
+     "kind": "scenario",
+     "difficulty": "hard",
+     "question": "Maria notices her tomato plants have yellow lower leaves. What should she do next?",
+     "options": [
+      "She should move the plants to a cooler spot",
+      "She should add more nitrogen to the soil",
+      "Yellow lower leaves are often a sign of missing magnesium",
+      "She should water the plants more often"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T12:27:23.311068Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 3,
+      "question_id": 8,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Yellow lower leaves are often a sign of missing magnesium.\"",
+      "quote": "Yellow lower leaves are often a sign of missing magnesium.",
+      "document_id": 2,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T12:29:02.171126Z"
+     }
+    },
+    {
+     "id": 9,
+     "topic_id": 1,
+     "kind": "scenario",
+     "difficulty": "hard",
+     "question": "Emma is growing tomatoes in her greenhouse during spring. The temperature reaches 31 degrees. What should she do next?",
+     "options": [
+      "Cover the plants with a layer of bubble wrap",
+      "Add more fertilizer to boost growth",
+      "Open the roof windows when the air is warmer than 27 degrees",
+      "Water the plants with a spray to keep leaves dry"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T12:27:23.311068Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 4,
+      "question_id": 9,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Open the roof windows when the air is warmer than 27 degrees.\"",
+      "quote": "Open the roof windows when the air is warmer than 27 degrees.",
+      "document_id": 2,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T12:29:02.201700Z"
+     }
+    },
+    {
+     "id": 6,
+     "topic_id": 1,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "What time is best for watering plants?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T12:26:13.581317Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 5,
+      "question_id": 6,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "early in the morning",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Water early in the morning, so that the surface is dry by night.\"",
+      "quote": "Water early in the morning, so that the surface is dry by night.",
+      "document_id": 2,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T12:29:02.231133Z"
+     }
+    },
+    {
+     "id": 7,
+     "topic_id": 1,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "What nutrient helps tomato fruits form?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T12:26:13.581317Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 6,
+      "question_id": 7,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "potassium",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Tomato plants are fed with potassium once the first fruits appear.\"",
+      "quote": "Tomato plants are fed with potassium once the first fruits appear.",
+      "document_id": 2,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T12:29:02.261567Z"
+     }
+    },
+    {
+     "id": 5,
+     "topic_id": 1,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "Ladybirds eat greenfly.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T12:25:20.022771Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 7,
+      "question_id": 5,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Ladybirds eat greenfly.\"",
+      "quote": "Ladybirds eat greenfly.",
+      "document_id": 2,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-13T12:29:02.293999Z"
+     }
+    },
+    {
+     "id": 1,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What is the main reason a greenhouse keeps plants warm?",
+     "options": [
+      "Because the walls are made of thick, insulated material",
+      "Because the plants inside produce heat",
+      "Because the glass blocks cold air from entering",
+      "Because glass lets sunlight in and holds the heat inside"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T12:24:21.403552Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 8,
+      "question_id": 1,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A greenhouse keeps plants warm because its glass lets sunlight in and holds the heat inside.\"",
+      "quote": "A greenhouse keeps plants warm because its glass lets sunlight in and holds the heat inside.",
+      "document_id": 2,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T12:29:02.323562Z"
+     }
+    },
+    {
+     "id": 2,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What happens to tomato flowers when the temperature exceeds 32 degrees?",
+     "options": [
+      "The flowers drop and no fruit forms",
+      "The plants become dormant and stop growing",
+      "The fruits grow larger and ripen sooner",
+      "The plants grow faster and produce more leaves"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T12:24:21.403552Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 9,
+      "question_id": 2,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Above 32 degrees the flowers of a tomato plant drop and no fruit forms.\"",
+      "quote": "Above 32 degrees the flowers of a tomato plant drop and no fruit forms.",
+      "document_id": 2,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T12:29:02.358685Z"
+     }
+    },
+    {
+     "id": 3,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What is a common method for monitoring the presence of whitefly in a greenhouse?",
+     "options": [
+      "Planting marigolds near the door",
+      "Using yellow sticky cards",
+      "Adding fertilizer",
+      "Using a thermometer"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T12:24:21.403552Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 10,
+      "question_id": 3,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "Yellow sticky cards are specifically used to catch and monitor whitefly populations in greenhouses.",
+      "quote": "Yellow sticky cards catch whitefly and show how many there are.",
+      "document_id": 2,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-13T12:29:02.387535Z"
+     }
+    },
+    {
+     "id": 4,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "At what temperature do tomato flowers begin to drop, preventing fruit formation?",
+     "options": [
+      "18 degrees",
+      "32 degrees",
+      "26 degrees",
+      "27 degrees"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T12:24:21.403552Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 11,
+      "question_id": 4,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The text states that above 32 degrees, tomato flowers drop and no fruit forms.",
+      "quote": "Above 32 degrees the flowers of a tomato plant drop and no fruit forms.",
+      "document_id": 2,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T12:29:02.417306Z"
+     }
+    }
+   ],
+   "messages": [
+    {
+     "id": 1,
+     "topic_id": 1,
+     "role": "learner",
+     "content": "Explain this in simple words.",
+     "details": null,
+     "created_at": "2026-12-13T12:29:32.105139Z"
+    },
+    {
+     "id": 2,
+     "topic_id": 1,
+     "role": "tutor",
+     "content": "A greenhouse keeps plants warm because its glass lets sunlight in and holds the heat inside.\nTomatoes grow best between 18 and 26 degrees.\nAbove 32 degrees the flowers of a tomato plant drop and no fruit forms.\nWhitefly is the most common pest in a greenhouse.\nWater the soil and not the leaves, because wet leaves invite grey mould.\nA greenhouse keeps plants warm. Glass lets sunlight in but keeps heat inside. Tomatoes grow best between 18 and 26 degrees. If it's above 32 degrees, tomatoes won't grow fruit. Whitefly is the most common pest. Water the soil, not the leaves. Wet leaves can cause grey mould. This helps plants stay healthy.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_simple",
+      "points": [
+       {
+        "quote": "A greenhouse keeps plants warm because its glass lets sunlight in and holds the heat inside",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "A greenhouse keeps plants warm because its glass lets sunlight in and holds the heat inside.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "Tomatoes grow best between 18 and 26 degrees",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "Tomatoes grow best between 18 and 26 degrees.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "Above 32 degrees the flowers of a tomato plant drop and no fruit forms",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "Above 32 degrees the flowers of a tomato plant drop and no fruit forms.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "Whitefly is the most common pest in a greenhouse",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "Whitefly is the most common pest in a greenhouse.",
+        "document_id": 2,
+        "page_number": 3
+       },
+       {
+        "quote": "Water the soil and not the leaves, because wet leaves invite grey mould",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "Water the soil and not the leaves, because wet leaves invite grey mould.",
+        "document_id": 2,
+        "page_number": 2
+       }
+      ],
+      "general": "A greenhouse keeps plants warm. Glass lets sunlight in but keeps heat inside. Tomatoes grow best between 18 and 26 degrees. If it's above 32 degrees, tomatoes won't grow fruit. Whitefly is the most common pest. Water the soil, not the leaves. Wet leaves can cause grey mould. This helps plants stay healthy.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T12:29:32.105139Z"
+    },
+    {
+     "id": 3,
+     "topic_id": 1,
+     "role": "learner",
+     "content": "Explain this in technical detail.",
+     "details": null,
+     "created_at": "2026-12-13T12:30:03.645036Z"
+    },
+    {
+     "id": 4,
+     "topic_id": 1,
+     "role": "tutor",
+     "content": "A greenhouse keeps plants warm because its glass lets sunlight in and holds the heat inside.\nTomatoes grow best between 18 and 26 degrees.\nAbove 32 degrees the flowers of a tomato plant drop and no fruit forms.\nOpen the roof windows when the air is warmer than 27 degrees.\nWhitefly is the most common pest in a greenhouse.\nA greenhouse is a structure with transparent walls (usually glass or plastic) that allows sunlight to enter. Sunlight passes through the glass and is absorbed by the soil and plants, warming the interior. This creates a microclimate with higher temperatures than outside. The glass traps heat through the greenhouse effect, where heat radiation is retained inside. For tomatoes, optimal growth occurs between 18–26°C (64–79°F). Temperatures above 32°C (90°F) cause flower drop and no fruit formation. When air exceeds 27°C, roof windows should be opened to release heat and prevent overheating. Whitefly is a common pest that feeds on plant sap. Watering should be done into the soil, not leaves, to avoid grey mould, a fungal disease caused by moisture on leaf surfaces.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_technical",
+      "points": [
+       {
+        "quote": "A greenhouse keeps plants warm because its glass lets sunlight in and holds the heat inside",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "A greenhouse keeps plants warm because its glass lets sunlight in and holds the heat inside.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "Tomatoes grow best between 18 and 26 degrees",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "Tomatoes grow best between 18 and 26 degrees.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "Above 32 degrees the flowers of a tomato plant drop and no fruit forms",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "Above 32 degrees the flowers of a tomato plant drop and no fruit forms.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "Open the roof windows when the air is warmer than 27 degrees",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "Open the roof windows when the air is warmer than 27 degrees.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "Whitefly is the most common pest in a greenhouse",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "Whitefly is the most common pest in a greenhouse.",
+        "document_id": 2,
+        "page_number": 3
+       }
+      ],
+      "general": "A greenhouse is a structure with transparent walls (usually glass or plastic) that allows sunlight to enter. Sunlight passes through the glass and is absorbed by the soil and plants, warming the interior. This creates a microclimate with higher temperatures than outside. The glass traps heat through the greenhouse effect, where heat radiation is retained inside. For tomatoes, optimal growth occurs between 18–26°C (64–79°F). Temperatures above 32°C (90°F) cause flower drop and no fruit formation. When air exceeds 27°C, roof windows should be opened to release heat and prevent overheating. Whitefly is a common pest that feeds on plant sap. Watering should be done into the soil, not leaves, to avoid grey mould, a fungal disease caused by moisture on leaf surfaces.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T12:30:03.645036Z"
+    },
+    {
+     "id": 5,
+     "topic_id": 1,
+     "role": "learner",
+     "content": "Give me a practical example.",
+     "details": null,
+     "created_at": "2026-12-13T12:30:36.174158Z"
+    },
+    {
+     "id": 6,
+     "topic_id": 1,
+     "role": "tutor",
+     "content": "A greenhouse keeps plants warm because its glass lets sunlight in and holds the heat inside.\nTomatoes grow best between 18 and 26 degrees.\nAbove 32 degrees the flowers of a tomato plant drop and no fruit forms.\nA home gardener uses a greenhouse to grow tomatoes in winter. The glass lets sunlight in, warming the soil and keeping plants alive. Tomatoes thrive between 18–26°C. If the temperature goes above 32°C, flowers drop and no fruit forms. This shows how temperature affects plant growth, and how a greenhouse controls the environment to support healthy growth.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "example",
+      "points": [
+       {
+        "quote": "A greenhouse keeps plants warm because its glass lets sunlight in and holds the heat inside",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "A greenhouse keeps plants warm because its glass lets sunlight in and holds the heat inside.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "Tomatoes grow best between 18 and 26 degrees",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "Tomatoes grow best between 18 and 26 degrees.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "Above 32 degrees the flowers of a tomato plant drop and no fruit forms",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "Above 32 degrees the flowers of a tomato plant drop and no fruit forms.",
+        "document_id": 2,
+        "page_number": 1
+       }
+      ],
+      "general": "A home gardener uses a greenhouse to grow tomatoes in winter. The glass lets sunlight in, warming the soil and keeping plants alive. Tomatoes thrive between 18–26°C. If the temperature goes above 32°C, flowers drop and no fruit forms. This shows how temperature affects plant growth, and how a greenhouse controls the environment to support healthy growth.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T12:30:36.174158Z"
+    },
+    {
+     "id": 7,
+     "topic_id": 1,
+     "role": "learner",
+     "content": "Give me an exercise.",
+     "details": null,
+     "created_at": "2026-12-13T12:31:06.634815Z"
+    },
+    {
+     "id": 8,
+     "topic_id": 1,
+     "role": "tutor",
+     "content": "A greenhouse keeps plants warm because its glass lets sunlight in and holds the heat inside.\nTomatoes grow best between 18 and 26 degrees.\nAbove 32 degrees the flowers of a tomato plant drop and no fruit forms.\nImagine you are a beginner gardener. You have a greenhouse and want to grow tomatoes. Write a short plan for keeping the tomatoes healthy. Include the ideal temperature range, what to do if the temperature goes too high, and one thing you should avoid doing when watering the plants.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "exercise",
+      "points": [
+       {
+        "quote": "A greenhouse keeps plants warm because its glass lets sunlight in and holds the heat inside",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "A greenhouse keeps plants warm because its glass lets sunlight in and holds the heat inside.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "Tomatoes grow best between 18 and 26 degrees",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "Tomatoes grow best between 18 and 26 degrees.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "Above 32 degrees the flowers of a tomato plant drop and no fruit forms",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "Above 32 degrees the flowers of a tomato plant drop and no fruit forms.",
+        "document_id": 2,
+        "page_number": 1
+       }
+      ],
+      "general": null,
+      "skipped": 0,
+      "exercise": "Imagine you are a beginner gardener. You have a greenhouse and want to grow tomatoes. Write a short plan for keeping the tomatoes healthy. Include the ideal temperature range, what to do if the temperature goes too high, and one thing you should avoid doing when watering the plants.",
+      "sample_answer": "To grow healthy tomatoes in a greenhouse, keep the temperature between 18 and 26 degrees Celsius. If the temperature goes above 27 degrees, open the roof windows to let in fresh air and cool the greenhouse. I should not water the leaves, because wet leaves can invite grey mould. Watering the soil instead keeps the plants healthy.",
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T12:31:06.634815Z"
+    },
+    {
+     "id": 9,
+     "topic_id": 1,
+     "role": "learner",
+     "content": "Why should I water the soil and not the leaves?",
+     "details": null,
+     "created_at": "2026-12-13T12:31:18.052126Z"
+    },
+    {
+     "id": 10,
+     "topic_id": 1,
+     "role": "tutor",
+     "content": "Water the soil and not the leaves, because wet leaves invite grey mould.",
+     "details": {
+      "label": null,
+      "action": "ask",
+      "points": [
+       {
+        "quote": "Water the soil and not the leaves, because wet leaves invite grey mould",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "Water the soil and not the leaves, because wet leaves invite grey mould.",
+        "document_id": 2,
+        "page_number": 2
+       }
+      ],
+      "general": null,
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T12:31:18.052126Z"
+    },
+    {
+     "id": 11,
+     "topic_id": 1,
+     "role": "learner",
+     "content": "Can you say that in other words?",
+     "details": null,
+     "created_at": "2026-12-13T12:31:36.136270Z"
+    },
+    {
+     "id": 12,
+     "topic_id": 1,
+     "role": "tutor",
+     "content": "Water the soil and not the leaves, because wet leaves invite grey mould.\nYes. Water the soil, not the leaves, because wet leaves can lead to grey mould, a fungal disease that harms plants. Keeping leaves dry helps prevent this problem and keeps your tomatoes healthy.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "ask",
+      "points": [
+       {
+        "quote": "Water the soil and not the leaves, because wet leaves invite grey mould",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "Water the soil and not the leaves, because wet leaves invite grey mould.",
+        "document_id": 2,
+        "page_number": 2
+       }
+      ],
+      "general": "Yes. Water the soil, not the leaves, because wet leaves can lead to grey mould, a fungal disease that harms plants. Keeping leaves dry helps prevent this problem and keeps your tomatoes healthy.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T12:31:36.136270Z"
+    },
+    {
+     "id": 13,
+     "topic_id": 1,
+     "role": "learner",
+     "content": "Which planet is the largest?",
+     "details": null,
+     "created_at": "2026-12-13T12:31:52.379192Z"
+    },
+    {
+     "id": 14,
+     "topic_id": 1,
+     "role": "tutor",
+     "content": "Your documents do not answer this.",
+     "details": {
+      "label": null,
+      "action": "ask",
+      "points": [],
+      "general": null,
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": true
+     },
+     "created_at": "2026-12-13T12:31:52.379192Z"
+    },
+    {
+     "id": 15,
+     "topic_id": 1,
+     "role": "learner",
+     "content": "Explain my wrong answer. Maria notices her tomato plants have yellow lower leaves. What should she do next?",
+     "details": null,
+     "created_at": "2026-12-13T12:32:01.033046Z"
+    },
+    {
+     "id": 16,
+     "topic_id": 1,
+     "role": "tutor",
+     "content": "The right answer is: Yellow lower leaves are often a sign of missing magnesium\nThe learner's answer is wrong because yellow lower leaves are not caused by temperature, but by a nutrient deficiency like magnesium. Moving the plants to a cooler spot won't fix the missing magnesium. The right answer is correct because yellow lower leaves are a common sign of magnesium deficiency, which needs to be addressed with fertilizer or soil treatment.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_mistake",
+      "points": [
+       {
+        "quote": "Yellow lower leaves are often a sign of missing magnesium.",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "The right answer is: Yellow lower leaves are often a sign of missing magnesium",
+        "document_id": 2,
+        "page_number": 2
+       }
+      ],
+      "general": "The learner's answer is wrong because yellow lower leaves are not caused by temperature, but by a nutrient deficiency like magnesium. Moving the plants to a cooler spot won't fix the missing magnesium. The right answer is correct because yellow lower leaves are a common sign of magnesium deficiency, which needs to be addressed with fertilizer or soil treatment.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T12:32:01.033046Z"
+    }
+   ]
+  },
+  "Python notes": {
+   "quizzes": [
+    {
+     "asked": {
+      "question_count": 4,
+      "difficulty": "medium",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 4,
+      "no_code": false,
+      "removed": 5,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 81.1
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "easy",
+      "kinds": [
+       "true_false"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 2,
+      "asked": 3,
+      "no_code": false,
+      "removed": 5,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 46.9
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "medium",
+      "kinds": [
+       "short_answer"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 1,
+      "asked": 3,
+      "no_code": false,
+      "removed": 8,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 53.2
+    },
+    {
+     "asked": {
+      "question_count": 2,
+      "difficulty": "hard",
+      "kinds": [
+       "scenario"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 1,
+      "asked": 2,
+      "no_code": false,
+      "removed": 5,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 71.7
+    },
+    {
+     "asked": {
+      "question_count": 2,
+      "difficulty": "easy",
+      "kinds": [
+       "coding"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 2,
+      "asked": 2,
+      "no_code": false,
+      "removed": 0,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 15.2
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "hard",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 1,
+      "asked": 3,
+      "no_code": false,
+      "removed": 8,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 88.8
+    }
+   ],
+   "tutor": [
+    {
+     "asked": {
+      "action": "explain_simple"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 18
+     },
+     "error": null,
+     "seconds": 39.3
+    },
+    {
+     "asked": {
+      "action": "explain_technical"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 20
+     },
+     "error": null,
+     "seconds": 30.6
+    },
+    {
+     "asked": {
+      "action": "example"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 22
+     },
+     "error": null,
+     "seconds": 33.6
+    },
+    {
+     "asked": {
+      "action": "exercise"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 24
+     },
+     "error": null,
+     "seconds": 33.8
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "What does pop do?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 26
+     },
+     "error": null,
+     "seconds": 10.3
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "Can you say that in other words?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 28
+     },
+     "error": null,
+     "seconds": 16.7
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "Who invented the telephone?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 30
+     },
+     "error": null,
+     "seconds": 16.1
+    },
+    {
+     "asked": {
+      "action": "explain_mistake",
+      "question_id": 18
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 32
+     },
+     "error": null,
+     "seconds": 10.4
+    }
+   ],
+   "questions": [
+    {
+     "id": 21,
+     "topic_id": 2,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "Which of the following best describes what happens to a variable defined inside a function in Python?",
+     "options": [
+      "A variable made inside a function cannot be used outside it",
+      "A variable made inside a function is always returned to the caller",
+      "A variable made inside a function can be used outside it if it is global",
+      "A variable made inside a function is automatically passed to the main program"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T12:37:57.638819Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 12,
+      "question_id": 21,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A variable made inside a function cannot be used outside it.\"",
+      "quote": "A variable made inside a function cannot be used outside it.",
+      "document_id": 3,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T12:37:58.018863Z"
+     }
+    },
+    {
+     "id": 19,
+     "topic_id": 2,
+     "kind": "coding",
+     "difficulty": "easy",
+     "question": "Write a function called average that takes a list of numbers as input and returns the average of those numbers.",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T12:36:28.785152Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 13,
+      "question_id": 19,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "def average(numbers):\n    total = 0\n    for num in numbers:\n        total = total + num\n    return total / len(numbers)",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "This sample answer was written by local AI. It was not run or checked.",
+      "quote": null,
+      "document_id": 3,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T12:37:58.054818Z"
+     }
+    },
+    {
+     "id": 20,
+     "topic_id": 2,
+     "kind": "coding",
+     "difficulty": "easy",
+     "question": "Create a list of prices for three items and add a new price to the end of the list using the append method.",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T12:36:28.785152Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 14,
+      "question_id": 20,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "prices = [40, 25, 60]\nprices.append(30)",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "This sample answer was written by local AI. It was not run or checked.",
+      "quote": null,
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T12:37:58.085665Z"
+     }
+    },
+    {
+     "id": 18,
+     "topic_id": 2,
+     "kind": "scenario",
+     "difficulty": "hard",
+     "question": "Lena is writing a function to calculate the total of a list of numbers. She wants to ensure the function returns a value. What must she include in her function to achieve this?",
+     "options": [
+      "A function must include a variable named result",
+      "A function must have a loop to return a value",
+      "A function gives a value back with return",
+      "A function without return gives back zero"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T12:36:13.642077Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 15,
+      "question_id": 18,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A function gives a value back with return.\"",
+      "quote": "A function gives a value back with return.",
+      "document_id": 3,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T12:37:58.115390Z"
+     }
+    },
+    {
+     "id": 17,
+     "topic_id": 2,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "What index gives the last item in a list?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T12:35:01.903672Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 16,
+      "question_id": 17,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "index -1",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The index -1 gives the last item.\"",
+      "quote": "The index -1 gives the last item.",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T12:37:58.145288Z"
+     }
+    },
+    {
+     "id": 15,
+     "topic_id": 2,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "The first item has index 2.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T12:34:08.838354Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 17,
+      "question_id": 15,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The first item has index 0.\"",
+      "quote": "The first item has index 0.",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T12:37:58.177393Z"
+     }
+    },
+    {
+     "id": 16,
+     "topic_id": 2,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "A function without return gives back zero.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T12:34:08.838354Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 18,
+      "question_id": 16,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A function without return gives back None.\"",
+      "quote": "A function without return gives back None.",
+      "document_id": 3,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T12:37:58.209718Z"
+     }
+    },
+    {
+     "id": 12,
+     "topic_id": 2,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What happens when you try to access an index in a list that does not exist?",
+     "options": [
+      "The list becomes empty",
+      "A ValueError is raised",
+      "An IndexError is raised",
+      "The program stops immediately"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T12:33:21.741513Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 19,
+      "question_id": 12,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Asking for an index that does not exist raises an IndexError.\"",
+      "quote": "Asking for an index that does not exist raises an IndexError.",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T12:37:58.240659Z"
+     }
+    },
+    {
+     "id": 13,
+     "topic_id": 2,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "Which method adds an item to the end of a list in Python?",
+     "options": [
+      "append",
+      "pop",
+      "insert",
+      "add"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T12:33:21.741513Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 20,
+      "question_id": 13,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The method append adds one item to the end of a list.\"",
+      "quote": "The method append adds one item to the end of a list.",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T12:37:58.270264Z"
+     }
+    },
+    {
+     "id": 14,
+     "topic_id": 2,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What does the method pop do in Python when called on a list?",
+     "options": [
+      "It sorts the list in ascending order",
+      "It removes the last item from the list and returns it",
+      "It adds a new item to the end of the list",
+      "It returns the first item in the list"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T12:33:21.741513Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 21,
+      "question_id": 14,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The pop method removes the last item in a list and returns that item. This is a core behavior of list manipulation in Python.",
+      "quote": "The method pop removes the last item and returns it.",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T12:37:58.300893Z"
+     }
+    }
+   ],
+   "messages": [
+    {
+     "id": 17,
+     "topic_id": 2,
+     "role": "learner",
+     "content": "Explain this in simple words.",
+     "details": null,
+     "created_at": "2026-12-13T12:38:37.255889Z"
+    },
+    {
+     "id": 18,
+     "topic_id": 2,
+     "role": "tutor",
+     "content": "A list keeps items in order and can be changed after it is made.\nThe first item has index 0.\nThe index -1 gives the last item.\nThe method append adds one item to the end of a list.\nThe method pop removes the last item and returns it.\nAsking for an index that does not exist raises an IndexError.\nA list holds items in order. You can add or change items later. The first item is at index 0. The last item is at index -1. Use 'append' to add an item to the end. Use 'pop' to remove the last item. If you ask for a wrong index, Python shows an error called IndexError.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_simple",
+      "points": [
+       {
+        "quote": "A list keeps items in order and can be changed after it is made",
+        "title": "Python notes",
+        "section": null,
+        "statement": "A list keeps items in order and can be changed after it is made.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "The first item has index 0",
+        "title": "Python notes",
+        "section": null,
+        "statement": "The first item has index 0.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "The index -1 gives the last item",
+        "title": "Python notes",
+        "section": null,
+        "statement": "The index -1 gives the last item.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "The method append adds one item to the end of a list",
+        "title": "Python notes",
+        "section": null,
+        "statement": "The method append adds one item to the end of a list.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "The method pop removes the last item and returns it",
+        "title": "Python notes",
+        "section": null,
+        "statement": "The method pop removes the last item and returns it.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "Asking for an index that does not exist raises an IndexError",
+        "title": "Python notes",
+        "section": null,
+        "statement": "Asking for an index that does not exist raises an IndexError.",
+        "document_id": 3,
+        "page_number": 1
+       }
+      ],
+      "general": "A list holds items in order. You can add or change items later. The first item is at index 0. The last item is at index -1. Use 'append' to add an item to the end. Use 'pop' to remove the last item. If you ask for a wrong index, Python shows an error called IndexError.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T12:38:37.255889Z"
+    },
+    {
+     "id": 19,
+     "topic_id": 2,
+     "role": "learner",
+     "content": "Explain this in technical detail.",
+     "details": null,
+     "created_at": "2026-12-13T12:39:07.784596Z"
+    },
+    {
+     "id": 20,
+     "topic_id": 2,
+     "role": "tutor",
+     "content": "A list keeps items in order and can be changed after it is made.\nThe first item has index 0.\nThe index -1 gives the last item.\nThe method append adds one item to the end of a list.\nThe method pop removes the last item and returns it.\nA list is a data structure that stores ordered, mutable items. Each item has an index: the first is at index 0, and the last is at index -1 (negative indexing). Lists can be modified after creation. The method `append()` adds an item to the end. The method `pop()` removes and returns the last item. Accessing a non-existent index raises an IndexError. Lists maintain order and allow additions or changes. Indexing starts at 0, and negative indices count from the end. These features make lists useful for dynamic collections in Python.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_technical",
+      "points": [
+       {
+        "quote": "A list keeps items in order and can be changed after it is made",
+        "title": "Python notes",
+        "section": null,
+        "statement": "A list keeps items in order and can be changed after it is made.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "The first item has index 0",
+        "title": "Python notes",
+        "section": null,
+        "statement": "The first item has index 0.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "The index -1 gives the last item",
+        "title": "Python notes",
+        "section": null,
+        "statement": "The index -1 gives the last item.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "The method append adds one item to the end of a list",
+        "title": "Python notes",
+        "section": null,
+        "statement": "The method append adds one item to the end of a list.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "The method pop removes the last item and returns it",
+        "title": "Python notes",
+        "section": null,
+        "statement": "The method pop removes the last item and returns it.",
+        "document_id": 3,
+        "page_number": 1
+       }
+      ],
+      "general": "A list is a data structure that stores ordered, mutable items. Each item has an index: the first is at index 0, and the last is at index -1 (negative indexing). Lists can be modified after creation. The method `append()` adds an item to the end. The method `pop()` removes and returns the last item. Accessing a non-existent index raises an IndexError. Lists maintain order and allow additions or changes. Indexing starts at 0, and negative indices count from the end. These features make lists useful for dynamic collections in Python.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T12:39:07.784596Z"
+    },
+    {
+     "id": 21,
+     "topic_id": 2,
+     "role": "learner",
+     "content": "Give me a practical example.",
+     "details": null,
+     "created_at": "2026-12-13T12:39:41.791876Z"
+    },
+    {
+     "id": 22,
+     "topic_id": 2,
+     "role": "tutor",
+     "content": "A list keeps items in order and can be changed after it is made.\nThe first item has index 0.\nThe index -1 gives the last item.\nA shopping list is like a Python list. Items are in order, and you can add or remove them. For example, adding 'milk' to the end shows the append method. Removing 'bread' at the end shows pop. The first item is at index 0, like the first item on the list. The last item is at index -1, like the last item you see. This shows how lists keep order and can be changed, just like a real-life shopping list.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "example",
+      "points": [
+       {
+        "quote": "A list keeps items in order and can be changed after it is made",
+        "title": "Python notes",
+        "section": null,
+        "statement": "A list keeps items in order and can be changed after it is made.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "The first item has index 0",
+        "title": "Python notes",
+        "section": null,
+        "statement": "The first item has index 0.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "The index -1 gives the last item",
+        "title": "Python notes",
+        "section": null,
+        "statement": "The index -1 gives the last item.",
+        "document_id": 3,
+        "page_number": 1
+       }
+      ],
+      "general": "A shopping list is like a Python list. Items are in order, and you can add or remove them. For example, adding 'milk' to the end shows the append method. Removing 'bread' at the end shows pop. The first item is at index 0, like the first item on the list. The last item is at index -1, like the last item you see. This shows how lists keep order and can be changed, just like a real-life shopping list.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T12:39:41.791876Z"
+    },
+    {
+     "id": 23,
+     "topic_id": 2,
+     "role": "learner",
+     "content": "Give me an exercise.",
+     "details": null,
+     "created_at": "2026-12-13T12:40:15.084048Z"
+    },
+    {
+     "id": 24,
+     "topic_id": 2,
+     "role": "tutor",
+     "content": "A list keeps items in order and can be changed after it is made.\nThe first item has index 0.\nThe index -1 gives the last item.\nCreate a list called 'shopping_list' with the items 'apples', 'bread', and 'milk'. Then, add 'eggs' to the end of the list using the append method. Finally, remove the last item from the list using the pop method and print the list after each operation.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "exercise",
+      "points": [
+       {
+        "quote": "A list keeps items in order and can be changed after it is made",
+        "title": "Python notes",
+        "section": null,
+        "statement": "A list keeps items in order and can be changed after it is made.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "The first item has index 0",
+        "title": "Python notes",
+        "section": null,
+        "statement": "The first item has index 0.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "The index -1 gives the last item",
+        "title": "Python notes",
+        "section": null,
+        "statement": "The index -1 gives the last item.",
+        "document_id": 3,
+        "page_number": 1
+       }
+      ],
+      "general": null,
+      "skipped": 0,
+      "exercise": "Create a list called 'shopping_list' with the items 'apples', 'bread', and 'milk'. Then, add 'eggs' to the end of the list using the append method. Finally, remove the last item from the list using the pop method and print the list after each operation.",
+      "sample_answer": "shopping_list = ['apples', 'bread', 'milk']\nshopping_list.append('eggs')\nprint(shopping_list)  # Output: ['apples', 'bread', 'milk', 'eggs']\nlast_item = shopping_list.pop()\nprint(shopping_list)  # Output: ['apples', 'bread', 'milk']\nprint(last_item)        # Output: eggs",
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T12:40:15.084048Z"
+    },
+    {
+     "id": 25,
+     "topic_id": 2,
+     "role": "learner",
+     "content": "What does pop do?",
+     "details": null,
+     "created_at": "2026-12-13T12:40:25.548477Z"
+    },
+    {
+     "id": 26,
+     "topic_id": 2,
+     "role": "tutor",
+     "content": "The method pop removes the last item and returns it.",
+     "details": {
+      "label": null,
+      "action": "ask",
+      "points": [
+       {
+        "quote": "The method pop removes the last item and returns it",
+        "title": "Python notes",
+        "section": null,
+        "statement": "The method pop removes the last item and returns it.",
+        "document_id": 3,
+        "page_number": 1
+       }
+      ],
+      "general": null,
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T12:40:25.548477Z"
+    },
+    {
+     "id": 27,
+     "topic_id": 2,
+     "role": "learner",
+     "content": "Can you say that in other words?",
+     "details": null,
+     "created_at": "2026-12-13T12:40:42.366858Z"
+    },
+    {
+     "id": 28,
+     "topic_id": 2,
+     "role": "tutor",
+     "content": "The method pop removes the last item and returns it.\nYes. The pop method removes the last item from a list and also returns that item. For example, if your list ends with 'milk', calling pop removes 'milk' and gives you 'milk' back.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "ask",
+      "points": [
+       {
+        "quote": "The method pop removes the last item and returns it",
+        "title": "Python notes",
+        "section": null,
+        "statement": "The method pop removes the last item and returns it.",
+        "document_id": 3,
+        "page_number": 1
+       }
+      ],
+      "general": "Yes. The pop method removes the last item from a list and also returns that item. For example, if your list ends with 'milk', calling pop removes 'milk' and gives you 'milk' back.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T12:40:42.366858Z"
+    },
+    {
+     "id": 29,
+     "topic_id": 2,
+     "role": "learner",
+     "content": "Who invented the telephone?",
+     "details": null,
+     "created_at": "2026-12-13T12:40:58.465930Z"
+    },
+    {
+     "id": 30,
+     "topic_id": 2,
+     "role": "tutor",
+     "content": "Your documents do not answer this.",
+     "details": {
+      "label": null,
+      "action": "ask",
+      "points": [],
+      "general": null,
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": true
+     },
+     "created_at": "2026-12-13T12:40:58.465930Z"
+    },
+    {
+     "id": 31,
+     "topic_id": 2,
+     "role": "learner",
+     "content": "Explain my wrong answer. Lena is writing a function to calculate the total of a list of numbers. She wants to ensure the function returns a value. What must she include in her function to achieve this?",
+     "details": null,
+     "created_at": "2026-12-13T12:41:08.554697Z"
+    },
+    {
+     "id": 32,
+     "topic_id": 2,
+     "role": "tutor",
+     "content": "The right answer is: A function gives a value back with return\nThe learner's answer is wrong because a variable named 'result' is not required for a function to return a value. The right answer is correct because a function must use the 'return' statement to give a value back to the caller. Without 'return', the function does not provide a value, and the caller won't get any result. The 'return' keyword is the standard way to ensure a function returns a value in Python.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_mistake",
+      "points": [
+       {
+        "quote": "A function gives a value back with return.",
+        "title": "Python notes",
+        "section": null,
+        "statement": "The right answer is: A function gives a value back with return",
+        "document_id": 3,
+        "page_number": 2
+       }
+      ],
+      "general": "The learner's answer is wrong because a variable named 'result' is not required for a function to return a value. The right answer is correct because a function must use the 'return' statement to give a value back to the caller. Without 'return', the function does not provide a value, and the caller won't get any result. The 'return' keyword is the standard way to ensure a function returns a value in Python.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T12:41:08.554697Z"
+    }
+   ]
+  },
+  "Workshop rules": {
+   "quizzes": [
+    {
+     "asked": {
+      "question_count": 4,
+      "difficulty": "medium",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 4,
+      "asked": 4,
+      "no_code": false,
+      "removed": 2,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 60.4
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "easy",
+      "kinds": [
+       "true_false"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 0,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 28.1
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "medium",
+      "kinds": [
+       "short_answer"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 1,
+      "asked": 3,
+      "no_code": false,
+      "removed": 8,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 52.4
+    },
+    {
+     "asked": {
+      "question_count": 2,
+      "difficulty": "hard",
+      "kinds": [
+       "scenario"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 2,
+      "asked": 2,
+      "no_code": false,
+      "removed": 4,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 76.1
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "hard",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "failed",
+     "result": null,
+     "error": "Local AI made no question that passed the checks. Try other types, or a basic quiz.",
+     "seconds": 95.6
+    }
+   ],
+   "tutor": [],
+   "questions": [
+    {
+     "id": 30,
+     "topic_id": 3,
+     "kind": "scenario",
+     "difficulty": "hard",
+     "question": "Amit is working in the workshop and notices that a battery is smoking. What must he do immediately?",
+     "options": [
+      "Tell the manager and wait",
+      "Write in the accident book and leave",
+      "Pour water on the battery",
+      "Leave the room, close the door and call the fire service"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T12:44:45.608602Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 22,
+      "question_id": 30,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"If a battery smokes, leave the room, close the door and call the fire service.\"",
+      "quote": "If a battery smokes, leave the room, close the door and call the fire service.",
+      "document_id": 4,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-13T12:46:21.763379Z"
+     }
+    },
+    {
+     "id": 31,
+     "topic_id": 3,
+     "kind": "scenario",
+     "difficulty": "hard",
+     "question": "Sara, a visitor, sees a small cut on her hand while walking through the workshop. What must she do immediately?",
+     "options": [
+      "She must call the fire service",
+      "She must go to the first aid box and get a bandage",
+      "Small cuts are cleaned and written in the accident book on the same day",
+      "She must leave the room and close the door"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T12:44:45.608602Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 23,
+      "question_id": 31,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Small cuts are cleaned and written in the accident book on the same day.\"",
+      "quote": "Small cuts are cleaned and written in the accident book on the same day.",
+      "document_id": 4,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-13T12:46:21.824369Z"
+     }
+    },
+    {
+     "id": 29,
+     "topic_id": 3,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "What must people wear when a grinder is running?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T12:43:29.665252Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 24,
+      "question_id": 29,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "safety glasses",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Everyone wears safety glasses when a grinder is running.\"",
+      "quote": "Everyone wears safety glasses when a grinder is running.",
+      "document_id": 4,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T12:46:21.863628Z"
+     }
+    },
+    {
+     "id": 26,
+     "topic_id": 3,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "A repair that costs ₹800 or more starts only after the customer has agreed in writing.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T12:42:37.556532Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 25,
+      "question_id": 26,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A repair that costs ₹800 or more starts only after the customer has agreed in writing.\"",
+      "quote": "A repair that costs ₹800 or more starts only after the customer has agreed in writing.",
+      "document_id": 4,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T12:46:21.899089Z"
+     }
+    },
+    {
+     "id": 27,
+     "topic_id": 3,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "The workshop manager is Leena Okafor.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T12:42:37.556532Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 26,
+      "question_id": 27,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The workshop manager is Leena Okafor.\"",
+      "quote": "The workshop manager is Leena Okafor.",
+      "document_id": 4,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-13T12:46:21.934138Z"
+     }
+    },
+    {
+     "id": 28,
+     "topic_id": 3,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "Brakes are tested twice, by three different people, before a bicycle leaves the workshop.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T12:42:37.556532Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 27,
+      "question_id": 28,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Brakes are tested twice, by two different people, before a bicycle leaves the workshop.\"",
+      "quote": "Brakes are tested twice, by two different people, before a bicycle leaves the workshop.",
+      "document_id": 4,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T12:46:21.968183Z"
+     }
+    },
+    {
+     "id": 22,
+     "topic_id": 3,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What must a person do before using a grinder in the workshop?",
+     "options": [
+      "Wear a helmet",
+      "Have a valid driver's license",
+      "Pass the machine test",
+      "Tie back their hair"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T12:42:09.184036Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 28,
+      "question_id": 22,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The grinder may be used only by people who have passed the machine test.\"",
+      "quote": "The grinder may be used only by people who have passed the machine test.",
+      "document_id": 4,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T12:46:22.004309Z"
+     }
+    },
+    {
+     "id": 23,
+     "topic_id": 3,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What happens to a bicycle that is not collected within 60 days?",
+     "options": [
+      "It is given to a school",
+      "It is scrapped",
+      "It is sold to a repair shop",
+      "It is stored in the garage"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T12:42:09.184036Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 29,
+      "question_id": 23,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A bicycle that is not collected within 60 days is given to a school.\"",
+      "quote": "A bicycle that is not collected within 60 days is given to a school.",
+      "document_id": 4,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T12:46:22.042261Z"
+     }
+    },
+    {
+     "id": 24,
+     "topic_id": 3,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "Where is the first aid box located in the workshop?",
+     "options": [
+      "Next to the battery",
+      "On the wall near the door",
+      "Beside the sink",
+      "In the manager's office"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T12:42:09.184036Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 30,
+      "question_id": 24,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The first aid box hangs beside the sink.\"",
+      "quote": "The first aid box hangs beside the sink.",
+      "document_id": 4,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-13T12:46:22.078234Z"
+     }
+    },
+    {
+     "id": 25,
+     "topic_id": 3,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What action must visitors take when in the workshop?",
+     "options": [
+      "They must pass a machine test",
+      "They must wear safety glasses",
+      "They must stay behind the yellow line",
+      "They must roll up their sleeves"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T12:42:09.184036Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 31,
+      "question_id": 25,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Visitors stay behind the yellow line.\"",
+      "quote": "Visitors stay behind the yellow line.",
+      "document_id": 4,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T12:46:22.111560Z"
+     }
+    }
+   ]
+  }
+ },
+ "plans": []
+}

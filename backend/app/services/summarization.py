@@ -3,7 +3,14 @@ import re
 from collections import Counter
 
 
-SENTENCE_PATTERN = re.compile(r"(?<=[.!?])\s+(?=[A-Z0-9])|\n{2,}")
+# The point in a short form such as "Rs." does not end a sentence.
+NOT_SHORT_FORM = (
+    r"(?<!\b[Rr]s\.)(?<!\bRS\.)(?<!\bDr\.)(?<!\bMr\.)(?<!\bMs\.)(?<!\bMrs\.)(?<!\bSt\.)(?<!\bvs\.)"
+    r"(?<!\bNo\.(?=\s*\d))"
+    # "Between 2 p.m. and 8 p.m." and "e.g. bread" go on after the full stop.
+    r"(?<!\b[A-Za-z]\.[A-Za-z]\.(?=\s+[a-z]))"
+)
+SENTENCE_PATTERN = re.compile(rf"(?<=[.!?]){NOT_SHORT_FORM}\s+(?=[A-Z0-9])|\n{{2,}}")
 WORD_PATTERN = re.compile(r"[A-Za-z][A-Za-z'-]{1,}")
 
 STOP_WORDS = {

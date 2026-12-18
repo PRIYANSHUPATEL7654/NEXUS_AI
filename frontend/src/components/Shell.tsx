@@ -2,9 +2,8 @@ import { useCallback, useEffect, useState, type FormEvent, type ReactNode } from
 
 import { notificationApi } from "../api/modules";
 import { useAuth } from "../auth/AuthContext";
+import type { RouteKey } from "../lib/route";
 import type { Notification } from "../types";
-
-export type RouteKey = "dashboard" | "knowledge" | "learn" | "money" | "work" | "intelligence" | "search" | "profile";
 
 type ModuleIcon = "today" | "knowledge" | "learn" | "money" | "work" | "intelligence";
 
@@ -90,7 +89,7 @@ export function Shell({ route, children }: { route: RouteKey; children: ReactNod
 
   return (
     <div className="app-shell">
-      <a className="skip-link" href="#main-content">Skip to main content</a>
+      <a className="skip-link" href="#main-content" onClick={(event)=>{event.preventDefault();document.getElementById("main-content")?.focus();}}>Skip to main content</a>
       <aside className="sidebar">
         <a className="brand-lockup sidebar-brand" href="#/dashboard"><span className="brand-mark">N</span><span>NEXUS AI</span></a>
         <nav className="main-nav" aria-label="Main navigation">
@@ -113,7 +112,7 @@ export function Shell({ route, children }: { route: RouteKey; children: ReactNod
       <div className="content-column">
         <header className="mobile-header">
           <a className="brand-lockup" href="#/dashboard"><span className="brand-mark">N</span><span>NEXUS AI</span></a>
-          <div className="mobile-actions"><a className="header-icon" href="#/search" aria-label="Search">⌕</a><button className="header-icon" onClick={()=>setNotificationsOpen(!notificationsOpen)} aria-label={`Notifications, ${unreadCount} unread`}>●{unreadCount>0&&<b>{unreadCount}</b>}</button><a className="avatar" href="#/profile">{user?.name.slice(0, 1).toUpperCase()}</a></div>
+          <div className="mobile-actions"><a className="header-icon" href="#/search" aria-label="Search">⌕</a><button className="header-icon" onClick={()=>setNotificationsOpen(!notificationsOpen)} aria-label={`Notifications, ${unreadCount} unread`}><svg className="bell" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/></svg>{unreadCount>0&&<b>{unreadCount}</b>}</button><a className="avatar" href="#/profile">{user?.name.slice(0, 1).toUpperCase()}</a></div>
         </header>
         <header className="utility-header">
           <form role="search" onSubmit={submitSearch}><label className="sr-only" htmlFor="global-search">Search your Nexus</label><input id="global-search" value={search} onChange={(event)=>setSearch(event.target.value)} placeholder="Search your Nexus…" minLength={2}/></form>

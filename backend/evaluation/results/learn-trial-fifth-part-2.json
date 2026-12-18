@@ -1,0 +1,1576 @@
+{
+ "topics": {
+  "जल चक्र": {
+   "quizzes": [
+    {
+     "asked": {
+      "question_count": 4,
+      "difficulty": "medium",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 4,
+      "no_code": false,
+      "removed": 6,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 128.8
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "easy",
+      "kinds": [
+       "true_false"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 2,
+      "asked": 3,
+      "no_code": false,
+      "removed": 6,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 75.8
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "medium",
+      "kinds": [
+       "short_answer"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 2,
+      "asked": 3,
+      "no_code": false,
+      "removed": 6,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 75.6
+    },
+    {
+     "asked": {
+      "question_count": 2,
+      "difficulty": "hard",
+      "kinds": [
+       "scenario"
+      ]
+     },
+     "status": "failed",
+     "result": null,
+     "error": "Local AI made no question that passed the checks. Try other types, or a basic quiz.",
+     "seconds": 175.0
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "hard",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "failed",
+     "result": null,
+     "error": "Local AI made no question that passed the checks. Try other types, or a basic quiz.",
+     "seconds": 261.6
+    }
+   ],
+   "tutor": [
+    {
+     "asked": {
+      "action": "explain_simple"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 2
+     },
+     "error": null,
+     "seconds": 42.2
+    },
+    {
+     "asked": {
+      "action": "explain_technical"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 4
+     },
+     "error": null,
+     "seconds": 46.4
+    },
+    {
+     "asked": {
+      "action": "example"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 6
+     },
+     "error": null,
+     "seconds": 42.2
+    },
+    {
+     "asked": {
+      "action": "exercise"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 8
+     },
+     "error": null,
+     "seconds": 50.5
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "वाष्पीकरण क्या है?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 10
+     },
+     "error": null,
+     "seconds": 12.1
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "Can you say that in other words?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 12
+     },
+     "error": null,
+     "seconds": 24.0
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "भारत की राजधानी क्या है?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 14
+     },
+     "error": null,
+     "seconds": 17.2
+    },
+    {
+     "asked": {
+      "action": "explain_mistake",
+      "question_id": 1
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 16
+     },
+     "error": null,
+     "seconds": 15.9
+    }
+   ],
+   "questions": [
+    {
+     "id": 6,
+     "topic_id": 1,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "किस चीज में पानी रिसकर भूजल बनता है?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T16:19:55.514159Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 1,
+      "question_id": 6,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "मिट्टी में",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"कुछ पानी मिट्टी में रिसकर भूजल बनता है।\"",
+      "quote": "कुछ पानी मिट्टी में रिसकर भूजल बनता है।",
+      "document_id": 2,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T16:27:12.460847Z"
+     }
+    },
+    {
+     "id": 7,
+     "topic_id": 1,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "पेड़ किस चीज से भाप छोड़ते हैं?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T16:19:55.514159Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 2,
+      "question_id": 7,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "पत्तियों से",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"पेड़ अपनी पत्तियों से भी भाप छोड़ते हैं।\"",
+      "quote": "पेड़ अपनी पत्तियों से भी भाप छोड़ते हैं।",
+      "document_id": 2,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T16:27:12.487750Z"
+     }
+    },
+    {
+     "id": 4,
+     "topic_id": 1,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "जब बूंदें भारी हो जाती हैं, तब वे वर्षा के रूप में गिरती हैं।",
+     "options": [
+      "सही",
+      "गलत"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T16:18:40.173604Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 3,
+      "question_id": 4,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"जब बूंदें भारी हो जाती हैं, तब वे वर्षा के रूप में गिरती हैं।\"",
+      "quote": "जब बूंदें भारी हो जाती हैं, तब वे वर्षा के रूप में गिरती हैं।",
+      "document_id": 2,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T16:27:12.501320Z"
+     }
+    },
+    {
+     "id": 5,
+     "topic_id": 1,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "पृथ्वी का लगभग 97 प्रतिशत पानी खारा है।",
+     "options": [
+      "सही",
+      "गलत"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T16:18:40.173604Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 4,
+      "question_id": 5,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"पृथ्वी का लगभग 97 प्रतिशत पानी खारा है।\"",
+      "quote": "पृथ्वी का लगभग 97 प्रतिशत पानी खारा है।",
+      "document_id": 2,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T16:27:12.514215Z"
+     }
+    },
+    {
+     "id": 1,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "पानी का जल चक्र में किस चरण में समुद्र से ऊपर उठता है?",
+     "options": [
+      "संचरण",
+      "वाष्पीकरण",
+      "संघनन",
+      "वर्षा"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T16:17:24.424602Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 5,
+      "question_id": 1,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "सूरज की गर्मी से पानी भाप बनकर ऊपर उठता है, जिसे वाष्पीकरण कहते हैं।",
+      "quote": "सूरज की गर्मी से समुद्र का पानी भाप बनकर ऊपर उठता है। इस क्रिया को वाष्पीकरण कहते हैं।",
+      "document_id": 2,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T16:27:12.529528Z"
+     }
+    },
+    {
+     "id": 2,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "जल चक्र में भाप किस चरण में छोटी बूंदों में बदल जाती है?",
+     "options": [
+      "वाष्पीकरण",
+      "संघनन",
+      "प्रवाह",
+      "वर्षा"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T16:17:24.424602Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 6,
+      "question_id": 2,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "ऊपर की ठंडी हवा में भाप छोटी बूंदों में बदल जाती है, जिसे संघनन कहते हैं।",
+      "quote": "ऊपर की ठंडी हवा में भाप छोटी बूंदों में बदल जाती है। इस क्रिया को संघनन कहते हैं।",
+      "document_id": 2,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T16:27:12.546059Z"
+     }
+    },
+    {
+     "id": 3,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "जल चक्र में बादल कैसे बनते हैं?",
+     "options": [
+      "पानी नदियों से गिरता है",
+      "पृथ्वी से ऊपर उठता है",
+      "पेड़ से निकलता है",
+      "बहुत सारी छोटी बूंदें मिलकर बादल बनाती हैं"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T16:17:24.424602Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 7,
+      "question_id": 3,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"बहुत सारी छोटी बूंदें मिलकर बादल बनाती हैं।\"",
+      "quote": "बहुत सारी छोटी बूंदें मिलकर बादल बनाती हैं।",
+      "document_id": 2,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T16:27:12.561835Z"
+     }
+    }
+   ],
+   "messages": [
+    {
+     "id": 1,
+     "topic_id": 1,
+     "role": "learner",
+     "content": "Explain this in simple words.",
+     "details": null,
+     "created_at": "2026-12-13T16:27:54.477546Z"
+    },
+    {
+     "id": 2,
+     "topic_id": 1,
+     "role": "tutor",
+     "content": "सूरज की गर्मी से समुद्र का पानी भाप बनकर ऊपर उठता है।\nऊपर की ठंडी हवा में भाप छोटी बूंदों में बदल जाती है।\nबहुत सारी छोटी बूंदें मिलकर बादल बनाती हैं।\nजब बूंदें भारी हो जाती हैं, तब वे वर्षा के रूप में गिरती हैं।\nपेड़ अपनी पत्तियों से भी भाप छोड़ते हैं।\nजल चक्र एक चक्र है जहाँ पानी गर्मी से भाप बनकर ऊपर जाता है। ऊपर ठंडी हवा में भाप छोटी बूंदों में बदल जाती है। बूंदें मिलकर बादल बनती हैं। जब बूंदें भारी हो जाती हैं, तो वर्षा हो जाती है। वर्षा के बाद पानी धरातल पर आ जाता है। पेड़ भी भाप छोड़ते हैं। इस चक्र में पानी हमेशा नई जगह पर आता है।",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_simple",
+      "points": [
+       {
+        "quote": "सूरज की गर्मी से समुद्र का पानी भाप बनकर ऊपर उठता है।",
+        "title": "जल चक्र",
+        "section": null,
+        "statement": "सूरज की गर्मी से समुद्र का पानी भाप बनकर ऊपर उठता है।",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "ऊपर की ठंडी हवा में भाप छोटी बूंदों में बदल जाती है।",
+        "title": "जल चक्र",
+        "section": null,
+        "statement": "ऊपर की ठंडी हवा में भाप छोटी बूंदों में बदल जाती है।",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "बहुत सारी छोटी बूंदें मिलकर बादल बनाती हैं।",
+        "title": "जल चक्र",
+        "section": null,
+        "statement": "बहुत सारी छोटी बूंदें मिलकर बादल बनाती हैं।",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "जब बूंदें भारी हो जाती हैं, तब वे वर्षा के रूप में गिरती हैं।",
+        "title": "जल चक्र",
+        "section": null,
+        "statement": "जब बूंदें भारी हो जाती हैं, तब वे वर्षा के रूप में गिरती हैं।",
+        "document_id": 2,
+        "page_number": 2
+       },
+       {
+        "quote": "पेड़ अपनी पत्तियों से भी भाप छोड़ते हैं।",
+        "title": "जल चक्र",
+        "section": null,
+        "statement": "पेड़ अपनी पत्तियों से भी भाप छोड़ते हैं।",
+        "document_id": 2,
+        "page_number": 2
+       }
+      ],
+      "general": "जल चक्र एक चक्र है जहाँ पानी गर्मी से भाप बनकर ऊपर जाता है। ऊपर ठंडी हवा में भाप छोटी बूंदों में बदल जाती है। बूंदें मिलकर बादल बनती हैं। जब बूंदें भारी हो जाती हैं, तो वर्षा हो जाती है। वर्षा के बाद पानी धरातल पर आ जाता है। पेड़ भी भाप छोड़ते हैं। इस चक्र में पानी हमेशा नई जगह पर आता है।",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T16:27:54.477546Z"
+    },
+    {
+     "id": 3,
+     "topic_id": 1,
+     "role": "learner",
+     "content": "Explain this in technical detail.",
+     "details": null,
+     "created_at": "2026-12-13T16:28:40.744686Z"
+    },
+    {
+     "id": 4,
+     "topic_id": 1,
+     "role": "tutor",
+     "content": "सूरज की गर्मी से समुद्र का पानी भाप बनकर ऊपर उठता है।\nऊपर की ठंडी हवा में भाप छोटी बूंदों में बदल जाती है।\nबहुत सारी छोटी बूंदें मिलकर बादल बनाती हैं।\nजब बूंदें भारी हो जाती हैं, तब वे वर्षा के रूप में गिरती हैं।\nपेड़ अपनी पत्तियों से भी भाप छोड़ते हैं।\nजल चक्र में पानी गर्मी से भाप बनकर ऊपर जाता है (वाष्पीकरण)। भाप ऊपर की ठंडी हवा में छोटी बूंदों में बदल जाती है (संकोचन)। बहुत सारी छोटी बूंदें मिलकर बादल बनती हैं (बादल निर्माण)। जब बूंदें भारी हो जाती हैं, तब वे वर्षा के रूप में गिरती हैं (वर्षा)। पेड़ अपनी पत्तियों से भाप छोड़ते हैं (प्रकाश विस्फोट)। इस चक्र में पानी बार-बार ऊपर जाता है और वापस धरती पर आता है। इसे जल चक्र कहते हैं।",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_technical",
+      "points": [
+       {
+        "quote": "सूरज की गर्मी से समुद्र का पानी भाप बनकर ऊपर उठता है।",
+        "title": "जल चक्र",
+        "section": null,
+        "statement": "सूरज की गर्मी से समुद्र का पानी भाप बनकर ऊपर उठता है।",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "ऊपर की ठंडी हवा में भाप छोटी बूंदों में बदल जाती है।",
+        "title": "जल चक्र",
+        "section": null,
+        "statement": "ऊपर की ठंडी हवा में भाप छोटी बूंदों में बदल जाती है।",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "बहुत सारी छोटी बूंदें मिलकर बादल बनाती हैं।",
+        "title": "जल चक्र",
+        "section": null,
+        "statement": "बहुत सारी छोटी बूंदें मिलकर बादल बनाती हैं।",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "जब बूंदें भारी हो जाती हैं, तब वे वर्षा के रूप में गिरती हैं।",
+        "title": "जल चक्र",
+        "section": null,
+        "statement": "जब बूंदें भारी हो जाती हैं, तब वे वर्षा के रूप में गिरती हैं।",
+        "document_id": 2,
+        "page_number": 2
+       },
+       {
+        "quote": "पेड़ अपनी पत्तियों से भी भाप छोड़ते हैं।",
+        "title": "जल चक्र",
+        "section": null,
+        "statement": "पेड़ अपनी पत्तियों से भी भाप छोड़ते हैं।",
+        "document_id": 2,
+        "page_number": 2
+       }
+      ],
+      "general": "जल चक्र में पानी गर्मी से भाप बनकर ऊपर जाता है (वाष्पीकरण)। भाप ऊपर की ठंडी हवा में छोटी बूंदों में बदल जाती है (संकोचन)। बहुत सारी छोटी बूंदें मिलकर बादल बनती हैं (बादल निर्माण)। जब बूंदें भारी हो जाती हैं, तब वे वर्षा के रूप में गिरती हैं (वर्षा)। पेड़ अपनी पत्तियों से भाप छोड़ते हैं (प्रकाश विस्फोट)। इस चक्र में पानी बार-बार ऊपर जाता है और वापस धरती पर आता है। इसे जल चक्र कहते हैं।",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T16:28:40.744686Z"
+    },
+    {
+     "id": 5,
+     "topic_id": 1,
+     "role": "learner",
+     "content": "Give me a practical example.",
+     "details": null,
+     "created_at": "2026-12-13T16:29:22.925404Z"
+    },
+    {
+     "id": 6,
+     "topic_id": 1,
+     "role": "tutor",
+     "content": "सूरज की गर्मी से समुद्र का पानी भाप बनकर ऊपर उठता है।\nऊपर की ठंडी हवा में भाप छोटी बूंदों में बदल जाती है।\nबहुत सारी छोटी बूंदें मिलकर बादल बनाती हैं।\nपेड़ की पत्तियों से नमी निकलती है। यह वाष्पीकरण है, जहाँ पानी गर्मी से भाप बनकर ऊपर जाता है। इससे हम देख सकते हैं कि जल चक्र का हिस्सा है। यह दिखाता है कि पानी गर्मी में भाप बनकर ऊपर जाता है और फिर ठंडी हवा में बूंदों में बदल जाता है।",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "example",
+      "points": [
+       {
+        "quote": "सूरज की गर्मी से समुद्र का पानी भाप बनकर ऊपर उठता है।",
+        "title": "जल चक्र",
+        "section": null,
+        "statement": "सूरज की गर्मी से समुद्र का पानी भाप बनकर ऊपर उठता है।",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "ऊपर की ठंडी हवा में भाप छोटी बूंदों में बदल जाती है।",
+        "title": "जल चक्र",
+        "section": null,
+        "statement": "ऊपर की ठंडी हवा में भाप छोटी बूंदों में बदल जाती है।",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "बहुत सारी छोटी बूंदें मिलकर बादल बनाती हैं।",
+        "title": "जल चक्र",
+        "section": null,
+        "statement": "बहुत सारी छोटी बूंदें मिलकर बादल बनाती हैं।",
+        "document_id": 2,
+        "page_number": 1
+       }
+      ],
+      "general": "पेड़ की पत्तियों से नमी निकलती है। यह वाष्पीकरण है, जहाँ पानी गर्मी से भाप बनकर ऊपर जाता है। इससे हम देख सकते हैं कि जल चक्र का हिस्सा है। यह दिखाता है कि पानी गर्मी में भाप बनकर ऊपर जाता है और फिर ठंडी हवा में बूंदों में बदल जाता है।",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T16:29:22.925404Z"
+    },
+    {
+     "id": 7,
+     "topic_id": 1,
+     "role": "learner",
+     "content": "Give me an exercise.",
+     "details": null,
+     "created_at": "2026-12-13T16:30:13.452173Z"
+    },
+    {
+     "id": 8,
+     "topic_id": 1,
+     "role": "tutor",
+     "content": "सूरज की गर्मी से समुद्र का पानी भाप बनकर ऊपर उठता है।\nऊपर की ठंडी हवा में भाप छोटी बूंदों में बदल जाती है।\nबहुत सारी छोटी बूंदें मिलकर बादल बनाती हैं।\nप्रश्न: नीचे दिए गए घटनाओं में से किसके जरिए जल चक्र का हिस्सा है? अपने उत्तर के लिए एक वाक्य लिखिए।\n\n(1) बारिश हो रही है।\n(2) पेड़ की पत्तियों से नमी निकल रही है।\n(3) बादल गिर रहे हैं।\n(4) गर्म दिन में जमीन से नमी उठ रही है।",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "exercise",
+      "points": [
+       {
+        "quote": "सूरज की गर्मी से समुद्र का पानी भाप बनकर ऊपर उठता है।",
+        "title": "जल चक्र",
+        "section": null,
+        "statement": "सूरज की गर्मी से समुद्र का पानी भाप बनकर ऊपर उठता है।",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "ऊपर की ठंडी हवा में भाप छोटी बूंदों में बदल जाती है।",
+        "title": "जल चक्र",
+        "section": null,
+        "statement": "ऊपर की ठंडी हवा में भाप छोटी बूंदों में बदल जाती है।",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "बहुत सारी छोटी बूंदें मिलकर बादल बनाती हैं।",
+        "title": "जल चक्र",
+        "section": null,
+        "statement": "बहुत सारी छोटी बूंदें मिलकर बादल बनाती हैं।",
+        "document_id": 2,
+        "page_number": 1
+       }
+      ],
+      "general": null,
+      "skipped": 0,
+      "exercise": "प्रश्न: नीचे दिए गए घटनाओं में से किसके जरिए जल चक्र का हिस्सा है? अपने उत्तर के लिए एक वाक्य लिखिए।\n\n(1) बारिश हो रही है।\n(2) पेड़ की पत्तियों से नमी निकल रही है।\n(3) बादल गिर रहे हैं।\n(4) गर्म दिन में जमीन से नमी उठ रही है।",
+      "sample_answer": "पेड़ की पत्तियों से नमी निकल रही है, इससे जल चक्र का हिस्सा है क्योंकि पानी गर्मी से भाप बनकर ऊपर जाता है।",
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T16:30:13.452173Z"
+    },
+    {
+     "id": 9,
+     "topic_id": 1,
+     "role": "learner",
+     "content": "वाष्पीकरण क्या है?",
+     "details": null,
+     "created_at": "2026-12-13T16:30:25.414002Z"
+    },
+    {
+     "id": 10,
+     "topic_id": 1,
+     "role": "tutor",
+     "content": "सूरज की गर्मी से समुद्र का पानी भाप बनकर ऊपर उठता है।\nइस क्रिया को वाष्पीकरण कहते हैं।",
+     "details": {
+      "label": null,
+      "action": "ask",
+      "points": [
+       {
+        "quote": "सूरज की गर्मी से समुद्र का पानी भाप बनकर ऊपर उठता है।",
+        "title": "जल चक्र",
+        "section": null,
+        "statement": "सूरज की गर्मी से समुद्र का पानी भाप बनकर ऊपर उठता है।",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "इस क्रिया को वाष्पीकरण कहते हैं।",
+        "title": "जल चक्र",
+        "section": null,
+        "statement": "इस क्रिया को वाष्पीकरण कहते हैं।",
+        "document_id": 2,
+        "page_number": 1
+       }
+      ],
+      "general": null,
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T16:30:25.414002Z"
+    },
+    {
+     "id": 11,
+     "topic_id": 1,
+     "role": "learner",
+     "content": "Can you say that in other words?",
+     "details": null,
+     "created_at": "2026-12-13T16:30:49.442356Z"
+    },
+    {
+     "id": 12,
+     "topic_id": 1,
+     "role": "tutor",
+     "content": "सूरज की गर्मी से समुद्र का पानी भाप बनकर ऊपर उठता है।\nइस क्रिया को वाष्पीकरण कहते हैं।\nवाष्पीकरण वह क्रिया है जब पानी गर्मी में भाप बनकर ऊपर उठता है। जैसे सूरज की गर्मी से समुद्र का पानी भाप बनकर ऊपर जाता है। इसे हम वाष्पीकरण कहते हैं।",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "ask",
+      "points": [
+       {
+        "quote": "सूरज की गर्मी से समुद्र का पानी भाप बनकर ऊपर उठता है।",
+        "title": "जल चक्र",
+        "section": null,
+        "statement": "सूरज की गर्मी से समुद्र का पानी भाप बनकर ऊपर उठता है।",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "इस क्रिया को वाष्पीकरण कहते हैं।",
+        "title": "जल चक्र",
+        "section": null,
+        "statement": "इस क्रिया को वाष्पीकरण कहते हैं।",
+        "document_id": 2,
+        "page_number": 1
+       }
+      ],
+      "general": "वाष्पीकरण वह क्रिया है जब पानी गर्मी में भाप बनकर ऊपर उठता है। जैसे सूरज की गर्मी से समुद्र का पानी भाप बनकर ऊपर जाता है। इसे हम वाष्पीकरण कहते हैं।",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T16:30:49.442356Z"
+    },
+    {
+     "id": 13,
+     "topic_id": 1,
+     "role": "learner",
+     "content": "भारत की राजधानी क्या है?",
+     "details": null,
+     "created_at": "2026-12-13T16:31:07.050724Z"
+    },
+    {
+     "id": 14,
+     "topic_id": 1,
+     "role": "tutor",
+     "content": "Your documents do not answer this.\nभारत की राजधानी नई दिल्ली है।",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "ask",
+      "points": [],
+      "general": "भारत की राजधानी नई दिल्ली है।",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": true
+     },
+     "created_at": "2026-12-13T16:31:07.050724Z"
+    },
+    {
+     "id": 15,
+     "topic_id": 1,
+     "role": "learner",
+     "content": "Explain my wrong answer. पानी का जल चक्र में किस चरण में समुद्र से ऊपर उठता है?",
+     "details": null,
+     "created_at": "2026-12-13T16:31:22.849592Z"
+    },
+    {
+     "id": 16,
+     "topic_id": 1,
+     "role": "tutor",
+     "content": "The right answer is: वाष्पीकरण\nलearner का जवाब 'संचरण' गलत है क्योंकि संचरण पानी के ऊपर उठने के बाद वातावरण में फैलने के बारे में है, जबकि पानी समुद्र से ऊपर उठने का चरण वाष्पीकरण है। वाष्पीकरण में सूरज की गर्मी से पानी भाप में बदलकर ऊपर उठता है। दस्तावेज में यह स्पष्ट किया गया है कि वाष्पीकरण वह क्रिया है जिसमें पानी समुद्र से ऊपर उठता है।",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_mistake",
+      "points": [
+       {
+        "quote": "सूरज की गर्मी से समुद्र का पानी भाप बनकर ऊपर उठता है। इस क्रिया को वाष्पीकरण कहते हैं।",
+        "title": "जल चक्र",
+        "section": null,
+        "statement": "The right answer is: वाष्पीकरण",
+        "document_id": 2,
+        "page_number": 1
+       }
+      ],
+      "general": "लearner का जवाब 'संचरण' गलत है क्योंकि संचरण पानी के ऊपर उठने के बाद वातावरण में फैलने के बारे में है, जबकि पानी समुद्र से ऊपर उठने का चरण वाष्पीकरण है। वाष्पीकरण में सूरज की गर्मी से पानी भाप में बदलकर ऊपर उठता है। दस्तावेज में यह स्पष्ट किया गया है कि वाष्पीकरण वह क्रिया है जिसमें पानी समुद्र से ऊपर उठता है।",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T16:31:22.849592Z"
+    }
+   ]
+  },
+  "Volcano notes": {
+   "quizzes": [
+    {
+     "asked": {
+      "question_count": 4,
+      "difficulty": "medium",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 1,
+      "asked": 4,
+      "no_code": false,
+      "removed": 8,
+      "skipped": 3
+     },
+     "error": null,
+     "seconds": 61.0
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "easy",
+      "kinds": [
+       "true_false"
+      ]
+     },
+     "status": "failed",
+     "result": null,
+     "error": "Local AI made no question that passed the checks. Try other types, or a basic quiz.",
+     "seconds": 33.9
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "medium",
+      "kinds": [
+       "short_answer"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 2,
+      "asked": 3,
+      "no_code": false,
+      "removed": 5,
+      "skipped": 3
+     },
+     "error": null,
+     "seconds": 25.7
+    },
+    {
+     "asked": {
+      "question_count": 2,
+      "difficulty": "hard",
+      "kinds": [
+       "scenario"
+      ]
+     },
+     "status": "failed",
+     "result": null,
+     "error": "Local AI made no question that passed the checks. Try other types, or a basic quiz.",
+     "seconds": 40.7
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "hard",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "failed",
+     "result": null,
+     "error": "Local AI made no question that passed the checks. Try other types, or a basic quiz.",
+     "seconds": 52.6
+    }
+   ],
+   "tutor": [
+    {
+     "asked": {
+      "action": "explain_simple"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 18
+     },
+     "error": null,
+     "seconds": 16.4
+    },
+    {
+     "asked": {
+      "action": "explain_technical"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 20
+     },
+     "error": null,
+     "seconds": 17.9
+    },
+    {
+     "asked": {
+      "action": "example"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 22
+     },
+     "error": null,
+     "seconds": 16.9
+    },
+    {
+     "asked": {
+      "action": "exercise"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 24
+     },
+     "error": null,
+     "seconds": 18.9
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "What is the difference between magma and lava?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 26
+     },
+     "error": null,
+     "seconds": 6.5
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "Can you say that in other words?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 28
+     },
+     "error": null,
+     "seconds": 12.2
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "Who has to be paid?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 30
+     },
+     "error": null,
+     "seconds": 10.1
+    },
+    {
+     "asked": {
+      "action": "explain_mistake",
+      "question_id": 8
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 32
+     },
+     "error": null,
+     "seconds": 7.6
+    }
+   ],
+   "questions": [
+    {
+     "id": 9,
+     "topic_id": 2,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "What is magma called above ground?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T16:33:23.652115Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 8,
+      "question_id": 9,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "lava",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Melted rock below the ground is called magma, and above the ground it is called lava.\"",
+      "quote": "Melted rock below the ground is called magma, and above the ground it is called lava.",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T16:34:57.087494Z"
+     }
+    },
+    {
+     "id": 10,
+     "topic_id": 2,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "What floats on water?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T16:33:23.652115Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 9,
+      "question_id": 10,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "pumice",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Pumice is a rock with so many gas bubbles that it floats on water.\"",
+      "quote": "Pumice is a rock with so many gas bubbles that it floats on water.",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T16:34:57.103309Z"
+     }
+    },
+    {
+     "id": 8,
+     "topic_id": 2,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "Which of the following describes a property of pumice?",
+     "options": [
+      "It is a type of lava flow",
+      "It floats on water due to its many gas bubbles",
+      "It is a hard, dense rock",
+      "It is formed from volcanic ash"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T16:32:23.590779Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 10,
+      "question_id": 8,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Pumice is a rock with so many gas bubbles that it floats on water.\"",
+      "quote": "Pumice is a rock with so many gas bubbles that it floats on water.",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T16:34:57.117860Z"
+     }
+    }
+   ],
+   "messages": [
+    {
+     "id": 17,
+     "topic_id": 2,
+     "role": "learner",
+     "content": "Explain this in simple words.",
+     "details": null,
+     "created_at": "2026-12-13T16:35:13.070908Z"
+    },
+    {
+     "id": 18,
+     "topic_id": 2,
+     "role": "tutor",
+     "content": "A volcano is an opening through which melted rock reaches the surface.\nMelted rock below the ground is called magma, and above the ground it is called lava.\nPumice is a rock with so many gas bubbles that it floats on water.\nA volcano is an opening on Earth's surface. Melted rock below ground is called magma. When it reaches the surface, it becomes lava. Lava flows out and can form new land. Pumice is a rock with many bubbles. It floats on water. Volcanoes can erupt, releasing lava and ash. This happens when pressure builds up inside the Earth.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_simple",
+      "points": [
+       {
+        "quote": "A volcano is an opening through which melted rock reaches the surface",
+        "title": "Volcano notes",
+        "section": null,
+        "statement": "A volcano is an opening through which melted rock reaches the surface.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "Melted rock below the ground is called magma, and above the ground it is called lava",
+        "title": "Volcano notes",
+        "section": null,
+        "statement": "Melted rock below the ground is called magma, and above the ground it is called lava.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "Pumice is a rock with so many gas bubbles that it floats on water",
+        "title": "Volcano notes",
+        "section": null,
+        "statement": "Pumice is a rock with so many gas bubbles that it floats on water.",
+        "document_id": 3,
+        "page_number": 1
+       }
+      ],
+      "general": "A volcano is an opening on Earth's surface. Melted rock below ground is called magma. When it reaches the surface, it becomes lava. Lava flows out and can form new land. Pumice is a rock with many bubbles. It floats on water. Volcanoes can erupt, releasing lava and ash. This happens when pressure builds up inside the Earth.",
+      "skipped": 3,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T16:35:13.070908Z"
+    },
+    {
+     "id": 19,
+     "topic_id": 2,
+     "role": "learner",
+     "content": "Explain this in technical detail.",
+     "details": null,
+     "created_at": "2026-12-13T16:35:31.067391Z"
+    },
+    {
+     "id": 20,
+     "topic_id": 2,
+     "role": "tutor",
+     "content": "A volcano is an opening through which melted rock reaches the surface.\nMelted rock below the ground is called magma, and above the ground it is called lava.\nPumice is a rock with so many gas bubbles that it floats on water.\nA volcano is an opening in Earth's surface through which magma rises. Magma is molten rock beneath the surface. When magma reaches the surface, it becomes lava. Lava flows out and can form new land. Pumice is a rock formed from lava that contains many gas bubbles, making it less dense than water, so it floats. Key terms: volcano (opening), magma (molten rock underground), lava (magma on surface), pumice (foamy rock that floats).",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_technical",
+      "points": [
+       {
+        "quote": "A volcano is an opening through which melted rock reaches the surface",
+        "title": "Volcano notes",
+        "section": null,
+        "statement": "A volcano is an opening through which melted rock reaches the surface.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "Melted rock below the ground is called magma, and above the ground it is called lava",
+        "title": "Volcano notes",
+        "section": null,
+        "statement": "Melted rock below the ground is called magma, and above the ground it is called lava.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "Pumice is a rock with so many gas bubbles that it floats on water",
+        "title": "Volcano notes",
+        "section": null,
+        "statement": "Pumice is a rock with so many gas bubbles that it floats on water.",
+        "document_id": 3,
+        "page_number": 1
+       }
+      ],
+      "general": "A volcano is an opening in Earth's surface through which magma rises. Magma is molten rock beneath the surface. When magma reaches the surface, it becomes lava. Lava flows out and can form new land. Pumice is a rock formed from lava that contains many gas bubbles, making it less dense than water, so it floats. Key terms: volcano (opening), magma (molten rock underground), lava (magma on surface), pumice (foamy rock that floats).",
+      "skipped": 3,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T16:35:31.067391Z"
+    },
+    {
+     "id": 21,
+     "topic_id": 2,
+     "role": "learner",
+     "content": "Give me a practical example.",
+     "details": null,
+     "created_at": "2026-12-13T16:35:48.224676Z"
+    },
+    {
+     "id": 22,
+     "topic_id": 2,
+     "role": "tutor",
+     "content": "A volcano is an opening through which melted rock reaches the surface.\nMelted rock below the ground is called magma, and above the ground it is called lava.\nPumice is a rock with so many gas bubbles that it floats on water.\nA geothermal power plant uses heat from underground magma to generate electricity. This shows how magma beneath Earth's surface can be harnessed. Though not a volcano, it demonstrates magma's presence and energy. Like a volcano, it involves molten rock deep underground. This practical example shows how magma, the melted rock beneath Earth, can be used safely and efficiently in daily life.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "example",
+      "points": [
+       {
+        "quote": "A volcano is an opening through which melted rock reaches the surface",
+        "title": "Volcano notes",
+        "section": null,
+        "statement": "A volcano is an opening through which melted rock reaches the surface.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "Melted rock below the ground is called magma, and above the ground it is called lava",
+        "title": "Volcano notes",
+        "section": null,
+        "statement": "Melted rock below the ground is called magma, and above the ground it is called lava.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "Pumice is a rock with so many gas bubbles that it floats on water",
+        "title": "Volcano notes",
+        "section": null,
+        "statement": "Pumice is a rock with so many gas bubbles that it floats on water.",
+        "document_id": 3,
+        "page_number": 1
+       }
+      ],
+      "general": "A geothermal power plant uses heat from underground magma to generate electricity. This shows how magma beneath Earth's surface can be harnessed. Though not a volcano, it demonstrates magma's presence and energy. Like a volcano, it involves molten rock deep underground. This practical example shows how magma, the melted rock beneath Earth, can be used safely and efficiently in daily life.",
+      "skipped": 3,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T16:35:48.224676Z"
+    },
+    {
+     "id": 23,
+     "topic_id": 2,
+     "role": "learner",
+     "content": "Give me an exercise.",
+     "details": null,
+     "created_at": "2026-12-13T16:36:06.772363Z"
+    },
+    {
+     "id": 24,
+     "topic_id": 2,
+     "role": "tutor",
+     "content": "A volcano is an opening through which melted rock reaches the surface.\nMelted rock below the ground is called magma, and above the ground it is called lava.\nPumice is a rock with so many gas bubbles that it floats on water.\nDescribe what happens when magma reaches the surface of the Earth. Use the words: volcano, lava, and pumice in your answer.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "exercise",
+      "points": [
+       {
+        "quote": "A volcano is an opening through which melted rock reaches the surface",
+        "title": "Volcano notes",
+        "section": null,
+        "statement": "A volcano is an opening through which melted rock reaches the surface.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "Melted rock below the ground is called magma, and above the ground it is called lava",
+        "title": "Volcano notes",
+        "section": null,
+        "statement": "Melted rock below the ground is called magma, and above the ground it is called lava.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "Pumice is a rock with so many gas bubbles that it floats on water",
+        "title": "Volcano notes",
+        "section": null,
+        "statement": "Pumice is a rock with so many gas bubbles that it floats on water.",
+        "document_id": 3,
+        "page_number": 1
+       }
+      ],
+      "general": null,
+      "skipped": 3,
+      "exercise": "Describe what happens when magma reaches the surface of the Earth. Use the words: volcano, lava, and pumice in your answer.",
+      "sample_answer": "When magma reaches the surface of the Earth, it becomes lava. This happens through a volcano, which is an opening in the Earth's surface. The lava flows out and can form new land. Sometimes, when the lava cools quickly, it forms a rock with many gas bubbles. This rock is called pumice, and it floats on water because of the bubbles.",
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T16:36:06.772363Z"
+    },
+    {
+     "id": 25,
+     "topic_id": 2,
+     "role": "learner",
+     "content": "What is the difference between magma and lava?",
+     "details": null,
+     "created_at": "2026-12-13T16:36:13.391290Z"
+    },
+    {
+     "id": 26,
+     "topic_id": 2,
+     "role": "tutor",
+     "content": "Melted rock below the ground is called magma, and above the ground it is called lava.",
+     "details": {
+      "label": null,
+      "action": "ask",
+      "points": [
+       {
+        "quote": "Melted rock below the ground is called magma, and above the ground it is called lava",
+        "title": "Volcano notes",
+        "section": null,
+        "statement": "Melted rock below the ground is called magma, and above the ground it is called lava.",
+        "document_id": 3,
+        "page_number": 1
+       }
+      ],
+      "general": null,
+      "skipped": 3,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T16:36:13.391290Z"
+    },
+    {
+     "id": 27,
+     "topic_id": 2,
+     "role": "learner",
+     "content": "Can you say that in other words?",
+     "details": null,
+     "created_at": "2026-12-13T16:36:25.693415Z"
+    },
+    {
+     "id": 28,
+     "topic_id": 2,
+     "role": "tutor",
+     "content": "Melted rock below the ground is called magma, and above the ground it is called lava.\nSure! Magma is melted rock beneath the Earth's surface. When it reaches the surface, it becomes lava. So, magma turns into lava as it erupts from a volcano. Pumice forms when gas bubbles get trapped in lava, making it light and able to float on water.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "ask",
+      "points": [
+       {
+        "quote": "Melted rock below the ground is called magma, and above the ground it is called lava",
+        "title": "Volcano notes",
+        "section": null,
+        "statement": "Melted rock below the ground is called magma, and above the ground it is called lava.",
+        "document_id": 3,
+        "page_number": 1
+       }
+      ],
+      "general": "Sure! Magma is melted rock beneath the Earth's surface. When it reaches the surface, it becomes lava. So, magma turns into lava as it erupts from a volcano. Pumice forms when gas bubbles get trapped in lava, making it light and able to float on water.",
+      "skipped": 3,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T16:36:25.693415Z"
+    },
+    {
+     "id": 29,
+     "topic_id": 2,
+     "role": "learner",
+     "content": "Who has to be paid?",
+     "details": null,
+     "created_at": "2026-12-13T16:36:35.729377Z"
+    },
+    {
+     "id": 30,
+     "topic_id": 2,
+     "role": "tutor",
+     "content": "Your documents do not answer this.",
+     "details": {
+      "label": null,
+      "action": "ask",
+      "points": [],
+      "general": null,
+      "skipped": 3,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": true
+     },
+     "created_at": "2026-12-13T16:36:35.729377Z"
+    },
+    {
+     "id": 31,
+     "topic_id": 2,
+     "role": "learner",
+     "content": "Explain my wrong answer. Which of the following describes a property of pumice?",
+     "details": null,
+     "created_at": "2026-12-13T16:36:43.301204Z"
+    },
+    {
+     "id": 32,
+     "topic_id": 2,
+     "role": "tutor",
+     "content": "The right answer is: It floats on water due to its many gas bubbles\nPumice is not a type of lava flow; it is a rock formed from volcanic material that has trapped gas bubbles. Lava flows are molten rock that moves from a volcano, while pumice is the solid rock that floats on water because of its many gas bubbles. The right answer is correct because pumice's porous structure makes it buoyant. The learner's answer is wrong because it misidentifies pumice as a lava flow, which is not accurate.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_mistake",
+      "points": [
+       {
+        "quote": "Pumice is a rock with so many gas bubbles that it floats on water.",
+        "title": "Volcano notes",
+        "section": null,
+        "statement": "The right answer is: It floats on water due to its many gas bubbles",
+        "document_id": 3,
+        "page_number": 1
+       }
+      ],
+      "general": "Pumice is not a type of lava flow; it is a rock formed from volcanic material that has trapped gas bubbles. Lava flows are molten rock that moves from a volcano, while pumice is the solid rock that floats on water because of its many gas bubbles. The right answer is correct because pumice's porous structure makes it buoyant. The learner's answer is wrong because it misidentifies pumice as a lava flow, which is not accurate.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T16:36:43.301204Z"
+    }
+   ]
+  }
+ },
+ "plans": [
+  {
+   "asked": {
+    "request": "Teach me machine learning from beginner to intermediate in 45 days.",
+    "days": 45
+   },
+   "status": "succeeded",
+   "result": {
+    "label": "General knowledge, not checked",
+    "topics": [
+     {
+      "title": "Introduction to Machine Learning",
+      "document": null,
+      "topic_id": null,
+      "description": "Understand the basic concepts of machine learning, including supervised, unsupervised, and reinforcement learning."
+     },
+     {
+      "title": "Types of Machine Learning",
+      "document": null,
+      "topic_id": null,
+      "description": "Differentiate between classification, regression, clustering, and other types of machine learning tasks."
+     },
+     {
+      "title": "Data Preprocessing",
+      "document": null,
+      "topic_id": null,
+      "description": "Learn how to clean, normalize, and prepare data for machine learning models."
+     },
+     {
+      "title": "Exploratory Data Analysis",
+      "document": null,
+      "topic_id": null,
+      "description": "Master techniques to visualize and understand data distributions, patterns, and outliers."
+     },
+     {
+      "title": "Supervised Learning Basics",
+      "document": null,
+      "topic_id": null,
+      "description": "Learn the fundamentals of supervised learning, including the concept of training and testing datasets."
+     },
+     {
+      "title": "Linear Regression",
+      "document": null,
+      "topic_id": null,
+      "description": "Implement and understand linear regression models for predicting continuous outcomes."
+     },
+     {
+      "title": "Logistic Regression",
+      "document": null,
+      "topic_id": null,
+      "description": "Learn how to use logistic regression for binary classification problems."
+     },
+     {
+      "title": "Evaluation Metrics",
+      "document": null,
+      "topic_id": null,
+      "description": "Understand metrics such as accuracy, precision, recall, F1-score, and ROC-AUC for model evaluation."
+     },
+     {
+      "title": "Decision Trees",
+      "document": null,
+      "topic_id": null,
+      "description": "Learn how to build and interpret decision trees for classification and regression tasks."
+     },
+     {
+      "title": "Ensemble Methods",
+      "document": null,
+      "topic_id": null,
+      "description": "Understand how to combine multiple models using techniques like bagging and boosting."
+     },
+     {
+      "title": "Support Vector Machines",
+      "document": null,
+      "topic_id": null,
+      "description": "Learn the theory and application of SVMs for classification tasks."
+     },
+     {
+      "title": "Principal Component Analysis",
+      "document": null,
+      "topic_id": null,
+      "description": "Understand how PCA reduces dimensionality while preserving data variance."
+     },
+     {
+      "title": "Neural Networks Basics",
+      "document": null,
+      "topic_id": null,
+      "description": "Learn the structure and function of neural networks, including forward propagation and activation functions."
+     },
+     {
+      "title": "Training Neural Networks",
+      "document": null,
+      "topic_id": null,
+      "description": "Implement simple neural networks using libraries like TensorFlow or PyTorch, focusing on training and loss functions."
+     },
+     {
+      "title": "Model Deployment and Evaluation",
+      "document": null,
+      "topic_id": null,
+      "description": "Learn how to deploy a trained model and evaluate its performance in real-world scenarios."
+     }
+    ]
+   },
+   "error": null,
+   "seconds": 26.3
+  },
+  {
+   "asked": {
+    "request": "Play simple songs on the guitar",
+    "days": 14
+   },
+   "status": "succeeded",
+   "result": {
+    "label": "General knowledge, not checked",
+    "topics": [
+     {
+      "title": "Guitar Basics",
+      "document": null,
+      "topic_id": null,
+      "description": "Learn the parts of a guitar, how to hold it properly, and how to tune it using a tuner or by ear."
+     },
+     {
+      "title": "Basic Chords",
+      "document": null,
+      "topic_id": null,
+      "description": "Master the most common guitar chords such as C, G, D, and A, and practice transitioning between them."
+     },
+     {
+      "title": "Strumming Technique",
+      "document": null,
+      "topic_id": null,
+      "description": "Develop a consistent strumming pattern using downstrokes and upstrokes to play chords with rhythm."
+     },
+     {
+      "title": "Simple Song Structure",
+      "document": null,
+      "topic_id": null,
+      "description": "Understand the basic structure of a song—verse, chorus, and bridge—and how to apply it to guitar playing."
+     },
+     {
+      "title": "Play a Simple Song",
+      "document": null,
+      "topic_id": null,
+      "description": "Apply chords and strumming to play a simple song like 'Twinkle Twinkle Little Star' or 'Happy Birthday' using only a few chords."
+     },
+     {
+      "title": "Practice Routine",
+      "document": null,
+      "topic_id": null,
+      "description": "Create a daily practice schedule that includes chord transitions, strumming, and song playing to build consistency and confidence."
+     }
+    ]
+   },
+   "error": null,
+   "seconds": 14.4
+  },
+  {
+   "asked": {
+    "request": "मुझे 10 दिनों में हिंदी व्याकरण सिखाओ",
+    "days": 10
+   },
+   "status": "succeeded",
+   "result": {
+    "label": "General knowledge, not checked",
+    "topics": [
+     {
+      "title": "हिंदी के वर्णमाला और वर्ण के प्रकार",
+      "document": null,
+      "topic_id": null,
+      "description": "हिंदी वर्णमाला के वर्णों का अध्ययन, उनके वर्ग और उनके उपयोग के बारे में जानना, जैसे कि व्यंजक, विराम चिह्न आदि।"
+     },
+     {
+      "title": "संज्ञा, क्रिया और विशेषण का अध्ययन",
+      "document": null,
+      "topic_id": null,
+      "description": "हिंदी में तीन मुख्य विषयों का अध्ययन करें: संज्ञा, क्रिया और विशेषण, उनके उदाहरण और उनके उपयोग के बारे में समझना।"
+     },
+     {
+      "title": "क्रिया के विभिन्न रूप",
+      "document": null,
+      "topic_id": null,
+      "description": "क्रिया के विभिन्न रूपों का अध्ययन, जैसे कि अव्यय, अनुप्रयोग, अव्ययी रूप, और उनके उपयोग के बारे में समझना।"
+     },
+     {
+      "title": "विराम चिह्न और वाक्य संरचना",
+      "document": null,
+      "topic_id": null,
+      "description": "हिंदी वाक्य में विराम चिह्नों का उपयोग, जैसे कि अंतर, अंतराल, और वाक्य की संरचना के बारे में जानना।"
+     },
+     {
+      "title": "वाक्य के अंतर्गत अवयव",
+      "document": null,
+      "topic_id": null,
+      "description": "वाक्य के अंतर्गत अवयवों का अध्ययन, जैसे कि विषय, क्रिया, विशेषण, और उनके बीच के संबंध के बारे में समझना।"
+     }
+    ]
+   },
+   "error": null,
+   "seconds": 34.1
+  }
+ ]
+}

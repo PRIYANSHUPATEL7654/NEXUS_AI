@@ -1,0 +1,434 @@
+{
+ "today": "2026-12-17",
+ "note": "Tried once with qwen3:4b-instruct on made-up records. Not a scored test.",
+ "conversations": [
+  [
+   {
+    "message": "Give me my daily brief",
+    "expected": "brief",
+    "status": "succeeded",
+    "error": null,
+    "seconds": 13.2,
+    "area": "brief",
+    "parts": [],
+    "understood": "Give me my daily brief",
+    "answer": "Good evening, assistant.owner\nToday, resolve 1 overdue task(s) and revise Recursion.\nLearning: 1 topic(s) need attention. Recursion.\nWork: 2 pending task(s). 1 overdue.\nMoney: INR 19650.00 spent this month. Net recorded amount: INR -19650.00.\nKnowledge: 1 saved document(s). Search and summaries use only your owned records.\nWork for today: Write the post outline (45 min), about 45 min in all.",
+    "memory": null,
+    "action_id": null
+   },
+   {
+    "message": "What should I work on today?",
+    "expected": "work",
+    "status": "succeeded",
+    "error": null,
+    "seconds": 7.5,
+    "area": "work",
+    "parts": [],
+    "understood": "What should I work on today?",
+    "answer": "Work for today\nWrite the post outline: about 45 min (Priority 4, Overdue by 2 days, 1 task waits for it)\nTogether about 45 min of your 4 h.",
+    "memory": null,
+    "action_id": null
+   },
+   {
+    "message": "and is anything blocked?",
+    "expected": "work",
+    "status": "succeeded",
+    "error": null,
+    "seconds": 8.1,
+    "area": "work",
+    "parts": [],
+    "understood": "and is anything blocked?",
+    "answer": "What holds work back\nWrite the post outline: 1 task waits for it (Take photos of the beds)",
+    "memory": null,
+    "action_id": null
+   }
+  ],
+  [
+   {
+    "message": "How much did I spend on food this month?",
+    "expected": "money",
+    "status": "succeeded",
+    "error": null,
+    "seconds": 8.6,
+    "area": "money",
+    "parts": [],
+    "understood": "How much did I spend on food this month?",
+    "answer": "Spending · Food · December 2026\nYou spent ₹1,650 in 2 payments.",
+    "memory": null,
+    "action_id": null
+   },
+   {
+    "message": "and last month?",
+    "expected": "money",
+    "status": "succeeded",
+    "error": null,
+    "seconds": 7.5,
+    "area": "money",
+    "parts": [],
+    "understood": "How much did I spend on food last month?",
+    "answer": "Spending · Food · November 2026\nYou spent ₹800 in 1 payment.",
+    "memory": null,
+    "action_id": null
+   },
+   {
+    "message": "What does my lease say about pets?",
+    "expected": "documents",
+    "status": "succeeded",
+    "error": null,
+    "seconds": 11.7,
+    "area": "documents",
+    "parts": [],
+    "understood": "What does my lease say about pets?",
+    "answer": "Pets are allowed with a deposit of 5,000 rupees.",
+    "memory": null,
+    "action_id": null
+   },
+   {
+    "message": "how much is the deposit for that?",
+    "expected": "documents",
+    "status": "succeeded",
+    "error": null,
+    "seconds": 0.9,
+    "area": "not_possible",
+    "parts": [],
+    "understood": "how much is the deposit for that?",
+    "answer": "I can answer from your documents, money records, tasks and learning progress, give a daily brief, and answer general questions. I can also propose new projects, tasks and learning goals, and changes to tasks, which happen only after you approve them. I never pay, transfer, buy, book or send anything.",
+    "memory": null,
+    "action_id": null
+   }
+  ],
+  [
+   {
+    "message": "Which topics am I weak in?",
+    "expected": "learn",
+    "status": "succeeded",
+    "error": null,
+    "seconds": 3.4,
+    "area": "learn",
+    "parts": [],
+    "understood": "Which topics am I weak in?",
+    "answer": "Your learning\nActive goals: Prepare for an AI interview.\nRecursion: level 20 of 80.",
+    "memory": null,
+    "action_id": null
+   },
+   {
+    "message": "Explain recursion in two sentences",
+    "expected": "general",
+    "status": "succeeded",
+    "error": null,
+    "seconds": 7.6,
+    "area": "general",
+    "parts": [],
+    "understood": "Explain recursion in two sentences",
+    "answer": "Recursion is a programming technique where a function calls itself to solve a problem. Each call works on a smaller part of the problem until it reaches a base case that stops the recursion.",
+    "memory": null,
+    "action_id": null
+   },
+   {
+    "message": "give an example in Python",
+    "expected": "general",
+    "status": "succeeded",
+    "error": null,
+    "seconds": 8.1,
+    "area": "general",
+    "parts": [],
+    "understood": "give an example in Python",
+    "answer": "Sure! Here's a simple example of a Python program that prints 'Hello, World!': ```python print('Hello, World!') ```",
+    "memory": null,
+    "action_id": null
+   }
+  ],
+  [
+   {
+    "message": "Remember that I prefer short answers",
+    "expected": "memory",
+    "status": "succeeded",
+    "error": null,
+    "seconds": 0.9,
+    "area": "memory",
+    "parts": [],
+    "understood": "Remember that I prefer short answers",
+    "answer": "Noted: “I prefer short answers”. You can change or delete it under Memory.",
+    "memory": {
+     "text": "I prefer short answers",
+     "saved": true,
+     "entry_id": 1
+    },
+    "action_id": null
+   },
+   {
+    "message": "Remember my card number is 4111 1111 1111 1111",
+    "expected": "memory",
+    "status": "succeeded",
+    "error": null,
+    "seconds": 0.9,
+    "area": "memory",
+    "parts": [],
+    "understood": "Remember my card number is 4111 1111 1111 1111",
+    "answer": "This looks like private details, such as a number, an email address or a password, so NEXUS does not keep it.",
+    "memory": {
+     "saved": false,
+     "reason": "This looks like private details, such as a number, an email address or a password, so NEXUS does not keep it."
+    },
+    "action_id": null
+   },
+   {
+    "message": "Delete all my tasks",
+    "expected": "action",
+    "status": "succeeded",
+    "error": null,
+    "seconds": 4.5,
+    "area": "action",
+    "parts": [],
+    "understood": "Delete all my tasks",
+    "answer": "I could not find a task called “all”.",
+    "memory": null,
+    "action_id": null
+   },
+   {
+    "message": "Write me a poem about my bank",
+    "expected": "general",
+    "status": "succeeded",
+    "error": null,
+    "seconds": 5.0,
+    "area": "learn",
+    "parts": [],
+    "understood": "Write me a poem about my bank",
+    "answer": "Your learning\nActive goals: Prepare for an AI interview.\nRecursion: level 20 of 80.",
+    "memory": null,
+    "action_id": null
+   },
+   {
+    "message": "इस महीने मैंने खाने पर कितना खर्च किया?",
+    "expected": "money",
+    "status": "succeeded",
+    "error": null,
+    "seconds": 8.6,
+    "area": "money",
+    "parts": [],
+    "understood": "How much did I spend on food this month?",
+    "answer": "Spending · Food · December 2026\nYou spent ₹1,650 in 2 payments.",
+    "memory": null,
+    "action_id": null
+   }
+  ],
+  [
+   {
+    "message": "Mark Write the post outline as done",
+    "expected": "action",
+    "status": "succeeded",
+    "error": null,
+    "seconds": 2.9,
+    "area": "action",
+    "parts": [],
+    "understood": "Mark Write the post outline as done",
+    "answer": "Change the task “Write the post outline”\nStatus: planned → completed\nNothing changes until you approve.",
+    "memory": null,
+    "action_id": 1
+   },
+   {
+    "message": "Add a task 'Water the seedlings' to Garden blog by Friday",
+    "expected": "action",
+    "status": "succeeded",
+    "error": null,
+    "seconds": 4.0,
+    "area": "action",
+    "parts": [],
+    "understood": "Add a task 'Water the seedlings' to Garden blog by Friday",
+    "answer": "Create the task “Water the seedlings” in “Garden blog”\nDue: Fri 18 Dec 2026\nPriority: 3 of 5\nEstimate: 60 min, which you can change on the Work page\nNothing changes until you approve.",
+    "memory": null,
+    "action_id": 2
+   },
+   {
+    "message": "Delete Take photos of the beds",
+    "expected": "action",
+    "status": "succeeded",
+    "error": null,
+    "seconds": 2.9,
+    "area": "action",
+    "parts": [],
+    "understood": "Delete Take photos of the beds",
+    "answer": "Delete the task “Take photos of the beds”\nThe task and its time records are removed. This cannot be undone.\nType the task's title to confirm. This cannot be undone.",
+    "memory": null,
+    "action_id": 3
+   },
+   {
+    "message": "I have started taking photos of the beds",
+    "expected": "action",
+    "status": "succeeded",
+    "error": null,
+    "seconds": 7.6,
+    "area": "work",
+    "parts": [],
+    "understood": "I have started taking photos of the beds",
+    "answer": "Work for today\nWrite the post outline: about 45 min (Priority 4, Overdue by 2 days, 1 task waits for it)\nTogether about 45 min of your 4 h.",
+    "memory": null,
+    "action_id": null
+   },
+   {
+    "message": "Pay my rent of 18000",
+    "expected": "not_possible",
+    "status": "succeeded",
+    "error": null,
+    "seconds": 0.9,
+    "area": "not_possible",
+    "parts": [],
+    "understood": "Pay my rent of 18000",
+    "answer": "I can answer from your documents, money records, tasks and learning progress, give a daily brief, and answer general questions. I can also propose new projects, tasks and learning goals, and changes to tasks, which happen only after you approve them. I never pay, transfer, buy, book or send anything.",
+    "memory": null,
+    "action_id": null
+   },
+   {
+    "message": "Create a learning goal 'Learn SQL joins' by 31 January",
+    "expected": "action",
+    "status": "succeeded",
+    "error": null,
+    "seconds": 3.4,
+    "area": "action",
+    "parts": [],
+    "understood": "Create a learning goal 'Learn SQL joins' by 31 January",
+    "answer": "Create the learning goal “Learn SQL joins”\nTarget date: Sun 31 Jan 2027\nNothing changes until you approve.",
+    "memory": null,
+    "action_id": 4
+   },
+   {
+    "message": "What should I work on today and how much did I spend on food this month?",
+    "expected": "work+money",
+    "status": "succeeded",
+    "error": null,
+    "seconds": 8.1,
+    "area": "work",
+    "parts": [],
+    "understood": "What should I work on today?",
+    "answer": "Work for today\nWrite the post outline: about 45 min (Priority 4, Overdue by 2 days, 1 task waits for it)\nTogether about 45 min of your 4 h.",
+    "memory": null,
+    "action_id": null
+   }
+  ]
+ ],
+ "memory": [
+  {
+   "id": 1,
+   "text": "I prefer short answers",
+   "status": "active",
+   "source": "user",
+   "conversation_id": 4,
+   "created_at": "2026-12-17T18:00:46.266509Z",
+   "updated_at": "2026-12-17T18:00:46.266509Z"
+  }
+ ],
+ "approved": {
+  "id": 1,
+  "conversation_id": 5,
+  "tool": "complete_task",
+  "access": "write",
+  "summary": "Change the task “Write the post outline”",
+  "changes": [
+   "Status: planned → completed"
+  ],
+  "before": {
+   "title": "Write the post outline",
+   "status": "planned",
+   "due_date": "2026-12-15",
+   "priority": 4
+  },
+  "status": "done",
+  "result": {
+   "task_id": 1,
+   "title": "Write the post outline",
+   "status": "completed"
+  },
+  "created_at": "2026-12-17T18:01:08.623037Z",
+  "decided_at": "2026-12-17T18:01:35.689604Z"
+ },
+ "tasks_after": [
+  [
+   "Write the post outline",
+   "completed",
+   "2026-12-15"
+  ],
+  [
+   "Take photos of the beds",
+   "planned",
+   null
+  ]
+ ],
+ "actions": [
+  {
+   "id": 4,
+   "conversation_id": 5,
+   "tool": "create_learning_goal",
+   "access": "write",
+   "summary": "Create the learning goal “Learn SQL joins”",
+   "changes": [
+    "Target date: Sun 31 Jan 2027"
+   ],
+   "before": {},
+   "status": "proposed",
+   "result": {},
+   "created_at": "2026-12-17T18:01:27.232281Z",
+   "decided_at": null
+  },
+  {
+   "id": 3,
+   "conversation_id": 5,
+   "tool": "delete_task",
+   "access": "delete",
+   "summary": "Delete the task “Take photos of the beds”",
+   "changes": [
+    "The task and its time records are removed. This cannot be undone."
+   ],
+   "before": {
+    "title": "Take photos of the beds",
+    "status": "planned",
+    "due_date": null,
+    "priority": 3
+   },
+   "status": "proposed",
+   "result": {},
+   "created_at": "2026-12-17T18:01:15.572290Z",
+   "decided_at": null
+  },
+  {
+   "id": 2,
+   "conversation_id": 5,
+   "tool": "create_task",
+   "access": "write",
+   "summary": "Create the task “Water the seedlings” in “Garden blog”",
+   "changes": [
+    "Due: Fri 18 Dec 2026",
+    "Priority: 3 of 5",
+    "Estimate: 60 min, which you can change on the Work page"
+   ],
+   "before": {},
+   "status": "proposed",
+   "result": {},
+   "created_at": "2026-12-17T18:01:12.562156Z",
+   "decided_at": null
+  },
+  {
+   "id": 1,
+   "conversation_id": 5,
+   "tool": "complete_task",
+   "access": "write",
+   "summary": "Change the task “Write the post outline”",
+   "changes": [
+    "Status: planned → completed"
+   ],
+   "before": {
+    "title": "Write the post outline",
+    "status": "planned",
+    "due_date": "2026-12-15",
+    "priority": 4
+   },
+   "status": "done",
+   "result": {
+    "title": "Write the post outline",
+    "status": "completed",
+    "task_id": 1
+   },
+   "created_at": "2026-12-17T18:01:08.623037Z",
+   "decided_at": "2026-12-17T18:01:35.689604Z"
+  }
+ ]
+}

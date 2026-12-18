@@ -44,7 +44,7 @@ uv run uvicorn app.main:app --reload
 Expected migration:
 
 ```text
-20260912_12 (head)
+20261218_21 (head)
 ```
 
 ## Frontend
@@ -68,6 +68,29 @@ npm run dev
 ```
 
 Open `http://localhost:5173`.
+
+## MCP server (optional)
+
+Lets an AI app on this computer that supports MCP use NEXUS's tools. It needs the
+optional `mcp` package, which the hosted backend does not install:
+
+```powershell
+cd "C:\MY DATA\GITHUB DATA\NEXUS_AI\backend"
+uv sync --extra mcp
+```
+
+1. Start the backend, sign in, and open Profile → Connections.
+2. Create a key. Choose "Read only" unless the app should propose changes. Copy it: it is shown once.
+3. In the MCP app's settings, add a server that runs this command in the `backend` folder:
+
+```text
+command: <backend>\.venv\Scripts\python.exe
+args:    -m mcp_server.nexus_mcp
+env:     NEXUS_MCP_KEY=<the key>   NEXUS_API_URL=http://127.0.0.1:8000
+```
+
+Changes the app proposes appear under Profile → Connections → Proposed by apps.
+Stop the key there when the app no longer needs it.
 
 ## Dedicated PostgreSQL tests
 

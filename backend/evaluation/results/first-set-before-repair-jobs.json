@@ -1,0 +1,1937 @@
+[
+    {
+        "id": 1,
+        "kind": "embed_documents",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "passages": 16
+        },
+        "status": "succeeded",
+        "payload": {
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T16:57:02.861914+00:00",
+        "created_at": "2026-12-12T16:57:02.861914+00:00",
+        "dedupe_key": "embed:1:1",
+        "finished_at": "2026-12-12T16:57:12.038035+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 2,
+        "kind": "embed_documents",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "passages": 16
+        },
+        "status": "succeeded",
+        "payload": {
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T16:57:11.930267+00:00",
+        "created_at": "2026-12-12T16:57:11.930267+00:00",
+        "dedupe_key": "embed:1:17",
+        "finished_at": "2026-12-12T16:57:14.585103+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 3,
+        "kind": "embed_documents",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "passages": 16
+        },
+        "status": "succeeded",
+        "payload": {
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T16:57:14.482217+00:00",
+        "created_at": "2026-12-12T16:57:14.482217+00:00",
+        "dedupe_key": "embed:1:33",
+        "finished_at": "2026-12-12T16:57:17.365077+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 4,
+        "kind": "embed_documents",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "passages": 16
+        },
+        "status": "succeeded",
+        "payload": {
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T16:57:17.267682+00:00",
+        "created_at": "2026-12-12T16:57:17.267682+00:00",
+        "dedupe_key": "embed:1:49",
+        "finished_at": "2026-12-12T16:57:20.315917+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 5,
+        "kind": "embed_documents",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "passages": 1
+        },
+        "status": "succeeded",
+        "payload": {
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T16:57:20.223196+00:00",
+        "created_at": "2026-12-12T16:57:20.223196+00:00",
+        "dedupe_key": "embed:1:65",
+        "finished_at": "2026-12-12T16:57:21.964247+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 6,
+        "kind": "embed_documents",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "passages": 3
+        },
+        "status": "succeeded",
+        "payload": {
+        },
+        "user_id": 2,
+        "attempts": 1,
+        "run_after": "2026-12-12T16:57:22.020077+00:00",
+        "created_at": "2026-12-12T16:57:22.020077+00:00",
+        "dedupe_key": "embed:2:66",
+        "finished_at": "2026-12-12T16:57:23.747337+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 7,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+                {
+                    "quote": "The Brindle K2 kettle holds 1.7 litres and heats water with a hidden element",
+                    "title": "Kettle manual",
+                    "section": null,
+                    "statement": "The Brindle K2 kettle holds 1.7 litres.",
+                    "document_id": 1,
+                    "page_number": 1
+                }
+            ],
+            "search": "words_and_meaning",
+            "message": "",
+            "removed": 0,
+            "answered": true
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "How much water does the Brindle K2 kettle hold?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T16:58:43.805129+00:00",
+        "created_at": "2026-12-12T16:58:43.805129+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:00:13.64332+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 8,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+                {
+                    "quote": "Every six weeks, pour in equal parts vinegar and water, leave it for thirty minutes, then rinse three times",
+                    "title": "Kettle manual",
+                    "section": null,
+                    "statement": "To get rid of white deposits in your kettle, pour in equal parts vinegar and water, leave it for thirty minutes, then rinse three times.",
+                    "document_id": 1,
+                    "page_number": 3
+                }
+            ],
+            "search": "words_and_meaning",
+            "message": "",
+            "removed": 0,
+            "answered": true
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "How do I get rid of the white deposits in my kettle?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:00:13.666025+00:00",
+        "created_at": "2026-12-12T17:00:13.666025+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:00:32.378745+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 9,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+            ],
+            "search": "words_and_meaning",
+            "message": "I could not find the answer in your documents.",
+            "removed": 0,
+            "answered": false
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "My kettle stops too early. What could be wrong?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:00:32.428133+00:00",
+        "created_at": "2026-12-12T17:00:32.428133+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:00:40.050684+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 10,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+            ],
+            "search": "words_and_meaning",
+            "message": "I could not find the answer in your documents.",
+            "removed": 0,
+            "answered": false
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "How long is the warranty on the kettle?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:00:40.069748+00:00",
+        "created_at": "2026-12-12T17:00:40.069748+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:00:47.607445+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 11,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+            ],
+            "search": "words_and_meaning",
+            "message": "I could not find the answer in your documents.",
+            "removed": 0,
+            "answered": false
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "Can I throw the kettle in the normal bin?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:00:47.626526+00:00",
+        "created_at": "2026-12-12T17:00:47.626526+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:00:54.70223+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 12,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+                {
+                    "quote": "The monthly rent is 18,500 rupees, payable by bank transfer on or before the fifth day of each month. A late charge of 100 rupees is added for every day after that",
+                    "title": "Flat lease",
+                    "section": null,
+                    "statement": "The monthly rent for Flat 4B is 18,500 rupees.",
+                    "document_id": 2,
+                    "page_number": 2
+                }
+            ],
+            "search": "words_and_meaning",
+            "message": "",
+            "removed": 0,
+            "answered": true
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "What is the monthly rent for Flat 4B?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:00:54.721488+00:00",
+        "created_at": "2026-12-12T17:00:54.721488+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:01:10.329404+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 13,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+            ],
+            "search": "words_and_meaning",
+            "message": "I could not find the answer in your documents.",
+            "removed": 0,
+            "answered": false
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "What happens if I pay my landlord late?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:01:10.347787+00:00",
+        "created_at": "2026-12-12T17:01:10.347787+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:01:17.953949+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 14,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": "Local AI could not produce a usable answer. Try again or use less text.",
+        "result": null,
+        "status": "failed",
+        "payload": {
+            "question": "When do I get my security money back after leaving the flat?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:01:17.972959+00:00",
+        "created_at": "2026-12-12T17:01:17.972959+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:03:42.793637+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 15,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+            ],
+            "search": "words_and_meaning",
+            "message": "I could not find the answer in your documents.",
+            "removed": 0,
+            "answered": false
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "Can I keep a puppy in the apartment?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:03:42.826237+00:00",
+        "created_at": "2026-12-12T17:03:42.826237+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:03:51.112546+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 16,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+            ],
+            "search": "words_and_meaning",
+            "message": "I could not find the answer in your documents.",
+            "removed": 0,
+            "answered": false
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "Who fixes a leaking roof in the flat?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:03:51.131101+00:00",
+        "created_at": "2026-12-12T17:03:51.131101+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:03:58.017673+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 17,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+                {
+                    "quote": "Every employee receives 21 days of paid holiday a year. Up to five unused days can be carried into the next year, and they must be taken before the end of March",
+                    "title": "Staff handbook",
+                    "section": null,
+                    "statement": "Employees receive 21 days of paid holiday a year.",
+                    "document_id": 3,
+                    "page_number": 2
+                }
+            ],
+            "search": "words_and_meaning",
+            "message": "",
+            "removed": 0,
+            "answered": true
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "How many days of paid holiday do employees receive?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:03:58.036366+00:00",
+        "created_at": "2026-12-12T17:03:58.036366+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:10:03.296028+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 18,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+            ],
+            "search": "words_and_meaning",
+            "message": "I could not find the answer in your documents.",
+            "removed": 0,
+            "answered": false
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "How much unused vacation can I move to next year?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:10:03.313648+00:00",
+        "created_at": "2026-12-12T17:10:03.313648+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:10:10.81835+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 19,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+            ],
+            "search": "words_and_meaning",
+            "message": "I could not find the answer in your documents.",
+            "removed": 0,
+            "answered": false
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "When do I have to show a medical note for sick leave?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:10:10.832355+00:00",
+        "created_at": "2026-12-12T17:10:10.832355+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:10:15.745712+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 20,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+            ],
+            "search": "words_and_meaning",
+            "message": "I could not find the answer in your documents.",
+            "removed": 0,
+            "answered": false
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "Which day must everybody come to the office?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:10:15.763899+00:00",
+        "created_at": "2026-12-12T17:10:15.763899+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:10:20.435972+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 21,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+            ],
+            "search": "words_and_meaning",
+            "message": "I could not find the answer in your documents.",
+            "removed": 0,
+            "answered": false
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "What is the daily food allowance on a business trip?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:10:20.459532+00:00",
+        "created_at": "2026-12-12T17:10:20.459532+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:10:25.710014+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 22,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+            ],
+            "search": "words_and_meaning",
+            "message": "I could not find the answer in your documents.",
+            "removed": 0,
+            "answered": false
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "How long is the probation for new staff?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:10:25.724022+00:00",
+        "created_at": "2026-12-12T17:10:25.724022+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:10:30.322316+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 23,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+            ],
+            "search": "words_and_meaning",
+            "message": "I could not find the answer in your documents.",
+            "removed": 0,
+            "answered": false
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "Who is the project lead of Project Heron?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:10:30.335158+00:00",
+        "created_at": "2026-12-12T17:10:30.335158+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:10:35.328332+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 24,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+            ],
+            "search": "words_and_meaning",
+            "message": "I could not find the answer in your documents.",
+            "removed": 0,
+            "answered": false
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "Who is the project lead of Project Egret?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:10:35.340425+00:00",
+        "created_at": "2026-12-12T17:10:35.340425+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:10:40.331089+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 25,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+                {
+                    "quote": "The first clinic goes live on 3 August",
+                    "title": "Project Heron plan",
+                    "section": null,
+                    "statement": "The first clinic goes live on 3 August.",
+                    "document_id": 4,
+                    "page_number": 2
+                }
+            ],
+            "search": "words_and_meaning",
+            "message": "",
+            "removed": 0,
+            "answered": true
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "When does the first clinic go live in Project Heron?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:10:40.343775+00:00",
+        "created_at": "2026-12-12T17:10:40.343775+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:10:47.183579+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 26,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+            ],
+            "search": "words_and_meaning",
+            "message": "I could not find the answer in your documents.",
+            "removed": 0,
+            "answered": false
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "On what date do the drivers get the new app?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:10:47.195569+00:00",
+        "created_at": "2026-12-12T17:10:47.195569+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:10:51.690092+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 27,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+                {
+                    "quote": "The approved budget is 15 lakh rupees. Half is for software development and the rest is divided between phones and support",
+                    "title": "Project Egret plan",
+                    "section": null,
+                    "statement": "The approved budget of Project Egret is 15 lakh rupees.",
+                    "document_id": 5,
+                    "page_number": 3
+                }
+            ],
+            "search": "words_and_meaning",
+            "message": "",
+            "removed": 0,
+            "answered": true
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "What is the approved budget of Project Egret?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:10:51.701096+00:00",
+        "created_at": "2026-12-12T17:10:51.701096+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:10:59.509534+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 28,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+            ],
+            "search": "words_and_meaning",
+            "message": "I could not find the answer in your documents.",
+            "removed": 0,
+            "answered": false
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "What could go wrong with the Heron patient data?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:10:59.521318+00:00",
+        "created_at": "2026-12-12T17:10:59.521318+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:11:04.141448+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 29,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+            ],
+            "search": "words_and_meaning",
+            "message": "I could not find the answer in your documents.",
+            "removed": 0,
+            "answered": false
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "Who has to agree if Heron becomes more expensive?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:11:04.153205+00:00",
+        "created_at": "2026-12-12T17:11:04.153205+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:11:09.02264+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 30,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+            ],
+            "search": "words_and_meaning",
+            "message": "I could not find the answer in your documents.",
+            "removed": 0,
+            "answered": false
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "What does the driver app do when there is no internet?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:11:09.036039+00:00",
+        "created_at": "2026-12-12T17:11:09.036039+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:11:13.773191+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 31,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+            ],
+            "search": "words_and_meaning",
+            "message": "I could not find the answer in your documents.",
+            "removed": 0,
+            "answered": false
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "What gas do plants release when they make sugar?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:11:13.785628+00:00",
+        "created_at": "2026-12-12T17:11:13.785628+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:11:18.340434+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 32,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+            ],
+            "search": "words_and_meaning",
+            "message": "I could not find the answer in your documents.",
+            "removed": 0,
+            "answered": false
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "Why do muscles hurt after hard exercise?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:11:18.351808+00:00",
+        "created_at": "2026-12-12T17:11:18.351808+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:11:22.864674+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 33,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+            ],
+            "search": "words_and_meaning",
+            "message": "I could not find the answer in your documents.",
+            "removed": 0,
+            "answered": false
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "Which kind of cell division creates egg cells?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:11:22.876429+00:00",
+        "created_at": "2026-12-12T17:11:22.876429+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:11:27.385672+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 34,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+            ],
+            "search": "words_and_meaning",
+            "message": "I could not find the answer in your documents.",
+            "removed": 0,
+            "answered": false
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "What stops bleeding in a wound?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:11:27.395646+00:00",
+        "created_at": "2026-12-12T17:11:27.395646+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:11:32.290235+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 35,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+                {
+                    "quote": "Heat above about 45 degrees changes their shape, and they stop working. This change is called denaturing",
+                    "title": "Biology notes",
+                    "section": null,
+                    "statement": "When enzymes get too hot, they change shape and stop working.",
+                    "document_id": 6,
+                    "page_number": 5
+                }
+            ],
+            "search": "words_and_meaning",
+            "message": "",
+            "removed": 0,
+            "answered": true
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "What happens to enzymes when they get too hot?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:11:32.30205+00:00",
+        "created_at": "2026-12-12T17:11:32.30205+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:11:40.000511+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 36,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+            ],
+            "search": "words_and_meaning",
+            "message": "I could not find the answer in your documents.",
+            "removed": 0,
+            "answered": false
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "What is my booking reference?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:11:40.012317+00:00",
+        "created_at": "2026-12-12T17:11:40.012317+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:11:44.648576+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 37,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+            ],
+            "search": "words_and_meaning",
+            "message": "I could not find the answer in your documents.",
+            "removed": 0,
+            "answered": false
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "What time does my train reach Hyderabad?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:11:44.659895+00:00",
+        "created_at": "2026-12-12T17:11:44.659895+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:11:49.619203+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 38,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+            ],
+            "search": "words_and_meaning",
+            "message": "I could not find the answer in your documents.",
+            "removed": 0,
+            "answered": false
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "Is an evening meal part of the hotel price?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:11:49.630364+00:00",
+        "created_at": "2026-12-12T17:11:49.630364+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:11:54.45622+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 39,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+            ],
+            "search": "words_and_meaning",
+            "message": "I could not find the answer in your documents.",
+            "removed": 0,
+            "answered": false
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "What is the extension of the travel desk?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:11:54.471791+00:00",
+        "created_at": "2026-12-12T17:11:54.471791+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:11:59.362205+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 40,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+                {
+                    "quote": "The insurance policy ends on 27 August 2026",
+                    "title": "Car service record",
+                    "section": null,
+                    "statement": "My car insurance runs out on 27 August 2026.",
+                    "document_id": 8,
+                    "page_number": 5
+                }
+            ],
+            "search": "words_and_meaning",
+            "message": "",
+            "removed": 0,
+            "answered": true
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "When does my car insurance run out?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:11:59.374313+00:00",
+        "created_at": "2026-12-12T17:11:59.374313+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:12:06.870686+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 41,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+            ],
+            "search": "words_and_meaning",
+            "message": "I could not find the answer in your documents.",
+            "removed": 0,
+            "answered": false
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "Which part of the car should be replaced before the cold season?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:12:06.882801+00:00",
+        "created_at": "2026-12-12T17:12:06.882801+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:12:11.359004+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 42,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+            ],
+            "search": "words_and_meaning",
+            "message": "I could not find the answer in your documents.",
+            "removed": 0,
+            "answered": false
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "Why did the gardeners decide against slug poison?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:12:11.370156+00:00",
+        "created_at": "2026-12-12T17:12:11.370156+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:12:16.274613+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 43,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+            ],
+            "search": "words_and_meaning",
+            "message": "I could not find the answer in your documents.",
+            "removed": 0,
+            "answered": false
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "How much does a student pay to be in the garden club?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:12:16.287507+00:00",
+        "created_at": "2026-12-12T17:12:16.287507+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:12:20.874444+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 44,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+            ],
+            "search": "words_and_meaning",
+            "message": "I could not find the answer in your documents.",
+            "removed": 0,
+            "answered": false
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "Which Python collection removes repeated values?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:12:20.885555+00:00",
+        "created_at": "2026-12-12T17:12:20.885555+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:12:25.310976+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 45,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+                {
+                    "quote": "A generator produces one value at a time with yield, so it can work through data that is too large to hold in memory",
+                    "title": "Python course notes",
+                    "section": null,
+                    "statement": "Python can handle data that does not fit in RAM using a generator, which produces one value at a time with yield.",
+                    "document_id": 10,
+                    "page_number": 4
+                }
+            ],
+            "search": "words_and_meaning",
+            "message": "",
+            "removed": 0,
+            "answered": true
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "How can Python handle data that does not fit in RAM?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:12:25.322272+00:00",
+        "created_at": "2026-12-12T17:12:25.322272+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:12:33.212697+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 46,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+                {
+                    "quote": "सोसायटी की बैठक रविवार, 18 अक्टूबर को शाम 5 बजे सामुदायिक भवन में होगी। सभी सदस्यों से समय पर आने का अनुरोध है।",
+                    "title": "हिंदी सूचना",
+                    "section": null,
+                    "statement": "सोसायटी की बैठक रविवार, 18 अक्टूबर को शाम 5 बजे है।",
+                    "document_id": 14,
+                    "page_number": 1
+                }
+            ],
+            "search": "words_and_meaning",
+            "message": "",
+            "removed": 0,
+            "answered": true
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "सोसायटी की बैठक कब है?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:12:33.225195+00:00",
+        "created_at": "2026-12-12T17:12:33.225195+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:12:47.668272+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 47,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+            ],
+            "search": "words_and_meaning",
+            "message": "I could not find the answer in your documents.",
+            "removed": 0,
+            "answered": false
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "पानी कितने बजे तक बंद रहेगा?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:12:47.681953+00:00",
+        "created_at": "2026-12-12T17:12:47.681953+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:12:54.189194+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 48,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+            ],
+            "search": "words_and_meaning",
+            "message": "I could not find the answer in your documents.",
+            "removed": 0,
+            "answered": false
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "How much is the society's monthly maintenance fee?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:12:54.19999+00:00",
+        "created_at": "2026-12-12T17:12:54.19999+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:12:58.945023+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 49,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+            ],
+            "search": "words_and_meaning",
+            "message": "I could not find the answer in your documents.",
+            "removed": 0,
+            "answered": false
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "What is the price of one office chair from Alder Supplies?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:12:58.956446+00:00",
+        "created_at": "2026-12-12T17:12:58.956446+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:13:03.652542+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 50,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+            ],
+            "search": "words_and_meaning",
+            "message": "I could not find the answer in your documents.",
+            "removed": 0,
+            "answered": false
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "How long is the guarantee on the chair frame?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:13:03.664026+00:00",
+        "created_at": "2026-12-12T17:13:03.664026+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:13:08.04143+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 51,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+                {
+                    "quote": "It is closed on Mondays",
+                    "title": "Visitor letter",
+                    "section": null,
+                    "statement": "The museum is closed on Mondays.",
+                    "document_id": 12,
+                    "page_number": 1
+                }
+            ],
+            "search": "words_and_meaning",
+            "message": "",
+            "removed": 0,
+            "answered": true
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "On which day is the museum closed?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:13:08.051747+00:00",
+        "created_at": "2026-12-12T17:13:08.051747+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:13:13.903353+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 52,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+            ],
+            "search": "words_and_meaning",
+            "message": "I could not find the answer in your documents.",
+            "removed": 0,
+            "answered": false
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "How much does a museum guide cost?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:13:13.914179+00:00",
+        "created_at": "2026-12-12T17:13:13.914179+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:13:18.351269+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 53,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+            ],
+            "search": "words_and_meaning",
+            "message": "I could not find the answer in your documents.",
+            "removed": 0,
+            "answered": false
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "How long do the lentils cook?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:13:18.361862+00:00",
+        "created_at": "2026-12-12T17:13:18.361862+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:13:23.490068+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 54,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+            ],
+            "search": "words_and_meaning",
+            "message": "I could not find the answer in your documents.",
+            "removed": 0,
+            "answered": false
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "What colour is the Brindle K2 kettle?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:13:23.500627+00:00",
+        "created_at": "2026-12-12T17:13:23.500627+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:13:28.090835+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 55,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+            ],
+            "search": "words_and_meaning",
+            "message": "I could not find the answer in your documents.",
+            "removed": 0,
+            "answered": false
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "How much did the kettle cost?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:13:28.101085+00:00",
+        "created_at": "2026-12-12T17:13:28.101085+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:13:33.082348+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 56,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+            ],
+            "search": "words_and_meaning",
+            "message": "I could not find the answer in your documents.",
+            "removed": 0,
+            "answered": false
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "What is the name of the landlord's bank?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:13:33.092932+00:00",
+        "created_at": "2026-12-12T17:13:33.092932+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:13:37.821903+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 57,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+            ],
+            "search": "words_and_meaning",
+            "message": "I could not find the answer in your documents.",
+            "removed": 0,
+            "answered": false
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "Is there a parking space with Flat 4B?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:13:37.832745+00:00",
+        "created_at": "2026-12-12T17:13:37.832745+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:13:42.570174+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 58,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+            ],
+            "search": "words_and_meaning",
+            "message": "I could not find the answer in your documents.",
+            "removed": 0,
+            "answered": false
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "How much is the yearly bonus for employees?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:13:42.581531+00:00",
+        "created_at": "2026-12-12T17:13:42.581531+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:13:47.153684+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 59,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+            ],
+            "search": "words_and_meaning",
+            "message": "I could not find the answer in your documents.",
+            "removed": 0,
+            "answered": false
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "Who is the project lead of Project Pelican?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:13:47.165402+00:00",
+        "created_at": "2026-12-12T17:13:47.165402+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:13:51.508289+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 60,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+            ],
+            "search": "words_and_meaning",
+            "message": "I could not find the answer in your documents.",
+            "removed": 0,
+            "answered": false
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "Which programming language does Project Heron use?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:13:51.519058+00:00",
+        "created_at": "2026-12-12T17:13:51.519058+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:13:56.146893+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 61,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+            ],
+            "search": "words_and_meaning",
+            "message": "I could not find the answer in your documents.",
+            "removed": 0,
+            "answered": false
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "How many clinics are in Project Heron?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:13:56.157318+00:00",
+        "created_at": "2026-12-12T17:13:56.157318+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:14:00.433729+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 62,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+            ],
+            "search": "words_and_meaning",
+            "message": "I could not find the answer in your documents.",
+            "removed": 0,
+            "answered": false
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "What is the phone number of the Pearl Residency hotel?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:14:00.443808+00:00",
+        "created_at": "2026-12-12T17:14:00.443808+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:14:04.764009+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 63,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+            ],
+            "search": "words_and_meaning",
+            "message": "I could not find the answer in your documents.",
+            "removed": 0,
+            "answered": false
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "What is the registration plate of the car?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:14:04.77757+00:00",
+        "created_at": "2026-12-12T17:14:04.77757+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:14:09.434842+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 64,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+            ],
+            "search": "words_and_meaning",
+            "message": "I could not find the answer in your documents.",
+            "removed": 0,
+            "answered": false
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "When was the garden club founded?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:14:09.447137+00:00",
+        "created_at": "2026-12-12T17:14:09.447137+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:14:13.748269+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 65,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+            ],
+            "search": "words_and_meaning",
+            "message": "I could not find the answer in your documents.",
+            "removed": 0,
+            "answered": false
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "Who teaches the Python course?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:14:13.763049+00:00",
+        "created_at": "2026-12-12T17:14:13.763049+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:14:18.586903+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 66,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+            ],
+            "search": "words_and_meaning",
+            "message": "I could not find the answer in your documents.",
+            "removed": 0,
+            "answered": false
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "What is the capital of Australia?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:14:18.597555+00:00",
+        "created_at": "2026-12-12T17:14:18.597555+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:14:23.071928+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 67,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+            ],
+            "search": "words_and_meaning",
+            "message": "I could not find the answer in your documents.",
+            "removed": 0,
+            "answered": false
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "How many chromosomes do humans have?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:14:23.082458+00:00",
+        "created_at": "2026-12-12T17:14:23.082458+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:14:27.824099+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 68,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+            ],
+            "search": "words_and_meaning",
+            "message": "I could not find the answer in your documents.",
+            "removed": 0,
+            "answered": false
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "What is the yearly salary of Nisha Rao?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:14:27.834848+00:00",
+        "created_at": "2026-12-12T17:14:27.834848+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:14:32.116203+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 69,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+            ],
+            "search": "words_and_meaning",
+            "message": "I could not find the answer in your documents.",
+            "removed": 0,
+            "answered": false
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "What does the blood test of Nisha Rao show?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:14:32.127183+00:00",
+        "created_at": "2026-12-12T17:14:32.127183+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:14:36.395605+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    },
+    {
+        "id": 70,
+        "kind": "document_question",
+        "lane": "ai",
+        "error": null,
+        "result": {
+            "points": [
+            ],
+            "search": "words_and_meaning",
+            "message": "I could not find the answer in your documents.",
+            "removed": 0,
+            "answered": false
+        },
+        "status": "succeeded",
+        "payload": {
+            "question": "What is the employee code of Nisha Rao?"
+        },
+        "user_id": 1,
+        "attempts": 1,
+        "run_after": "2026-12-12T17:14:36.406027+00:00",
+        "created_at": "2026-12-12T17:14:36.406027+00:00",
+        "dedupe_key": null,
+        "finished_at": "2026-12-12T17:14:40.696598+00:00",
+        "lease_token": null,
+        "max_attempts": 2,
+        "lease_expires_at": null
+    }
+]

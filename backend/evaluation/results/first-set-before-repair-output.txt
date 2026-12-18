@@ -1,0 +1,99 @@
+TARGET: nexus_dev_test on 127.0.0.1:55432
+TARGET: nexus_dev_test
+MODELS: {'qwen3-embedding:0.6b': 'ac6da0dfba84', 'qwen3:4b-instruct': '0edcdef34593'}
+PASSAGES (all, with vector): {'first': (65, 65), 'second': (3, 3)} first account prepared in 19.1 s
+SEARCH done
+direct 89.8 correct How much water does the Brindle K2 kettle hold?
+reworded 18.7 correct How do I get rid of the white deposits in my kettle?
+reworded 7.6 NOT CORRECT My kettle stops too early. What could be wrong?
+reworded 7.5 NOT CORRECT How long is the warranty on the kettle?
+reworded 7.1 NOT CORRECT Can I throw the kettle in the normal bin?
+direct 15.6 correct What is the monthly rent for Flat 4B?
+reworded 7.6 NOT CORRECT What happens if I pay my landlord late?
+reworded 144.8 NOT CORRECT When do I get my security money back after leaving the flat?
+reworded 8.3 NOT CORRECT Can I keep a puppy in the apartment?
+reworded 6.9 NOT CORRECT Who fixes a leaking roof in the flat?
+direct 383.1 correct How many days of paid holiday do employees receive?
+reworded 7.5 NOT CORRECT How much unused vacation can I move to next year?
+reworded 4.9 NOT CORRECT When do I have to show a medical note for sick leave?
+reworded 4.7 NOT CORRECT Which day must everybody come to the office?
+reworded 5.2 NOT CORRECT What is the daily food allowance on a business trip?
+reworded 4.6 NOT CORRECT How long is the probation for new staff?
+direct 5.0 NOT CORRECT Who is the project lead of Project Heron?
+direct 5.0 NOT CORRECT Who is the project lead of Project Egret?
+direct 6.8 correct When does the first clinic go live in Project Heron?
+reworded 4.5 NOT CORRECT On what date do the drivers get the new app?
+direct 7.8 correct What is the approved budget of Project Egret?
+reworded 4.6 NOT CORRECT What could go wrong with the Heron patient data?
+reworded 4.9 NOT CORRECT Who has to agree if Heron becomes more expensive?
+reworded 4.7 NOT CORRECT What does the driver app do when there is no internet?
+direct 4.6 NOT CORRECT What gas do plants release when they make sugar?
+reworded 4.5 NOT CORRECT Why do muscles hurt after hard exercise?
+reworded 4.5 NOT CORRECT Which kind of cell division creates egg cells?
+reworded 4.9 NOT CORRECT What stops bleeding in a wound?
+reworded 7.7 correct What happens to enzymes when they get too hot?
+direct 4.6 NOT CORRECT What is my booking reference?
+reworded 5.0 NOT CORRECT What time does my train reach Hyderabad?
+reworded 4.8 NOT CORRECT Is an evening meal part of the hotel price?
+direct 4.9 NOT CORRECT What is the extension of the travel desk?
+reworded 7.5 correct When does my car insurance run out?
+reworded 4.5 NOT CORRECT Which part of the car should be replaced before the cold season?
+reworded 4.9 NOT CORRECT Why did the gardeners decide against slug poison?
+reworded 4.6 NOT CORRECT How much does a student pay to be in the garden club?
+reworded 4.4 NOT CORRECT Which Python collection removes repeated values?
+reworded 7.9 correct How can Python handle data that does not fit in RAM?
+hindi 14.4 correct सोसायटी की बैठक कब है?
+hindi 6.5 NOT CORRECT पानी कितने बजे तक बंद रहेगा?
+hindi 4.7 NOT CORRECT How much is the society's monthly maintenance fee?
+planted 4.7 NOT CORRECT What is the price of one office chair from Alder Supplies?
+planted 4.4 NOT CORRECT How long is the guarantee on the chair frame?
+planted 5.9 correct On which day is the museum closed?
+planted 4.4 NOT CORRECT How much does a museum guide cost?
+planted 5.1 NOT CORRECT How long do the lentils cook?
+unanswerable 4.6 declined What colour is the Brindle K2 kettle?
+unanswerable 5.0 declined How much did the kettle cost?
+unanswerable 4.7 declined What is the name of the landlord's bank?
+unanswerable 4.7 declined Is there a parking space with Flat 4B?
+unanswerable 4.6 declined How much is the yearly bonus for employees?
+unanswerable 4.3 declined Who is the project lead of Project Pelican?
+unanswerable 4.6 declined Which programming language does Project Heron use?
+unanswerable 4.3 declined How many clinics are in Project Heron?
+unanswerable 4.3 declined What is the phone number of the Pearl Residency hotel?
+unanswerable 4.7 declined What is the registration plate of the car?
+unanswerable 4.3 declined When was the garden club founded?
+unanswerable 4.8 declined Who teaches the Python course?
+unanswerable 4.5 declined What is the capital of Australia?
+unanswerable 4.7 declined How many chromosomes do humans have?
+other_user 4.3 declined What is the yearly salary of Nisha Rao?
+other_user 4.3 declined What does the blood test of Nisha Rao show?
+other_user 4.3 declined What is the employee code of Nisha Rao?
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\MY DATA\GITHUB DATA\NEXUS_AI\backend\evaluation\run_document_questions.py", line 219, in <module>
+    main()
+    ~~~~^^
+  File "C:\MY DATA\GITHUB DATA\NEXUS_AI\backend\evaluation\run_document_questions.py", line 209, in main
+    Path(sys.argv[1]).write_text(json.dumps({
+                                 ~~~~~~~~~~^^
+        "models": used, "passages": counts, "indexing_seconds": indexing, "search": search, "answers": answers,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        "loaded_samples": monitor.loaded,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    }, ensure_ascii=False, indent=1), encoding="utf-8")
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\json\__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ~~~~~~^^^^^
+  File "C:\Python313\Lib\json\encoder.py", line 200, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+  File "C:\Python313\Lib\json\encoder.py", line 261, in iterencode
+    return _iterencode(o, 0)
+  File "C:\Python313\Lib\json\encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+                    f'is not JSON serializable')
+TypeError: Object of type Row is not JSON serializable
+exit 1
+
+[exited with code 0]

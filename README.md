@@ -8,8 +8,8 @@ identity, file/import pipeline and ownership model.
 ## MVP checkpoint
 
 ```text
-API version: 0.12.0
-Alembic head: 20260912_12
+API version: 0.21.0
+Alembic head: 20261218_21
 Primary client: responsive installable React PWA
 Payment requirement: none
 ```
@@ -19,17 +19,25 @@ Payment requirement: none
 - **Today** - daily brief, explainable recommendations, quick actions and Ask
   Nexus.
 - **Knowledge** - private files, extraction, search, summaries and PDF export.
-- **Learn** - goals, topics, progress, skill gaps and local quizzes.
-- **Money** - manual or reviewed imports, categorization, duplicate review,
-  analytics and CSV export.
+- **Learn** - goals, topics, quizzes from your documents, weak topics, a tutor and study plans.
+- **Money** - reviewed imports, categories that learn from you, budgets, savings goals,
+  repeated and unusual payments, estimates, questions about your records and CSV export.
 - **Work** - projects, tasks, document-to-plan drafts and low/high estimates.
 - **Intelligence** - owned cross-module search and audited read-only tools.
+- **Assistant** - conversations with a local model (Ollama) that answers from your
+  own records with checked quotes, remembers what you ask it to, and proposes
+  changes that happen only after you approve them.
+- **Connections** - scoped MCP keys so an AI app on your computer can read your records or
+  propose changes you approve, a local MCP server, and a calendar (.ics) file of your dates.
 - **Notifications** - owned import-review, import-failure and overdue-task
   notices.
 
 ## Technology
 
-- Python 3.13, FastAPI, SQLAlchemy, Alembic and PostgreSQL
+- Python 3.13, FastAPI, SQLAlchemy, Alembic and PostgreSQL with pgvector
+- Local AI only, through Ollama on the owner's computer (`qwen3:4b-instruct`,
+  `qwen3-embedding:0.6b`); AI is off on hosted servers and there is no cloud fallback
+- Model Context Protocol (MCP) server for local AI apps
 - React 19, TypeScript and Vite
 - JWT bearer authentication and Argon2 password hashing
 - Docker and Docker Compose
@@ -66,7 +74,7 @@ Open `http://localhost:5173`. API documentation is available at
 ```powershell
 cd backend
 uv run python -m compileall app tests alembic\versions
-uv run python ..\scripts\python_hygiene.py app tests alembic\versions
+uv run python ..\scripts\python_hygiene.py app tests alembic\versions mcp_server evaluation
 uv run python -m unittest tests.test_contracts tests.test_services -v
 uv run alembic heads
 
@@ -101,6 +109,23 @@ Open `http://localhost:8080`. The API remains at `http://127.0.0.1:8000`.
 - [Demo and screenshot script](docs/product/demo-script.md)
 - [Known limitations and roadmap](docs/product/known-limitations-and-roadmap.md)
 - [Learning logs](docs/learning-log/)
+
+## AI status, honestly
+
+| Part | Status |
+| --- | --- |
+| Document answers with quotes, meaning search | Measured with the real local models on made-up documents |
+| Learn quizzes and tutor | Measured twice; the second test missed 4 of 12 targets |
+| Document summaries and deadlines | Measured; the second test met all targets |
+| Money AI | Measured once: 5 of 8 targets met; Hindi questions weak |
+| Work AI | Measured once: 5 of 8 targets met; code's schedule can put dates against the document |
+| Assistant | Measured once: 4 of 8 targets met. After repairs: PAN numbers refused; 13 of 16 document questions reach the documents (3 of 5 routing targets met) |
+| Approved actions | Measured once: every safety target met; right tool for 8 of 12 requests |
+| MCP | Tested with fakes and tried once with a real client; not scored |
+
+Every number and date is calculated by code; the model explains them. Every change
+waits for the owner's approval. The total cost is ₹0. Measured results and open limits are in
+[known limitations and roadmap](docs/product/known-limitations-and-roadmap.md).
 
 ## Privacy and secret safety
 

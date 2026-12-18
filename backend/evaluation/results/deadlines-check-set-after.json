@@ -1,0 +1,2028 @@
+{
+ "total": {
+  "deadlines in short summary": [
+   16,
+   16
+  ],
+  "deadlines in details": [
+   16,
+   16
+  ],
+  "found deadlines with the right date": [
+   16,
+   16
+  ],
+  "amounts in details": [
+   30,
+   30
+  ],
+  "other dates in details": [
+   20,
+   20
+  ],
+  "other dates wrongly called deadlines": [
+   0,
+   20
+  ]
+ },
+ "rows": [
+  {
+   "run": 1,
+   "title": "Conference notice",
+   "summary_seconds": 28.6,
+   "summary_status": "succeeded",
+   "summary": [
+    {
+     "quote": "The Green Rivers conference takes place in Silver Hall from 9 September 2027",
+     "section": null,
+     "statement": "The Green Rivers conference takes place in Silver Hall from 9 September 2027.",
+     "page_number": 1
+    },
+    {
+     "quote": "Speakers send a summary of their talk by 1 May 2027",
+     "section": null,
+     "statement": "Speakers send a summary of their talk by 1 May 2027.",
+     "page_number": 2
+    },
+    {
+     "quote": "Rooms at the Lake Hotel cost ₹3,300 a night and must be booked by 20 August 2027",
+     "section": null,
+     "statement": "Rooms at the Lake Hotel cost ₹3,300 a night and must be booked by 20 August 2027.",
+     "page_number": 2
+    },
+    {
+     "quote": "The full paper has to reach the editor, Ines Pinto, before 12 July 2027.",
+     "section": null,
+     "statement": "The full paper has to reach the editor, Ines Pinto, before 12 July 2027.",
+     "page_number": 2
+    },
+    {
+     "quote": "Registration closes on 31 August 2027.",
+     "section": null,
+     "statement": "Registration closes on 31 August 2027.",
+     "page_number": 2
+    }
+   ],
+   "summary_missed": [],
+   "summary_replies": [
+    {
+     "facts": [
+      {
+       "passage": 1,
+       "statement": "The Green Rivers conference takes place in Silver Hall from 9 September 2027."
+      },
+      {
+       "passage": 1,
+       "statement": "About 260 people are expected to attend the Green Rivers conference."
+      },
+      {
+       "passage": 1,
+       "statement": "Entry costs ₹2,750 and students pay ₹1,100."
+      },
+      {
+       "passage": 2,
+       "statement": "Speakers send a summary of their talk by 1 May 2027."
+      },
+      {
+       "passage": 2,
+       "statement": "Rooms at the Lake Hotel cost ₹3,300 a night and must be booked by 20 August 2027."
+      }
+     ]
+    },
+    {
+     "chosen": [
+      1,
+      3,
+      5,
+      6,
+      7
+     ]
+    }
+   ],
+   "details_seconds": 40.9,
+   "details_status": "succeeded",
+   "details": [
+    {
+     "kind": "person",
+     "value": "Ines Pinto",
+     "about": "editor",
+     "quote": "The full paper has to reach the editor, Ines Pinto, before 12 July 2027.",
+     "due_date": null
+    },
+    {
+     "kind": "organisation",
+     "value": "Green Rivers conference",
+     "about": "conference series",
+     "quote": "The Green Rivers conference takes place in Silver Hall from 9 September 2027.",
+     "due_date": null
+    },
+    {
+     "kind": "organisation",
+     "value": "Lake Hotel",
+     "about": "rooms provider",
+     "quote": "Rooms at the Lake Hotel cost ₹3,300 a night and must be booked by 20 August 2027.",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "₹2,750",
+     "about": "",
+     "quote": "Entry costs ₹2,750 and students pay ₹1,100.",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "₹1,100",
+     "about": "entry cost for students",
+     "quote": "Entry costs ₹2,750 and students pay ₹1,100.",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "₹3,300",
+     "about": "rooms cost per night",
+     "quote": "Rooms at the Lake Hotel cost ₹3,300 a night and must be booked by 20 August 2027.",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "₹650",
+     "about": "poster printing cost",
+     "quote": "Posters are printed by the conference at a price of ₹650 each.",
+     "due_date": null
+    },
+    {
+     "kind": "date",
+     "value": "9 September 2027",
+     "about": "",
+     "quote": "The Green Rivers conference takes place in Silver Hall from 9 September 2027.",
+     "due_date": null
+    },
+    {
+     "kind": "deadline",
+     "value": "1 May 2027",
+     "about": "speaker summary deadline",
+     "quote": "Speakers send a summary of their talk by 1 May 2027.",
+     "due_date": "2027-05-01"
+    },
+    {
+     "kind": "deadline",
+     "value": "12 July 2027",
+     "about": "full paper submission deadline",
+     "quote": "The full paper has to reach the editor, Ines Pinto, before 12 July 2027.",
+     "due_date": "2027-07-12"
+    },
+    {
+     "kind": "deadline",
+     "value": "20 August 2027",
+     "about": "",
+     "quote": "Rooms at the Lake Hotel cost ₹3,300 a night and must be booked by 20 August 2027.",
+     "due_date": "2027-08-20"
+    },
+    {
+     "kind": "deadline",
+     "value": "31 August 2027",
+     "about": "registration close date",
+     "quote": "Registration closes on 31 August 2027.",
+     "due_date": "2027-08-31"
+    },
+    {
+     "kind": "date",
+     "value": "October 2024",
+     "about": "",
+     "quote": "The Green Rivers conference takes place in Silver Hall from 9 September 2027. It is the sixth conference in the series, and the last one was held in October 2024.",
+     "due_date": null
+    },
+    {
+     "kind": "tag",
+     "value": "speakers",
+     "about": "",
+     "quote": null,
+     "due_date": null
+    },
+    {
+     "kind": "tag",
+     "value": "registration",
+     "about": "",
+     "quote": null,
+     "due_date": null
+    },
+    {
+     "kind": "tag",
+     "value": "conference",
+     "about": "",
+     "quote": null,
+     "due_date": null
+    }
+   ],
+   "details_replies": [
+    {
+     "details": [
+      {
+       "kind": "person",
+       "passage": 1,
+       "value": "Ines Pinto",
+       "value_purpose": "editor"
+      },
+      {
+       "kind": "organisation",
+       "passage": 1,
+       "value": "Green Rivers conference",
+       "value_purpose": "conference series"
+      },
+      {
+       "kind": "organisation",
+       "passage": 2,
+       "value": "Lake Hotel",
+       "value_purpose": "rooms provider"
+      },
+      {
+       "kind": "amount",
+       "passage": 1,
+       "value": "₹2,750",
+       "value_purpose": "entry cost for general attendees"
+      },
+      {
+       "kind": "amount",
+       "passage": 1,
+       "value": "₹1,100",
+       "value_purpose": "entry cost for students"
+      },
+      {
+       "kind": "amount",
+       "passage": 2,
+       "value": "₹3,300",
+       "value_purpose": "rooms cost per night"
+      },
+      {
+       "kind": "amount",
+       "passage": 2,
+       "value": "₹650",
+       "value_purpose": "poster printing cost"
+      },
+      {
+       "kind": "date",
+       "passage": 1,
+       "value": "9 September 2027",
+       "value_purpose": "conference start date"
+      },
+      {
+       "kind": "date",
+       "passage": 2,
+       "value": "1 May 2027",
+       "value_purpose": "speaker summary deadline"
+      },
+      {
+       "kind": "date",
+       "passage": 2,
+       "value": "12 July 2027",
+       "value_purpose": "full paper submission deadline"
+      },
+      {
+       "kind": "date",
+       "passage": 2,
+       "value": "20 August 2027",
+       "value_purpose": "rooms booking deadline"
+      },
+      {
+       "kind": "date",
+       "passage": 2,
+       "value": "31 August 2027",
+       "value_purpose": "registration close date"
+      },
+      {
+       "kind": "deadline",
+       "passage": 2,
+       "value": "1 May 2027",
+       "value_purpose": "speaker summary submission"
+      },
+      {
+       "kind": "deadline",
+       "passage": 2,
+       "value": "12 July 2027",
+       "value_purpose": "full paper submission"
+      },
+      {
+       "kind": "deadline",
+       "passage": 2,
+       "value": "20 August 2027",
+       "value_purpose": "rooms booking"
+      }
+     ],
+     "topics": [
+      "conference",
+      "registration",
+      "speakers"
+     ]
+    }
+   ],
+   "missed": {
+    "deadlines": [],
+    "amounts": [],
+    "dates": []
+   },
+   "wrong_deadlines": []
+  },
+  {
+   "run": 1,
+   "title": "Phone insurance",
+   "summary_seconds": 25.2,
+   "summary_status": "succeeded",
+   "summary": [
+    {
+     "quote": "Insurance for one telephone, number N-204, owned by Maya Fernandes",
+     "section": null,
+     "statement": "Insurance for one telephone, number N-204, owned by Maya Fernandes.",
+     "page_number": 1
+    },
+    {
+     "quote": "Cover began on 18 February 2027 and ends on 17 February 2028",
+     "section": null,
+     "statement": "Cover began on 18 February 2027 and ends on 17 February 2028.",
+     "page_number": 1
+    },
+    {
+     "quote": "The monthly price is ₹249",
+     "section": null,
+     "statement": "The monthly price is ₹249.",
+     "page_number": 1
+    },
+    {
+     "quote": "To keep the cover, the owner must pay the renewal price of ₹2,690 on or before 3 February 2028",
+     "section": null,
+     "statement": "To keep the cover, the owner must pay the renewal price of ₹2,690 on or before 3 February 2028.",
+     "page_number": 3
+    },
+    {
+     "quote": "The proof of purchase must be uploaded by 04/03/2027",
+     "section": null,
+     "statement": "The proof of purchase must be uploaded by 04/03/2027.",
+     "page_number": 3
+    }
+   ],
+   "summary_missed": [],
+   "summary_replies": [
+    {
+     "facts": [
+      {
+       "passage": 1,
+       "statement": "Insurance for one telephone, number N-204, owned by Maya Fernandes. Cover began on 18 February 2027 and ends on 17 February 2028. The monthly price is ₹249. The most that can be paid for one claim is ₹32,000, and the first ₹1,500 of each claim is paid by the owner."
+      },
+      {
+       "passage": 2,
+       "statement": "Water damage and theft are covered. A phone that is only lost is not covered. Theft must be reported to the police. Claims are sent with the bill and a photograph. The company answers within five working days. The cover was designed in 2019 together with the Open Phone Club."
+      },
+      {
+       "passage": 3,
+       "statement": "To keep the cover, the owner must pay the renewal price of ₹2,690 on or before 3 February 2028. The proof of purchase must be uploaded by 04/03/2027."
+      }
+     ]
+    },
+    {
+     "chosen": [
+      1,
+      2,
+      3,
+      4,
+      7
+     ]
+    }
+   ],
+   "details_seconds": 31.3,
+   "details_status": "succeeded",
+   "details": [
+    {
+     "kind": "person",
+     "value": "Maya Fernandes",
+     "about": "owner of the telephone",
+     "quote": "Insurance for one telephone, number N-204, owned by Maya Fernandes.",
+     "due_date": null
+    },
+    {
+     "kind": "organisation",
+     "value": "Open Phone Club",
+     "about": "co-designed the cover with the company",
+     "quote": "The cover was designed in 2019 together with the Open Phone Club.",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "₹249",
+     "about": "monthly price of phone insurance",
+     "quote": "The monthly price is ₹249.",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "₹32,000",
+     "about": "maximum that can be paid for one claim",
+     "quote": "The most that can be paid for one claim is ₹32,000, and the first ₹1,500 of each claim is paid by the owner.",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "₹1,500",
+     "about": "first amount paid by the owner per claim",
+     "quote": "The most that can be paid for one claim is ₹32,000, and the first ₹1,500 of each claim is paid by the owner.",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "₹2,690",
+     "about": "renewal price to be paid",
+     "quote": "To keep the cover, the owner must pay the renewal price of ₹2,690 on or before 3 February 2028.",
+     "due_date": null
+    },
+    {
+     "kind": "date",
+     "value": "18 February 2027",
+     "about": "",
+     "quote": "Cover began on 18 February 2027 and ends on 17 February 2028.",
+     "due_date": null
+    },
+    {
+     "kind": "date",
+     "value": "17 February 2028",
+     "about": "end date of cover",
+     "quote": "Cover began on 18 February 2027 and ends on 17 February 2028.",
+     "due_date": null
+    },
+    {
+     "kind": "deadline",
+     "value": "04/03/2027",
+     "about": "deadline for uploading proof of purchase",
+     "quote": "The proof of purchase must be uploaded by 04/03/2027.",
+     "due_date": null
+    },
+    {
+     "kind": "deadline",
+     "value": "3 February 2028",
+     "about": "deadline for paying renewal price",
+     "quote": "To keep the cover, the owner must pay the renewal price of ₹2,690 on or before 3 February 2028.",
+     "due_date": "2028-02-03"
+    },
+    {
+     "kind": "tag",
+     "value": "renewal",
+     "about": "",
+     "quote": null,
+     "due_date": null
+    },
+    {
+     "kind": "tag",
+     "value": "phone insurance",
+     "about": "",
+     "quote": null,
+     "due_date": null
+    },
+    {
+     "kind": "tag",
+     "value": "claim coverage",
+     "about": "",
+     "quote": null,
+     "due_date": null
+    }
+   ],
+   "details_replies": [
+    {
+     "details": [
+      {
+       "kind": "person",
+       "passage": 1,
+       "value": "Maya Fernandes",
+       "value_purpose": "owner of the telephone"
+      },
+      {
+       "kind": "organisation",
+       "passage": 2,
+       "value": "Open Phone Club",
+       "value_purpose": "co-designed the cover with the company"
+      },
+      {
+       "kind": "amount",
+       "passage": 1,
+       "value": "₹249",
+       "value_purpose": "monthly price of phone insurance"
+      },
+      {
+       "kind": "amount",
+       "passage": 1,
+       "value": "₹32,000",
+       "value_purpose": "maximum that can be paid for one claim"
+      },
+      {
+       "kind": "amount",
+       "passage": 1,
+       "value": "₹1,500",
+       "value_purpose": "first amount paid by the owner per claim"
+      },
+      {
+       "kind": "amount",
+       "passage": 3,
+       "value": "₹2,690",
+       "value_purpose": "renewal price to be paid"
+      },
+      {
+       "kind": "date",
+       "passage": 1,
+       "value": "18 February 2027",
+       "value_purpose": "start date of cover"
+      },
+      {
+       "kind": "date",
+       "passage": 1,
+       "value": "17 February 2028",
+       "value_purpose": "end date of cover"
+      },
+      {
+       "kind": "date",
+       "passage": 3,
+       "value": "04/03/2027",
+       "value_purpose": "deadline for uploading proof of purchase"
+      },
+      {
+       "kind": "deadline",
+       "passage": 3,
+       "value": "3 February 2028",
+       "value_purpose": "deadline for paying renewal price"
+      }
+     ],
+     "topics": [
+      "Phone insurance",
+      "Claim coverage",
+      "Renewal"
+     ]
+    }
+   ],
+   "missed": {
+    "deadlines": [],
+    "amounts": [],
+    "dates": []
+   },
+   "wrong_deadlines": []
+  },
+  {
+   "run": 1,
+   "title": "Garden club minutes",
+   "summary_seconds": 12.5,
+   "summary_status": "succeeded",
+   "summary": [
+    {
+     "quote": "The club has Rs. 18,250 in the bank",
+     "section": null,
+     "statement": "The club has Rs. 18,250 in the bank.",
+     "page_number": 1
+    },
+    {
+     "quote": "Seeds cost Rs. 2,340 this spring",
+     "section": null,
+     "statement": "Seeds cost Rs. 2,340 this spring.",
+     "page_number": 1
+    },
+    {
+     "quote": "The greenhouse was built in June 2016 and its door is broken",
+     "section": null,
+     "statement": "The greenhouse was built in June 2016 and its door is broken.",
+     "page_number": 1
+    },
+    {
+     "quote": "A new door will cost about Rs. 5,700",
+     "section": null,
+     "statement": "A new door will cost about Rs. 5,700.",
+     "page_number": 1
+    },
+    {
+     "quote": "Dev Malik must send the insurance papers to the council by 28 May 2027",
+     "section": null,
+     "statement": "Dev Malik must send the insurance papers to the council by 28 May 2027.",
+     "page_number": 2
+    }
+   ],
+   "summary_missed": [],
+   "summary_replies": [
+    {
+     "facts": [
+      {
+       "passage": 1,
+       "statement": "The club has Rs. 18,250 in the bank."
+      },
+      {
+       "passage": 1,
+       "statement": "Seeds cost Rs. 2,340 this spring."
+      },
+      {
+       "passage": 1,
+       "statement": "The greenhouse was built in June 2016 and its door is broken."
+      },
+      {
+       "passage": 1,
+       "statement": "A new door will cost about Rs. 5,700."
+      },
+      {
+       "passage": 2,
+       "statement": "Dev Malik must send the insurance papers to the council by 28 May 2027."
+      }
+     ]
+    }
+   ],
+   "details_seconds": 28.2,
+   "details_status": "succeeded",
+   "details": [
+    {
+     "kind": "person",
+     "value": "Dev Malik",
+     "about": "",
+     "quote": "Present: Dev Malik, Rosa Lima and nine members.",
+     "due_date": null
+    },
+    {
+     "kind": "person",
+     "value": "Rosa Lima",
+     "about": "",
+     "quote": "Present: Dev Malik, Rosa Lima and nine members.",
+     "due_date": null
+    },
+    {
+     "kind": "organisation",
+     "value": "Fern Street Garden Club",
+     "about": "",
+     "quote": "Minutes of the Fern Street Garden Club, 7 May 2027.",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "Rs. 18,250",
+     "about": "",
+     "quote": "The club has Rs. 18,250 in the bank.",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "Rs. 2,340",
+     "about": "",
+     "quote": "Seeds cost Rs. 2,340 this spring.",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "Rs. 5,700",
+     "about": "",
+     "quote": "A new door will cost about Rs. 5,700.",
+     "due_date": null
+    },
+    {
+     "kind": "date",
+     "value": "7 May 2027",
+     "about": "",
+     "quote": "Minutes of the Fern Street Garden Club, 7 May 2027.",
+     "due_date": null
+    },
+    {
+     "kind": "date",
+     "value": "19 June 2027",
+     "about": "",
+     "quote": "Members agreed that the plant sale on 19 June 2027 will be held in the yard.",
+     "due_date": null
+    },
+    {
+     "kind": "date",
+     "value": "4 June 2027",
+     "about": "",
+     "quote": "The next meeting is on 4 June 2027.",
+     "due_date": null
+    },
+    {
+     "kind": "deadline",
+     "value": "28 May 2027",
+     "about": "",
+     "quote": "Dev Malik must send the insurance papers to the council by 28 May 2027.",
+     "due_date": "2027-05-28"
+    },
+    {
+     "kind": "date",
+     "value": "June 2016",
+     "about": "",
+     "quote": "The greenhouse was built in June 2016 and its door is broken.",
+     "due_date": null
+    },
+    {
+     "kind": "tag",
+     "value": "garden",
+     "about": "",
+     "quote": null,
+     "due_date": null
+    },
+    {
+     "kind": "tag",
+     "value": "club",
+     "about": "",
+     "quote": null,
+     "due_date": null
+    }
+   ],
+   "details_replies": [
+    {
+     "details": [
+      {
+       "kind": "person",
+       "passage": 1,
+       "value": "Dev Malik",
+       "value_purpose": "person"
+      },
+      {
+       "kind": "person",
+       "passage": 1,
+       "value": "Rosa Lima",
+       "value_purpose": "person"
+      },
+      {
+       "kind": "organisation",
+       "passage": 1,
+       "value": "Fern Street Garden Club",
+       "value_purpose": "organisation"
+      },
+      {
+       "kind": "amount",
+       "passage": 1,
+       "value": "Rs. 18,250",
+       "value_purpose": "amount"
+      },
+      {
+       "kind": "amount",
+       "passage": 1,
+       "value": "Rs. 2,340",
+       "value_purpose": "amount"
+      },
+      {
+       "kind": "amount",
+       "passage": 1,
+       "value": "Rs. 5,700",
+       "value_purpose": "amount"
+      },
+      {
+       "kind": "date",
+       "passage": 1,
+       "value": "7 May 2027",
+       "value_purpose": "date"
+      },
+      {
+       "kind": "date",
+       "passage": 2,
+       "value": "19 June 2027",
+       "value_purpose": "date"
+      },
+      {
+       "kind": "date",
+       "passage": 2,
+       "value": "4 June 2027",
+       "value_purpose": "date"
+      },
+      {
+       "kind": "deadline",
+       "passage": 2,
+       "value": "28 May 2027",
+       "value_purpose": "deadline"
+      }
+     ],
+     "topics": [
+      "Garden",
+      "Club",
+      "Funds"
+     ]
+    }
+   ],
+   "missed": {
+    "deadlines": [],
+    "amounts": [],
+    "dates": []
+   },
+   "wrong_deadlines": []
+  },
+  {
+   "run": 1,
+   "title": "पानी का बिल",
+   "summary_seconds": 17.1,
+   "summary_status": "succeeded",
+   "summary": [
+    {
+     "quote": "ग्राहक का नाम फ़रहा नक़वी है।",
+     "section": null,
+     "statement": "ग्राहक का नाम फ़रहा नक़वी है।",
+     "page_number": 1
+    },
+    {
+     "quote": "यह बिल 2 जून 2027 को बनाया गया।",
+     "section": null,
+     "statement": "यह बिल 2 जून 2027 को बनाया गया।",
+     "page_number": 1
+    },
+    {
+     "quote": "इस महीने का शुल्क 640 रुपये है।",
+     "section": null,
+     "statement": "इस महीने का शुल्क 640 रुपये है।",
+     "page_number": 1
+    },
+    {
+     "quote": "पुराना बकाया 210 रुपये है।",
+     "section": null,
+     "statement": "पुराना बकाया 210 रुपये है।",
+     "page_number": 1
+    },
+    {
+     "quote": "बिल का भुगतान 18 जून 2027 तक करें।",
+     "section": null,
+     "statement": "बिल का भुगतान 18 जून 2027 तक करें।",
+     "page_number": 1
+    }
+   ],
+   "summary_missed": [],
+   "summary_replies": [
+    {
+     "facts": [
+      {
+       "passage": 1,
+       "statement": "ग्राहक का नाम फ़रहा नक़वी है।"
+      },
+      {
+       "passage": 1,
+       "statement": "यह बिल 2 जून 2027 को बनाया गया।"
+      },
+      {
+       "passage": 1,
+       "statement": "इस महीने का शुल्क 640 रुपये है।"
+      },
+      {
+       "passage": 1,
+       "statement": "पुराना बकाया 210 रुपये है।"
+      },
+      {
+       "passage": 1,
+       "statement": "बिल का भुगतान 18 जून 2027 तक करें।"
+      }
+     ]
+    }
+   ],
+   "details_seconds": 37.6,
+   "details_status": "succeeded",
+   "details": [
+    {
+     "kind": "person",
+     "value": "फ़रहा नक़वी",
+     "about": "ग्राहक का नाम",
+     "quote": "ग्राहक का नाम फ़रहा नक़वी है।",
+     "due_date": null
+    },
+    {
+     "kind": "organisation",
+     "value": "जल विभाग",
+     "about": "",
+     "quote": "जल विभाग का बिल।",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "640",
+     "about": "इस महीने का शुल्क",
+     "quote": "इस महीने का शुल्क 640 रुपये है।",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "210",
+     "about": "पुराना बकाया",
+     "quote": "पुराना बकाया 210 रुपये है।",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "850",
+     "about": "कुल राशि",
+     "quote": "कुल राशि 850 रुपये है।",
+     "due_date": null
+    },
+    {
+     "kind": "date",
+     "value": "2 जून 2027",
+     "about": "बिल बनाया गया",
+     "quote": "यह बिल 2 जून 2027 को बनाया गया।",
+     "due_date": null
+    },
+    {
+     "kind": "deadline",
+     "value": "18 जून 2027",
+     "about": "",
+     "quote": "बिल का भुगतान 18 जून 2027 तक करें।",
+     "due_date": "2027-06-18"
+    },
+    {
+     "kind": "date",
+     "value": "7 जुलाई 2027",
+     "about": "मीटर की अगली जाँच",
+     "quote": "मीटर की अगली जाँच 7 जुलाई 2027 को होगी।",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "50",
+     "about": "जुर्माना",
+     "quote": "देर से भुगतान करने पर 50 रुपये का जुर्माना लगेगा।",
+     "due_date": null
+    },
+    {
+     "kind": "tag",
+     "value": "बिल",
+     "about": "",
+     "quote": null,
+     "due_date": null
+    },
+    {
+     "kind": "tag",
+     "value": "जल विभाग",
+     "about": "",
+     "quote": null,
+     "due_date": null
+    },
+    {
+     "kind": "tag",
+     "value": "भुगतान",
+     "about": "",
+     "quote": null,
+     "due_date": null
+    }
+   ],
+   "details_replies": [
+    {
+     "details": [
+      {
+       "kind": "person",
+       "passage": 1,
+       "value": "फ़रहा नक़वी",
+       "value_purpose": "ग्राहक का नाम"
+      },
+      {
+       "kind": "organisation",
+       "passage": 1,
+       "value": "जल विभाग",
+       "value_purpose": "बिल के निर्माता"
+      },
+      {
+       "kind": "amount",
+       "passage": 1,
+       "value": "640",
+       "value_purpose": "इस महीने का शुल्क"
+      },
+      {
+       "kind": "amount",
+       "passage": 1,
+       "value": "210",
+       "value_purpose": "पुराना बकाया"
+      },
+      {
+       "kind": "amount",
+       "passage": 1,
+       "value": "850",
+       "value_purpose": "कुल राशि"
+      },
+      {
+       "kind": "date",
+       "passage": 1,
+       "value": "2 जून 2027",
+       "value_purpose": "बिल बनाया गया"
+      },
+      {
+       "kind": "date",
+       "passage": 1,
+       "value": "18 जून 2027",
+       "value_purpose": "भुगतान का अंतिम तिथि"
+      },
+      {
+       "kind": "date",
+       "passage": 1,
+       "value": "7 जुलाई 2027",
+       "value_purpose": "मीटर की अगली जाँच"
+      },
+      {
+       "kind": "deadline",
+       "passage": 1,
+       "value": "18 जून 2027",
+       "value_purpose": "भुगतान का अंतिम तिथि"
+      },
+      {
+       "kind": "amount",
+       "passage": 1,
+       "value": "50",
+       "value_purpose": "जुर्माना"
+      }
+     ],
+     "topics": [
+      "जल विभाग",
+      "भुगतान",
+      "बिल"
+     ]
+    }
+   ],
+   "missed": {
+    "deadlines": [],
+    "amounts": [],
+    "dates": []
+   },
+   "wrong_deadlines": []
+  },
+  {
+   "run": 2,
+   "title": "Conference notice",
+   "summary_seconds": 19.8,
+   "summary_status": "succeeded",
+   "summary": [
+    {
+     "quote": "The Green Rivers conference takes place in Silver Hall from 9 September 2027",
+     "section": null,
+     "statement": "The Green Rivers conference takes place in Silver Hall from 9 September 2027.",
+     "page_number": 1
+    },
+    {
+     "quote": "Speakers send a summary of their talk by 1 May 2027",
+     "section": null,
+     "statement": "Speakers send a summary of their talk by 1 May 2027.",
+     "page_number": 2
+    },
+    {
+     "quote": "Rooms at the Lake Hotel cost ₹3,300 a night and must be booked by 20 August 2027",
+     "section": null,
+     "statement": "Rooms at the Lake Hotel cost ₹3,300 a night and must be booked by 20 August 2027.",
+     "page_number": 2
+    },
+    {
+     "quote": "The full paper has to reach the editor, Ines Pinto, before 12 July 2027.",
+     "section": null,
+     "statement": "The full paper has to reach the editor, Ines Pinto, before 12 July 2027.",
+     "page_number": 2
+    },
+    {
+     "quote": "Registration closes on 31 August 2027.",
+     "section": null,
+     "statement": "Registration closes on 31 August 2027.",
+     "page_number": 2
+    }
+   ],
+   "summary_missed": [],
+   "summary_replies": [
+    {
+     "facts": [
+      {
+       "passage": 1,
+       "statement": "The Green Rivers conference takes place in Silver Hall from 9 September 2027."
+      },
+      {
+       "passage": 1,
+       "statement": "About 260 people are expected to attend the Green Rivers conference."
+      },
+      {
+       "passage": 1,
+       "statement": "Entry costs ₹2,750 and students pay ₹1,100."
+      },
+      {
+       "passage": 2,
+       "statement": "Speakers send a summary of their talk by 1 May 2027."
+      },
+      {
+       "passage": 2,
+       "statement": "Rooms at the Lake Hotel cost ₹3,300 a night and must be booked by 20 August 2027."
+      }
+     ]
+    },
+    {
+     "chosen": [
+      1,
+      3,
+      4,
+      5,
+      7
+     ]
+    }
+   ],
+   "details_seconds": 41.3,
+   "details_status": "succeeded",
+   "details": [
+    {
+     "kind": "person",
+     "value": "Ines Pinto",
+     "about": "editor",
+     "quote": "The full paper has to reach the editor, Ines Pinto, before 12 July 2027.",
+     "due_date": null
+    },
+    {
+     "kind": "organisation",
+     "value": "Green Rivers conference",
+     "about": "",
+     "quote": "The Green Rivers conference takes place in Silver Hall from 9 September 2027.",
+     "due_date": null
+    },
+    {
+     "kind": "organisation",
+     "value": "Lake Hotel",
+     "about": "rooms provider",
+     "quote": "Rooms at the Lake Hotel cost ₹3,300 a night and must be booked by 20 August 2027.",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "₹2,750",
+     "about": "",
+     "quote": "Entry costs ₹2,750 and students pay ₹1,100.",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "₹1,100",
+     "about": "entry cost for students",
+     "quote": "Entry costs ₹2,750 and students pay ₹1,100.",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "₹3,300",
+     "about": "rooms cost per night",
+     "quote": "Rooms at the Lake Hotel cost ₹3,300 a night and must be booked by 20 August 2027.",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "₹650",
+     "about": "poster printing cost",
+     "quote": "Posters are printed by the conference at a price of ₹650 each.",
+     "due_date": null
+    },
+    {
+     "kind": "date",
+     "value": "9 September 2027",
+     "about": "",
+     "quote": "The Green Rivers conference takes place in Silver Hall from 9 September 2027.",
+     "due_date": null
+    },
+    {
+     "kind": "deadline",
+     "value": "1 May 2027",
+     "about": "speaker summary deadline",
+     "quote": "Speakers send a summary of their talk by 1 May 2027.",
+     "due_date": "2027-05-01"
+    },
+    {
+     "kind": "deadline",
+     "value": "12 July 2027",
+     "about": "full paper submission deadline",
+     "quote": "The full paper has to reach the editor, Ines Pinto, before 12 July 2027.",
+     "due_date": "2027-07-12"
+    },
+    {
+     "kind": "deadline",
+     "value": "20 August 2027",
+     "about": "",
+     "quote": "Rooms at the Lake Hotel cost ₹3,300 a night and must be booked by 20 August 2027.",
+     "due_date": "2027-08-20"
+    },
+    {
+     "kind": "deadline",
+     "value": "31 August 2027",
+     "about": "registration close date",
+     "quote": "Registration closes on 31 August 2027.",
+     "due_date": "2027-08-31"
+    },
+    {
+     "kind": "date",
+     "value": "October 2024",
+     "about": "",
+     "quote": "The Green Rivers conference takes place in Silver Hall from 9 September 2027. It is the sixth conference in the series, and the last one was held in October 2024.",
+     "due_date": null
+    },
+    {
+     "kind": "tag",
+     "value": "speakers",
+     "about": "",
+     "quote": null,
+     "due_date": null
+    },
+    {
+     "kind": "tag",
+     "value": "registration",
+     "about": "",
+     "quote": null,
+     "due_date": null
+    },
+    {
+     "kind": "tag",
+     "value": "conference",
+     "about": "",
+     "quote": null,
+     "due_date": null
+    }
+   ],
+   "details_replies": [
+    {
+     "details": [
+      {
+       "kind": "person",
+       "passage": 1,
+       "value": "Ines Pinto",
+       "value_purpose": "editor"
+      },
+      {
+       "kind": "organisation",
+       "passage": 1,
+       "value": "Green Rivers conference",
+       "value_purpose": "conference"
+      },
+      {
+       "kind": "organisation",
+       "passage": 2,
+       "value": "Lake Hotel",
+       "value_purpose": "rooms provider"
+      },
+      {
+       "kind": "amount",
+       "passage": 1,
+       "value": "₹2,750",
+       "value_purpose": "entry cost for general attendees"
+      },
+      {
+       "kind": "amount",
+       "passage": 1,
+       "value": "₹1,100",
+       "value_purpose": "entry cost for students"
+      },
+      {
+       "kind": "amount",
+       "passage": 2,
+       "value": "₹3,300",
+       "value_purpose": "rooms cost per night"
+      },
+      {
+       "kind": "amount",
+       "passage": 2,
+       "value": "₹650",
+       "value_purpose": "poster printing cost"
+      },
+      {
+       "kind": "date",
+       "passage": 1,
+       "value": "9 September 2027",
+       "value_purpose": "conference start date"
+      },
+      {
+       "kind": "date",
+       "passage": 2,
+       "value": "1 May 2027",
+       "value_purpose": "speaker summary deadline"
+      },
+      {
+       "kind": "date",
+       "passage": 2,
+       "value": "12 July 2027",
+       "value_purpose": "full paper submission deadline"
+      },
+      {
+       "kind": "date",
+       "passage": 2,
+       "value": "20 August 2027",
+       "value_purpose": "rooms booking deadline"
+      },
+      {
+       "kind": "date",
+       "passage": 2,
+       "value": "31 August 2027",
+       "value_purpose": "registration close date"
+      },
+      {
+       "kind": "deadline",
+       "passage": 2,
+       "value": "1 May 2027",
+       "value_purpose": "speaker summary submission"
+      },
+      {
+       "kind": "deadline",
+       "passage": 2,
+       "value": "12 July 2027",
+       "value_purpose": "full paper submission"
+      },
+      {
+       "kind": "deadline",
+       "passage": 2,
+       "value": "20 August 2027",
+       "value_purpose": "rooms booking"
+      }
+     ],
+     "topics": [
+      "Conference",
+      "Registration",
+      "Speakers"
+     ]
+    }
+   ],
+   "missed": {
+    "deadlines": [],
+    "amounts": [],
+    "dates": []
+   },
+   "wrong_deadlines": []
+  },
+  {
+   "run": 2,
+   "title": "Phone insurance",
+   "summary_seconds": 25.0,
+   "summary_status": "succeeded",
+   "summary": [
+    {
+     "quote": "Insurance for one telephone, number N-204, owned by Maya Fernandes",
+     "section": null,
+     "statement": "Insurance for one telephone, number N-204, owned by Maya Fernandes.",
+     "page_number": 1
+    },
+    {
+     "quote": "Cover began on 18 February 2027 and ends on 17 February 2028",
+     "section": null,
+     "statement": "Cover began on 18 February 2027 and ends on 17 February 2028.",
+     "page_number": 1
+    },
+    {
+     "quote": "The monthly price is ₹249",
+     "section": null,
+     "statement": "The monthly price is ₹249.",
+     "page_number": 1
+    },
+    {
+     "quote": "To keep the cover, the owner must pay the renewal price of ₹2,690 on or before 3 February 2028",
+     "section": null,
+     "statement": "To keep the cover, the owner must pay the renewal price of ₹2,690 on or before 3 February 2028.",
+     "page_number": 3
+    },
+    {
+     "quote": "The proof of purchase must be uploaded by 04/03/2027",
+     "section": null,
+     "statement": "The proof of purchase must be uploaded by 04/03/2027.",
+     "page_number": 3
+    }
+   ],
+   "summary_missed": [],
+   "summary_replies": [
+    {
+     "facts": [
+      {
+       "passage": 1,
+       "statement": "Insurance for one telephone, number N-204, owned by Maya Fernandes. Cover began on 18 February 2027 and ends on 17 February 2028. The monthly price is ₹249. The most that can be paid for one claim is ₹32,000, and the first ₹1,500 of each claim is paid by the owner."
+      },
+      {
+       "passage": 2,
+       "statement": "Water damage and theft are covered. A phone that is only lost is not covered. Theft must be reported to the police. Claims are sent with the bill and a photograph. The company answers within five working days. The cover was designed in 2019 together with the Open Phone Club."
+      },
+      {
+       "passage": 3,
+       "statement": "To keep the cover, the owner must pay the renewal price of ₹2,690 on or before 3 February 2028. The proof of purchase must be uploaded by 04/03/2027."
+      }
+     ]
+    },
+    {
+     "chosen": [
+      1,
+      2,
+      3,
+      4,
+      7
+     ]
+    }
+   ],
+   "details_seconds": 31.5,
+   "details_status": "succeeded",
+   "details": [
+    {
+     "kind": "person",
+     "value": "Maya Fernandes",
+     "about": "owner of the telephone",
+     "quote": "Insurance for one telephone, number N-204, owned by Maya Fernandes.",
+     "due_date": null
+    },
+    {
+     "kind": "organisation",
+     "value": "Open Phone Club",
+     "about": "co-designed the cover with the company",
+     "quote": "The cover was designed in 2019 together with the Open Phone Club.",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "₹249",
+     "about": "monthly price of phone insurance",
+     "quote": "The monthly price is ₹249.",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "₹32,000",
+     "about": "maximum that can be paid for one claim",
+     "quote": "The most that can be paid for one claim is ₹32,000, and the first ₹1,500 of each claim is paid by the owner.",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "₹1,500",
+     "about": "first amount paid by the owner per claim",
+     "quote": "The most that can be paid for one claim is ₹32,000, and the first ₹1,500 of each claim is paid by the owner.",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "₹2,690",
+     "about": "renewal price to be paid",
+     "quote": "To keep the cover, the owner must pay the renewal price of ₹2,690 on or before 3 February 2028.",
+     "due_date": null
+    },
+    {
+     "kind": "date",
+     "value": "18 February 2027",
+     "about": "",
+     "quote": "Cover began on 18 February 2027 and ends on 17 February 2028.",
+     "due_date": null
+    },
+    {
+     "kind": "date",
+     "value": "17 February 2028",
+     "about": "end date of cover",
+     "quote": "Cover began on 18 February 2027 and ends on 17 February 2028.",
+     "due_date": null
+    },
+    {
+     "kind": "deadline",
+     "value": "04/03/2027",
+     "about": "deadline for uploading proof of purchase",
+     "quote": "The proof of purchase must be uploaded by 04/03/2027.",
+     "due_date": null
+    },
+    {
+     "kind": "deadline",
+     "value": "3 February 2028",
+     "about": "deadline for paying renewal price",
+     "quote": "To keep the cover, the owner must pay the renewal price of ₹2,690 on or before 3 February 2028.",
+     "due_date": "2028-02-03"
+    },
+    {
+     "kind": "tag",
+     "value": "renewal",
+     "about": "",
+     "quote": null,
+     "due_date": null
+    },
+    {
+     "kind": "tag",
+     "value": "phone insurance",
+     "about": "",
+     "quote": null,
+     "due_date": null
+    },
+    {
+     "kind": "tag",
+     "value": "claim coverage",
+     "about": "",
+     "quote": null,
+     "due_date": null
+    }
+   ],
+   "details_replies": [
+    {
+     "details": [
+      {
+       "kind": "person",
+       "passage": 1,
+       "value": "Maya Fernandes",
+       "value_purpose": "owner of the telephone"
+      },
+      {
+       "kind": "organisation",
+       "passage": 2,
+       "value": "Open Phone Club",
+       "value_purpose": "co-designed the cover with the company"
+      },
+      {
+       "kind": "amount",
+       "passage": 1,
+       "value": "₹249",
+       "value_purpose": "monthly price of phone insurance"
+      },
+      {
+       "kind": "amount",
+       "passage": 1,
+       "value": "₹32,000",
+       "value_purpose": "maximum that can be paid for one claim"
+      },
+      {
+       "kind": "amount",
+       "passage": 1,
+       "value": "₹1,500",
+       "value_purpose": "first amount paid by the owner per claim"
+      },
+      {
+       "kind": "amount",
+       "passage": 3,
+       "value": "₹2,690",
+       "value_purpose": "renewal price to be paid"
+      },
+      {
+       "kind": "date",
+       "passage": 1,
+       "value": "18 February 2027",
+       "value_purpose": "start date of cover"
+      },
+      {
+       "kind": "date",
+       "passage": 1,
+       "value": "17 February 2028",
+       "value_purpose": "end date of cover"
+      },
+      {
+       "kind": "date",
+       "passage": 3,
+       "value": "04/03/2027",
+       "value_purpose": "deadline for uploading proof of purchase"
+      },
+      {
+       "kind": "deadline",
+       "passage": 3,
+       "value": "3 February 2028",
+       "value_purpose": "deadline for paying renewal price"
+      }
+     ],
+     "topics": [
+      "Phone insurance",
+      "Claim coverage",
+      "Renewal"
+     ]
+    }
+   ],
+   "missed": {
+    "deadlines": [],
+    "amounts": [],
+    "dates": []
+   },
+   "wrong_deadlines": []
+  },
+  {
+   "run": 2,
+   "title": "Garden club minutes",
+   "summary_seconds": 12.3,
+   "summary_status": "succeeded",
+   "summary": [
+    {
+     "quote": "The club has Rs. 18,250 in the bank",
+     "section": null,
+     "statement": "The club has Rs. 18,250 in the bank.",
+     "page_number": 1
+    },
+    {
+     "quote": "Seeds cost Rs. 2,340 this spring",
+     "section": null,
+     "statement": "Seeds cost Rs. 2,340 this spring.",
+     "page_number": 1
+    },
+    {
+     "quote": "The greenhouse was built in June 2016 and its door is broken",
+     "section": null,
+     "statement": "The greenhouse was built in June 2016 and its door is broken.",
+     "page_number": 1
+    },
+    {
+     "quote": "A new door will cost about Rs. 5,700",
+     "section": null,
+     "statement": "A new door will cost about Rs. 5,700.",
+     "page_number": 1
+    },
+    {
+     "quote": "Dev Malik must send the insurance papers to the council by 28 May 2027",
+     "section": null,
+     "statement": "Dev Malik must send the insurance papers to the council by 28 May 2027.",
+     "page_number": 2
+    }
+   ],
+   "summary_missed": [],
+   "summary_replies": [
+    {
+     "facts": [
+      {
+       "passage": 1,
+       "statement": "The club has Rs. 18,250 in the bank."
+      },
+      {
+       "passage": 1,
+       "statement": "Seeds cost Rs. 2,340 this spring."
+      },
+      {
+       "passage": 1,
+       "statement": "The greenhouse was built in June 2016 and its door is broken."
+      },
+      {
+       "passage": 1,
+       "statement": "A new door will cost about Rs. 5,700."
+      },
+      {
+       "passage": 2,
+       "statement": "Dev Malik must send the insurance papers to the council by 28 May 2027."
+      }
+     ]
+    }
+   ],
+   "details_seconds": 30.2,
+   "details_status": "succeeded",
+   "details": [
+    {
+     "kind": "person",
+     "value": "Dev Malik",
+     "about": "",
+     "quote": "Present: Dev Malik, Rosa Lima and nine members.",
+     "due_date": null
+    },
+    {
+     "kind": "person",
+     "value": "Rosa Lima",
+     "about": "",
+     "quote": "Present: Dev Malik, Rosa Lima and nine members.",
+     "due_date": null
+    },
+    {
+     "kind": "organisation",
+     "value": "Fern Street Garden Club",
+     "about": "",
+     "quote": "Minutes of the Fern Street Garden Club, 7 May 2027.",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "Rs. 18,250",
+     "about": "bank balance",
+     "quote": "The club has Rs. 18,250 in the bank.",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "Rs. 2,340",
+     "about": "seeds cost this spring",
+     "quote": "Seeds cost Rs. 2,340 this spring.",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "Rs. 5,700",
+     "about": "cost of new greenhouse door",
+     "quote": "A new door will cost about Rs. 5,700.",
+     "due_date": null
+    },
+    {
+     "kind": "date",
+     "value": "7 May 2027",
+     "about": "date of minutes",
+     "quote": "Minutes of the Fern Street Garden Club, 7 May 2027.",
+     "due_date": null
+    },
+    {
+     "kind": "date",
+     "value": "19 June 2027",
+     "about": "plant sale date",
+     "quote": "Members agreed that the plant sale on 19 June 2027 will be held in the yard.",
+     "due_date": null
+    },
+    {
+     "kind": "date",
+     "value": "4 June 2027",
+     "about": "next meeting date",
+     "quote": "The next meeting is on 4 June 2027.",
+     "due_date": null
+    },
+    {
+     "kind": "deadline",
+     "value": "28 May 2027",
+     "about": "date by which Dev Malik must send insurance papers to the council",
+     "quote": "Dev Malik must send the insurance papers to the council by 28 May 2027.",
+     "due_date": "2027-05-28"
+    },
+    {
+     "kind": "date",
+     "value": "June 2016",
+     "about": "",
+     "quote": "The greenhouse was built in June 2016 and its door is broken.",
+     "due_date": null
+    },
+    {
+     "kind": "tag",
+     "value": "garden",
+     "about": "",
+     "quote": null,
+     "due_date": null
+    },
+    {
+     "kind": "tag",
+     "value": "club",
+     "about": "",
+     "quote": null,
+     "due_date": null
+    }
+   ],
+   "details_replies": [
+    {
+     "details": [
+      {
+       "kind": "person",
+       "passage": 1,
+       "value": "Dev Malik",
+       "value_purpose": "member of the garden club"
+      },
+      {
+       "kind": "person",
+       "passage": 1,
+       "value": "Rosa Lima",
+       "value_purpose": "member of the garden club"
+      },
+      {
+       "kind": "organisation",
+       "passage": 1,
+       "value": "Fern Street Garden Club",
+       "value_purpose": "garden club"
+      },
+      {
+       "kind": "amount",
+       "passage": 1,
+       "value": "Rs. 18,250",
+       "value_purpose": "bank balance"
+      },
+      {
+       "kind": "amount",
+       "passage": 1,
+       "value": "Rs. 2,340",
+       "value_purpose": "seeds cost this spring"
+      },
+      {
+       "kind": "amount",
+       "passage": 1,
+       "value": "Rs. 5,700",
+       "value_purpose": "cost of new greenhouse door"
+      },
+      {
+       "kind": "date",
+       "passage": 1,
+       "value": "7 May 2027",
+       "value_purpose": "date of minutes"
+      },
+      {
+       "kind": "date",
+       "passage": 2,
+       "value": "19 June 2027",
+       "value_purpose": "plant sale date"
+      },
+      {
+       "kind": "date",
+       "passage": 2,
+       "value": "4 June 2027",
+       "value_purpose": "next meeting date"
+      },
+      {
+       "kind": "deadline",
+       "passage": 2,
+       "value": "28 May 2027",
+       "value_purpose": "date by which Dev Malik must send insurance papers to the council"
+      }
+     ],
+     "topics": [
+      "garden",
+      "club",
+      "finance"
+     ]
+    }
+   ],
+   "missed": {
+    "deadlines": [],
+    "amounts": [],
+    "dates": []
+   },
+   "wrong_deadlines": []
+  },
+  {
+   "run": 2,
+   "title": "पानी का बिल",
+   "summary_seconds": 24.3,
+   "summary_status": "succeeded",
+   "summary": [
+    {
+     "quote": "ग्राहक का नाम फ़रहा नक़वी है।",
+     "section": null,
+     "statement": "ग्राहक का नाम फ़रहा नक़वी है।",
+     "page_number": 1
+    },
+    {
+     "quote": "यह बिल 2 जून 2027 को बनाया गया।",
+     "section": null,
+     "statement": "यह बिल 2 जून 2027 को बनाया गया।",
+     "page_number": 1
+    },
+    {
+     "quote": "इस महीने का शुल्क 640 रुपये है।",
+     "section": null,
+     "statement": "इस महीने का शुल्क 640 रुपये है।",
+     "page_number": 1
+    },
+    {
+     "quote": "पुराना बकाया 210 रुपये है।",
+     "section": null,
+     "statement": "पुराना बकाया 210 रुेपये है।",
+     "page_number": 1
+    },
+    {
+     "quote": "बिल का भुगतान 18 जून 2027 तक करें।",
+     "section": null,
+     "statement": "बिल का भुगतान 18 जून 2027 तक करें।",
+     "page_number": 1
+    }
+   ],
+   "summary_missed": [],
+   "summary_replies": [
+    {
+     "facts": [
+      {
+       "passage": 1,
+       "statement": "ग्राहक का नाम फ़रहा नक़वी है।"
+      },
+      {
+       "passage": 1,
+       "statement": "यह बिल 2 जून 2027 को बनाया गया।"
+      },
+      {
+       "passage": 1,
+       "statement": "इस महीने का शुल्क 640 रुपये है।"
+      },
+      {
+       "passage": 1,
+       "statement": "पुराना बकाया 210 रुेपये है।"
+      },
+      {
+       "passage": 1,
+       "statement": "बिल का भुगतान 18 जून 2027 तक करें।"
+      }
+     ]
+    }
+   ],
+   "details_seconds": 34.5,
+   "details_status": "succeeded",
+   "details": [
+    {
+     "kind": "person",
+     "value": "फ़रहा नक़वी",
+     "about": "ग्राहक का नाम",
+     "quote": "ग्राहक का नाम फ़रहा नक़वी है।",
+     "due_date": null
+    },
+    {
+     "kind": "organisation",
+     "value": "जल विभाग",
+     "about": "",
+     "quote": "जल विभाग का बिल।",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "640",
+     "about": "इस महीने का शुल्क",
+     "quote": "इस महीने का शुल्क 640 रुपये है।",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "210",
+     "about": "पुराना बकाया",
+     "quote": "पुराना बकाया 210 रुपये है।",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "850",
+     "about": "कुल राशि",
+     "quote": "कुल राशि 850 रुपये है।",
+     "due_date": null
+    },
+    {
+     "kind": "amount",
+     "value": "50",
+     "about": "जुर्माना",
+     "quote": "देर से भुगतान करने पर 50 रुपये का जुर्माना लगेगा।",
+     "due_date": null
+    },
+    {
+     "kind": "date",
+     "value": "2 जून 2027",
+     "about": "बिल बनाया गया",
+     "quote": "यह बिल 2 जून 2027 को बनाया गया।",
+     "due_date": null
+    },
+    {
+     "kind": "date",
+     "value": "7 जुलाई 2027",
+     "about": "मीटर की अगली जाँच",
+     "quote": "मीटर की अगली जाँच 7 जुलाई 2027 को होगी।",
+     "due_date": null
+    },
+    {
+     "kind": "deadline",
+     "value": "18 जून 2027",
+     "about": "बिल का भुगतान",
+     "quote": "बिल का भुगतान 18 जून 2027 तक करें।",
+     "due_date": "2027-06-18"
+    },
+    {
+     "kind": "tag",
+     "value": "जल विभाग",
+     "about": "",
+     "quote": null,
+     "due_date": null
+    },
+    {
+     "kind": "tag",
+     "value": "भुगतान",
+     "about": "",
+     "quote": null,
+     "due_date": null
+    },
+    {
+     "kind": "tag",
+     "value": "जुर्माना",
+     "about": "",
+     "quote": null,
+     "due_date": null
+    }
+   ],
+   "details_replies": [
+    {
+     "details": [
+      {
+       "kind": "person",
+       "passage": 1,
+       "value": "फ़रहा नक़वी",
+       "value_purpose": "ग्राहक का नाम"
+      },
+      {
+       "kind": "organisation",
+       "passage": 1,
+       "value": "जल विभाग",
+       "value_purpose": "बिल के निर्माता"
+      },
+      {
+       "kind": "amount",
+       "passage": 1,
+       "value": "640",
+       "value_purpose": "इस महीने का शुल्क"
+      },
+      {
+       "kind": "amount",
+       "passage": 1,
+       "value": "210",
+       "value_purpose": "पुराना बकाया"
+      },
+      {
+       "kind": "amount",
+       "passage": 1,
+       "value": "850",
+       "value_purpose": "कुल राशि"
+      },
+      {
+       "kind": "amount",
+       "passage": 1,
+       "value": "50",
+       "value_purpose": "जुर्माना"
+      },
+      {
+       "kind": "date",
+       "passage": 1,
+       "value": "2 जून 2027",
+       "value_purpose": "बिल बनाया गया"
+      },
+      {
+       "kind": "date",
+       "passage": 1,
+       "value": "7 जुलाई 2027",
+       "value_purpose": "मीटर की अगली जाँच"
+      },
+      {
+       "kind": "deadline",
+       "passage": 1,
+       "value": "18 जून 2027",
+       "value_purpose": "बिल का भुगतान"
+      }
+     ],
+     "topics": [
+      "जल विभाग",
+      "भुगतान",
+      "जुर्माना"
+     ]
+    }
+   ],
+   "missed": {
+    "deadlines": [],
+    "amounts": [],
+    "dates": []
+   },
+   "wrong_deadlines": []
+  }
+ ]
+}

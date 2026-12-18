@@ -2,13 +2,15 @@ name: nexus-ai
 
 services:
   database:
-    image: postgres:17-alpine
+    image: pgvector/pgvector:pg17
     environment:
       POSTGRES_DB: nexus_ai
       POSTGRES_USER: nexus_ai
       POSTGRES_PASSWORD: ${NEXUS_DB_PASSWORD:?Set NEXUS_DB_PASSWORD in deploy/compose.env}
     volumes:
-      - nexus_postgres_data:/var/lib/postgresql/data
+      # A new volume. The older nexus_postgres_data belongs to a different image, which
+      # sorts text differently, so it must be copied with pg_dump and never mounted here.
+      - nexus_pgvector_data:/var/lib/postgresql/data
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U nexus_ai -d nexus_ai"]
       interval: 5s
@@ -52,5 +54,5 @@ services:
     restart: unless-stopped
 
 volumes:
-  nexus_postgres_data:
+  nexus_pgvector_data:
   nexus_uploads:

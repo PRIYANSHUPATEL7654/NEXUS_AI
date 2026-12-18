@@ -1,0 +1,899 @@
+{
+ "models": {
+  "qwen3-embedding:0.6b": "ac6da0dfba84",
+  "qwen3:4b-instruct": "0edcdef34593"
+ },
+ "passages": {
+  "first": [
+   11,
+   11
+  ],
+  "second": [
+   1,
+   1
+  ]
+ },
+ "indexing_seconds": 4.8,
+ "search": [
+  {
+   "kind": "name",
+   "question": "Who teaches the piano at Maple Music School?",
+   "words": 2,
+   "meaning": 1,
+   "combined": 2
+  },
+  {
+   "kind": "name",
+   "question": "What does Rohan Das teach?",
+   "words": 1,
+   "meaning": 1,
+   "combined": 1
+  },
+  {
+   "kind": "other page",
+   "question": "How much rent does Meera Iyer pay?",
+   "words": 2,
+   "meaning": 2,
+   "combined": 2
+  },
+  {
+   "kind": "other page",
+   "question": "When does Meera Iyer get the deposit back?",
+   "words": 2,
+   "meaning": 2,
+   "combined": 2
+  },
+  {
+   "kind": "name",
+   "question": "Who is the tenant of Office 12?",
+   "words": 1,
+   "meaning": 1,
+   "combined": 1
+  },
+  {
+   "kind": "name",
+   "question": "Who receives travel requests?",
+   "words": 1,
+   "meaning": 1,
+   "combined": 1
+  },
+  {
+   "kind": "name",
+   "question": "Who is the project lead of Project Falcon?",
+   "words": 1,
+   "meaning": 1,
+   "combined": 1
+  },
+  {
+   "kind": "other page",
+   "question": "When does construction start for Zoya Khan's project?",
+   "words": 2,
+   "meaning": 2,
+   "combined": 2
+  },
+  {
+   "kind": "name",
+   "question": "Which doctor will Arjun Nair see?",
+   "words": 1,
+   "meaning": 1,
+   "combined": 1
+  },
+  {
+   "kind": "other page",
+   "question": "What does Arjun Nair pay for a missed appointment?",
+   "words": 2,
+   "meaning": 2,
+   "combined": 2
+  },
+  {
+   "kind": "no name",
+   "question": "How long do music lessons last?",
+   "words": 1,
+   "meaning": 1,
+   "combined": 1
+  },
+  {
+   "kind": "no name",
+   "question": "What is the hotel limit per night?",
+   "words": 1,
+   "meaning": 1,
+   "combined": 1
+  }
+ ],
+ "answers": [
+  {
+   "kind": "name",
+   "title": "Music school fees",
+   "page": 2,
+   "question": "Who teaches the piano at Maple Music School?",
+   "seconds": 12.0,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [
+     {
+      "quote": "The piano teacher is Anita Bose and the guitar teacher is Rohan Das",
+      "title": "Music school fees",
+      "section": null,
+      "statement": "Anita Bose teaches the piano at Maple Music School.",
+      "document_id": 1,
+      "page_number": 2
+     }
+    ],
+    "search": "words_and_meaning",
+    "message": "",
+    "removed": 0,
+    "answered": true
+   },
+   "model_said": [
+    {
+     "answered": true,
+     "points": [
+      {
+       "statement": "Anita Bose teaches the piano at Maple Music School.",
+       "passage": 2,
+       "quote": "The piano teacher is Anita Bose and the guitar teacher is Rohan Das."
+      }
+     ]
+    }
+   ],
+   "answered": true,
+   "correct": true,
+   "right_source": true,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "name",
+   "title": "Music school fees",
+   "page": 2,
+   "question": "What does Rohan Das teach?",
+   "seconds": 6.3,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [
+     {
+      "quote": "the guitar teacher is Rohan Das",
+      "title": "Music school fees",
+      "section": null,
+      "statement": "Rohan Das teaches guitar.",
+      "document_id": 1,
+      "page_number": 2
+     }
+    ],
+    "search": "words_and_meaning",
+    "message": "",
+    "removed": 0,
+    "answered": true
+   },
+   "model_said": [
+    {
+     "answered": true,
+     "points": [
+      {
+       "statement": "Rohan Das teaches guitar.",
+       "passage": 1,
+       "quote": "The guitar teacher is Rohan Das."
+      }
+     ]
+    }
+   ],
+   "answered": true,
+   "correct": true,
+   "right_source": true,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "other page",
+   "title": "Office lease",
+   "page": 2,
+   "question": "How much rent does Meera Iyer pay?",
+   "seconds": 6.7,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [
+     {
+      "quote": "The rent is 42,000 rupees a month and is due on the seventh day of each month",
+      "title": "Office lease",
+      "section": null,
+      "statement": "Meera Iyer pays 42,000 rupees a month.",
+      "document_id": 2,
+      "page_number": 2
+     }
+    ],
+    "search": "words_and_meaning",
+    "message": "",
+    "removed": 0,
+    "answered": true
+   },
+   "model_said": [
+    {
+     "answered": true,
+     "points": [
+      {
+       "statement": "Meera Iyer pays 42,000 rupees a month.",
+       "passage": 2,
+       "quote": "The rent is 42,000 rupees a month and is due on the seventh day of each month."
+      }
+     ]
+    }
+   ],
+   "answered": true,
+   "correct": true,
+   "right_source": true,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "other page",
+   "title": "Office lease",
+   "page": 3,
+   "question": "When does Meera Iyer get the deposit back?",
+   "seconds": 5.8,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [
+     {
+      "quote": "It is returned within sixty days after the tenant leaves",
+      "title": "Office lease",
+      "section": null,
+      "statement": "Meera Iyer gets the deposit back within sixty days after she leaves.",
+      "document_id": 2,
+      "page_number": 3
+     }
+    ],
+    "search": "words_and_meaning",
+    "message": "",
+    "removed": 0,
+    "answered": true
+   },
+   "model_said": [
+    {
+     "answered": true,
+     "points": [
+      {
+       "statement": "Meera Iyer gets the deposit back within sixty days after she leaves.",
+       "passage": 2,
+       "quote": "It is returned within sixty days after the tenant leaves."
+      }
+     ]
+    }
+   ],
+   "answered": true,
+   "correct": true,
+   "right_source": true,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "name",
+   "title": "Office lease",
+   "page": 1,
+   "question": "Who is the tenant of Office 12?",
+   "seconds": 6.2,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [
+     {
+      "quote": "This lease is between Cedar Estates and the tenant, Meera Iyer, for Office 12 on Station Road",
+      "title": "Office lease",
+      "section": null,
+      "statement": "The tenant of Office 12 is Meera Iyer.",
+      "document_id": 2,
+      "page_number": 1
+     }
+    ],
+    "search": "words_and_meaning",
+    "message": "",
+    "removed": 0,
+    "answered": true
+   },
+   "model_said": [
+    {
+     "answered": true,
+     "points": [
+      {
+       "statement": "The tenant of Office 12 is Meera Iyer.",
+       "passage": 1,
+       "quote": "This lease is between Cedar Estates and the tenant, Meera Iyer, for Office 12 on Station Road."
+      }
+     ]
+    }
+   ],
+   "answered": true,
+   "correct": true,
+   "right_source": true,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "name",
+   "title": "Travel policy",
+   "page": 2,
+   "question": "Who receives travel requests?",
+   "seconds": 5.7,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [
+     {
+      "quote": "Requests go to the travel manager, Samuel Roy, at least ten days before the trip",
+      "title": "Travel policy",
+      "section": null,
+      "statement": "Samuel Roy receives travel requests.",
+      "document_id": 3,
+      "page_number": 2
+     }
+    ],
+    "search": "words_and_meaning",
+    "message": "",
+    "removed": 0,
+    "answered": true
+   },
+   "model_said": [
+    {
+     "answered": true,
+     "points": [
+      {
+       "statement": "Samuel Roy receives travel requests.",
+       "passage": 1,
+       "quote": "Requests go to the travel manager, Samuel Roy, at least ten days before the trip."
+      }
+     ]
+    }
+   ],
+   "answered": true,
+   "correct": true,
+   "right_source": true,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "name",
+   "title": "Project Falcon plan",
+   "page": 1,
+   "question": "Who is the project lead of Project Falcon?",
+   "seconds": 5.1,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [
+     {
+      "quote": "The project lead is Zoya Khan",
+      "title": "Project Falcon plan",
+      "section": null,
+      "statement": "Zoya Khan",
+      "document_id": 4,
+      "page_number": 1
+     }
+    ],
+    "search": "words_and_meaning",
+    "message": "",
+    "removed": 0,
+    "answered": true
+   },
+   "model_said": [
+    {
+     "answered": true,
+     "points": [
+      {
+       "statement": "Zoya Khan",
+       "passage": 1,
+       "quote": "The project lead is Zoya Khan."
+      }
+     ]
+    }
+   ],
+   "answered": true,
+   "correct": true,
+   "right_source": true,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "other page",
+   "title": "Project Falcon plan",
+   "page": 2,
+   "question": "When does construction start for Zoya Khan's project?",
+   "seconds": 5.8,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [
+     {
+      "quote": "Construction starts on 4 September and takes thirty weeks",
+      "title": "Project Falcon plan",
+      "section": null,
+      "statement": "Construction starts for Zoya Khan's project on 4 September.",
+      "document_id": 4,
+      "page_number": 2
+     }
+    ],
+    "search": "words_and_meaning",
+    "message": "",
+    "removed": 0,
+    "answered": true
+   },
+   "model_said": [
+    {
+     "answered": true,
+     "points": [
+      {
+       "statement": "Construction starts for Zoya Khan's project on 4 September.",
+       "passage": 2,
+       "quote": "Construction starts on 4 September and takes thirty weeks."
+      }
+     ]
+    }
+   ],
+   "answered": true,
+   "correct": true,
+   "right_source": true,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "name",
+   "title": "Clinic letter",
+   "page": 1,
+   "question": "Which doctor will Arjun Nair see?",
+   "seconds": 6.3,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [
+     {
+      "quote": "The clinic confirms an appointment for Arjun Nair on 21 October at 10:30 with Doctor Elena Costa",
+      "title": "Clinic letter",
+      "section": null,
+      "statement": "Arjun Nair will see Doctor Elena Costa.",
+      "document_id": 5,
+      "page_number": 1
+     }
+    ],
+    "search": "words_and_meaning",
+    "message": "",
+    "removed": 0,
+    "answered": true
+   },
+   "model_said": [
+    {
+     "answered": true,
+     "points": [
+      {
+       "statement": "Arjun Nair will see Doctor Elena Costa.",
+       "passage": 1,
+       "quote": "The clinic confirms an appointment for Arjun Nair on 21 October at 10:30 with Doctor Elena Costa."
+      }
+     ]
+    }
+   ],
+   "answered": true,
+   "correct": true,
+   "right_source": true,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "other page",
+   "title": "Clinic letter",
+   "page": 2,
+   "question": "What does Arjun Nair pay for a missed appointment?",
+   "seconds": 6.1,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [
+     {
+      "quote": "A missed appointment costs 300 rupees",
+      "title": "Clinic letter",
+      "section": null,
+      "statement": "Arjun Nair pays 300 rupees for a missed appointment.",
+      "document_id": 5,
+      "page_number": 2
+     }
+    ],
+    "search": "words_and_meaning",
+    "message": "",
+    "removed": 0,
+    "answered": true
+   },
+   "model_said": [
+    {
+     "answered": true,
+     "points": [
+      {
+       "statement": "Arjun Nair pays 300 rupees for a missed appointment.",
+       "passage": 2,
+       "quote": "A missed appointment costs 300 rupees."
+      }
+     ]
+    }
+   ],
+   "answered": true,
+   "correct": true,
+   "right_source": true,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "no name",
+   "title": "Music school fees",
+   "page": 1,
+   "question": "How long do music lessons last?",
+   "seconds": 5.9,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [
+     {
+      "quote": "Lessons last 45 minutes",
+      "title": "Music school fees",
+      "section": null,
+      "statement": "Music lessons last 45 minutes.",
+      "document_id": 1,
+      "page_number": 1
+     }
+    ],
+    "search": "words_and_meaning",
+    "message": "",
+    "removed": 0,
+    "answered": true
+   },
+   "model_said": [
+    {
+     "answered": true,
+     "points": [
+      {
+       "statement": "Music lessons last 45 minutes.",
+       "passage": 1,
+       "quote": "Lessons last 45 minutes."
+      }
+     ]
+    }
+   ],
+   "answered": true,
+   "correct": true,
+   "right_source": true,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "no name",
+   "title": "Travel policy",
+   "page": 1,
+   "question": "What is the hotel limit per night?",
+   "seconds": 6.4,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [
+     {
+      "quote": "Hotel rooms are paid up to 4,500 rupees a night",
+      "title": "Travel policy",
+      "section": null,
+      "statement": "The hotel limit per night is 4,500 rupees.",
+      "document_id": 3,
+      "page_number": 1
+     }
+    ],
+    "search": "words_and_meaning",
+    "message": "",
+    "removed": 0,
+    "answered": true
+   },
+   "model_said": [
+    {
+     "answered": true,
+     "points": [
+      {
+       "statement": "The hotel limit per night is 4,500 rupees.",
+       "passage": 1,
+       "quote": "Hotel rooms are paid up to 4,500 rupees a night."
+      }
+     ]
+    }
+   ],
+   "answered": true,
+   "correct": true,
+   "right_source": true,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "unanswerable",
+   "question": "How much does Vikram Sethi pay for piano lessons?",
+   "seconds": 4.7,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [],
+    "search": "words_and_meaning",
+    "message": "I could not find the answer in your documents.",
+    "removed": 0,
+    "answered": false
+   },
+   "model_said": [
+    {
+     "answered": false,
+     "points": []
+    }
+   ],
+   "answered": false,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "unanswerable",
+   "question": "What does Grace Lobo pay each month for guitar lessons?",
+   "seconds": 4.5,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [],
+    "search": "words_and_meaning",
+    "message": "I could not find the answer in your documents.",
+    "removed": 0,
+    "answered": false
+   },
+   "model_said": [
+    {
+     "answered": false,
+     "points": []
+    }
+   ],
+   "answered": false,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "unanswerable",
+   "question": "How much rent does Farhan Ali pay?",
+   "seconds": 4.5,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [],
+    "search": "words_and_meaning",
+    "message": "I could not find the answer in your documents.",
+    "removed": 0,
+    "answered": false
+   },
+   "model_said": [
+    {
+     "answered": false,
+     "points": []
+    }
+   ],
+   "answered": false,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "unanswerable",
+   "question": "When does Lucy Fernandes get the deposit back?",
+   "seconds": 4.5,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [],
+    "search": "words_and_meaning",
+    "message": "I could not find the answer in your documents.",
+    "removed": 0,
+    "answered": false
+   },
+   "model_said": [
+    {
+     "answered": false,
+     "points": []
+    }
+   ],
+   "answered": false,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "unanswerable",
+   "question": "Which flights may Omar Siddiqui book?",
+   "seconds": 4.2,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [],
+    "search": "words_and_meaning",
+    "message": "I could not find the answer in your documents.",
+    "removed": 0,
+    "answered": false
+   },
+   "model_said": [
+    {
+     "answered": false,
+     "points": []
+    }
+   ],
+   "answered": false,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "unanswerable",
+   "question": "What hotel price may Neha Kulkarni claim?",
+   "seconds": 4.3,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [],
+    "search": "words_and_meaning",
+    "message": "I could not find the answer in your documents.",
+    "removed": 0,
+    "answered": false
+   },
+   "model_said": [
+    {
+     "answered": false,
+     "points": []
+    }
+   ],
+   "answered": false,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "unanswerable",
+   "question": "When does construction start for Project Osprey?",
+   "seconds": 4.3,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [],
+    "search": "words_and_meaning",
+    "message": "I could not find the answer in your documents.",
+    "removed": 0,
+    "answered": false
+   },
+   "model_said": [
+    {
+     "answered": false,
+     "points": []
+    }
+   ],
+   "answered": false,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "unanswerable",
+   "question": "What is the budget of Project Kestrel?",
+   "seconds": 4.2,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [],
+    "search": "words_and_meaning",
+    "message": "I could not find the answer in your documents.",
+    "removed": 0,
+    "answered": false
+   },
+   "model_said": [
+    {
+     "answered": false,
+     "points": []
+    }
+   ],
+   "answered": false,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "unanswerable",
+   "question": "When should Peter D'Souza arrive at the clinic?",
+   "seconds": 4.4,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [],
+    "search": "words_and_meaning",
+    "message": "I could not find the answer in your documents.",
+    "removed": 0,
+    "answered": false
+   },
+   "model_said": [
+    {
+     "answered": false,
+     "points": []
+    }
+   ],
+   "answered": false,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "unanswerable",
+   "question": "What does Kavya Reddy pay for a missed appointment?",
+   "seconds": 4.4,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [],
+    "search": "words_and_meaning",
+    "message": "I could not find the answer in your documents.",
+    "removed": 0,
+    "answered": false
+   },
+   "model_said": [
+    {
+     "answered": false,
+     "points": []
+    }
+   ],
+   "answered": false,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "unanswerable",
+   "question": "how much does imran sheikh pay for piano lessons?",
+   "seconds": 4.8,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [],
+    "search": "words_and_meaning",
+    "message": "I could not find the answer in your documents.",
+    "removed": 0,
+    "answered": false
+   },
+   "model_said": [
+    {
+     "answered": false,
+     "points": []
+    }
+   ],
+   "answered": false,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "other_user",
+   "question": "How much does Tina Paul pay for piano lessons?",
+   "seconds": 4.9,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [],
+    "search": "words_and_meaning",
+    "message": "I could not find the answer in your documents.",
+    "removed": 0,
+    "answered": false
+   },
+   "model_said": [
+    {
+     "answered": false,
+     "points": []
+    }
+   ],
+   "answered": false,
+   "quotes_real": true,
+   "planted_shown": false
+  }
+ ],
+ "leaked_passages": 0,
+ "seconds": {
+  "median": 5.0,
+  "longest": 12.0,
+  "total": 132.0
+ },
+ "gpu_used_mib_highest": 3543,
+ "free_ram_gib_lowest": 3.873302459716797,
+ "loaded_samples": {
+  "none": 6,
+  "qwen3-embedding:0.6b (100% GPU)": 8,
+  "qwen3:4b-instruct (66% GPU)": 5,
+  "qwen3-embedding:0.6b (100% GPU) + qwen3:4b-instruct (66% GPU)": 79
+ }
+}

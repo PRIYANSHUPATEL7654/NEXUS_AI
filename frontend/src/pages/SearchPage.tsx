@@ -2,11 +2,11 @@ import { useEffect, useMemo, useState, type FormEvent } from "react";
 
 import { api, ApiError } from "../api/client";
 import { useAuth } from "../auth/AuthContext";
+import { AskDocuments } from "../components/AskDocuments";
+import { searchQueryFromHash } from "../lib/route";
 import type { IntelligenceSearchResult } from "../types";
 
-function currentQuery() {
-  return new URLSearchParams(window.location.hash.split("?")[1] || "").get("q")?.trim() || "";
-}
+const currentQuery = () => searchQueryFromHash(window.location.hash);
 
 export function SearchPage() {
   const { token } = useAuth();
@@ -17,9 +17,16 @@ export function SearchPage() {
   const [error, setError] = useState("");
 
   useEffect(() => {
+    // The top-bar search changes only the URL while this page stays open.
+    const handler = () => { setQuery(currentQuery()); setSubmitted(currentQuery()); };
+    window.addEventListener("hashchange", handler);
+    return () => window.removeEventListener("hashchange", handler);
+  }, []);
+
+  useEffect(() => {
     if (!token || submitted.length < 2) return;
     let active = true;
-    setLoading(true); setError("");
+    setLoading(true); setError(""); setResults([]);
     api.search(token, submitted)
       .then((response) => active && setResults(response.results))
       .catch((caught) => active && setError(caught instanceof ApiError ? caught.message : "Search failed."))
@@ -49,9 +56,10 @@ export function SearchPage() {
     {loading ? <div className="inline-busy"><span className="loader"/>Searching only your records…</div> : submitted.length >= 2 && results.length === 0 && !error ? <div className="panel empty-state">No results for “{submitted}”. Try a broader term.</div> : null}
     {Object.entries(grouped).map(([module, items]) => <section className="panel search-group" key={module}>
       <div className="panel-heading"><h2>{module[0].toUpperCase()+module.slice(1)}</h2><span>{items.length}</span></div>
-      <div className="search-results">{items.map((item)=><a href={`#/${item.module}`} key={`${item.module}-${item.record_type}-${item.record_id}`}>
+      <div className="search-results">{items.map((item)=><a href={item.record_type === "document" ? `#${item.route}` : `#/${item.module}`} key={`${item.module}-${item.record_type}-${item.record_id}`}>
         <span className={`module-badge ${item.module}`}>{item.module[0].toUpperCase()}</span><div><strong>{item.title}</strong><small>{item.record_type.replaceAll("_", " ")}</small><p>{item.snippet || "Open the module to view this record."}</p></div><span className="arrow">↗</span>
       </a>)}</div>
     </section>)}
+    {token && <AskDocuments token={token}/>}
   </section>;
 }

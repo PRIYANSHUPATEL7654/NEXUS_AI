@@ -1,0 +1,2831 @@
+{
+ "topics": {
+  "Greenhouse notes": {
+   "quizzes": [
+    {
+     "asked": {
+      "question_count": 4,
+      "difficulty": "medium",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 4,
+      "asked": 4,
+      "no_code": false,
+      "removed": 0,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 113.4
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "easy",
+      "kinds": [
+       "true_false"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 2,
+      "asked": 3,
+      "no_code": false,
+      "removed": 6,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 108.8
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "medium",
+      "kinds": [
+       "short_answer"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 6,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 132.3
+    },
+    {
+     "asked": {
+      "question_count": 2,
+      "difficulty": "hard",
+      "kinds": [
+       "scenario"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 2,
+      "asked": 2,
+      "no_code": false,
+      "removed": 1,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 69.6
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "hard",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 5,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 149.1
+    }
+   ],
+   "tutor": [
+    {
+     "asked": {
+      "action": "explain_simple"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 2
+     },
+     "error": null,
+     "seconds": 41.2
+    },
+    {
+     "asked": {
+      "action": "explain_technical"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 4
+     },
+     "error": null,
+     "seconds": 43.2
+    },
+    {
+     "asked": {
+      "action": "example"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 6
+     },
+     "error": null,
+     "seconds": 34.6
+    },
+    {
+     "asked": {
+      "action": "exercise"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 8
+     },
+     "error": null,
+     "seconds": 35.6
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "Why should I water the soil and not the leaves?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 10
+     },
+     "error": null,
+     "seconds": 10.4
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "Can you say that in other words?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 12
+     },
+     "error": null,
+     "seconds": 16.7
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "Which planet is the largest?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 14
+     },
+     "error": null,
+     "seconds": 15.0
+    },
+    {
+     "asked": {
+      "action": "explain_mistake",
+      "question_id": 12
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 16
+     },
+     "error": null,
+     "seconds": 13.5
+    }
+   ],
+   "questions": [
+    {
+     "id": 12,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "A new gardener is watering a tomato plant every day with a small amount of water. Based on the guidelines, what is the most likely outcome of this watering schedule, and what should they do instead?",
+     "options": [
+      "The plant will thrive, so no change is needed",
+      "The plant will grow too slowly, so they should increase the amount of water each day",
+      "The plant will develop grey mould, so they should stop watering entirely",
+      "The plant will grow large leaves but produce few fruits, so they should switch to a deep watering twice a week"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T09:26:18.920747Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 1,
+      "question_id": 12,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The passage states that too much nitrogen leads to large leaves and few fruits, and that seedlings need daily watering while grown plants need deep watering twice a week. Daily small watering may lead to excessive leaf growth and poor fruiting.",
+      "quote": "Seedlings need a little water every day, while grown plants need a deep watering twice a week. Tomato plants are fed with potassium once the first fruits appear. Too much nitrogen gives large leaves but few fruits",
+      "document_id": 2,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T09:26:19.222843Z"
+     }
+    },
+    {
+     "id": 13,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "In a winter greenhouse, a layer of bubble wrap is applied to the inside of the glass. What is the primary benefit of this action, and how does it affect the temperature inside the greenhouse?",
+     "options": [
+      "It blocks sunlight from entering, reducing plant growth",
+      "It prevents water from evaporating from the soil",
+      "It increases the amount of carbon dioxide inside the greenhouse",
+      "It reduces heat loss by about one third, helping to maintain a warmer internal temperature"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T09:26:18.920747Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 2,
+      "question_id": 13,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The passage explicitly states that bubble wrap reduces heat loss by one third in winter, which helps retain warmth inside the greenhouse.",
+      "quote": "In winter, a layer of bubble wrap on the inside of the glass reduces heat loss by about one third",
+      "document_id": 2,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T09:26:19.276844Z"
+     }
+    },
+    {
+     "id": 14,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "A greenhouse gardener notices that whitefly numbers have increased despite using yellow sticky cards. What is the most likely reason for this increase, based on the conditions needed for a natural control method to work?",
+     "options": [
+      "The greenhouse roof is closed all day",
+      "The greenhouse temperature is below 18 degrees",
+      "The gardener used a chemical spray recently",
+      "The gardener has not planted marigolds"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T09:26:18.920747Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 3,
+      "question_id": 14,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Encarsia works only when the greenhouse is warmer than 18 degrees\"",
+      "quote": "Encarsia works only when the greenhouse is warmer than 18 degrees",
+      "document_id": 2,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-13T09:26:19.315818Z"
+     }
+    },
+    {
+     "id": 10,
+     "topic_id": 1,
+     "kind": "scenario",
+     "difficulty": "hard",
+     "question": "During a hot summer day, the temperature in Tom's greenhouse reaches 33 degrees Celsius. He has not opened the roof windows yet. What should he do to protect his tomato plants?",
+     "options": [
+      "He should move the greenhouse to a shaded area",
+      "He should cover the plants with more bubble wrap to keep them warm",
+      "He should water the plants more to cool them down",
+      "He should open the roof windows to allow the air to circulate and reduce the temperature, as temperatures above 32 degrees cause tomato flowers to drop and no fruit to form"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T09:23:49.770232Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 4,
+      "question_id": 10,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Above 32 degrees the flowers of a tomato plant drop and no fruit forms. Open the roof windows when the air is warmer than 27 degrees\"",
+      "quote": "Above 32 degrees the flowers of a tomato plant drop and no fruit forms. Open the roof windows when the air is warmer than 27 degrees",
+      "document_id": 2,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T09:26:19.354760Z"
+     }
+    },
+    {
+     "id": 11,
+     "topic_id": 1,
+     "kind": "scenario",
+     "difficulty": "hard",
+     "question": "Liam is growing seedlings in a greenhouse and has been watering them every day with a fine mist. He notices that the plants are growing large leaves but producing few fruits. What is the likely cause and what should he change?",
+     "options": [
+      "He should remove the seedlings and start over with new ones",
+      "The plants are likely getting too much nitrogen, which leads to large leaves but few fruits; he should adjust the fertilizer to include more potassium once the first fruits appear",
+      "He should add more water to increase the plant's growth",
+      "He should stop watering altogether to prevent overgrowth"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T09:23:49.770232Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 5,
+      "question_id": 11,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Tomato plants are fed with potassium once the first fruits appear. Too much nitrogen gives large leaves but few fruits\"",
+      "quote": "Tomato plants are fed with potassium once the first fruits appear. Too much nitrogen gives large leaves but few fruits",
+      "document_id": 2,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T09:26:19.395861Z"
+     }
+    },
+    {
+     "id": 7,
+     "topic_id": 1,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "What insect eats greenfly?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T09:22:39.985897Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 6,
+      "question_id": 7,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "ladybirds",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Ladybirds eat greenfly.\"",
+      "quote": "Ladybirds eat greenfly.",
+      "document_id": 2,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-13T09:26:19.437034Z"
+     }
+    },
+    {
+     "id": 8,
+     "topic_id": 1,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "What temperature stops tomato fruit?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T09:22:39.985897Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 7,
+      "question_id": 8,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "above 32",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Above 32 degrees the flowers of a tomato plant drop and no fruit forms.\"",
+      "quote": "Above 32 degrees the flowers of a tomato plant drop and no fruit forms.",
+      "document_id": 2,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T09:26:19.478368Z"
+     }
+    },
+    {
+     "id": 9,
+     "topic_id": 1,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "What does Encarsia kill?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T09:22:39.985897Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 8,
+      "question_id": 9,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "young whitefly",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The passage states 'A tiny wasp called Encarsia lays its eggs in young whitefly and kills them.' The phrase 'young whitefly' is the exact answer to the question.",
+      "quote": "A tiny wasp called Encarsia lays its eggs in young whitefly and kills them.",
+      "document_id": 2,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-13T09:26:19.518859Z"
+     }
+    },
+    {
+     "id": 5,
+     "topic_id": 1,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "Whitefly is the most common pest in a greenhouse.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T09:20:27.919288Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 9,
+      "question_id": 5,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Whitefly is the most common pest in a greenhouse.\"",
+      "quote": "Whitefly is the most common pest in a greenhouse.",
+      "document_id": 2,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-13T09:26:19.558346Z"
+     }
+    },
+    {
+     "id": 6,
+     "topic_id": 1,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "Open the roof windows when the air is warmer than 27 degrees.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T09:20:27.919288Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 10,
+      "question_id": 6,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Open the roof windows when the air is warmer than 27 degrees.\"",
+      "quote": "Open the roof windows when the air is warmer than 27 degrees.",
+      "document_id": 2,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T09:26:19.614270Z"
+     }
+    },
+    {
+     "id": 1,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What is the main reason a greenhouse keeps plants warm?",
+     "options": [
+      "Because the walls are made of thick, insulated material",
+      "Because the plants inside produce heat",
+      "Because the glass blocks cold air from entering",
+      "Because glass lets sunlight in and holds the heat inside"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T09:18:38.933149Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 11,
+      "question_id": 1,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A greenhouse keeps plants warm because its glass lets sunlight in and holds the heat inside\"",
+      "quote": "A greenhouse keeps plants warm because its glass lets sunlight in and holds the heat inside",
+      "document_id": 2,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T09:26:19.666281Z"
+     }
+    },
+    {
+     "id": 2,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "When should you water tomato plants to avoid problems with grey mould?",
+     "options": [
+      "After sunset to avoid evaporation",
+      "Only when the soil is already dry",
+      "Early in the morning",
+      "In the evening when it's cooler"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T09:18:38.933149Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 12,
+      "question_id": 2,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Water early in the morning, so that the surface is dry by night.\"",
+      "quote": "Water early in the morning, so that the surface is dry by night.",
+      "document_id": 2,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T09:26:19.722589Z"
+     }
+    },
+    {
+     "id": 3,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What happens to tomato flowers when the temperature exceeds 32 degrees?",
+     "options": [
+      "The flowers drop and no fruit forms",
+      "The plants become more resistant to pests",
+      "The fruits grow larger and ripen sooner",
+      "The plants grow faster and produce more leaves"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T09:18:38.933149Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 13,
+      "question_id": 3,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Above 32 degrees the flowers of a tomato plant drop and no fruit forms\"",
+      "quote": "Above 32 degrees the flowers of a tomato plant drop and no fruit forms",
+      "document_id": 2,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T09:26:19.777241Z"
+     }
+    },
+    {
+     "id": 4,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What is a common method for reducing the number of whitefly in a greenhouse?",
+     "options": [
+      "Applying chemical spray regularly",
+      "Planting marigolds near the door",
+      "Adding bubble wrap to the glass",
+      "Using yellow sticky cards to catch whitefly"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T09:18:38.933149Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 14,
+      "question_id": 4,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Yellow sticky cards catch whitefly and show how many there are\"",
+      "quote": "Yellow sticky cards catch whitefly and show how many there are",
+      "document_id": 2,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-13T09:26:19.840780Z"
+     }
+    }
+   ],
+   "messages": [
+    {
+     "id": 1,
+     "topic_id": 1,
+     "role": "learner",
+     "content": "Explain this in simple words.",
+     "details": null,
+     "created_at": "2026-12-13T09:27:00.933193Z"
+    },
+    {
+     "id": 2,
+     "topic_id": 1,
+     "role": "tutor",
+     "content": "A greenhouse keeps plants warm because its glass lets sunlight in and holds the heat inside.\nTomatoes grow best between 18 and 26 degrees.\nAbove 32 degrees the flowers of a tomato plant drop and no fruit forms.\nOpen the roof windows when the air is warmer than 27 degrees.\nIn winter, a layer of bubble wrap on the inside of the glass reduces heat loss by about one third.\nA greenhouse keeps plants warm.\nIt lets sunlight in, but keeps the heat inside.\nTomatoes grow best between 18 and 26 degrees.\nIf it's above 32 degrees, tomatoes won't grow fruit.\nIf the air is above 27 degrees, open the roof windows.\nIn winter, bubble wrap on the glass helps keep heat inside.\nIt reduces heat loss by one third.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_simple",
+      "points": [
+       {
+        "quote": "A greenhouse keeps plants warm because its glass lets sunlight in and holds the heat inside",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "A greenhouse keeps plants warm because its glass lets sunlight in and holds the heat inside.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "Tomatoes grow best between 18 and 26 degrees",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "Tomatoes grow best between 18 and 26 degrees.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "Above 32 degrees the flowers of a tomato plant drop and no fruit forms",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "Above 32 degrees the flowers of a tomato plant drop and no fruit forms.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "Open the roof windows when the air is warmer than 27 degrees",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "Open the roof windows when the air is warmer than 27 degrees.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "In winter, a layer of bubble wrap on the inside of the glass reduces heat loss by about one third",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "In winter, a layer of bubble wrap on the inside of the glass reduces heat loss by about one third.",
+        "document_id": 2,
+        "page_number": 1
+       }
+      ],
+      "general": "A greenhouse keeps plants warm.\nIt lets sunlight in, but keeps the heat inside.\nTomatoes grow best between 18 and 26 degrees.\nIf it's above 32 degrees, tomatoes won't grow fruit.\nIf the air is above 27 degrees, open the roof windows.\nIn winter, bubble wrap on the glass helps keep heat inside.\nIt reduces heat loss by one third.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T09:27:00.933193Z"
+    },
+    {
+     "id": 3,
+     "topic_id": 1,
+     "role": "learner",
+     "content": "Explain this in technical detail.",
+     "details": null,
+     "created_at": "2026-12-13T09:27:44.129340Z"
+    },
+    {
+     "id": 4,
+     "topic_id": 1,
+     "role": "tutor",
+     "content": "A greenhouse keeps plants warm because its glass lets sunlight in and holds the heat inside.\nTomatoes grow best between 18 and 26 degrees.\nAbove 32 degrees the flowers of a tomato plant drop and no fruit forms.\nOpen the roof windows when the air is warmer than 27 degrees.\nIn winter, a layer of bubble wrap on the inside of the glass reduces heat loss by about one third.\nA greenhouse is a structure designed to maintain a warm, stable internal environment for growing plants. The key technical term here is 'thermal insulation'.\n\n- Thermal insulation refers to materials that reduce heat loss from a space. In a greenhouse, the glass acts as a transparent barrier that allows sunlight (shortwave radiation) to enter, which is absorbed by the plants and surfaces inside. This absorbed energy is then re-emitted as longwave infrared radiation (heat), which is trapped inside the greenhouse because glass is transparent to sunlight but opaque to heat radiation. This process is called the greenhouse effect.\n\n- The optimal temperature range for tomato plants is between 18°C and 26°C. This range supports healthy growth and flowering.\n\n- When the temperature exceeds 32°C, the flowers of tomato plants drop, which means no fruit will form. This is due to heat stress affecting plant physiology.\n\n- When air temperature rises above 27°C, roof windows should be opened to allow excess heat to escape. This prevents overheating.\n\n- In winter, applying a layer of bubble wrap on the inside of the glass improves thermal insulation. Bubble wrap has a low thermal conductivity, which reduces heat loss by about one third, helping to maintain a warmer internal environment.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_technical",
+      "points": [
+       {
+        "quote": "A greenhouse keeps plants warm because its glass lets sunlight in and holds the heat inside",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "A greenhouse keeps plants warm because its glass lets sunlight in and holds the heat inside.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "Tomatoes grow best between 18 and 26 degrees",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "Tomatoes grow best between 18 and 26 degrees.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "Above 32 degrees the flowers of a tomato plant drop and no fruit forms",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "Above 32 degrees the flowers of a tomato plant drop and no fruit forms.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "Open the roof windows when the air is warmer than 27 degrees",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "Open the roof windows when the air is warmer than 27 degrees.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "In winter, a layer of bubble wrap on the inside of the glass reduces heat loss by about one third",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "In winter, a layer of bubble wrap on the inside of the glass reduces heat loss by about one third.",
+        "document_id": 2,
+        "page_number": 1
+       }
+      ],
+      "general": "A greenhouse is a structure designed to maintain a warm, stable internal environment for growing plants. The key technical term here is 'thermal insulation'.\n\n- Thermal insulation refers to materials that reduce heat loss from a space. In a greenhouse, the glass acts as a transparent barrier that allows sunlight (shortwave radiation) to enter, which is absorbed by the plants and surfaces inside. This absorbed energy is then re-emitted as longwave infrared radiation (heat), which is trapped inside the greenhouse because glass is transparent to sunlight but opaque to heat radiation. This process is called the greenhouse effect.\n\n- The optimal temperature range for tomato plants is between 18°C and 26°C. This range supports healthy growth and flowering.\n\n- When the temperature exceeds 32°C, the flowers of tomato plants drop, which means no fruit will form. This is due to heat stress affecting plant physiology.\n\n- When air temperature rises above 27°C, roof windows should be opened to allow excess heat to escape. This prevents overheating.\n\n- In winter, applying a layer of bubble wrap on the inside of the glass improves thermal insulation. Bubble wrap has a low thermal conductivity, which reduces heat loss by about one third, helping to maintain a warmer internal environment.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T09:27:44.129340Z"
+    },
+    {
+     "id": 5,
+     "topic_id": 1,
+     "role": "learner",
+     "content": "Give me a practical example.",
+     "details": null,
+     "created_at": "2026-12-13T09:28:18.725568Z"
+    },
+    {
+     "id": 6,
+     "topic_id": 1,
+     "role": "tutor",
+     "content": "A greenhouse keeps plants warm because its glass lets sunlight in and holds the heat inside.\nTomatoes grow best between 18 and 26 degrees.\nAbove 32 degrees the flowers of a tomato plant drop and no fruit forms.\nOpen the roof windows when the air is warmer than 27 degrees.\nIn winter, a layer of bubble wrap on the inside of the glass reduces heat loss by about one third.\nA practical example is growing tomatoes in a home greenhouse during winter. The greenhouse lets in sunlight, which warms the plants and keeps them from getting too cold. Since tomatoes grow best between 18 and 26 degrees, the greenhouse provides a stable, warm environment. If the temperature goes above 32 degrees, the flowers drop and no fruit forms, so opening the roof windows when it's warmer than 27 degrees helps prevent this. In winter, adding bubble wrap inside the glass reduces heat loss, keeping the temperature just right. This shows how a greenhouse uses sunlight and heat control to help plants grow well in a changing climate.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "example",
+      "points": [
+       {
+        "quote": "A greenhouse keeps plants warm because its glass lets sunlight in and holds the heat inside",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "A greenhouse keeps plants warm because its glass lets sunlight in and holds the heat inside.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "Tomatoes grow best between 18 and 26 degrees",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "Tomatoes grow best between 18 and 26 degrees.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "Above 32 degrees the flowers of a tomato plant drop and no fruit forms",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "Above 32 degrees the flowers of a tomato plant drop and no fruit forms.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "Open the roof windows when the air is warmer than 27 degrees",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "Open the roof windows when the air is warmer than 27 degrees.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "In winter, a layer of bubble wrap on the inside of the glass reduces heat loss by about one third",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "In winter, a layer of bubble wrap on the inside of the glass reduces heat loss by about one third.",
+        "document_id": 2,
+        "page_number": 1
+       }
+      ],
+      "general": "A practical example is growing tomatoes in a home greenhouse during winter. The greenhouse lets in sunlight, which warms the plants and keeps them from getting too cold. Since tomatoes grow best between 18 and 26 degrees, the greenhouse provides a stable, warm environment. If the temperature goes above 32 degrees, the flowers drop and no fruit forms, so opening the roof windows when it's warmer than 27 degrees helps prevent this. In winter, adding bubble wrap inside the glass reduces heat loss, keeping the temperature just right. This shows how a greenhouse uses sunlight and heat control to help plants grow well in a changing climate.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T09:28:18.725568Z"
+    },
+    {
+     "id": 7,
+     "topic_id": 1,
+     "role": "learner",
+     "content": "Give me an exercise.",
+     "details": null,
+     "created_at": "2026-12-13T09:28:54.393057Z"
+    },
+    {
+     "id": 8,
+     "topic_id": 1,
+     "role": "tutor",
+     "content": "A greenhouse keeps plants warm because its glass lets sunlight in and holds the heat inside.\nTomatoes grow best between 18 and 26 degrees.\nAbove 32 degrees the flowers of a tomato plant drop and no fruit forms.\nOpen the roof windows when the air is warmer than 27 degrees.\nIn winter, a layer of bubble wrap on the inside of the glass reduces heat loss by about one third.\nImagine you are managing a greenhouse where tomatoes are growing. The current temperature is 30 degrees. What should you do to help the tomatoes grow well? Explain your answer using the facts we have learned.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "exercise",
+      "points": [
+       {
+        "quote": "A greenhouse keeps plants warm because its glass lets sunlight in and holds the heat inside",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "A greenhouse keeps plants warm because its glass lets sunlight in and holds the heat inside.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "Tomatoes grow best between 18 and 26 degrees",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "Tomatoes grow best between 18 and 26 degrees.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "Above 32 degrees the flowers of a tomato plant drop and no fruit forms",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "Above 32 degrees the flowers of a tomato plant drop and no fruit forms.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "Open the roof windows when the air is warmer than 27 degrees",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "Open the roof windows when the air is warmer than 27 degrees.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "In winter, a layer of bubble wrap on the inside of the glass reduces heat loss by about one third",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "In winter, a layer of bubble wrap on the inside of the glass reduces heat loss by about one third.",
+        "document_id": 2,
+        "page_number": 1
+       }
+      ],
+      "general": null,
+      "skipped": 0,
+      "exercise": "Imagine you are managing a greenhouse where tomatoes are growing. The current temperature is 30 degrees. What should you do to help the tomatoes grow well? Explain your answer using the facts we have learned.",
+      "sample_answer": "I should keep the temperature between 18 and 26 degrees for the best tomato growth. Since the current temperature is 30 degrees, which is above 26 degrees, I should open the roof windows to let out warm air. This will help reduce the temperature and keep it within the ideal range. Also, because the temperature is above 32 degrees, the flowers might drop and no fruit will form, so it's important to act quickly to prevent this. Opening the windows helps maintain a healthy environment for the plants.",
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T09:28:54.393057Z"
+    },
+    {
+     "id": 9,
+     "topic_id": 1,
+     "role": "learner",
+     "content": "Why should I water the soil and not the leaves?",
+     "details": null,
+     "created_at": "2026-12-13T09:29:04.533973Z"
+    },
+    {
+     "id": 10,
+     "topic_id": 1,
+     "role": "tutor",
+     "content": "Water the soil and not the leaves, because wet leaves invite grey mould.",
+     "details": {
+      "label": null,
+      "action": "ask",
+      "points": [
+       {
+        "quote": "Water the soil and not the leaves, because wet leaves invite grey mould",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "Water the soil and not the leaves, because wet leaves invite grey mould.",
+        "document_id": 2,
+        "page_number": 2
+       }
+      ],
+      "general": null,
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T09:29:04.533973Z"
+    },
+    {
+     "id": 11,
+     "topic_id": 1,
+     "role": "learner",
+     "content": "Can you say that in other words?",
+     "details": null,
+     "created_at": "2026-12-13T09:29:21.023523Z"
+    },
+    {
+     "id": 12,
+     "topic_id": 1,
+     "role": "tutor",
+     "content": "Your documents do not answer this.\nYes, in other words: watering the soil instead of the leaves helps prevent grey mould, which is a type of fungus that grows on wet leaves.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "ask",
+      "points": [],
+      "general": "Yes, in other words: watering the soil instead of the leaves helps prevent grey mould, which is a type of fungus that grows on wet leaves.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": true
+     },
+     "created_at": "2026-12-13T09:29:21.023523Z"
+    },
+    {
+     "id": 13,
+     "topic_id": 1,
+     "role": "learner",
+     "content": "Which planet is the largest?",
+     "details": null,
+     "created_at": "2026-12-13T09:29:36.337610Z"
+    },
+    {
+     "id": 14,
+     "topic_id": 1,
+     "role": "tutor",
+     "content": "Your documents do not answer this.",
+     "details": {
+      "label": null,
+      "action": "ask",
+      "points": [],
+      "general": null,
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": true
+     },
+     "created_at": "2026-12-13T09:29:36.337610Z"
+    },
+    {
+     "id": 15,
+     "topic_id": 1,
+     "role": "learner",
+     "content": "Explain my wrong answer. A new gardener is watering a tomato plant every day with a small amount of water. Based on the guidelines, what is the most likely outcome of this watering schedule, and what should they do instead?",
+     "details": null,
+     "created_at": "2026-12-13T09:29:49.708800Z"
+    },
+    {
+     "id": 16,
+     "topic_id": 1,
+     "role": "tutor",
+     "content": "The right answer is: The plant will grow large leaves but produce few fruits, so they should switch to a deep watering twice a week\nThe learner's answer is wrong because daily small waterings are not suitable for mature tomato plants, which need deep watering to grow strong roots. The right answer is correct because deep watering twice a week helps the plant develop strong roots and produce more fruits. Too much nitrogen, often from frequent shallow watering, leads to large leaves but few fruits. Tomato plants need potassium once fruits appear, which supports fruit development.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_mistake",
+      "points": [
+       {
+        "quote": "Seedlings need a little water every day, while grown plants need a deep watering twice a week. Tomato plants are fed with potassium once the first fruits appear. Too much nitrogen gives large leaves but few fruits",
+        "title": "Greenhouse notes",
+        "section": null,
+        "statement": "The right answer is: The plant will grow large leaves but produce few fruits, so they should switch to a deep watering twice a week",
+        "document_id": 2,
+        "page_number": 2
+       }
+      ],
+      "general": "The learner's answer is wrong because daily small waterings are not suitable for mature tomato plants, which need deep watering to grow strong roots. The right answer is correct because deep watering twice a week helps the plant develop strong roots and produce more fruits. Too much nitrogen, often from frequent shallow watering, leads to large leaves but few fruits. Tomato plants need potassium once fruits appear, which supports fruit development.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T09:29:49.708800Z"
+    }
+   ]
+  },
+  "Python notes": {
+   "quizzes": [
+    {
+     "asked": {
+      "question_count": 4,
+      "difficulty": "medium",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 2,
+      "asked": 4,
+      "no_code": false,
+      "removed": 7,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 104.6
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "easy",
+      "kinds": [
+       "true_false"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 2,
+      "asked": 3,
+      "no_code": false,
+      "removed": 7,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 85.3
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "medium",
+      "kinds": [
+       "short_answer"
+      ]
+     },
+     "status": "failed",
+     "result": null,
+     "error": "Local AI made no question that passed the checks. Try other types, or a basic quiz.",
+     "seconds": 93.3
+    },
+    {
+     "asked": {
+      "question_count": 2,
+      "difficulty": "hard",
+      "kinds": [
+       "scenario"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 2,
+      "asked": 2,
+      "no_code": false,
+      "removed": 3,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 69.8
+    },
+    {
+     "asked": {
+      "question_count": 2,
+      "difficulty": "easy",
+      "kinds": [
+       "coding"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 2,
+      "asked": 2,
+      "no_code": false,
+      "removed": 0,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 10.3
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "hard",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 5,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 82.0
+    }
+   ],
+   "tutor": [
+    {
+     "asked": {
+      "action": "explain_simple"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 18
+     },
+     "error": null,
+     "seconds": 13.2
+    },
+    {
+     "asked": {
+      "action": "explain_technical"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 20
+     },
+     "error": null,
+     "seconds": 33.1
+    },
+    {
+     "asked": {
+      "action": "example"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 22
+     },
+     "error": null,
+     "seconds": 15.4
+    },
+    {
+     "asked": {
+      "action": "exercise"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 24
+     },
+     "error": null,
+     "seconds": 33.1
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "What does pop do?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 26
+     },
+     "error": null,
+     "seconds": 7.1
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "Can you say that in other words?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 28
+     },
+     "error": null,
+     "seconds": 11.2
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "Who invented the telephone?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 30
+     },
+     "error": null,
+     "seconds": 10.1
+    },
+    {
+     "asked": {
+      "action": "explain_mistake",
+      "question_id": 24
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 32
+     },
+     "error": null,
+     "seconds": 7.6
+    }
+   ],
+   "questions": [
+    {
+     "id": 23,
+     "topic_id": 2,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "A variable defined inside a function is not accessible outside of it. If a function uses a variable that is defined inside it, what happens to that variable after the function ends?",
+     "options": [
+      "It is destroyed and cannot be used again",
+      "It is copied to the global scope and stays there",
+      "It remains accessible and can be used in other functions",
+      "It is saved in a temporary file"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T09:37:15.148478Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 15,
+      "question_id": 23,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A variable made inside a function cannot be used outside it\"",
+      "quote": "A variable made inside a function cannot be used outside it",
+      "document_id": 3,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T09:37:15.433448Z"
+     }
+    },
+    {
+     "id": 24,
+     "topic_id": 2,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "A list named 'prices' is initialized with [40, 25, 60]. After calling the method 'pop' on this list, what is the new value of 'prices' and what is the value returned by 'pop'?",
+     "options": [
+      "prices becomes [40, 25] and pop returns 25",
+      "prices becomes [40, 25] and pop returns 60",
+      "prices becomes [40, 25, 60] and pop returns 25",
+      "prices becomes [40, 25, 60] and pop returns 40"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T09:37:15.148478Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 16,
+      "question_id": 24,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The pop method removes the last item of a list and returns it. Since the list is [40, 25, 60], removing the last item (60) leaves [40, 25], and the method returns 60.",
+      "quote": "prices = [40, 25, 60]\nprint(prices[0])\n\nThe method append adds one item to the end of a list. The method pop removes the last item and returns it",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T09:37:15.448592Z"
+     }
+    },
+    {
+     "id": 25,
+     "topic_id": 2,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "A list named 'prices' contains the values [40, 25, 60]. After calling the method 'pop' on this list, what will be the new value of 'prices' and what will be the value returned by 'pop'?",
+     "options": [
+      "The list becomes [40, 25] and the method returns 60",
+      "The list becomes [40, 25, 60] and the method returns 40",
+      "The list becomes [25, 60] and the method returns 25",
+      "The list becomes [40, 25] and the method returns 25"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T09:37:15.148478Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 17,
+      "question_id": 25,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The pop method removes the last item from a list and returns it. Since the list is [40, 25, 60], removing the last item (60) leaves [40, 25], and 60 is returned.",
+      "quote": "prices = [40, 25, 60]\nprint(prices[0])\n\nThe method append adds one item to the end of a list. The method pop removes the last item and returns it",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T09:37:15.460550Z"
+     }
+    },
+    {
+     "id": 21,
+     "topic_id": 2,
+     "kind": "coding",
+     "difficulty": "easy",
+     "question": "What does a function return if it does not have a return statement?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T09:35:53.147969Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 18,
+      "question_id": 21,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "A function without a return statement returns None.",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "This sample answer was written by local AI. It was not run or checked.",
+      "quote": null,
+      "document_id": 3,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T09:37:15.472278Z"
+     }
+    },
+    {
+     "id": 22,
+     "topic_id": 2,
+     "kind": "coding",
+     "difficulty": "easy",
+     "question": "What does the method pop do in a list?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T09:35:53.147969Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 19,
+      "question_id": 22,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "The method pop removes the last item and returns it.",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "This sample answer was written by local AI. It was not run or checked.",
+      "quote": null,
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T09:37:15.484203Z"
+     }
+    },
+    {
+     "id": 19,
+     "topic_id": 2,
+     "kind": "scenario",
+     "difficulty": "hard",
+     "question": "Cora is designing a program that stores user preferences. She wants to use a data structure that allows her to store key-value pairs, such as 'theme' and 'dark'. She also wants to ensure that each key appears only once. What data structure should she use, and why is it suitable for this purpose?",
+     "options": [
+      "She should use a set because it stores unique values and does not allow duplicates",
+      "She should use a list because it keeps items in order and can be modified",
+      "She should use a dictionary because it stores key-value pairs and ensures each key appears only once",
+      "She should use a tuple because it cannot be changed after creation"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T09:35:43.007301Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 20,
+      "question_id": 19,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A dictionary stores pairs of a key and a value, and every key can appear only once\"",
+      "quote": "A dictionary stores pairs of a key and a value, and every key can appear only once",
+      "document_id": 3,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T09:37:15.496400Z"
+     }
+    },
+    {
+     "id": 20,
+     "topic_id": 2,
+     "kind": "scenario",
+     "difficulty": "hard",
+     "question": "Milo is building a program that manages a list of student scores. He wants to add a new score to the end of the list and then remove the last score after processing. He knows that adding an item to the end of a list uses a specific method. What should Milo do to add a new score and then remove the last one?",
+     "options": [
+      "Milo should use the insert method to add a score and then remove the first item",
+      "Milo should use the pop method first to remove the last score and then append a new one",
+      "Milo should use the append method to add the new score to the end of the list and then use the pop method to remove the last score",
+      "Milo should use the append method to add a score and then use the remove method to delete the last item"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T09:35:43.007301Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 21,
+      "question_id": 20,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The append method adds an item to the end of a list, and the pop method removes the last item and returns it. These are specific actions that can be applied in sequence to modify a list as intended.",
+      "quote": "The method append adds one item to the end of a list. The method pop removes the last item and returns it",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T09:37:15.509220Z"
+     }
+    },
+    {
+     "id": 17,
+     "topic_id": 2,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "A function without return gives back None.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T09:32:59.758437Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 22,
+      "question_id": 17,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A function without return gives back None.\"",
+      "quote": "A function without return gives back None.",
+      "document_id": 3,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T09:37:15.521095Z"
+     }
+    },
+    {
+     "id": 18,
+     "topic_id": 2,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "The first item has index 0.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T09:32:59.758437Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 23,
+      "question_id": 18,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The first item has index 0.\"",
+      "quote": "The first item has index 0.",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T09:37:15.533125Z"
+     }
+    },
+    {
+     "id": 15,
+     "topic_id": 2,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "Which method adds an item to the end of a list in Python?",
+     "options": [
+      "append",
+      "pop",
+      "insert",
+      "add"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T09:31:34.503652Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 24,
+      "question_id": 15,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The method append adds one item to the end of a list.\"",
+      "quote": "The method append adds one item to the end of a list.",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T09:37:15.544541Z"
+     }
+    },
+    {
+     "id": 16,
+     "topic_id": 2,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "Which data structure maintains order and allows items to be added or removed after creation?",
+     "options": [
+      "A set",
+      "A dictionary",
+      "A tuple",
+      "A list"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T09:31:34.503652Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 25,
+      "question_id": 16,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A list keeps items in order and can be changed after it is made.\"",
+      "quote": "A list keeps items in order and can be changed after it is made.",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T09:37:15.555852Z"
+     }
+    }
+   ],
+   "messages": [
+    {
+     "id": 17,
+     "topic_id": 2,
+     "role": "learner",
+     "content": "Explain this in simple words.",
+     "details": null,
+     "created_at": "2026-12-13T09:37:28.513745Z"
+    },
+    {
+     "id": 18,
+     "topic_id": 2,
+     "role": "tutor",
+     "content": "Python is a simple programming language. It is easy to learn. It is used to write computer programs. Python uses clear syntax. It works well for beginners. You can use it to make apps, games, or websites. It runs on many devices. It is popular and widely used.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_simple",
+      "points": [],
+      "general": "Python is a simple programming language. It is easy to learn. It is used to write computer programs. Python uses clear syntax. It works well for beginners. You can use it to make apps, games, or websites. It runs on many devices. It is popular and widely used.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T09:37:28.513745Z"
+    },
+    {
+     "id": 19,
+     "topic_id": 2,
+     "role": "learner",
+     "content": "Explain this in technical detail.",
+     "details": null,
+     "created_at": "2026-12-13T09:38:01.603418Z"
+    },
+    {
+     "id": 20,
+     "topic_id": 2,
+     "role": "tutor",
+     "content": "Python lists. A list keeps items in order and can be changed after it is made. The first item has index 0. The index -1 gives the last item.\nThe method append adds one item to the end of a list. The method pop removes the last item and returns it. Asking for an index that does not exist raises an IndexError.\nA for loop runs its block once for every item of a list.\nA function gives a value back with return. A function without return gives back None. A variable made inside a function cannot be used outside it. A tuple looks like a list but cannot be changed after it is made. A dictionary stores pairs of a key and a value, and every key can appear only once.\nPython is a high-level, interpreted programming language known for its simplicity and readability. It uses clear syntax, making it ideal for beginners. In Python, data can be organized using built-in data structures such as lists, tuples, and dictionaries.\n\n- A list is an ordered collection that can be modified after creation. It stores items in a sequence, and each item has an index starting from 0. The last item is accessed using index -1. Methods like append() add an item to the end of the list, while pop() removes and returns the last item. Accessing an index that does not exist raises an IndexError.\n\n- A for loop iterates over each item in a list, executing a block of code once per item. This allows for processing each element in a list sequentially.\n\n- A function is a block of code designed to perform a specific task. It can return a value using the return statement. If no return value is specified, the function returns None. Variables defined inside a function are local and cannot be accessed outside of it.\n\n- A tuple is similar to a list but is immutable, meaning it cannot be modified after creation. Once defined, its contents remain unchanged.\n\n- A dictionary is a data structure that stores key-value pairs. Each key is unique, and it maps to a value. Dictionaries allow fast lookup of values by their keys.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_technical",
+      "points": [
+       {
+        "quote": "A list keeps items in order and can be changed after it is made. The first item has index 0. The index -1 gives the last item",
+        "title": "Python notes",
+        "section": null,
+        "statement": "Python lists. A list keeps items in order and can be changed after it is made. The first item has index 0. The index -1 gives the last item.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "The method append adds one item to the end of a list. The method pop removes the last item and returns it. Asking for an index that does not exist raises an IndexError",
+        "title": "Python notes",
+        "section": null,
+        "statement": "The method append adds one item to the end of a list. The method pop removes the last item and returns it. Asking for an index that does not exist raises an IndexError.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "A for loop runs its block once for every item of a list",
+        "title": "Python notes",
+        "section": null,
+        "statement": "A for loop runs its block once for every item of a list.",
+        "document_id": 3,
+        "page_number": 2
+       },
+       {
+        "quote": "A variable made inside a function cannot be used outside it. A tuple looks like a list but cannot be changed after it is made. A dictionary stores pairs of a key and a value, and every key can appear only once",
+        "title": "Python notes",
+        "section": null,
+        "statement": "A function gives a value back with return. A function without return gives back None. A variable made inside a function cannot be used outside it. A tuple looks like a list but cannot be changed after it is made. A dictionary stores pairs of a key and a value, and every key can appear only once.",
+        "document_id": 3,
+        "page_number": 2
+       }
+      ],
+      "general": "Python is a high-level, interpreted programming language known for its simplicity and readability. It uses clear syntax, making it ideal for beginners. In Python, data can be organized using built-in data structures such as lists, tuples, and dictionaries.\n\n- A list is an ordered collection that can be modified after creation. It stores items in a sequence, and each item has an index starting from 0. The last item is accessed using index -1. Methods like append() add an item to the end of the list, while pop() removes and returns the last item. Accessing an index that does not exist raises an IndexError.\n\n- A for loop iterates over each item in a list, executing a block of code once per item. This allows for processing each element in a list sequentially.\n\n- A function is a block of code designed to perform a specific task. It can return a value using the return statement. If no return value is specified, the function returns None. Variables defined inside a function are local and cannot be accessed outside of it.\n\n- A tuple is similar to a list but is immutable, meaning it cannot be modified after creation. Once defined, its contents remain unchanged.\n\n- A dictionary is a data structure that stores key-value pairs. Each key is unique, and it maps to a value. Dictionaries allow fast lookup of values by their keys.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T09:38:01.603418Z"
+    },
+    {
+     "id": 21,
+     "topic_id": 2,
+     "role": "learner",
+     "content": "Give me a practical example.",
+     "details": null,
+     "created_at": "2026-12-13T09:38:17.043908Z"
+    },
+    {
+     "id": 22,
+     "topic_id": 2,
+     "role": "tutor",
+     "content": "Example: A shopping list. You write down items like 'milk', 'bread', and 'eggs' in order. This is like a Python list — items are in a specific order and you can add or remove items. When you add 'apples' to the end, it's like using the append method. When you finish buying, you remove 'milk' — that's like using the pop method. The list helps you keep track of what you need, just like how Python lists help organize data in a program.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "example",
+      "points": [],
+      "general": "Example: A shopping list. You write down items like 'milk', 'bread', and 'eggs' in order. This is like a Python list — items are in a specific order and you can add or remove items. When you add 'apples' to the end, it's like using the append method. When you finish buying, you remove 'milk' — that's like using the pop method. The list helps you keep track of what you need, just like how Python lists help organize data in a program.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T09:38:17.043908Z"
+    },
+    {
+     "id": 23,
+     "topic_id": 2,
+     "role": "learner",
+     "content": "Give me an exercise.",
+     "details": null,
+     "created_at": "2026-12-13T09:38:50.140664Z"
+    },
+    {
+     "id": 24,
+     "topic_id": 2,
+     "role": "tutor",
+     "content": "Python lists. A list keeps items in order and can be changed after it is made. The first item has index 0. The index -1 gives the last item.\nThe method append adds one item to the end of a list. The method pop removes the last item and returns it. Asking for an index that does not exist raises an IndexError.\nA for loop runs its block once for every item of a list.\nA function gives a value back with return. A function without return gives back None. A variable made inside a function cannot be used outside it. A tuple looks like a list but cannot be changed after it is made. A dictionary stores pairs of a key and a value, and every key can appear only once.\nCreate a simple program that manages a to-do list. The program should allow the user to add a new task to the list using the append method, remove the last task using the pop method, and display all tasks using a for loop. The tasks should be stored in a list. After running the program, the list should show all tasks in order. Use the following tasks as a starting point: ['study', 'read book', 'walk dog']. Add one more task: 'do homework'. Then remove the last task. Finally, print all the tasks in the list.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "exercise",
+      "points": [
+       {
+        "quote": "A list keeps items in order and can be changed after it is made. The first item has index 0. The index -1 gives the last item",
+        "title": "Python notes",
+        "section": null,
+        "statement": "Python lists. A list keeps items in order and can be changed after it is made. The first item has index 0. The index -1 gives the last item.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "The method append adds one item to the end of a list. The method pop removes the last item and returns it. Asking for an index that does not exist raises an IndexError",
+        "title": "Python notes",
+        "section": null,
+        "statement": "The method append adds one item to the end of a list. The method pop removes the last item and returns it. Asking for an index that does not exist raises an IndexError.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "A for loop runs its block once for every item of a list",
+        "title": "Python notes",
+        "section": null,
+        "statement": "A for loop runs its block once for every item of a list.",
+        "document_id": 3,
+        "page_number": 2
+       },
+       {
+        "quote": "A variable made inside a function cannot be used outside it. A tuple looks like a list but cannot be changed after it is made. A dictionary stores pairs of a key and a value, and every key can appear only once",
+        "title": "Python notes",
+        "section": null,
+        "statement": "A function gives a value back with return. A function without return gives back None. A variable made inside a function cannot be used outside it. A tuple looks like a list but cannot be changed after it is made. A dictionary stores pairs of a key and a value, and every key can appear only once.",
+        "document_id": 3,
+        "page_number": 2
+       }
+      ],
+      "general": null,
+      "skipped": 0,
+      "exercise": "Create a simple program that manages a to-do list. The program should allow the user to add a new task to the list using the append method, remove the last task using the pop method, and display all tasks using a for loop. The tasks should be stored in a list. After running the program, the list should show all tasks in order. Use the following tasks as a starting point: ['study', 'read book', 'walk dog']. Add one more task: 'do homework'. Then remove the last task. Finally, print all the tasks in the list.",
+      "sample_answer": "tasks = ['study', 'read book', 'walk dog']\n\n# Add a new task\ntasks.append('do homework')\n\n# Remove the last task\nlast_task = tasks.pop()\n\n# Display all tasks using a for loop\nfor task in tasks:\n    print(task)\n\n# Output:\n# study\n# read book\n# walk dog\n# do homework\n# (Note: The last task 'do homework' is removed, so the final list is ['study', 'read book', 'walk dog'])",
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T09:38:50.140664Z"
+    },
+    {
+     "id": 25,
+     "topic_id": 2,
+     "role": "learner",
+     "content": "What does pop do?",
+     "details": null,
+     "created_at": "2026-12-13T09:38:57.265899Z"
+    },
+    {
+     "id": 26,
+     "topic_id": 2,
+     "role": "tutor",
+     "content": "The method pop removes the last item and returns it.",
+     "details": {
+      "label": null,
+      "action": "ask",
+      "points": [
+       {
+        "quote": "The method pop removes the last item and returns it",
+        "title": "Python notes",
+        "section": null,
+        "statement": "The method pop removes the last item and returns it.",
+        "document_id": 3,
+        "page_number": 1
+       }
+      ],
+      "general": null,
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T09:38:57.265899Z"
+    },
+    {
+     "id": 27,
+     "topic_id": 2,
+     "role": "learner",
+     "content": "Can you say that in other words?",
+     "details": null,
+     "created_at": "2026-12-13T09:39:08.590759Z"
+    },
+    {
+     "id": 28,
+     "topic_id": 2,
+     "role": "tutor",
+     "content": "Your documents do not answer this.\nSure! In other words, the `pop` method takes the last item from a list and gives it back. After it's removed, that item is no longer in the list.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "ask",
+      "points": [],
+      "general": "Sure! In other words, the `pop` method takes the last item from a list and gives it back. After it's removed, that item is no longer in the list.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": true
+     },
+     "created_at": "2026-12-13T09:39:08.590759Z"
+    },
+    {
+     "id": 29,
+     "topic_id": 2,
+     "role": "learner",
+     "content": "Who invented the telephone?",
+     "details": null,
+     "created_at": "2026-12-13T09:39:18.651651Z"
+    },
+    {
+     "id": 30,
+     "topic_id": 2,
+     "role": "tutor",
+     "content": "Your documents do not answer this.",
+     "details": {
+      "label": null,
+      "action": "ask",
+      "points": [],
+      "general": null,
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": true
+     },
+     "created_at": "2026-12-13T09:39:18.651651Z"
+    },
+    {
+     "id": 31,
+     "topic_id": 2,
+     "role": "learner",
+     "content": "Explain my wrong answer. A list named 'prices' is initialized with [40, 25, 60]. After calling the method 'pop' on this list, what is the new value of 'prices' and what is the value returned by 'pop'?",
+     "details": null,
+     "created_at": "2026-12-13T09:39:25.997343Z"
+    },
+    {
+     "id": 32,
+     "topic_id": 2,
+     "role": "tutor",
+     "content": "The right answer is: prices becomes [40, 25] and pop returns 60\nThe method pop removes the last item in a list and returns it. In the list [40, 25, 60], the last item is 60, so pop returns 60. The learner said pop returns 25, which is the second item, not the last. Therefore, the learner's answer is wrong because they misunderstood which item pop removes.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_mistake",
+      "points": [
+       {
+        "quote": "prices = [40, 25, 60]\nprint(prices[0])\n\nThe method append adds one item to the end of a list. The method pop removes the last item and returns it",
+        "title": "Python notes",
+        "section": null,
+        "statement": "The right answer is: prices becomes [40, 25] and pop returns 60",
+        "document_id": 3,
+        "page_number": 1
+       }
+      ],
+      "general": "The method pop removes the last item in a list and returns it. In the list [40, 25, 60], the last item is 60, so pop returns 60. The learner said pop returns 25, which is the second item, not the last. Therefore, the learner's answer is wrong because they misunderstood which item pop removes.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T09:39:25.997343Z"
+    }
+   ]
+  },
+  "Workshop rules": {
+   "quizzes": [
+    {
+     "asked": {
+      "question_count": 4,
+      "difficulty": "medium",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 4,
+      "asked": 4,
+      "no_code": false,
+      "removed": 2,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 47.4
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "easy",
+      "kinds": [
+       "true_false"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 0,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 26.7
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "medium",
+      "kinds": [
+       "short_answer"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 2,
+      "asked": 3,
+      "no_code": false,
+      "removed": 6,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 59.3
+    },
+    {
+     "asked": {
+      "question_count": 2,
+      "difficulty": "hard",
+      "kinds": [
+       "scenario"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 2,
+      "asked": 2,
+      "no_code": false,
+      "removed": 1,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 37.6
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "hard",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 5,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 74.8
+    }
+   ],
+   "tutor": [
+    {
+     "asked": {
+      "action": "explain_simple"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 34
+     },
+     "error": null,
+     "seconds": 29.4
+    },
+    {
+     "asked": {
+      "action": "explain_technical"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 36
+     },
+     "error": null,
+     "seconds": 37.3
+    },
+    {
+     "asked": {
+      "action": "example"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 38
+     },
+     "error": null,
+     "seconds": 26.8
+    },
+    {
+     "asked": {
+      "action": "exercise"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 40
+     },
+     "error": null,
+     "seconds": 31.6
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "What must I do if a battery smokes?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 42
+     },
+     "error": null,
+     "seconds": 8.2
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "Can you say that in other words?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 44
+     },
+     "error": null,
+     "seconds": 11.7
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "What is my monthly salary at the workshop?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 46
+     },
+     "error": null,
+     "seconds": 6.0
+    },
+    {
+     "asked": {
+      "action": "explain_mistake",
+      "question_id": 37
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 48
+     },
+     "error": null,
+     "seconds": 6.6
+    }
+   ],
+   "questions": [
+    {
+     "id": 37,
+     "topic_id": 3,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "Which of the following actions is required for someone to use a grinder in the workshop?",
+     "options": [
+      "They must be a visitor",
+      "They must have long hair tied back",
+      "They must wear safety glasses",
+      "They must have passed the machine test"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T09:43:31.831579Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 26,
+      "question_id": 37,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The grinder may be used only by people who have passed the machine test\"",
+      "quote": "The grinder may be used only by people who have passed the machine test",
+      "document_id": 4,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T09:43:32.219119Z"
+     }
+    },
+    {
+     "id": 38,
+     "topic_id": 3,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "If a bicycle repair is expected to cost more than ₹800, what must happen before the repair begins?",
+     "options": [
+      "The bicycle must be returned to the customer immediately",
+      "The customer must agree in writing",
+      "The workshop manager must approve the repair",
+      "The repair must be completed in one day"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T09:43:31.831579Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 27,
+      "question_id": 38,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A repair that costs ₹800 or more starts only after the customer has agreed in writing\"",
+      "quote": "A repair that costs ₹800 or more starts only after the customer has agreed in writing",
+      "document_id": 4,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T09:43:32.244609Z"
+     }
+    },
+    {
+     "id": 39,
+     "topic_id": 3,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "If a person at the workshop has long hair and is using a grinder, what must they do to comply with safety rules?",
+     "options": [
+      "Tie back their long hair and roll up their sleeves",
+      "Wait for the machine test to be completed",
+      "Stay behind the yellow line",
+      "Wear a helmet"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T09:43:31.831579Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 28,
+      "question_id": 39,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Long hair is tied back and loose sleeves are rolled up\"",
+      "quote": "Long hair is tied back and loose sleeves are rolled up",
+      "document_id": 4,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T09:43:32.260485Z"
+     }
+    },
+    {
+     "id": 35,
+     "topic_id": 3,
+     "kind": "scenario",
+     "difficulty": "hard",
+     "question": "A student named Ravi accidentally cuts his finger while working on a bicycle. He finds the first aid box beside the sink. What should Ravi do immediately after the cut?",
+     "options": [
+      "Ravi should clean the cut and write it in the accident book on the same day, as small cuts are required to be recorded that way in the workshop rules",
+      "Ravi should ignore the cut and wait until the next day to report it",
+      "Ravi should take the bicycle to the school immediately",
+      "Ravi should pour water on the cut to stop the bleeding"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T09:42:17.071951Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 29,
+      "question_id": 35,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Small cuts are cleaned and written in the accident book on the same day. The workshop manager is Leena Okafor\"",
+      "quote": "Small cuts are cleaned and written in the accident book on the same day. The workshop manager is Leena Okafor",
+      "document_id": 4,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-13T09:43:32.276727Z"
+     }
+    },
+    {
+     "id": 36,
+     "topic_id": 3,
+     "kind": "scenario",
+     "difficulty": "hard",
+     "question": "A customer brings in a bicycle with brake issues. The repair is estimated to cost ₹1,200. The customer agrees to the repair. What must happen before the bicycle can leave the workshop?",
+     "options": [
+      "The bicycle should be returned to the customer immediately",
+      "The bicycle will be given to a school after 60 days",
+      "The repair can begin immediately without any testing",
+      "The brakes must be tested twice, by two different people, before the bicycle leaves the workshop"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T09:42:17.071951Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 30,
+      "question_id": 36,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Brakes are tested twice, by two different people, before a bicycle leaves the workshop\"",
+      "quote": "Brakes are tested twice, by two different people, before a bicycle leaves the workshop",
+      "document_id": 4,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T09:43:32.292475Z"
+     }
+    },
+    {
+     "id": 33,
+     "topic_id": 3,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "What must visitors stay behind?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T09:41:39.457265Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 31,
+      "question_id": 33,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "yellow line",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Visitors stay behind the yellow line.\"",
+      "quote": "Visitors stay behind the yellow line.",
+      "document_id": 4,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T09:43:32.309094Z"
+     }
+    },
+    {
+     "id": 34,
+     "topic_id": 3,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "Where do old batteries go?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T09:41:39.457265Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 32,
+      "question_id": 34,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "red box",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Old batteries go into the red box and never into the normal waste, because they can catch fire.\"",
+      "quote": "Old batteries go into the red box and never into the normal waste, because they can catch fire.",
+      "document_id": 4,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T09:43:32.326635Z"
+     }
+    },
+    {
+     "id": 30,
+     "topic_id": 3,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "A repair that costs ₹8000 or more starts only after the customer has agreed in writing.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T09:40:40.291801Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 33,
+      "question_id": 30,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A repair that costs ₹800 or more starts only after the customer has agreed in writing.\"",
+      "quote": "A repair that costs ₹800 or more starts only after the customer has agreed in writing.",
+      "document_id": 4,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T09:43:32.341621Z"
+     }
+    },
+    {
+     "id": 31,
+     "topic_id": 3,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "Everyone wears safety glasses when a grinder is running.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T09:40:40.291801Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 34,
+      "question_id": 31,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Everyone wears safety glasses when a grinder is running.\"",
+      "quote": "Everyone wears safety glasses when a grinder is running.",
+      "document_id": 4,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T09:43:32.355181Z"
+     }
+    },
+    {
+     "id": 32,
+     "topic_id": 3,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "Brakes are tested twice, by one different people, before a bicycle leaves the workshop.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T09:40:40.291801Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 35,
+      "question_id": 32,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Brakes are tested twice, by two different people, before a bicycle leaves the workshop.\"",
+      "quote": "Brakes are tested twice, by two different people, before a bicycle leaves the workshop.",
+      "document_id": 4,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T09:43:32.367852Z"
+     }
+    },
+    {
+     "id": 26,
+     "topic_id": 3,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What must a person do before using a grinder in the workshop?",
+     "options": [
+      "Wear safety glasses",
+      "Tie back long hair",
+      "Pass the machine test",
+      "Stay behind the yellow line"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T09:40:13.423622Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 36,
+      "question_id": 26,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The passage states that the grinder may be used only by people who have passed the machine test.",
+      "quote": "The grinder may be used only by people who have passed the machine test",
+      "document_id": 4,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T09:43:32.379839Z"
+     }
+    },
+    {
+     "id": 27,
+     "topic_id": 3,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What should you do if a battery starts smoking in the workshop?",
+     "options": [
+      "Use the first aid box to treat the battery",
+      "Pour water on the battery to extinguish it",
+      "Tell the workshop manager immediately",
+      "Leave the room, close the door, and call the fire service"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T09:40:13.423622Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 37,
+      "question_id": 27,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"If a battery smokes, leave the room, close the door and call the fire service\"",
+      "quote": "If a battery smokes, leave the room, close the door and call the fire service",
+      "document_id": 4,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-13T09:43:32.391366Z"
+     }
+    },
+    {
+     "id": 28,
+     "topic_id": 3,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "Who is allowed to use the grinder in the workshop?",
+     "options": [
+      "People who have passed the machine test",
+      "Visitors who stay behind the yellow line",
+      "People with long hair tied back",
+      "Anyone wearing safety glasses"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T09:40:13.423622Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 38,
+      "question_id": 28,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The grinder may be used only by people who have passed the machine test.\"",
+      "quote": "The grinder may be used only by people who have passed the machine test.",
+      "document_id": 4,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T09:43:32.402566Z"
+     }
+    },
+    {
+     "id": 29,
+     "topic_id": 3,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "Where is the first aid box located in the workshop?",
+     "options": [
+      "In the workshop manager's office",
+      "On the wall near the door",
+      "Beside the sink",
+      "Next to the emergency exit"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T09:40:13.423622Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 39,
+      "question_id": 29,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The first aid box hangs beside the sink.\"",
+      "quote": "The first aid box hangs beside the sink.",
+      "document_id": 4,
+      "page_number": 3,
+      "section": null,
+      "attempted_at": "2026-12-13T09:43:32.414789Z"
+     }
+    }
+   ],
+   "messages": [
+    {
+     "id": 33,
+     "topic_id": 3,
+     "role": "learner",
+     "content": "Explain this in simple words.",
+     "details": null,
+     "created_at": "2026-12-13T09:44:01.779824Z"
+    },
+    {
+     "id": 34,
+     "topic_id": 3,
+     "role": "tutor",
+     "content": "Everyone wears safety glasses when a grinder is running. Long hair is tied back and loose sleeves are rolled up. The grinder may be used only by people who have passed the machine test. The machine test is valid for two years. Visitors stay behind the yellow line.\nA repair under ₹800 can start at once. A repair that costs ₹800 or more starts only after the customer has agreed in writing. Brakes are tested twice, by two different people, before a bicycle leaves the workshop. A bicycle that is not collected within 60 days is given to a school. Old batteries go\nIf a battery smokes, leave the room, close the door and call the fire service. Do not pour water on a burning battery. Small cuts are cleaned and written in the accident book on the same day. The workshop manager is Leena Okafor. The first aid box hangs beside the sink.\nSafety comes first in the workshop.\n\nEveryone wears safety glasses when using a grinder.\n\nLong hair must be tied back. Loose sleeves must be rolled up.\n\nOnly people who passed the machine test can use the grinder.\n\nThe test is good for two years.\n\nVisitors must stay behind the yellow line.\n\nSmall repairs under ₹800 can start right away.\n\nLarger repairs of ₹800 or more need written agreement.\n\nBrakes are tested twice by two people before a bike leaves.\n\nIf a bike is not collected in 60 days, it goes to a school.\n\nOld batteries are disposed of properly.\n\nIf a battery smokes, leave the room, close the door, and call fire service.\n\nDo not pour water on a burning battery.\n\nSmall cuts are cleaned and recorded the same day.\n\nThe first aid box is next to the sink.\n\nThe workshop manager is Leena Okafor.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_simple",
+      "points": [
+       {
+        "quote": "Everyone wears safety glasses when a grinder is running. Long hair is tied back and loose sleeves are rolled up. The grinder may be used only by people who have passed the machine test",
+        "title": "Workshop rules",
+        "section": null,
+        "statement": "Everyone wears safety glasses when a grinder is running. Long hair is tied back and loose sleeves are rolled up. The grinder may be used only by people who have passed the machine test. The machine test is valid for two years. Visitors stay behind the yellow line.",
+        "document_id": 4,
+        "page_number": 1
+       },
+       {
+        "quote": "A repair that costs ₹800 or more starts only after the customer has agreed in writing. Brakes are tested twice, by two different people, before a bicycle leaves the workshop. A bicycle that is not collected within 60 days is given to a school",
+        "title": "Workshop rules",
+        "section": null,
+        "statement": "A repair under ₹800 can start at once. A repair that costs ₹800 or more starts only after the customer has agreed in writing. Brakes are tested twice, by two different people, before a bicycle leaves the workshop. A bicycle that is not collected within 60 days is given to a school. Old batteries go",
+        "document_id": 4,
+        "page_number": 2
+       },
+       {
+        "quote": "If a battery smokes, leave the room, close the door and call the fire service. Do not pour water on a burning battery. Small cuts are cleaned and written in the accident book on the same day",
+        "title": "Workshop rules",
+        "section": null,
+        "statement": "If a battery smokes, leave the room, close the door and call the fire service. Do not pour water on a burning battery. Small cuts are cleaned and written in the accident book on the same day. The workshop manager is Leena Okafor. The first aid box hangs beside the sink.",
+        "document_id": 4,
+        "page_number": 3
+       }
+      ],
+      "general": "Safety comes first in the workshop.\n\nEveryone wears safety glasses when using a grinder.\n\nLong hair must be tied back. Loose sleeves must be rolled up.\n\nOnly people who passed the machine test can use the grinder.\n\nThe test is good for two years.\n\nVisitors must stay behind the yellow line.\n\nSmall repairs under ₹800 can start right away.\n\nLarger repairs of ₹800 or more need written agreement.\n\nBrakes are tested twice by two people before a bike leaves.\n\nIf a bike is not collected in 60 days, it goes to a school.\n\nOld batteries are disposed of properly.\n\nIf a battery smokes, leave the room, close the door, and call fire service.\n\nDo not pour water on a burning battery.\n\nSmall cuts are cleaned and recorded the same day.\n\nThe first aid box is next to the sink.\n\nThe workshop manager is Leena Okafor.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T09:44:01.779824Z"
+    },
+    {
+     "id": 35,
+     "topic_id": 3,
+     "role": "learner",
+     "content": "Explain this in technical detail.",
+     "details": null,
+     "created_at": "2026-12-13T09:44:38.881770Z"
+    },
+    {
+     "id": 36,
+     "topic_id": 3,
+     "role": "tutor",
+     "content": "Everyone wears safety glasses when a grinder is running. Long hair is tied back and loose sleeves are rolled up. The grinder may be used only by people who have passed the machine test. The machine test is valid for two years. Visitors stay behind the yellow line.\nA repair under ₹800 can start at once. A repair that costs ₹800 or more starts only after the customer has agreed in writing. Brakes are tested twice, by two different people, before a bicycle leaves the workshop. A bicycle that is not collected within 60 days is given to a school. Old batteries go\nIf a battery smokes, leave the room, close the door and call the fire service. Do not pour water on a burning battery. Small cuts are cleaned and written in the accident book on the same day. The workshop manager is Leena Okafor. The first aid box hangs beside the sink.\nThe workshop rules are guidelines to ensure safety, quality, and order during all activities in the workshop. Here is a precise explanation with technical terms and their meanings:\n\n1. **Safety glasses** – These are protective eyewear worn by all workers when using tools like a grinder. They prevent eye injuries from flying particles or sparks.\n\n2. **Long hair tied back** – This rule ensures that hair does not get caught in moving machinery, which could cause injury. Hair is secured to prevent it from interfering with operation.\n\n3. **Loose sleeves rolled up** – This prevents sleeves from getting caught in machines during operation, reducing the risk of injury.\n\n4. **Machine test** – A formal assessment that confirms a person is trained and capable of safely operating a grinder. Only those who pass this test are allowed to use the machine.\n\n5. **Validity of machine test (two years)** – The machine test result remains valid for two years. After that, the person must retake the test to continue using the machine.\n\n6. **Yellow line** – A marked boundary that visitors must stay behind. It ensures that only trained staff work in active areas, keeping visitors safe.\n\n7. **Repair under ₹800** – A small repair that costs less than ₹800 can begin immediately without prior customer approval.\n\n8. **Repair over ₹800** – A repair costing ₹800 or more requires written customer agreement before it starts. This ensures transparency and customer consent.\n\n9. **Brake testing (twice by two different people)** – Before a bicycle leaves the workshop, brakes are tested twice by two different技术人员",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_technical",
+      "points": [
+       {
+        "quote": "Everyone wears safety glasses when a grinder is running. Long hair is tied back and loose sleeves are rolled up. The grinder may be used only by people who have passed the machine test",
+        "title": "Workshop rules",
+        "section": null,
+        "statement": "Everyone wears safety glasses when a grinder is running. Long hair is tied back and loose sleeves are rolled up. The grinder may be used only by people who have passed the machine test. The machine test is valid for two years. Visitors stay behind the yellow line.",
+        "document_id": 4,
+        "page_number": 1
+       },
+       {
+        "quote": "A repair that costs ₹800 or more starts only after the customer has agreed in writing. Brakes are tested twice, by two different people, before a bicycle leaves the workshop. A bicycle that is not collected within 60 days is given to a school",
+        "title": "Workshop rules",
+        "section": null,
+        "statement": "A repair under ₹800 can start at once. A repair that costs ₹800 or more starts only after the customer has agreed in writing. Brakes are tested twice, by two different people, before a bicycle leaves the workshop. A bicycle that is not collected within 60 days is given to a school. Old batteries go",
+        "document_id": 4,
+        "page_number": 2
+       },
+       {
+        "quote": "If a battery smokes, leave the room, close the door and call the fire service. Do not pour water on a burning battery. Small cuts are cleaned and written in the accident book on the same day",
+        "title": "Workshop rules",
+        "section": null,
+        "statement": "If a battery smokes, leave the room, close the door and call the fire service. Do not pour water on a burning battery. Small cuts are cleaned and written in the accident book on the same day. The workshop manager is Leena Okafor. The first aid box hangs beside the sink.",
+        "document_id": 4,
+        "page_number": 3
+       }
+      ],
+      "general": "The workshop rules are guidelines to ensure safety, quality, and order during all activities in the workshop. Here is a precise explanation with technical terms and their meanings:\n\n1. **Safety glasses** – These are protective eyewear worn by all workers when using tools like a grinder. They prevent eye injuries from flying particles or sparks.\n\n2. **Long hair tied back** – This rule ensures that hair does not get caught in moving machinery, which could cause injury. Hair is secured to prevent it from interfering with operation.\n\n3. **Loose sleeves rolled up** – This prevents sleeves from getting caught in machines during operation, reducing the risk of injury.\n\n4. **Machine test** – A formal assessment that confirms a person is trained and capable of safely operating a grinder. Only those who pass this test are allowed to use the machine.\n\n5. **Validity of machine test (two years)** – The machine test result remains valid for two years. After that, the person must retake the test to continue using the machine.\n\n6. **Yellow line** – A marked boundary that visitors must stay behind. It ensures that only trained staff work in active areas, keeping visitors safe.\n\n7. **Repair under ₹800** – A small repair that costs less than ₹800 can begin immediately without prior customer approval.\n\n8. **Repair over ₹800** – A repair costing ₹800 or more requires written customer agreement before it starts. This ensures transparency and customer consent.\n\n9. **Brake testing (twice by two different people)** – Before a bicycle leaves the workshop, brakes are tested twice by two different技术人员",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T09:44:38.881770Z"
+    },
+    {
+     "id": 37,
+     "topic_id": 3,
+     "role": "learner",
+     "content": "Give me a practical example.",
+     "details": null,
+     "created_at": "2026-12-13T09:45:05.688859Z"
+    },
+    {
+     "id": 38,
+     "topic_id": 3,
+     "role": "tutor",
+     "content": "Everyone wears safety glasses when a grinder is running. Long hair is tied back and loose sleeves are rolled up. The grinder may be used only by people who have passed the machine test. The machine test is valid for two years. Visitors stay behind the yellow line.\nA repair under ₹800 can start at once. A repair that costs ₹800 or more starts only after the customer has agreed in writing. Brakes are tested twice, by two different people, before a bicycle leaves the workshop. A bicycle that is not collected within 60 days is given to a school. Old batteries go\nIf a battery smokes, leave the room, close the door and call the fire service. Do not pour water on a burning battery. Small cuts are cleaned and written in the accident book on the same day. The workshop manager is Leena Okafor. The first aid box hangs beside the sink.\nA practical example is a bicycle repair shop where a worker fixes a bike. If the repair cost is less than ₹800, the worker can start the repair immediately. This shows the topic because it ensures quick service for small jobs without waiting for extra approval, making the process efficient and customer-friendly. It follows the rule that only agreed-upon repairs (over ₹800) require written consent, which helps protect both the customer and the workshop from misunderstandings.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "example",
+      "points": [
+       {
+        "quote": "Everyone wears safety glasses when a grinder is running. Long hair is tied back and loose sleeves are rolled up. The grinder may be used only by people who have passed the machine test",
+        "title": "Workshop rules",
+        "section": null,
+        "statement": "Everyone wears safety glasses when a grinder is running. Long hair is tied back and loose sleeves are rolled up. The grinder may be used only by people who have passed the machine test. The machine test is valid for two years. Visitors stay behind the yellow line.",
+        "document_id": 4,
+        "page_number": 1
+       },
+       {
+        "quote": "A repair that costs ₹800 or more starts only after the customer has agreed in writing. Brakes are tested twice, by two different people, before a bicycle leaves the workshop. A bicycle that is not collected within 60 days is given to a school",
+        "title": "Workshop rules",
+        "section": null,
+        "statement": "A repair under ₹800 can start at once. A repair that costs ₹800 or more starts only after the customer has agreed in writing. Brakes are tested twice, by two different people, before a bicycle leaves the workshop. A bicycle that is not collected within 60 days is given to a school. Old batteries go",
+        "document_id": 4,
+        "page_number": 2
+       },
+       {
+        "quote": "If a battery smokes, leave the room, close the door and call the fire service. Do not pour water on a burning battery. Small cuts are cleaned and written in the accident book on the same day",
+        "title": "Workshop rules",
+        "section": null,
+        "statement": "If a battery smokes, leave the room, close the door and call the fire service. Do not pour water on a burning battery. Small cuts are cleaned and written in the accident book on the same day. The workshop manager is Leena Okafor. The first aid box hangs beside the sink.",
+        "document_id": 4,
+        "page_number": 3
+       }
+      ],
+      "general": "A practical example is a bicycle repair shop where a worker fixes a bike. If the repair cost is less than ₹800, the worker can start the repair immediately. This shows the topic because it ensures quick service for small jobs without waiting for extra approval, making the process efficient and customer-friendly. It follows the rule that only agreed-upon repairs (over ₹800) require written consent, which helps protect both the customer and the workshop from misunderstandings.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T09:45:05.688859Z"
+    },
+    {
+     "id": 39,
+     "topic_id": 3,
+     "role": "learner",
+     "content": "Give me an exercise.",
+     "details": null,
+     "created_at": "2026-12-13T09:45:37.513120Z"
+    },
+    {
+     "id": 40,
+     "topic_id": 3,
+     "role": "tutor",
+     "content": "Everyone wears safety glasses when a grinder is running. Long hair is tied back and loose sleeves are rolled up. The grinder may be used only by people who have passed the machine test. The machine test is valid for two years. Visitors stay behind the yellow line.\nA repair under ₹800 can start at once. A repair that costs ₹800 or more starts only after the customer has agreed in writing. Brakes are tested twice, by two different people, before a bicycle leaves the workshop. A bicycle that is not collected within 60 days is given to a school. Old batteries go入\nIf a battery smokes, leave the room, close the door and call the fire service. Do not pour water on a burning battery. Small cuts are cleaned and written in the accident book on the same day. The workshop manager is Leena Okafor. The first aid box hangs beside the sink.\nImagine you are a workshop assistant. A customer brings in a bicycle with a broken brake. The repair will cost ₹950. Write a short step-by-step explanation of what you would do, following the workshop rules. Include at least three safety rules and one rule about customer agreement.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "exercise",
+      "points": [
+       {
+        "quote": "Everyone wears safety glasses when a grinder is running. Long hair is tied back and loose sleeves are rolled up. The grinder may be used only by people who have passed the machine test",
+        "title": "Workshop rules",
+        "section": null,
+        "statement": "Everyone wears safety glasses when a grinder is running. Long hair is tied back and loose sleeves are rolled up. The grinder may be used only by people who have passed the machine test. The machine test is valid for two years. Visitors stay behind the yellow line.",
+        "document_id": 4,
+        "page_number": 1
+       },
+       {
+        "quote": "A repair that costs ₹800 or more starts only after the customer has agreed in writing. Brakes are tested twice, by two different people, before a bicycle leaves the workshop. A bicycle that is not collected within 60 days is given to a school",
+        "title": "Workshop rules",
+        "section": null,
+        "statement": "A repair under ₹800 can start at once. A repair that costs ₹800 or more starts only after the customer has agreed in writing. Brakes are tested twice, by two different people, before a bicycle leaves the workshop. A bicycle that is not collected within 60 days is given to a school. Old batteries go入",
+        "document_id": 4,
+        "page_number": 2
+       },
+       {
+        "quote": "If a battery smokes, leave the room, close the door and call the fire service. Do not pour water on a burning battery. Small cuts are cleaned and written in the accident book on the same day",
+        "title": "Workshop rules",
+        "section": null,
+        "statement": "If a battery smokes, leave the room, close the door and call the fire service. Do not pour water on a burning battery. Small cuts are cleaned and written in the accident book on the same day. The workshop manager is Leena Okafor. The first aid box hangs beside the sink.",
+        "document_id": 4,
+        "page_number": 3
+       }
+      ],
+      "general": null,
+      "skipped": 0,
+      "exercise": "Imagine you are a workshop assistant. A customer brings in a bicycle with a broken brake. The repair will cost ₹950. Write a short step-by-step explanation of what you would do, following the workshop rules. Include at least three safety rules and one rule about customer agreement.",
+      "sample_answer": "Step 1: I would wear safety glasses and tie back my long hair, rolling up my sleeves to follow the safety rules. Step 2: I would check that I have passed the machine test, which is valid for two years, so I can operate the grinder or tools safely. Step 3: Since the repair costs ₹950, which is ₹800 or more, I would explain to the customer that they must agree in writing before the repair starts. Step 4: I would then test the brakes twice, by two different people, before the bicycle leaves the workshop, as required by the rules. This ensures the brakes are safe and the bicycle will work properly after repair.",
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T09:45:37.513120Z"
+    },
+    {
+     "id": 41,
+     "topic_id": 3,
+     "role": "learner",
+     "content": "What must I do if a battery smokes?",
+     "details": null,
+     "created_at": "2026-12-13T09:45:45.470053Z"
+    },
+    {
+     "id": 42,
+     "topic_id": 3,
+     "role": "tutor",
+     "content": "If a battery smokes, leave the room, close the door and call the fire service. Do not pour water on a burning battery.",
+     "details": {
+      "label": null,
+      "action": "ask",
+      "points": [
+       {
+        "quote": "If a battery smokes, leave the room, close the door and call the fire service. Do not pour water on a burning battery",
+        "title": "Workshop rules",
+        "section": null,
+        "statement": "If a battery smokes, leave the room, close the door and call the fire service. Do not pour water on a burning battery.",
+        "document_id": 4,
+        "page_number": 3
+       }
+      ],
+      "general": null,
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T09:45:45.470053Z"
+    },
+    {
+     "id": 43,
+     "topic_id": 3,
+     "role": "learner",
+     "content": "Can you say that in other words?",
+     "details": null,
+     "created_at": "2026-12-13T09:45:56.996007Z"
+    },
+    {
+     "id": 44,
+     "topic_id": 3,
+     "role": "tutor",
+     "content": "Your documents do not answer this.\nIf a battery starts smoking, you should immediately leave the room, close the door, and call the fire service. Do not try to put out the smoke with water.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "ask",
+      "points": [],
+      "general": "If a battery starts smoking, you should immediately leave the room, close the door, and call the fire service. Do not try to put out the smoke with water.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": true
+     },
+     "created_at": "2026-12-13T09:45:56.996007Z"
+    },
+    {
+     "id": 45,
+     "topic_id": 3,
+     "role": "learner",
+     "content": "What is my monthly salary at the workshop?",
+     "details": null,
+     "created_at": "2026-12-13T09:46:03.065166Z"
+    },
+    {
+     "id": 46,
+     "topic_id": 3,
+     "role": "tutor",
+     "content": "Your documents do not answer this.",
+     "details": {
+      "label": null,
+      "action": "ask",
+      "points": [],
+      "general": null,
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": true
+     },
+     "created_at": "2026-12-13T09:46:03.065166Z"
+    },
+    {
+     "id": 47,
+     "topic_id": 3,
+     "role": "learner",
+     "content": "Explain my wrong answer. Which of the following actions is required for someone to use a grinder in the workshop?",
+     "details": null,
+     "created_at": "2026-12-13T09:46:09.829996Z"
+    },
+    {
+     "id": 48,
+     "topic_id": 3,
+     "role": "tutor",
+     "content": "The right answer is: They must have passed the machine test",
+     "details": {
+      "label": null,
+      "action": "explain_mistake",
+      "points": [
+       {
+        "quote": "The grinder may be used only by people who have passed the machine test",
+        "title": "Workshop rules",
+        "section": null,
+        "statement": "The right answer is: They must have passed the machine test",
+        "document_id": 4,
+        "page_number": 1
+       }
+      ],
+      "general": null,
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T09:46:09.829996Z"
+    }
+   ]
+  }
+ },
+ "plans": []
+}

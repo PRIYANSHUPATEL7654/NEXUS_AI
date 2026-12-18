@@ -11,6 +11,22 @@ from pydantic import (
 )
 
 
+# Browsers may still report names that the timezone database has since renamed.
+RENAMED_TIMEZONES = {"Asia/Calcutta": "Asia/Kolkata"}
+
+
+def normalize_timezone(value: str) -> str:
+    name = value.strip()
+    name = RENAMED_TIMEZONES.get(name, name)
+    try:
+        ZoneInfo(name)
+    except (ZoneInfoNotFoundError, ValueError, OSError) as error:
+        raise ValueError(
+            "Use a valid IANA timezone such as Asia/Kolkata or UTC"
+        ) from error
+    return name
+
+
 class UserBase(BaseModel):
     name: str = Field(
         min_length=2,
@@ -30,6 +46,20 @@ class UserRegister(UserBase):
         min_length=8,
         max_length=128
     )
+
+    timezone: str = Field(
+        default="Asia/Kolkata",
+        max_length=50
+    )
+
+    @field_validator("timezone", mode="before")
+    @classmethod
+    def use_browser_timezone(cls, value: Any) -> str:
+        # The browser supplies this, so an odd value must not block registration.
+        try:
+            return normalize_timezone(str(value or "")[:50])
+        except ValueError:
+            return "Asia/Kolkata"
 
 
 class UserUpdate(BaseModel):
@@ -99,16 +129,7 @@ class UserProfileUpdate(BaseModel):
         if value is None:
             return value
 
-        normalized_value = value.strip()
-
-        try:
-            ZoneInfo(normalized_value)
-        except (ZoneInfoNotFoundError, ValueError):
-            raise ValueError(
-                "Use a valid IANA timezone such as Asia/Kolkata or UTC"
-            )
-
-        return normalized_value
+        return normalize_timezone(value)
 
     @field_validator("preferred_currency")
     @classmethod

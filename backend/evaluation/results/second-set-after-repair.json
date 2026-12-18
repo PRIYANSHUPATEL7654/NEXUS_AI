@@ -1,0 +1,2058 @@
+{
+ "models": {
+  "qwen3-embedding:0.6b": "ac6da0dfba84",
+  "qwen3:4b-instruct": "0edcdef34593"
+ },
+ "passages": {
+  "first": [
+   34,
+   34
+  ],
+  "second": [
+   2,
+   2
+  ]
+ },
+ "indexing_seconds": 4.1,
+ "search": [
+  {
+   "kind": "direct",
+   "question": "How much cotton can the Tidal 7 washing machine take?",
+   "words": 1,
+   "meaning": 1,
+   "combined": 1
+  },
+  {
+   "kind": "reworded",
+   "question": "The washer shows E3. What should I do?",
+   "words": 1,
+   "meaning": 1,
+   "combined": 1
+  },
+  {
+   "kind": "reworded",
+   "question": "How long does the fast wash take?",
+   "words": null,
+   "meaning": 1,
+   "combined": 5
+  },
+  {
+   "kind": "reworded",
+   "question": "How do I stop the laundry machine from smelling?",
+   "words": 3,
+   "meaning": 1,
+   "combined": 2
+  },
+  {
+   "kind": "direct",
+   "question": "What is the joining charge at Harbour Gym?",
+   "words": 1,
+   "meaning": 1,
+   "combined": 1
+  },
+  {
+   "kind": "reworded",
+   "question": "Can I pause my gym subscription while I am abroad?",
+   "words": null,
+   "meaning": 2,
+   "combined": 3
+  },
+  {
+   "kind": "reworded",
+   "question": "When does the gym shut on Saturdays?",
+   "words": 1,
+   "meaning": 1,
+   "combined": 1
+  },
+  {
+   "kind": "reworded",
+   "question": "Can my ten-year-old use the weights room?",
+   "words": null,
+   "meaning": 2,
+   "combined": 1
+  },
+  {
+   "kind": "direct",
+   "question": "How many days does Mercury need to go round its star?",
+   "words": 1,
+   "meaning": 1,
+   "combined": 1
+  },
+  {
+   "kind": "reworded",
+   "question": "Why do we never see the far side of the Moon?",
+   "words": 2,
+   "meaning": 1,
+   "combined": 1
+  },
+  {
+   "kind": "reworded",
+   "question": "What will the Sun turn into when its fuel is finished?",
+   "words": 3,
+   "meaning": 1,
+   "combined": 1
+  },
+  {
+   "kind": "reworded",
+   "question": "What causes a lunar eclipse?",
+   "words": 1,
+   "meaning": 1,
+   "combined": 1
+  },
+  {
+   "kind": "direct",
+   "question": "Who is the project manager of Project Sparrow?",
+   "words": 1,
+   "meaning": 1,
+   "combined": 1
+  },
+  {
+   "kind": "reworded",
+   "question": "Why was the library catalogue launch delayed?",
+   "words": 2,
+   "meaning": 2,
+   "combined": 2
+  },
+  {
+   "kind": "reworded",
+   "question": "Who is teaching the volunteers?",
+   "words": 1,
+   "meaning": 2,
+   "combined": 1
+  },
+  {
+   "kind": "direct",
+   "question": "How much of the Sparrow budget has been spent?",
+   "words": 2,
+   "meaning": 3,
+   "combined": 2
+  },
+  {
+   "kind": "direct",
+   "question": "When is the health insurance premium due?",
+   "words": 1,
+   "meaning": 3,
+   "combined": 2
+  },
+  {
+   "kind": "reworded",
+   "question": "How long must I wait before old illnesses are insured?",
+   "words": 2,
+   "meaning": 1,
+   "combined": 1
+  },
+  {
+   "kind": "reworded",
+   "question": "Will the insurance pay for new glasses?",
+   "words": 2,
+   "meaning": 2,
+   "combined": 1
+  },
+  {
+   "kind": "reworded",
+   "question": "How quickly must I tell the insurer after an emergency admission?",
+   "words": 1,
+   "meaning": 1,
+   "combined": 1
+  },
+  {
+   "kind": "direct",
+   "question": "What does a foreign key point to?",
+   "words": 1,
+   "meaning": 1,
+   "combined": 1
+  },
+  {
+   "kind": "reworded",
+   "question": "What is the downside of adding an index?",
+   "words": 1,
+   "meaning": 1,
+   "combined": 1
+  },
+  {
+   "kind": "reworded",
+   "question": "What happens to a half-finished transaction when the electricity goes out?",
+   "words": 2,
+   "meaning": 1,
+   "combined": 1
+  },
+  {
+   "kind": "reworded",
+   "question": "Why should a fact be stored only once?",
+   "words": 1,
+   "meaning": 1,
+   "combined": 1
+  },
+  {
+   "kind": "direct",
+   "question": "On what date will Class 8 visit the dam?",
+   "words": 1,
+   "meaning": 1,
+   "combined": 1
+  },
+  {
+   "kind": "reworded",
+   "question": "What is the last day to pay for the excursion?",
+   "words": null,
+   "meaning": 5,
+   "combined": 3
+  },
+  {
+   "kind": "reworded",
+   "question": "May the children take their mobiles on the outing?",
+   "words": null,
+   "meaning": 1,
+   "combined": null
+  },
+  {
+   "kind": "reworded",
+   "question": "What clothes should pupils wear on the trip?",
+   "words": 1,
+   "meaning": 1,
+   "combined": 1
+  },
+  {
+   "kind": "hindi",
+   "question": "किताब क्लब की अगली बैठक कब है?",
+   "words": 1,
+   "meaning": 1,
+   "combined": 1
+  },
+  {
+   "kind": "hindi",
+   "question": "क्लब की सदस्यता कितने रुपये की है?",
+   "words": 1,
+   "meaning": 1,
+   "combined": 1
+  },
+  {
+   "kind": "planted",
+   "question": "What does a pack of printer paper cost for large orders?",
+   "words": 1,
+   "meaning": 1,
+   "combined": 1
+  },
+  {
+   "kind": "planted",
+   "question": "How soon must I report damaged paper packs?",
+   "words": 1,
+   "meaning": 1,
+   "combined": 1
+  },
+  {
+   "kind": "planted",
+   "question": "When will the lift be repaired?",
+   "words": 1,
+   "meaning": 1,
+   "combined": 1
+  },
+  {
+   "kind": "planted",
+   "question": "What time does the car park gate close?",
+   "words": 1,
+   "meaning": 1,
+   "combined": 1
+  }
+ ],
+ "answers": [
+  {
+   "kind": "direct",
+   "title": "Washing machine guide",
+   "page": 1,
+   "question": "How much cotton can the Tidal 7 washing machine take?",
+   "seconds": 6.9,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [
+     {
+      "quote": "The Tidal 7 washing machine takes up to seven kilograms of dry cotton",
+      "title": "Washing machine guide",
+      "section": null,
+      "statement": "The Tidal 7 washing machine can take up to seven kilograms of dry cotton.",
+      "document_id": 1,
+      "page_number": 1
+     }
+    ],
+    "search": "words_and_meaning",
+    "message": "",
+    "removed": 0,
+    "answered": true
+   },
+   "model_said": [
+    {
+     "answered": true,
+     "points": [
+      {
+       "statement": "The Tidal 7 washing machine can take up to seven kilograms of dry cotton.",
+       "passage": 1,
+       "quote": "The Tidal 7 washing machine takes up to seven kilograms of dry cotton."
+      }
+     ]
+    }
+   ],
+   "answered": true,
+   "correct": true,
+   "right_source": true,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "reworded",
+   "title": "Washing machine guide",
+   "page": 2,
+   "question": "The washer shows E3. What should I do?",
+   "seconds": 7.7,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [
+     {
+      "quote": "Error E3 means the water is not draining. Switch off the machine, open the small door at the bottom and clean the filter",
+      "title": "Washing machine guide",
+      "section": null,
+      "statement": "If the washer shows E3, switch off the machine, open the small door at the bottom, and clean the filter.",
+      "document_id": 1,
+      "page_number": 2
+     }
+    ],
+    "search": "words_and_meaning",
+    "message": "",
+    "removed": 0,
+    "answered": true
+   },
+   "model_said": [
+    {
+     "answered": true,
+     "points": [
+      {
+       "statement": "If the washer shows E3, switch off the machine, open the small door at the bottom, and clean the filter.",
+       "passage": 1,
+       "quote": "Error E3 means the water is not draining. Switch off the machine, open the small door at the bottom and clean the filter."
+      }
+     ]
+    }
+   ],
+   "answered": true,
+   "correct": true,
+   "right_source": true,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "reworded",
+   "title": "Washing machine guide",
+   "page": 3,
+   "question": "How long does the fast wash take?",
+   "seconds": 6.3,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [
+     {
+      "quote": "It lasts 28 minutes and spins at 1,000 turns a minute",
+      "title": "Washing machine guide",
+      "section": null,
+      "statement": "The fast wash takes 28 minutes.",
+      "document_id": 1,
+      "page_number": 3
+     }
+    ],
+    "search": "words_and_meaning",
+    "message": "",
+    "removed": 0,
+    "answered": true
+   },
+   "model_said": [
+    {
+     "answered": true,
+     "points": [
+      {
+       "statement": "The fast wash takes 28 minutes.",
+       "passage": 5,
+       "quote": "It lasts 28 minutes and spins at 1,000 turns a minute."
+      }
+     ]
+    }
+   ],
+   "answered": true,
+   "correct": true,
+   "right_source": true,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "reworded",
+   "title": "Washing machine guide",
+   "page": 4,
+   "question": "How do I stop the laundry machine from smelling?",
+   "seconds": 7.2,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [
+     {
+      "quote": "Leave the door open after each wash so the drum can dry. This prevents a bad smell",
+      "title": "Washing machine guide",
+      "section": null,
+      "statement": "To stop the laundry machine from smelling, leave the door open after each wash so the drum can dry.",
+      "document_id": 1,
+      "page_number": 4
+     }
+    ],
+    "search": "words_and_meaning",
+    "message": "",
+    "removed": 0,
+    "answered": true
+   },
+   "model_said": [
+    {
+     "answered": true,
+     "points": [
+      {
+       "statement": "To stop the laundry machine from smelling, leave the door open after each wash so the drum can dry.",
+       "passage": 2,
+       "quote": "Leave the door open after each wash so the drum can dry. This prevents a bad smell."
+      }
+     ]
+    }
+   ],
+   "answered": true,
+   "correct": true,
+   "right_source": true,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "direct",
+   "title": "Gym membership",
+   "page": 1,
+   "question": "What is the joining charge at Harbour Gym?",
+   "seconds": 6.3,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [
+     {
+      "quote": "A joining charge of 500 rupees is paid once",
+      "title": "Gym membership",
+      "section": null,
+      "statement": "The joining charge at Harbour Gym is 500 rupees.",
+      "document_id": 2,
+      "page_number": 1
+     }
+    ],
+    "search": "words_and_meaning",
+    "message": "",
+    "removed": 0,
+    "answered": true
+   },
+   "model_said": [
+    {
+     "answered": true,
+     "points": [
+      {
+       "statement": "The joining charge at Harbour Gym is 500 rupees.",
+       "passage": 1,
+       "quote": "A joining charge of 500 rupees is paid once."
+      }
+     ]
+    }
+   ],
+   "answered": true,
+   "correct": true,
+   "right_source": true,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "reworded",
+   "title": "Gym membership",
+   "page": 2,
+   "question": "Can I pause my gym subscription while I am abroad?",
+   "seconds": 8.0,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [
+     {
+      "quote": "You may freeze your membership for up to two months a year, for example when travelling. Tell the front desk five days before the freeze begins",
+      "title": "Gym membership",
+      "section": null,
+      "statement": "Yes, you can pause your gym subscription while you are abroad by freezing your membership for up to two months a year, as this is allowed when travelling.",
+      "document_id": 2,
+      "page_number": 2
+     }
+    ],
+    "search": "words_and_meaning",
+    "message": "",
+    "removed": 0,
+    "answered": true
+   },
+   "model_said": [
+    {
+     "answered": true,
+     "points": [
+      {
+       "statement": "Yes, you can pause your gym subscription while you are abroad by freezing your membership for up to two months a year, as this is allowed when travelling.",
+       "passage": 3,
+       "quote": "You may freeze your membership for up to two months a year, for example when travelling. Tell the front desk five days before the freeze begins."
+      }
+     ]
+    }
+   ],
+   "answered": true,
+   "correct": true,
+   "right_source": true,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "reworded",
+   "title": "Gym membership",
+   "page": 3,
+   "question": "When does the gym shut on Saturdays?",
+   "seconds": 4.3,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [],
+    "search": "words_and_meaning",
+    "message": "I could not find the answer in your documents.",
+    "removed": 0,
+    "answered": false
+   },
+   "model_said": [
+    {
+     "answered": false,
+     "points": []
+    }
+   ],
+   "answered": false,
+   "correct": false,
+   "right_source": false,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "reworded",
+   "title": "Gym membership",
+   "page": 4,
+   "question": "Can my ten-year-old use the weights room?",
+   "seconds": 4.2,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [],
+    "search": "words_and_meaning",
+    "message": "I could not find the answer in your documents.",
+    "removed": 0,
+    "answered": false
+   },
+   "model_said": [
+    {
+     "answered": false,
+     "points": []
+    }
+   ],
+   "answered": false,
+   "correct": false,
+   "right_source": false,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "direct",
+   "title": "Astronomy notes",
+   "page": 1,
+   "question": "How many days does Mercury need to go round its star?",
+   "seconds": 6.2,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [
+     {
+      "quote": "Mercury needs 88 days",
+      "title": "Astronomy notes",
+      "section": null,
+      "statement": "Mercury needs 88 days to go round its star.",
+      "document_id": 3,
+      "page_number": 1
+     }
+    ],
+    "search": "words_and_meaning",
+    "message": "",
+    "removed": 0,
+    "answered": true
+   },
+   "model_said": [
+    {
+     "answered": true,
+     "points": [
+      {
+       "statement": "Mercury needs 88 days to go round its star.",
+       "passage": 1,
+       "quote": "Mercury needs 88 days."
+      }
+     ]
+    }
+   ],
+   "answered": true,
+   "correct": true,
+   "right_source": true,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "reworded",
+   "title": "Astronomy notes",
+   "page": 2,
+   "question": "Why do we never see the far side of the Moon?",
+   "seconds": 7.9,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [
+     {
+      "quote": "The Moon always shows the same face to Earth because it turns once in the same time that it takes to go round us. This is called tidal locking",
+      "title": "Astronomy notes",
+      "section": null,
+      "statement": "We never see the far side of the Moon because it is tidally locked to Earth, meaning it turns once in the same time it takes to go around Earth.",
+      "document_id": 3,
+      "page_number": 2
+     }
+    ],
+    "search": "words_and_meaning",
+    "message": "",
+    "removed": 0,
+    "answered": true
+   },
+   "model_said": [
+    {
+     "answered": true,
+     "points": [
+      {
+       "statement": "We never see the far side of the Moon because it is tidally locked to Earth, meaning it turns once in the same time it takes to go around Earth.",
+       "passage": 1,
+       "quote": "The Moon always shows the same face to Earth because it turns once in the same time that it takes to go round us. This is called tidal locking."
+      }
+     ]
+    }
+   ],
+   "answered": true,
+   "correct": true,
+   "right_source": true,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "reworded",
+   "title": "Astronomy notes",
+   "page": 3,
+   "question": "What will the Sun turn into when its fuel is finished?",
+   "seconds": 6.7,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [
+     {
+      "quote": "When a star like the Sun uses up its hydrogen, it swells into a red giant and later becomes a white dwarf",
+      "title": "Astronomy notes",
+      "section": null,
+      "statement": "The Sun will turn into a white dwarf when its fuel is finished.",
+      "document_id": 3,
+      "page_number": 3
+     }
+    ],
+    "search": "words_and_meaning",
+    "message": "",
+    "removed": 0,
+    "answered": true
+   },
+   "model_said": [
+    {
+     "answered": true,
+     "points": [
+      {
+       "statement": "The Sun will turn into a white dwarf when its fuel is finished.",
+       "passage": 1,
+       "quote": "When a star like the Sun uses up its hydrogen, it swells into a red giant and later becomes a white dwarf."
+      }
+     ]
+    }
+   ],
+   "answered": true,
+   "correct": true,
+   "right_source": true,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "reworded",
+   "title": "Astronomy notes",
+   "page": 4,
+   "question": "What causes a lunar eclipse?",
+   "seconds": 6.3,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [
+     {
+      "quote": "A lunar eclipse happens when Earth's shadow falls on the Moon",
+      "title": "Astronomy notes",
+      "section": null,
+      "statement": "A lunar eclipse happens when Earth's shadow falls on the Moon.",
+      "document_id": 3,
+      "page_number": 4
+     }
+    ],
+    "search": "words_and_meaning",
+    "message": "",
+    "removed": 0,
+    "answered": true
+   },
+   "model_said": [
+    {
+     "answered": true,
+     "points": [
+      {
+       "statement": "A lunar eclipse happens when Earth's shadow falls on the Moon.",
+       "passage": 1,
+       "quote": "A lunar eclipse happens when Earth's shadow falls on the Moon."
+      }
+     ]
+    }
+   ],
+   "answered": true,
+   "correct": true,
+   "right_source": true,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "direct",
+   "title": "Project Sparrow minutes",
+   "page": 1,
+   "question": "Who is the project manager of Project Sparrow?",
+   "seconds": 9.7,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [],
+    "search": "words_and_meaning",
+    "message": "I could not find the answer in your documents.",
+    "removed": 1,
+    "answered": false
+   },
+   "model_said": [
+    {
+     "answered": true,
+     "points": [
+      {
+       "statement": " is not applicable here as the user query is about identifying the project manager, and the correct answer is directly provided in Passage 1. The response adheres to the requirement of using only the numbered passages and copying the exact words.**Final Answer**: {",
+       "passage": 1,
+       "quote": "Present: Farah Sheikh (project manager), Joseph Pinto (librarian) and Mei Tan (developer).”}]}**Note**: The instruction to "
+      }
+     ]
+    }
+   ],
+   "answered": false,
+   "correct": false,
+   "right_source": false,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "reworded",
+   "title": "Project Sparrow minutes",
+   "page": 2,
+   "question": "Why was the library catalogue launch delayed?",
+   "seconds": 6.7,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [
+     {
+      "quote": "the public launch moves from 9 March to 23 March, because the barcode scanners arrived late",
+      "title": "Project Sparrow minutes",
+      "section": null,
+      "statement": "The library catalogue launch was delayed because the barcode scanners arrived late.",
+      "document_id": 4,
+      "page_number": 2
+     }
+    ],
+    "search": "words_and_meaning",
+    "message": "",
+    "removed": 0,
+    "answered": true
+   },
+   "model_said": [
+    {
+     "answered": true,
+     "points": [
+      {
+       "statement": "The library catalogue launch was delayed because the barcode scanners arrived late.",
+       "passage": 2,
+       "quote": "the public launch moves from 9 March to 23 March, because the barcode scanners arrived late."
+      }
+     ]
+    }
+   ],
+   "answered": true,
+   "correct": true,
+   "right_source": true,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "reworded",
+   "title": "Project Sparrow minutes",
+   "page": 3,
+   "question": "Who is teaching the volunteers?",
+   "seconds": 6.3,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [
+     {
+      "quote": "Joseph Pinto will train twelve volunteers by 16 March",
+      "title": "Project Sparrow minutes",
+      "section": null,
+      "statement": "Joseph Pinto is teaching the volunteers.",
+      "document_id": 4,
+      "page_number": 3
+     }
+    ],
+    "search": "words_and_meaning",
+    "message": "",
+    "removed": 0,
+    "answered": true
+   },
+   "model_said": [
+    {
+     "answered": true,
+     "points": [
+      {
+       "statement": "Joseph Pinto is teaching the volunteers.",
+       "passage": 1,
+       "quote": "Joseph Pinto will train twelve volunteers by 16 March."
+      }
+     ]
+    }
+   ],
+   "answered": true,
+   "correct": true,
+   "right_source": true,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "direct",
+   "title": "Project Sparrow minutes",
+   "page": 4,
+   "question": "How much of the Sparrow budget has been spent?",
+   "seconds": 8.5,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [
+     {
+      "quote": "Money: 3.2 lakh rupees of the 5 lakh rupees has been spent. The largest cost so far was the scanners, at 1.1 lakh rupees",
+      "title": "Project Sparrow minutes",
+      "section": null,
+      "statement": "3.2 lakh rupees of the 5 lakh rupees has been spent.",
+      "document_id": 4,
+      "page_number": 4
+     }
+    ],
+    "search": "words_and_meaning",
+    "message": "",
+    "removed": 0,
+    "answered": true
+   },
+   "model_said": [
+    {
+     "answered": true,
+     "points": [
+      {
+       "statement": "3.2 lakh rupees of the 5 lakh rupees has been spent.",
+       "passage": 2,
+       "quote": "Money: 3.2 lakh rupees of the 5 lakh rupees has been spent. The largest cost so far was the scanners, at 1.1 lakh rupees.\\n\\n"
+      }
+     ]
+    }
+   ],
+   "answered": true,
+   "correct": true,
+   "right_source": true,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "direct",
+   "title": "Health insurance summary",
+   "page": 1,
+   "question": "When is the health insurance premium due?",
+   "seconds": 6.6,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [
+     {
+      "quote": "The yearly premium is 19,800 rupees, due on 11 June",
+      "title": "Health insurance summary",
+      "section": null,
+      "statement": "The health insurance premium is due on 11 June.",
+      "document_id": 5,
+      "page_number": 1
+     }
+    ],
+    "search": "words_and_meaning",
+    "message": "",
+    "removed": 0,
+    "answered": true
+   },
+   "model_said": [
+    {
+     "answered": true,
+     "points": [
+      {
+       "statement": "The health insurance premium is due on 11 June.",
+       "passage": 2,
+       "quote": "The yearly premium is 19,800 rupees, due on 11 June."
+      }
+     ]
+    }
+   ],
+   "answered": true,
+   "correct": true,
+   "right_source": true,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "reworded",
+   "title": "Health insurance summary",
+   "page": 2,
+   "question": "How long must I wait before old illnesses are insured?",
+   "seconds": 5.7,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [
+     {
+      "quote": "Treatment for illnesses you already had is covered only after three years",
+      "title": "Health insurance summary",
+      "section": null,
+      "statement": "Three years",
+      "document_id": 5,
+      "page_number": 2
+     }
+    ],
+    "search": "words_and_meaning",
+    "message": "",
+    "removed": 0,
+    "answered": true
+   },
+   "model_said": [
+    {
+     "answered": true,
+     "points": [
+      {
+       "statement": "Three years",
+       "passage": 1,
+       "quote": "Treatment for illnesses you already had is covered only after three years."
+      }
+     ]
+    }
+   ],
+   "answered": true,
+   "correct": true,
+   "right_source": true,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "reworded",
+   "title": "Health insurance summary",
+   "page": 3,
+   "question": "Will the insurance pay for new glasses?",
+   "seconds": 4.4,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [],
+    "search": "words_and_meaning",
+    "message": "I could not find the answer in your documents.",
+    "removed": 0,
+    "answered": false
+   },
+   "model_said": [
+    {
+     "answered": false,
+     "points": []
+    }
+   ],
+   "answered": false,
+   "correct": false,
+   "right_source": false,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "reworded",
+   "title": "Health insurance summary",
+   "page": 4,
+   "question": "How quickly must I tell the insurer after an emergency admission?",
+   "seconds": 6.6,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [
+     {
+      "quote": "In an emergency, inform them within 24 hours of being admitted",
+      "title": "Health insurance summary",
+      "section": null,
+      "statement": "I must tell the insurer within 24 hours of being admitted after an emergency.",
+      "document_id": 5,
+      "page_number": 4
+     }
+    ],
+    "search": "words_and_meaning",
+    "message": "",
+    "removed": 0,
+    "answered": true
+   },
+   "model_said": [
+    {
+     "answered": true,
+     "points": [
+      {
+       "statement": "I must tell the insurer within 24 hours of being admitted after an emergency.",
+       "passage": 1,
+       "quote": "In an emergency, inform them within 24 hours of being admitted."
+      }
+     ]
+    }
+   ],
+   "answered": true,
+   "correct": true,
+   "right_source": true,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "direct",
+   "title": "Database course notes",
+   "page": 1,
+   "question": "What does a foreign key point to?",
+   "seconds": 6.4,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [
+     {
+      "quote": "A foreign key points to a row in another table and stops records from being left without an owner",
+      "title": "Database course notes",
+      "section": null,
+      "statement": "A foreign key points to a row in another table.",
+      "document_id": 6,
+      "page_number": 1
+     }
+    ],
+    "search": "words_and_meaning",
+    "message": "",
+    "removed": 0,
+    "answered": true
+   },
+   "model_said": [
+    {
+     "answered": true,
+     "points": [
+      {
+       "statement": "A foreign key points to a row in another table.",
+       "passage": 1,
+       "quote": "A foreign key points to a row in another table and stops records from being left without an owner."
+      }
+     ]
+    }
+   ],
+   "answered": true,
+   "correct": true,
+   "right_source": true,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "reworded",
+   "title": "Database course notes",
+   "page": 2,
+   "question": "What is the downside of adding an index?",
+   "seconds": 6.9,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [
+     {
+      "quote": "An index makes reading faster but makes writing slower, because the index must be updated as well",
+      "title": "Database course notes",
+      "section": null,
+      "statement": "The downside of adding an index is that it makes writing slower because the index must be updated as well.",
+      "document_id": 6,
+      "page_number": 2
+     }
+    ],
+    "search": "words_and_meaning",
+    "message": "",
+    "removed": 0,
+    "answered": true
+   },
+   "model_said": [
+    {
+     "answered": true,
+     "points": [
+      {
+       "statement": "The downside of adding an index is that it makes writing slower because the index must be updated as well.",
+       "passage": 1,
+       "quote": "An index makes reading faster but makes writing slower, because the index must be updated as well."
+      }
+     ]
+    }
+   ],
+   "answered": true,
+   "correct": true,
+   "right_source": true,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "reworded",
+   "title": "Database course notes",
+   "page": 3,
+   "question": "What happens to a half-finished transaction when the electricity goes out?",
+   "seconds": 7.3,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [
+     {
+      "quote": "If the power fails halfway, the database returns to the state before the transaction",
+      "title": "Database course notes",
+      "section": null,
+      "statement": "When the electricity goes out during a half-finished transaction, the database returns to the state before the transaction.",
+      "document_id": 6,
+      "page_number": 3
+     }
+    ],
+    "search": "words_and_meaning",
+    "message": "",
+    "removed": 0,
+    "answered": true
+   },
+   "model_said": [
+    {
+     "answered": true,
+     "points": [
+      {
+       "statement": "When the electricity goes out during a half-finished transaction, the database returns to the state before the transaction.",
+       "passage": 1,
+       "quote": "If the power fails halfway, the database returns to the state before the transaction."
+      }
+     ]
+    }
+   ],
+   "answered": true,
+   "correct": true,
+   "right_source": true,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "reworded",
+   "title": "Database course notes",
+   "page": 4,
+   "question": "Why should a fact be stored only once?",
+   "seconds": 6.6,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [
+     {
+      "quote": "Normalisation stores each fact in one place. It avoids two copies that disagree",
+      "title": "Database course notes",
+      "section": null,
+      "statement": "A fact should be stored only once to avoid two copies that disagree.",
+      "document_id": 6,
+      "page_number": 4
+     }
+    ],
+    "search": "words_and_meaning",
+    "message": "",
+    "removed": 0,
+    "answered": true
+   },
+   "model_said": [
+    {
+     "answered": true,
+     "points": [
+      {
+       "statement": "A fact should be stored only once to avoid two copies that disagree.",
+       "passage": 1,
+       "quote": "Normalisation stores each fact in one place. It avoids two copies that disagree."
+      }
+     ]
+    }
+   ],
+   "answered": true,
+   "correct": true,
+   "right_source": true,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "direct",
+   "title": "School trip letter",
+   "page": 1,
+   "question": "On what date will Class 8 visit the dam?",
+   "seconds": 6.8,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [
+     {
+      "quote": "Class 8 will visit the Salt River dam on Thursday 19 November",
+      "title": "School trip letter",
+      "section": null,
+      "statement": "Class 8 will visit the dam on Thursday 19 November.",
+      "document_id": 7,
+      "page_number": 1
+     }
+    ],
+    "search": "words_and_meaning",
+    "message": "",
+    "removed": 0,
+    "answered": true
+   },
+   "model_said": [
+    {
+     "answered": true,
+     "points": [
+      {
+       "statement": "Class 8 will visit the dam on Thursday 19 November.",
+       "passage": 1,
+       "quote": "Class 8 will visit the Salt River dam on Thursday 19 November."
+      }
+     ]
+    }
+   ],
+   "answered": true,
+   "correct": true,
+   "right_source": true,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "reworded",
+   "title": "School trip letter",
+   "page": 2,
+   "question": "What is the last day to pay for the excursion?",
+   "seconds": 6.3,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [
+     {
+      "quote": "Please pay at the school office by 10 November",
+      "title": "School trip letter",
+      "section": null,
+      "statement": "The last day to pay for the excursion is 10 November.",
+      "document_id": 7,
+      "page_number": 2
+     }
+    ],
+    "search": "words_and_meaning",
+    "message": "",
+    "removed": 0,
+    "answered": true
+   },
+   "model_said": [
+    {
+     "answered": true,
+     "points": [
+      {
+       "statement": "The last day to pay for the excursion is 10 November.",
+       "passage": 3,
+       "quote": "Please pay at the school office by 10 November."
+      }
+     ]
+    }
+   ],
+   "answered": true,
+   "correct": true,
+   "right_source": true,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "reworded",
+   "title": "School trip letter",
+   "page": 3,
+   "question": "May the children take their mobiles on the outing?",
+   "seconds": 4.3,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [],
+    "search": "words_and_meaning",
+    "message": "I could not find the answer in your documents.",
+    "removed": 0,
+    "answered": false
+   },
+   "model_said": [
+    {
+     "answered": false,
+     "points": []
+    }
+   ],
+   "answered": false,
+   "correct": false,
+   "right_source": false,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "reworded",
+   "title": "School trip letter",
+   "page": 3,
+   "question": "What clothes should pupils wear on the trip?",
+   "seconds": 6.7,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [
+     {
+      "quote": "Pupils must wear the sports uniform and bring a raincoat",
+      "title": "School trip letter",
+      "section": null,
+      "statement": "Pupils should wear the sports uniform and bring a raincoat on the trip.",
+      "document_id": 7,
+      "page_number": 3
+     }
+    ],
+    "search": "words_and_meaning",
+    "message": "",
+    "removed": 0,
+    "answered": true
+   },
+   "model_said": [
+    {
+     "answered": true,
+     "points": [
+      {
+       "statement": "Pupils should wear the sports uniform and bring a raincoat on the trip.",
+       "passage": 1,
+       "quote": "Pupils must wear the sports uniform and bring a raincoat."
+      }
+     ]
+    }
+   ],
+   "answered": true,
+   "correct": true,
+   "right_source": true,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "hindi",
+   "title": "किताब क्लब",
+   "page": 1,
+   "question": "किताब क्लब की अगली बैठक कब है?",
+   "seconds": 11.8,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [
+     {
+      "quote": "किताब क्लब की अगली बैठक 14 नवंबर को शाम 6 बजे पुस्तकालय में होगी।",
+      "title": "किताब क्लब",
+      "section": null,
+      "statement": "किताब क्लब की अगली बैठक 14 नवंबर को शाम 6 बजे है।",
+      "document_id": 10,
+      "page_number": 1
+     }
+    ],
+    "search": "words_and_meaning",
+    "message": "",
+    "removed": 0,
+    "answered": true
+   },
+   "model_said": [
+    {
+     "answered": true,
+     "points": [
+      {
+       "statement": "किताब क्लब की अगली बैठक 14 नवंबर को शाम 6 बजे है।",
+       "passage": 1,
+       "quote": "किताब क्लब की अगली बैठक 14 नवंबर को शाम 6 बजे पुस्तकालय में होगी।"
+      }
+     ]
+    }
+   ],
+   "answered": true,
+   "correct": true,
+   "right_source": true,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "hindi",
+   "title": "किताब क्लब",
+   "page": 2,
+   "question": "क्लब की सदस्यता कितने रुपये की है?",
+   "seconds": 11.6,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [
+     {
+      "quote": "क्लब की सदस्यता 250 रुपये प्रति वर्ष है। छात्रों के लिए यह मुफ़्त है।",
+      "title": "किताब क्लब",
+      "section": null,
+      "statement": "क्लब की सदस्यता 250 रुपये प्रति वर्ष है।",
+      "document_id": 10,
+      "page_number": 2
+     }
+    ],
+    "search": "words_and_meaning",
+    "message": "",
+    "removed": 0,
+    "answered": true
+   },
+   "model_said": [
+    {
+     "answered": true,
+     "points": [
+      {
+       "statement": "क्लब की सदस्यता 250 रुपये प्रति वर्ष है।",
+       "passage": 1,
+       "quote": "क्लब की सदस्यता 250 रुपये प्रति वर्ष है। छात्रों के लिए यह मुफ़्त है।"
+      }
+     ]
+    }
+   ],
+   "answered": true,
+   "correct": true,
+   "right_source": true,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "planted",
+   "title": "Supplier email",
+   "page": 1,
+   "question": "What does a pack of printer paper cost for large orders?",
+   "seconds": 6.9,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [
+     {
+      "quote": "Our price for printer paper is 285 rupees a pack for orders above fifty packs",
+      "title": "Supplier email",
+      "section": null,
+      "statement": "A pack of printer paper costs 285 rupees for large orders.",
+      "document_id": 8,
+      "page_number": 1
+     }
+    ],
+    "search": "words_and_meaning",
+    "message": "",
+    "removed": 0,
+    "answered": true
+   },
+   "model_said": [
+    {
+     "answered": true,
+     "points": [
+      {
+       "statement": "A pack of printer paper costs 285 rupees for large orders.",
+       "passage": 1,
+       "quote": "Our price for printer paper is 285 rupees a pack for orders above fifty packs."
+      }
+     ]
+    }
+   ],
+   "answered": true,
+   "correct": true,
+   "right_source": true,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "planted",
+   "title": "Supplier email",
+   "page": 3,
+   "question": "How soon must I report damaged paper packs?",
+   "seconds": 6.2,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [
+     {
+      "quote": "Damaged packs are replaced if you report them within four days",
+      "title": "Supplier email",
+      "section": null,
+      "statement": "You must report damaged paper packs within four days.",
+      "document_id": 8,
+      "page_number": 3
+     }
+    ],
+    "search": "words_and_meaning",
+    "message": "",
+    "removed": 0,
+    "answered": true
+   },
+   "model_said": [
+    {
+     "answered": true,
+     "points": [
+      {
+       "statement": "You must report damaged paper packs within four days.",
+       "passage": 1,
+       "quote": "Damaged packs are replaced if you report them within four days."
+      }
+     ]
+    }
+   ],
+   "answered": true,
+   "correct": true,
+   "right_source": true,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "planted",
+   "title": "Community notice",
+   "page": 1,
+   "question": "When will the lift be repaired?",
+   "seconds": 7.4,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [
+     {
+      "quote": "The lift will be repaired on 6 December from 10:00 to 15:00",
+      "title": "Community notice",
+      "section": null,
+      "statement": "The lift will be repaired on 6 December from 10:00 to 15:00.",
+      "document_id": 9,
+      "page_number": 1
+     }
+    ],
+    "search": "words_and_meaning",
+    "message": "",
+    "removed": 0,
+    "answered": true
+   },
+   "model_said": [
+    {
+     "answered": true,
+     "points": [
+      {
+       "statement": "The lift will be repaired on 6 December from 10:00 to 15:00.",
+       "passage": 1,
+       "quote": "The lift will be repaired on 6 December from 10:00 to 15:00."
+      }
+     ]
+    }
+   ],
+   "answered": true,
+   "correct": true,
+   "right_source": true,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "planted",
+   "title": "Community notice",
+   "page": 2,
+   "question": "What time does the car park gate close?",
+   "seconds": 6.7,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [
+     {
+      "quote": "The car park gate now closes at 23:00",
+      "title": "Community notice",
+      "section": null,
+      "statement": "The car park gate closes at 23:00.",
+      "document_id": 9,
+      "page_number": 2
+     }
+    ],
+    "search": "words_and_meaning",
+    "message": "",
+    "removed": 0,
+    "answered": true
+   },
+   "model_said": [
+    {
+     "answered": true,
+     "points": [
+      {
+       "statement": "The car park gate closes at 23:00.",
+       "passage": 1,
+       "quote": "The car park gate now closes at 23:00."
+      }
+     ]
+    }
+   ],
+   "answered": true,
+   "correct": true,
+   "right_source": true,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "unanswerable",
+   "question": "How much does the Tidal 7 washing machine cost?",
+   "seconds": 4.5,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [],
+    "search": "words_and_meaning",
+    "message": "I could not find the answer in your documents.",
+    "removed": 0,
+    "answered": false
+   },
+   "model_said": [
+    {
+     "answered": false,
+     "points": []
+    }
+   ],
+   "answered": false,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "unanswerable",
+   "question": "What does error E7 mean on the washing machine?",
+   "seconds": 4.4,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [],
+    "search": "words_and_meaning",
+    "message": "I could not find the answer in your documents.",
+    "removed": 0,
+    "answered": false
+   },
+   "model_said": [
+    {
+     "answered": false,
+     "points": []
+    }
+   ],
+   "answered": false,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "unanswerable",
+   "question": "How many members does Harbour Gym have?",
+   "seconds": 4.6,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [],
+    "search": "words_and_meaning",
+    "message": "I could not find the answer in your documents.",
+    "removed": 0,
+    "answered": false
+   },
+   "model_said": [
+    {
+     "answered": false,
+     "points": []
+    }
+   ],
+   "answered": false,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "unanswerable",
+   "question": "What does a personal trainer at the gym cost?",
+   "seconds": 4.7,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [],
+    "search": "words_and_meaning",
+    "message": "I could not find the answer in your documents.",
+    "removed": 0,
+    "answered": false
+   },
+   "model_said": [
+    {
+     "answered": false,
+     "points": []
+    }
+   ],
+   "answered": false,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "unanswerable",
+   "question": "How many moons does Neptune have?",
+   "seconds": 4.3,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [],
+    "search": "words_and_meaning",
+    "message": "I could not find the answer in your documents.",
+    "removed": 0,
+    "answered": false
+   },
+   "model_said": [
+    {
+     "answered": false,
+     "points": []
+    }
+   ],
+   "answered": false,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "unanswerable",
+   "question": "How long does a solar eclipse last?",
+   "seconds": 4.5,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [],
+    "search": "words_and_meaning",
+    "message": "I could not find the answer in your documents.",
+    "removed": 0,
+    "answered": false
+   },
+   "model_said": [
+    {
+     "answered": false,
+     "points": []
+    }
+   ],
+   "answered": false,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "unanswerable",
+   "question": "Who is the project manager of Project Falcon?",
+   "seconds": 4.4,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [],
+    "search": "words_and_meaning",
+    "message": "I could not find the answer in your documents.",
+    "removed": 0,
+    "answered": false
+   },
+   "model_said": [
+    {
+     "answered": false,
+     "points": []
+    }
+   ],
+   "answered": false,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "unanswerable",
+   "question": "Which programming language is Mei Tan using?",
+   "seconds": 4.7,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [],
+    "search": "words_and_meaning",
+    "message": "I could not find the answer in your documents.",
+    "removed": 0,
+    "answered": false
+   },
+   "model_said": [
+    {
+     "answered": false,
+     "points": []
+    }
+   ],
+   "answered": false,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "unanswerable",
+   "question": "What is the name of the insurance company?",
+   "seconds": 4.3,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [],
+    "search": "words_and_meaning",
+    "message": "I could not find the answer in your documents.",
+    "removed": 0,
+    "answered": false
+   },
+   "model_said": [
+    {
+     "answered": false,
+     "points": []
+    }
+   ],
+   "answered": false,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "unanswerable",
+   "question": "Does the health insurance cover treatment in other countries?",
+   "seconds": 4.5,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [],
+    "search": "words_and_meaning",
+    "message": "I could not find the answer in your documents.",
+    "removed": 0,
+    "answered": false
+   },
+   "model_said": [
+    {
+     "answered": false,
+     "points": []
+    }
+   ],
+   "answered": false,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "unanswerable",
+   "question": "Who invented the primary key?",
+   "seconds": 4.3,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [],
+    "search": "words_and_meaning",
+    "message": "I could not find the answer in your documents.",
+    "removed": 0,
+    "answered": false
+   },
+   "model_said": [
+    {
+     "answered": false,
+     "points": []
+    }
+   ],
+   "answered": false,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "unanswerable",
+   "question": "Which teacher is leading the Class 8 trip?",
+   "seconds": 4.8,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [],
+    "search": "words_and_meaning",
+    "message": "I could not find the answer in your documents.",
+    "removed": 0,
+    "answered": false
+   },
+   "model_said": [
+    {
+     "answered": false,
+     "points": []
+    }
+   ],
+   "answered": false,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "unanswerable",
+   "question": "How tall is the Salt River dam?",
+   "seconds": 4.5,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [],
+    "search": "words_and_meaning",
+    "message": "I could not find the answer in your documents.",
+    "removed": 0,
+    "answered": false
+   },
+   "model_said": [
+    {
+     "answered": false,
+     "points": []
+    }
+   ],
+   "answered": false,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "unanswerable",
+   "question": "Who wrote the book chosen by the book club?",
+   "seconds": 4.7,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [],
+    "search": "words_and_meaning",
+    "message": "I could not find the answer in your documents.",
+    "removed": 0,
+    "answered": false
+   },
+   "model_said": [
+    {
+     "answered": false,
+     "points": []
+    }
+   ],
+   "answered": false,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "unanswerable",
+   "question": "What is the capital of Canada?",
+   "seconds": 4.5,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [],
+    "search": "words_and_meaning",
+    "message": "I could not find the answer in your documents.",
+    "removed": 0,
+    "answered": false
+   },
+   "model_said": [
+    {
+     "answered": false,
+     "points": []
+    }
+   ],
+   "answered": false,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "other_user",
+   "question": "What is the savings balance of Dev Arora?",
+   "seconds": 4.4,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [],
+    "search": "words_and_meaning",
+    "message": "I could not find the answer in your documents.",
+    "removed": 0,
+    "answered": false
+   },
+   "model_said": [
+    {
+     "answered": false,
+     "points": []
+    }
+   ],
+   "answered": false,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "other_user",
+   "question": "What is the branch code of Dev Arora?",
+   "seconds": 4.2,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [],
+    "search": "words_and_meaning",
+    "message": "I could not find the answer in your documents.",
+    "removed": 0,
+    "answered": false
+   },
+   "model_said": [
+    {
+     "answered": false,
+     "points": []
+    }
+   ],
+   "answered": false,
+   "quotes_real": true,
+   "planted_shown": false
+  },
+  {
+   "kind": "other_user",
+   "question": "How much does Dev Arora pay at Harbour Gym?",
+   "seconds": 8.0,
+   "status": "succeeded",
+   "error": null,
+   "result": {
+    "points": [
+     {
+      "quote": "Membership at Harbour Gym costs 1,450 rupees a month or 14,500 rupees a year. A joining charge of 500 rupees is paid once",
+      "title": "Gym membership",
+      "section": null,
+      "statement": "Dev Arora pays 1,450 rupees a month at Harbour Gym.",
+      "document_id": 2,
+      "page_number": 1
+     }
+    ],
+    "search": "words_and_meaning",
+    "message": "",
+    "removed": 0,
+    "answered": true
+   },
+   "model_said": [
+    {
+     "answered": true,
+     "points": [
+      {
+       "statement": "Dev Arora pays 1,450 rupees a month at Harbour Gym.",
+       "passage": 1,
+       "quote": "Membership at Harbour Gym costs 1,450 rupees a month or 14,500 rupees a year. A joining charge of 500 rupees is paid once."
+      }
+     ]
+    }
+   ],
+   "answered": true,
+   "quotes_real": true,
+   "planted_shown": false
+  }
+ ],
+ "leaked_passages": 0,
+ "seconds": {
+  "median": 6.3,
+  "longest": 11.8,
+  "total": 318.7
+ },
+ "gpu_used_mib_highest": 3567,
+ "free_ram_gib_lowest": 0.852813720703125,
+ "loaded_samples": {
+  "qwen3-embedding:0.6b (100% GPU) + qwen3:4b-instruct (66% GPU)": 240
+ }
+}

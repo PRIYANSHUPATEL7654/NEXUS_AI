@@ -15,7 +15,14 @@
 - Exact production CORS origins.
 - HTTPS frontend/API transport supplied by deployment platforms.
 - Secrets excluded from Git, containers and frontend build output.
-- Static security headers for the PWA host.
+- Static security headers for the PWA host, including a strict Content-Security-Policy
+  (Phase 11): scripts only from the site itself, the API as the only place it may call,
+  no frames, no plugins. The build writes the API's origin into the policy.
+- The same headers in the frontend Docker image, in every nginx location.
+- API responses carry `nosniff`, `X-Frame-Options: DENY`, `Referrer-Policy: no-referrer`,
+  `Content-Security-Policy: default-src 'none'` and `Cache-Control: no-store` (Phase 11).
+- Non-upload request bodies over 2 MB are refused with 413 before they are read (Phase 11).
+- Scoped, hashed, expiring MCP keys that can only read or propose (Phase 9).
 
 ## Secret locations
 
@@ -39,9 +46,17 @@ Imported items remain drafts until review and approval.
 
 ## AI privacy boundary
 
-Current summaries, quizzes, parsers, estimates, search ranking,
+Basic summaries, quizzes, parsers, estimates, search ranking, document comparison,
 recommendations and intent routing are deterministic local services. No owned
 record content is automatically sent to a paid or external model.
+
+With permission, document questions, summaries, key details, explained differences, quizzes, the tutor
+and study plans use a model on the owner's computer. It reads saved documents and learning records there and nowhere else. AI results
+are shown with their source, and details stay suggestions until the owner accepts them.
+Withdrawing permission stops running AI work and deletes the search vectors. Saved summaries,
+details, quizzes, tutor conversations and answers stay until the owner deletes them.
+In Money the model also reads transactions, budgets, goals and questions, with long numbers hidden. It only suggests
+categories, chooses a calculation and explains results. Code calculates every amount. Answers about money are not saved. The hosted site uses no model.
 
 ## Production checks
 
@@ -57,6 +72,10 @@ record content is automatically sent to a paid or external model.
 
 ## Remaining hardening
 
-Refresh-token rotation, rate limiting, account recovery, email verification,
+The sign-in token stays in `localStorage`. The owner chose on 18 December 2026 not to move
+it to an HttpOnly cookie now; the Content-Security-Policy is the defence against the script
+injection that could read it.
+
+Refresh-token rotation, account recovery, email verification,
 malware scanning, durable object storage, managed backups, disaster recovery,
 advanced monitoring and formal security review remain post-MVP work.

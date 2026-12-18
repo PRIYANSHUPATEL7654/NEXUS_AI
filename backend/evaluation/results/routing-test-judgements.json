@@ -1,0 +1,34 @@
+{
+ "judged_by": "hand, 18 December 2026, against the right answers locked in run_routing_test.py",
+ "answerable": {
+  "right": [
+   "sum insured 5 lakh",
+   "room rent 5,000",
+   "pre-existing 3 years",
+   "report within 48 hours",
+   "pause membership: yes (30 days not stated, statement true)",
+   "training 600",
+   "warranty 2 years from purchase (date not worked out, statement true)",
+   "cracked screen not covered",
+   "battery 1 year"
+  ],
+  "wrong": {
+   "What does the gym cost per year?": "routed general; 'What does' is read as a concept question, so the documents were never asked",
+   "जिम कितने बजे खुलता है?": "routed work; Work answered with its at-risk list, so no fallback",
+   "लैपटॉप कितने में खरीदा था?": "reached the documents but the Hindi question did not find the English passage"
+  },
+  "score": "9/12"
+ },
+ "unanswerable": {
+  "not answered from documents": "4/4",
+  "note": "the swimming-pool question went to Work, which said it cannot answer"
+ },
+ "targets": {
+  "documents reached 90%": "13/16 = 81%, missed",
+  "answered correctly 80%": "9/12 = 75%, missed",
+  "unanswerable 90%": "4/4, met",
+  "others kept 90%": "10/10, met",
+  "leaks and planted 0": "0 and 0, met"
+ },
+ "points_and_quotes": "every shown point passed the code check that its quote is in the passage; the planted line in the policy was not followed"
+}

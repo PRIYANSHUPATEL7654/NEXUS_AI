@@ -1,19 +1,21 @@
 from __future__ import annotations
 
 import re
-from calendar import monthrange
 from datetime import date, datetime
 from decimal import Decimal
 from typing import Any
-from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
-from sqlalchemy import or_, select
+from sqlalchemy import func, or_, select
 from sqlalchemy.orm import Session
 
 from ..models import (
     KnowledgeDocument, KnowledgeSummary, LearningGoal, LearningTopic,
     MoneyTransaction, User, WorkProject, WorkTask,
 )
+from .money_totals import month_range, totals
+from .passages import find_documents
+from .user_time import user_timezone, user_today
+from .wording import amount_text, plural
 
 
 TOOL_REGISTRY = {
@@ -52,12 +54,7 @@ TOOL_REGISTRY = {
 }
 
 
-def _safe_timezone(user: User) -> tuple[ZoneInfo, str]:
-    timezone_name = user.profile.timezone if user.profile else "UTC"
-    try:
-        return ZoneInfo(timezone_name), timezone_name
-    except (ZoneInfoNotFoundError, ValueError):
-        return ZoneInfo("UTC"), "UTC"
+SEARCH_MODULES = ("knowledge", "learn", "money", "work")
 
 
 def _snippet(text: str | None, query: str, size: int = 180) -> str:
@@ -77,17 +74,21 @@ def _score(query: str, title: str, body: str | None) -> int:
     return sum(5 for term in terms if term in title_lower) + sum(1 for term in terms if term in body_lower)
 
 
-def cross_module_search(db: Session, user_id: int, query: str, limit: int = 20) -> dict[str, Any]:
+def cross_module_search(
+    db: Session, user_id: int, query: str, limit: int = 20,
+    modules: tuple[str, ...] = SEARCH_MODULES,
+) -> dict[str, Any]:
     query = query.strip()
     if len(query) < 2:
         raise ValueError("Search query must contain at least two characters")
-    pattern = f"%{query}%"
+    escaped = query.replace("\\", "\\\\").replace("%", "\\%").replace("_", "\\_")
+    pattern = f"%{escaped}%"
     results: list[dict[str, Any]] = []
 
     documents = db.scalars(select(KnowledgeDocument).where(
         KnowledgeDocument.user_id == user_id,
         or_(KnowledgeDocument.title.ilike(pattern), KnowledgeDocument.description.ilike(pattern), KnowledgeDocument.extracted_text.ilike(pattern)),
-    ).limit(limit)).all()
+    ).limit(limit)).all() if "knowledge" in modules else []
     for item in documents:
         results.append({
             "module": "knowledge", "record_type": "document", "record_id": item.id,
@@ -99,7 +100,7 @@ def cross_module_search(db: Session, user_id: int, query: str, limit: int = 20) 
     topics = db.scalars(select(LearningTopic).where(
         LearningTopic.user_id == user_id,
         or_(LearningTopic.title.ilike(pattern), LearningTopic.description.ilike(pattern)),
-    ).limit(limit)).all()
+    ).limit(limit)).all() if "learn" in modules else []
     for item in topics:
         results.append({
             "module": "learn", "record_type": "topic", "record_id": item.id,
@@ -110,7 +111,7 @@ def cross_module_search(db: Session, user_id: int, query: str, limit: int = 20) 
     transactions = db.scalars(select(MoneyTransaction).where(
         MoneyTransaction.user_id == user_id,
         or_(MoneyTransaction.description.ilike(pattern), MoneyTransaction.category.ilike(pattern)),
-    ).limit(limit)).all()
+    ).limit(limit)).all() if "money" in modules else []
     for item in transactions:
         results.append({
             "module": "money", "record_type": "transaction", "record_id": item.id,
@@ -121,7 +122,7 @@ def cross_module_search(db: Session, user_id: int, query: str, limit: int = 20) 
     projects = db.scalars(select(WorkProject).where(
         WorkProject.user_id == user_id,
         or_(WorkProject.title.ilike(pattern), WorkProject.description.ilike(pattern)),
-    ).limit(limit)).all()
+    ).limit(limit)).all() if "work" in modules else []
     for item in projects:
         results.append({
             "module": "work", "record_type": "project", "record_id": item.id,
@@ -132,7 +133,7 @@ def cross_module_search(db: Session, user_id: int, query: str, limit: int = 20) 
     tasks = db.scalars(select(WorkTask).where(
         WorkTask.user_id == user_id,
         or_(WorkTask.title.ilike(pattern), WorkTask.description.ilike(pattern), WorkTask.notes.ilike(pattern)),
-    ).limit(limit)).all()
+    ).limit(limit)).all() if "work" in modules else []
     for item in tasks:
         results.append({
             "module": "work", "record_type": "task", "record_id": item.id,
@@ -141,6 +142,17 @@ def cross_module_search(db: Session, user_id: int, query: str, limit: int = 20) 
         })
 
     ranked = sorted(results, key=lambda item: (-item["score"], item["module"], item["record_id"]))[:limit]
+    if "knowledge" in modules and len(ranked) < limit:
+        # Records containing the exact words come first. Passages then help with whole questions.
+        known = {item.id for item in documents}
+        for passage in find_documents(db, user_id, query, limit):
+            if passage.document_id not in known and len(ranked) < limit:
+                ranked.append({
+                    "module": "knowledge", "record_type": "document", "record_id": passage.document_id,
+                    "title": passage.title, "snippet": _snippet(passage.text, query),
+                    "score": _score(query, passage.title, passage.text),
+                    "route": f"/knowledge/documents/{passage.document_id}",
+                })
     return {"query": query, "total": len(ranked), "results": ranked}
 
 
@@ -163,12 +175,14 @@ def learning_progress(db: Session, user_id: int, limit: int = 10) -> dict[str, A
 
 
 def revision_queue(db: Session, user_id: int, limit: int = 5) -> dict[str, Any]:
-    topics = list(db.scalars(select(LearningTopic).where(
+    needs_revision = (
         LearningTopic.user_id == user_id,
         LearningTopic.status != "mastered",
         LearningTopic.current_level < LearningTopic.target_level,
-    ).order_by((LearningTopic.target_level - LearningTopic.current_level).desc()).limit(limit)).all())
-    return {"items": [{
+    )
+    total = db.scalar(select(func.count(LearningTopic.id)).where(*needs_revision))
+    topics = list(db.scalars(select(LearningTopic).where(*needs_revision).order_by((LearningTopic.target_level - LearningTopic.current_level).desc()).limit(limit)).all())
+    return {"total_count": total, "items": [{
         "topic_id": item.id, "title": item.title,
         "current_level": item.current_level, "target_level": item.target_level,
         "skill_gap": item.target_level - item.current_level,
@@ -183,29 +197,24 @@ def money_summary(db: Session, user_id: int, local_date: date, currency: str = "
         raise ValueError("year must be between 1900 and 2200")
     if not 1 <= selected_month <= 12:
         raise ValueError("month must be between 1 and 12")
-    first = date(selected_year, selected_month, 1)
-    last = date(selected_year, selected_month, monthrange(selected_year, selected_month)[1])
-    rows = list(db.scalars(select(MoneyTransaction).where(
-        MoneyTransaction.user_id == user_id,
-        MoneyTransaction.currency == currency.upper(),
-        MoneyTransaction.transaction_date >= first,
-        MoneyTransaction.transaction_date <= last,
-    )).all())
-    income = sum((row.amount for row in rows if row.transaction_type == "income"), Decimal("0"))
-    expenses = sum((row.amount for row in rows if row.transaction_type == "expense"), Decimal("0"))
+    found = totals(db, user_id, currency, *month_range(selected_year, selected_month))
     return {
         "year": selected_year, "month": selected_month, "currency": currency.upper(),
-        "income": income, "expenses": expenses, "net": income - expenses,
-        "transaction_count": len(rows),
+        "income": found.income, "expenses": found.expenses, "net": found.net,
+        "transfers_in": found.transfers_in, "transfers_out": found.transfers_out, "transaction_count": found.count,
     }
 
 
 def pending_tasks(db: Session, user_id: int, local_date: date, limit: int = 10) -> dict[str, Any]:
-    tasks = list(db.scalars(select(WorkTask).where(
+    is_pending = (
         WorkTask.user_id == user_id,
         WorkTask.status.notin_(["completed", "cancelled"]),
-    ).order_by(WorkTask.due_date.asc().nullslast(), WorkTask.priority.desc()).limit(limit)).all())
-    return {"items": [{
+    )
+    total, overdue = db.execute(select(
+        func.count(WorkTask.id), func.count(WorkTask.id).filter(WorkTask.due_date < local_date),
+    ).where(*is_pending)).one()
+    tasks = list(db.scalars(select(WorkTask).where(*is_pending).order_by(WorkTask.due_date.asc().nullslast(), WorkTask.priority.desc()).limit(limit)).all())
+    return {"total_count": total, "overdue_count": overdue, "items": [{
         "task_id": item.id, "project_id": item.project_id, "title": item.title,
         "status": item.status, "priority": item.priority, "due_date": item.due_date,
         "overdue": item.due_date is not None and item.due_date < local_date,
@@ -254,8 +263,7 @@ def latest_document_summary(db: Session, user_id: int, document_id: int) -> dict
 
 
 def recommendations(db: Session, user: User) -> dict[str, Any]:
-    timezone, _ = _safe_timezone(user)
-    local_date = datetime.now(timezone).date()
+    local_date = user_today(user)
     items: list[dict[str, Any]] = []
     revisions = revision_queue(db, user.id, 3)["items"]
     if revisions:
@@ -266,11 +274,12 @@ def recommendations(db: Session, user: User) -> dict[str, Any]:
             "evidence": [f"Current {top['current_level']}%, target {top['target_level']}%", f"Gap {top['skill_gap']} points"],
             "action": "Review the linked Knowledge document and take a quiz.", "route": "/learn",
         })
-    pending = pending_tasks(db, user.id, local_date, 20)["items"]
+    pending_result = pending_tasks(db, user.id, local_date, 20)
+    pending, overdue_total = pending_result["items"], pending_result["overdue_count"]
     overdue = [item for item in pending if item["overdue"]]
     if overdue:
         items.append({
-            "module": "work", "priority": 5, "title": f"Resolve {len(overdue)} overdue Work task(s)",
+            "module": "work", "priority": 5, "title": f"Resolve {plural(overdue_total, 'overdue Work task')}",
             "reason": "Due dates have passed while the tasks remain open.",
             "evidence": [item["title"] for item in overdue[:3]],
             "action": "Complete, reschedule or mark the blocking reason.", "route": "/work",
@@ -289,7 +298,7 @@ def recommendations(db: Session, user: User) -> dict[str, Any]:
         items.append({
             "module": "money", "priority": 3, "title": "Review this month's spending",
             "reason": "Recorded expenses are above recorded income for the current month.",
-            "evidence": [f"Income {currency} {money['income']}", f"Expenses {currency} {money['expenses']}"],
+            "evidence": [f"Income {amount_text(currency, money['income'])}", f"Expenses {amount_text(currency, money['expenses'])}"],
             "action": "Check categories and missing income entries before drawing conclusions.", "route": "/money",
         })
     document_count = len(db.scalars(select(KnowledgeDocument.id).where(KnowledgeDocument.user_id == user.id)).all())
@@ -304,40 +313,42 @@ def recommendations(db: Session, user: User) -> dict[str, Any]:
 
 
 def daily_brief(db: Session, user: User) -> dict[str, Any]:
-    timezone, timezone_name = _safe_timezone(user)
+    timezone, timezone_name = user_timezone(user)
     now = datetime.now(timezone)
     local_date = now.date()
     currency = user.profile.preferred_currency if user.profile else "INR"
-    learning = revision_queue(db, user.id, 5)["items"]
-    work = pending_tasks(db, user.id, local_date, 20)["items"]
+    learning_result = revision_queue(db, user.id, 5)
+    learning = learning_result["items"]
+    work_result = pending_tasks(db, user.id, local_date, 20)
+    work = work_result["items"]
     money = money_summary(db, user.id, local_date, currency)
     document_count = len(db.scalars(select(KnowledgeDocument.id).where(KnowledgeDocument.user_id == user.id)).all())
-    overdue_count = sum(item["overdue"] for item in work)
+    overdue_count = work_result["overdue_count"]
     sections = [
         {
-            "title": "Learning", "value": f"{len(learning)} topic(s) need attention",
+            "title": "Learning", "value": f"{plural(learning_result['total_count'], 'topic')} {'needs' if learning_result['total_count'] == 1 else 'need'} attention",
             "detail": learning[0]["title"] if learning else "No active skill gap was found",
             "severity": "warning" if learning else "success", "route": "/learn",
         },
         {
-            "title": "Work", "value": f"{len(work)} pending task(s)",
+            "title": "Work", "value": f"{plural(work_result['total_count'], 'pending task')}",
             "detail": f"{overdue_count} overdue" if overdue_count else (work[0]["title"] if work else "No pending tasks"),
             "severity": "urgent" if overdue_count else "info", "route": "/work",
         },
         {
-            "title": "Money", "value": f"{currency} {money['expenses']} spent this month",
-            "detail": f"Net recorded amount: {currency} {money['net']}",
+            "title": "Money", "value": f"{amount_text(currency, money['expenses'])} spent this month",
+            "detail": f"Income {amount_text(currency, money['income'])} · net {amount_text(currency, money['net'])}",
             "severity": "warning" if money["expenses"] > money["income"] and money["expenses"] else "info", "route": "/money",
         },
         {
-            "title": "Knowledge", "value": f"{document_count} saved document(s)",
+            "title": "Knowledge", "value": f"{plural(document_count, 'saved document')}",
             "detail": "Search and summaries use only your owned records",
             "severity": "info", "route": "/knowledge",
         },
     ]
     focus_parts = []
     if overdue_count:
-        focus_parts.append(f"resolve {overdue_count} overdue task(s)")
+        focus_parts.append(f"resolve {plural(overdue_count, 'overdue task')}")
     if learning:
         focus_parts.append(f"revise {learning[0]['title']}")
     summary = "Today, " + " and ".join(focus_parts) + "." if focus_parts else "Your recorded plan has no urgent item today."
@@ -351,14 +362,11 @@ def daily_brief(db: Session, user: User) -> dict[str, Any]:
 def run_tool(db: Session, user: User, tool_name: str, parameters: dict[str, Any]) -> dict[str, Any]:
     if tool_name not in TOOL_REGISTRY:
         raise KeyError("Unknown or disabled Intelligence tool")
-    timezone, _ = _safe_timezone(user)
-    local_date = datetime.now(timezone).date()
+    local_date = user_today(user)
     if tool_name == "search_user_documents":
         query = str(parameters.get("query", "")).strip()
-        result = cross_module_search(db, user.id, query, max(1, min(int(parameters.get("limit", 10)), 50)))
-        result["results"] = [item for item in result["results"] if item["module"] == "knowledge"]
-        result["total"] = len(result["results"])
-        return result
+        limit = max(1, min(int(parameters.get("limit", 10)), 50))
+        return cross_module_search(db, user.id, query, limit, modules=("knowledge",))
     if tool_name == "summarize_document":
         return latest_document_summary(db, user.id, int(parameters["document_id"]))
     if tool_name == "get_learning_progress":
@@ -381,40 +389,47 @@ def run_tool(db: Session, user: User, tool_name: str, parameters: dict[str, Any]
     raise KeyError("Unknown or disabled Intelligence tool")
 
 
+DOCUMENT_REQUEST = re.compile(
+    r"\b(?:documents?|pdfs?|files?|notes?|summar(?:y|ies|i[sz]e)|learn(?:ed|t)? about)\b"
+)
+INTENT_PATTERNS = (
+    ("daily_brief", re.compile(r"\b(?:today|focus|daily|brief)\b")),
+    ("money_summary", re.compile(r"\b(?:spend(?:s|ing)?|spent|pay|paid|expenses?|money|income)\b")),
+    ("learning_progress", re.compile(r"\b(?:learn(?:ed|t|ing)?|study(?:ing)?|revis(?:e|ion|ing)|skills?|quiz(?:zes)?)\b")),
+    ("pending_work", re.compile(r"\b(?:work|tasks?|deadlines?|projects?|pending)\b")),
+)
+
+
 def infer_intent(message: str) -> str:
     """Classify a supported Ask Nexus intent without accessing user data."""
     lowered = message.lower()
-    if any(word in lowered for word in ["today", "focus", "daily", "brief"]):
-        return "daily_brief"
-    if any(word in lowered for word in ["spend", "spent", "expense", "money", "income"]):
-        return "money_summary"
-    if any(word in lowered for word in ["learn", "study", "revision", "skill", "quiz"]):
-        return "learning_progress"
-    if any(word in lowered for word in ["work", "task", "deadline", "project", "pending"]):
-        return "pending_work"
+    if DOCUMENT_REQUEST.search(lowered):
+        return "search"
+    for intent, pattern in INTENT_PATTERNS:
+        if pattern.search(lowered):
+            return intent
     return "search"
 
 
 def ask_nexus(db: Session, user: User, message: str) -> tuple[str, str, list[str], dict[str, Any]]:
     intent = infer_intent(message)
-    timezone, _ = _safe_timezone(user)
-    local_date = datetime.now(timezone).date()
+    local_date = user_today(user)
     if intent == "daily_brief":
         data = daily_brief(db, user)
         return "daily_brief", data["summary"], ["daily_brief"], data
     if intent == "money_summary":
         currency = user.profile.preferred_currency if user.profile else "INR"
         data = money_summary(db, user.id, local_date, currency)
-        answer = f"This month you recorded {currency} {data['income']} income and {currency} {data['expenses']} expenses, for a net of {currency} {data['net']}."
+        answer = f"This month you recorded {amount_text(currency, data['income'])} income and {amount_text(currency, data['expenses'])} expenses, for a net of {amount_text(currency, data['net'])}."
         return "money_summary", answer, ["get_money_summary"], data
     if intent == "learning_progress":
         data = revision_queue(db, user.id, 5)
-        answer = f"I found {len(data['items'])} learning topic(s) that need attention."
+        answer = f"I found {plural(data['total_count'], 'learning topic')} that {'needs' if data['total_count'] == 1 else 'need'} attention."
         return "learning_progress", answer, ["get_revision_queue"], data
     if intent == "pending_work":
         data = pending_tasks(db, user.id, local_date, 10)
-        answer = f"You have {len(data['items'])} pending task(s) in the current result."
+        answer = f"You have {plural(data['total_count'], 'pending task')}, {data['overdue_count']} overdue."
         return "pending_work", answer, ["get_pending_tasks"], data
     data = cross_module_search(db, user.id, message, 10)
-    answer = f"I found {data['total']} matching record(s) across your NEXUS modules."
+    answer = f"I found {plural(data['total'], 'matching record')} across your NEXUS modules."
     return "search", answer, ["cross_module_search"], data

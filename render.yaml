@@ -28,3 +28,12 @@ services:
         value: /tmp/nexus-uploads
       - key: MAX_UPLOAD_SIZE_MB
         value: "10"
+      # Render's proxy sets the scheme. Sign-in limits read the visitor's address
+      # only from the header that Cloudflare, in front of Render, overwrites.
+      - key: FORWARDED_ALLOW_IPS
+        value: "*"
+      - key: CLIENT_IP_HEADER
+        value: CF-Connecting-IP
+      # AI runs only on the owner's computer and is refused on hosted servers.
+      - key: AI_ENABLED
+        value: "false"

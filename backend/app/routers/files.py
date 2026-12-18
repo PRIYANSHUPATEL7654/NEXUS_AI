@@ -21,10 +21,12 @@ from ..models import StoredFile, User
 from ..security import get_current_active_user
 from ..services.file_storage import (
     FileValidationError,
+    SavedUpload,
     delete_storage_file,
     resolve_storage_path,
     save_upload_file,
 )
+from ..services.rate_limits import limit_uploads
 
 
 router = APIRouter(
@@ -63,16 +65,35 @@ def get_owned_file(
     return stored_file
 
 
+def reuse_existing_file(
+    stored_file: StoredFile,
+    saved_upload: SavedUpload,
+    db: Session
+) -> StoredFile:
+    """Keep one record per content hash, restoring its bytes if they were lost."""
+    if resolve_storage_path(stored_file.storage_path).is_file():
+        delete_storage_file(saved_upload.storage_path)
+        return stored_file
+
+    stored_file.stored_filename = saved_upload.stored_filename
+    stored_file.storage_path = saved_upload.storage_path
+    db.commit()
+    db.refresh(stored_file)
+    return stored_file
+
+
 @router.post(
     "/upload",
     response_model=StoredFileResponse,
-    status_code=status.HTTP_201_CREATED
+    status_code=status.HTTP_201_CREATED,
+    dependencies=[Depends(limit_uploads)]
 )
 async def upload_file(
     file: Annotated[
         UploadFile,
         File(description="NEXUS AI supported file")
     ],
+    response: Response,
     db: Session = Depends(get_db),
     current_user: User = Depends(
         get_current_active_user
@@ -99,16 +120,9 @@ async def upload_file(
     )
 
     if existing_file is not None:
-        delete_storage_file(
-            saved_upload.storage_path
-        )
-        raise HTTPException(
-            status_code=status.HTTP_409_CONFLICT,
-            detail=(
-                "This file has already been uploaded. "
-                f"Existing file ID: {existing_file.id}"
-            )
-        )
+        # Re-uploading is how a user imports a file again or into another module.
+        response.status_code = status.HTTP_200_OK
+        return reuse_existing_file(existing_file, saved_upload, db)
 
     stored_file = StoredFile(
         user_id=current_user.id,

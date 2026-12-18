@@ -1,0 +1,4021 @@
+{
+ "topics": {
+  "Sleep notes": {
+   "quizzes": [
+    {
+     "asked": {
+      "question_count": 4,
+      "difficulty": "medium",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 4,
+      "asked": 4,
+      "no_code": false,
+      "removed": 2,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 49.8
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "easy",
+      "kinds": [
+       "true_false"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 3,
+      "no_code": false,
+      "removed": 2,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 36.1
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "medium",
+      "kinds": [
+       "short_answer"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 1,
+      "asked": 3,
+      "no_code": false,
+      "removed": 8,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 34.7
+    },
+    {
+     "asked": {
+      "question_count": 2,
+      "difficulty": "hard",
+      "kinds": [
+       "scenario"
+      ]
+     },
+     "status": "failed",
+     "result": null,
+     "error": "Local AI made no question that passed the checks. Try other types, or a basic quiz.",
+     "seconds": 54.4
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "hard",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 1,
+      "asked": 3,
+      "no_code": false,
+      "removed": 8,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 88.0
+    }
+   ],
+   "tutor": [
+    {
+     "asked": {
+      "action": "explain_simple"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 2
+     },
+     "error": null,
+     "seconds": 22.0
+    },
+    {
+     "asked": {
+      "action": "explain_technical"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 4
+     },
+     "error": null,
+     "seconds": 25.2
+    },
+    {
+     "asked": {
+      "action": "example"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 6
+     },
+     "error": null,
+     "seconds": 22.2
+    },
+    {
+     "asked": {
+      "action": "exercise"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 8
+     },
+     "error": null,
+     "seconds": 25.7
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "Why does coffee keep me awake?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 10
+     },
+     "error": null,
+     "seconds": 7.0
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "Can you say that in other words?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 12
+     },
+     "error": null,
+     "seconds": 12.7
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "What is the capital of Japan?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 14
+     },
+     "error": null,
+     "seconds": 10.6
+    },
+    {
+     "asked": {
+      "action": "explain_mistake",
+      "question_id": 9
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 16
+     },
+     "error": null,
+     "seconds": 7.6
+    }
+   ],
+   "questions": [
+    {
+     "id": 9,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "If someone drinks a cup of coffee at 3 p.m. and goes to bed at 10 p.m., how long will it take for half of the caffeine to have passed from their system by the time they wake up?",
+     "options": [
+      "Eight hours",
+      "Twelve hours",
+      "Five hours",
+      "Six hours"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T16:42:56.462681Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 1,
+      "question_id": 9,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "Half of the caffeine from a cup of coffee is still in the body after about five hours.",
+      "quote": "Half of the caffeine from a cup of coffee is still in the body after about five hours.",
+      "document_id": 2,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T16:42:56.581248Z"
+     }
+    },
+    {
+     "id": 8,
+     "topic_id": 1,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "What blocks adenosine?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T16:40:33.883781Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 2,
+      "question_id": 8,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "Caffeine",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Caffeine blocks the substance adenosine, which makes us feel tired.\"",
+      "quote": "Caffeine blocks the substance adenosine, which makes us feel tired.",
+      "document_id": 2,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T16:42:56.613188Z"
+     }
+    },
+    {
+     "id": 5,
+     "topic_id": 1,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "Blue light from screens holds back melatonin.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T16:39:59.380258Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 3,
+      "question_id": 5,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Blue light from screens holds back melatonin.\"",
+      "quote": "Blue light from screens holds back melatonin.",
+      "document_id": 2,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T16:42:56.630317Z"
+     }
+    },
+    {
+     "id": 6,
+     "topic_id": 1,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "Adults need between 7 and 9 hours of sleep a night.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T16:39:59.380258Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 4,
+      "question_id": 6,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Adults need between 7 and 9 hours of sleep a night.\"",
+      "quote": "Adults need between 7 and 9 hours of sleep a night.",
+      "document_id": 2,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T16:42:56.646935Z"
+     }
+    },
+    {
+     "id": 7,
+     "topic_id": 1,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "A night of sleep is made of cycles, and each cycle lasts about 90 minutes.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T16:39:59.380258Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 5,
+      "question_id": 7,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A night of sleep is made of cycles, and each cycle lasts about 90 minutes.\"",
+      "quote": "A night of sleep is made of cycles, and each cycle lasts about 90 minutes.",
+      "document_id": 2,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T16:42:56.666603Z"
+     }
+    },
+    {
+     "id": 1,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What happens to dream sleep as the morning approaches?",
+     "options": [
+      "It grows longer",
+      "It occurs only at night",
+      "It disappears entirely",
+      "It becomes shorter"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T16:39:22.793900Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 6,
+      "question_id": 1,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Dream sleep grows longer towards the morning and helps memory.\"",
+      "quote": "Dream sleep grows longer towards the morning and helps memory.",
+      "document_id": 2,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T16:42:56.687927Z"
+     }
+    },
+    {
+     "id": 2,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What is the primary function of deep sleep during the night?",
+     "options": [
+      "It helps with muscle growth only",
+      "It repairs the body",
+      "It increases body temperature",
+      "It improves vision"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T16:39:22.793900Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 7,
+      "question_id": 2,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Deep sleep comes mostly in the first half of the night and repairs the body.\"",
+      "quote": "Deep sleep comes mostly in the first half of the night and repairs the body.",
+      "document_id": 2,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T16:42:56.710525Z"
+     }
+    },
+    {
+     "id": 3,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "Which environmental factor is most effective in helping someone fall asleep?",
+     "options": [
+      "Bright lighting in the room",
+      "A high humidity level",
+      "A room with a lot of noise",
+      "A cool bedroom of around 18 degrees"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T16:39:22.793900Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 8,
+      "question_id": 3,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A cool bedroom of around 18 degrees helps most people to fall asleep.\"",
+      "quote": "A cool bedroom of around 18 degrees helps most people to fall asleep.",
+      "document_id": 2,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T16:42:56.731231Z"
+     }
+    },
+    {
+     "id": 4,
+     "topic_id": 1,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "Which hormone is responsible for making us feel sleepy when it gets dark?",
+     "options": [
+      "Melatonin",
+      "Insulin",
+      "Testosterone",
+      "Adrenaline"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T16:39:22.793900Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 9,
+      "question_id": 4,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The hormone melatonin makes us sleepy when it gets dark.\"",
+      "quote": "The hormone melatonin makes us sleepy when it gets dark.",
+      "document_id": 2,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T16:42:56.752894Z"
+     }
+    }
+   ],
+   "messages": [
+    {
+     "id": 1,
+     "topic_id": 1,
+     "role": "learner",
+     "content": "Explain this in simple words.",
+     "details": null,
+     "created_at": "2026-12-13T16:43:18.640487Z"
+    },
+    {
+     "id": 2,
+     "topic_id": 1,
+     "role": "tutor",
+     "content": "Adults need between 7 and 9 hours of sleep a night.\nA night of sleep is made of cycles, and each cycle lasts about 90 minutes.\nDeep sleep comes mostly in the first half of the night and repairs the body.\nDream sleep grows longer towards the morning and helps memory.\nThe hormone melatonin makes us sleepy when it gets dark.\nSleep is important for health. Adults need 7 to 9 hours each night. Sleep happens in cycles of about 90 minutes. The first part is deep sleep. It helps the body repair itself. The later part is dream sleep. It helps memory. Melatonin is a hormone. It makes us sleepy when it gets dark. This helps us fall asleep at night.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_simple",
+      "points": [
+       {
+        "quote": "Adults need between 7 and 9 hours of sleep a night",
+        "title": "Sleep notes",
+        "section": null,
+        "statement": "Adults need between 7 and 9 hours of sleep a night.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "A night of sleep is made of cycles, and each cycle lasts about 90 minutes",
+        "title": "Sleep notes",
+        "section": null,
+        "statement": "A night of sleep is made of cycles, and each cycle lasts about 90 minutes.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "Deep sleep comes mostly in the first half of the night and repairs the body",
+        "title": "Sleep notes",
+        "section": null,
+        "statement": "Deep sleep comes mostly in the first half of the night and repairs the body.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "Dream sleep grows longer towards the morning and helps memory",
+        "title": "Sleep notes",
+        "section": null,
+        "statement": "Dream sleep grows longer towards the morning and helps memory.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "The hormone melatonin makes us sleepy when it gets dark",
+        "title": "Sleep notes",
+        "section": null,
+        "statement": "The hormone melatonin makes us sleepy when it gets dark.",
+        "document_id": 2,
+        "page_number": 1
+       }
+      ],
+      "general": "Sleep is important for health. Adults need 7 to 9 hours each night. Sleep happens in cycles of about 90 minutes. The first part is deep sleep. It helps the body repair itself. The later part is dream sleep. It helps memory. Melatonin is a hormone. It makes us sleepy when it gets dark. This helps us fall asleep at night.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T16:43:18.640487Z"
+    },
+    {
+     "id": 3,
+     "topic_id": 1,
+     "role": "learner",
+     "content": "Explain this in technical detail.",
+     "details": null,
+     "created_at": "2026-12-13T16:43:43.548589Z"
+    },
+    {
+     "id": 4,
+     "topic_id": 1,
+     "role": "tutor",
+     "content": "Adults need between 7 and 9 hours of sleep a night.\nA night of sleep is made of cycles, and each cycle lasts about 90 minutes.\nDeep sleep comes mostly in the first half of the night and repairs the body.\nDream sleep grows longer towards the morning and helps memory.\nThe hormone melatonin makes us sleepy when it gets dark.\nSleep consists of cycles, each about 90 minutes long. These cycles include deep sleep and dream sleep. Deep sleep, primarily occurring in the first half of the night, repairs bodily tissues and supports immune function. Dream sleep, which increases in duration as the night progresses, aids memory consolidation. Melatonin, a hormone released in response to darkness, promotes drowsiness and regulates the sleep-wake cycle. Together, these processes ensure physical recovery and cognitive function. Adults require 7–9 hours of sleep nightly to maintain health. Each phase plays a specific role: deep sleep for body repair, dream sleep for memory, and melatonin for timing sleep onset.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_technical",
+      "points": [
+       {
+        "quote": "Adults need between 7 and 9 hours of sleep a night",
+        "title": "Sleep notes",
+        "section": null,
+        "statement": "Adults need between 7 and 9 hours of sleep a night.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "A night of sleep is made of cycles, and each cycle lasts about 90 minutes",
+        "title": "Sleep notes",
+        "section": null,
+        "statement": "A night of sleep is made of cycles, and each cycle lasts about 90 minutes.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "Deep sleep comes mostly in the first half of the night and repairs the body",
+        "title": "Sleep notes",
+        "section": null,
+        "statement": "Deep sleep comes mostly in the first half of the night and repairs the body.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "Dream sleep grows longer towards the morning and helps memory",
+        "title": "Sleep notes",
+        "section": null,
+        "statement": "Dream sleep grows longer towards the morning and helps memory.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "The hormone melatonin makes us sleepy when it gets dark",
+        "title": "Sleep notes",
+        "section": null,
+        "statement": "The hormone melatonin makes us sleepy when it gets dark.",
+        "document_id": 2,
+        "page_number": 1
+       }
+      ],
+      "general": "Sleep consists of cycles, each about 90 minutes long. These cycles include deep sleep and dream sleep. Deep sleep, primarily occurring in the first half of the night, repairs bodily tissues and supports immune function. Dream sleep, which increases in duration as the night progresses, aids memory consolidation. Melatonin, a hormone released in response to darkness, promotes drowsiness and regulates the sleep-wake cycle. Together, these processes ensure physical recovery and cognitive function. Adults require 7–9 hours of sleep nightly to maintain health. Each phase plays a specific role: deep sleep for body repair, dream sleep for memory, and melatonin for timing sleep onset.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T16:43:43.548589Z"
+    },
+    {
+     "id": 5,
+     "topic_id": 1,
+     "role": "learner",
+     "content": "Give me a practical example.",
+     "details": null,
+     "created_at": "2026-12-13T16:44:05.861941Z"
+    },
+    {
+     "id": 6,
+     "topic_id": 1,
+     "role": "tutor",
+     "content": "Adults need between 7 and 9 hours of sleep a night.\nA night of sleep is made of cycles, and each cycle lasts about 90 minutes.\nDeep sleep comes mostly in the first half of the night and repairs the body.\nA student who studies for 2 hours in the evening and goes to bed at 10 p.m. gets 7 hours of sleep. This shows that enough sleep helps memory and focus, so they can remember what they learned and do well in exams. Sleep cycles help the brain process information, making study time more effective.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "example",
+      "points": [
+       {
+        "quote": "Adults need between 7 and 9 hours of sleep a night",
+        "title": "Sleep notes",
+        "section": null,
+        "statement": "Adults need between 7 and 9 hours of sleep a night.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "A night of sleep is made of cycles, and each cycle lasts about 90 minutes",
+        "title": "Sleep notes",
+        "section": null,
+        "statement": "A night of sleep is made of cycles, and each cycle lasts about 90 minutes.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "Deep sleep comes mostly in the first half of the night and repairs the body",
+        "title": "Sleep notes",
+        "section": null,
+        "statement": "Deep sleep comes mostly in the first half of the night and repairs the body.",
+        "document_id": 2,
+        "page_number": 1
+       }
+      ],
+      "general": "A student who studies for 2 hours in the evening and goes to bed at 10 p.m. gets 7 hours of sleep. This shows that enough sleep helps memory and focus, so they can remember what they learned and do well in exams. Sleep cycles help the brain process information, making study time more effective.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T16:44:05.861941Z"
+    },
+    {
+     "id": 7,
+     "topic_id": 1,
+     "role": "learner",
+     "content": "Give me an exercise.",
+     "details": null,
+     "created_at": "2026-12-13T16:44:31.564303Z"
+    },
+    {
+     "id": 8,
+     "topic_id": 1,
+     "role": "tutor",
+     "content": "Adults need between 7 and 9 hours of sleep a night.\nA night of sleep is made of cycles, and each cycle lasts about 90 minutes.\nDeep sleep comes mostly in the first half of the night and repairs the body.\nImagine you are a student who studies for 2 hours in the evening. You go to bed at 10 p.m. and wake up at 6 a.m. How many hours of sleep did you get? How many sleep cycles did you go through? Explain how deep sleep and dream sleep might help you remember what you studied.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "exercise",
+      "points": [
+       {
+        "quote": "Adults need between 7 and 9 hours of sleep a night",
+        "title": "Sleep notes",
+        "section": null,
+        "statement": "Adults need between 7 and 9 hours of sleep a night.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "A night of sleep is made of cycles, and each cycle lasts about 90 minutes",
+        "title": "Sleep notes",
+        "section": null,
+        "statement": "A night of sleep is made of cycles, and each cycle lasts about 90 minutes.",
+        "document_id": 2,
+        "page_number": 1
+       },
+       {
+        "quote": "Deep sleep comes mostly in the first half of the night and repairs the body",
+        "title": "Sleep notes",
+        "section": null,
+        "statement": "Deep sleep comes mostly in the first half of the night and repairs the body.",
+        "document_id": 2,
+        "page_number": 1
+       }
+      ],
+      "general": null,
+      "skipped": 0,
+      "exercise": "Imagine you are a student who studies for 2 hours in the evening. You go to bed at 10 p.m. and wake up at 6 a.m. How many hours of sleep did you get? How many sleep cycles did you go through? Explain how deep sleep and dream sleep might help you remember what you studied.",
+      "sample_answer": "I went to bed at 10 p.m. and woke up at 6 a.m., so I got 8 hours of sleep. Each sleep cycle is about 90 minutes, so in 8 hours (480 minutes), I went through about 5 full sleep cycles (480 ÷ 90 ≈ 5.3). Deep sleep mostly happens in the first half of the night, which helps repair the body and supports physical health. Dream sleep grows longer in the morning and helps with memory, so it likely helped me remember what I studied during the evening.",
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T16:44:31.564303Z"
+    },
+    {
+     "id": 9,
+     "topic_id": 1,
+     "role": "learner",
+     "content": "Why does coffee keep me awake?",
+     "details": null,
+     "created_at": "2026-12-13T16:44:38.580343Z"
+    },
+    {
+     "id": 10,
+     "topic_id": 1,
+     "role": "tutor",
+     "content": "Caffeine blocks the substance adenosine, which makes us feel tired.",
+     "details": {
+      "label": null,
+      "action": "ask",
+      "points": [
+       {
+        "quote": "Caffeine blocks the substance adenosine, which makes us feel tired",
+        "title": "Sleep notes",
+        "section": null,
+        "statement": "Caffeine blocks the substance adenosine, which makes us feel tired.",
+        "document_id": 2,
+        "page_number": 2
+       }
+      ],
+      "general": null,
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T16:44:38.580343Z"
+    },
+    {
+     "id": 11,
+     "topic_id": 1,
+     "role": "learner",
+     "content": "Can you say that in other words?",
+     "details": null,
+     "created_at": "2026-12-13T16:44:51.501668Z"
+    },
+    {
+     "id": 12,
+     "topic_id": 1,
+     "role": "tutor",
+     "content": "Caffeine blocks the substance adenosine, which makes us feel tired.\nCaffeine stops your body from feeling tired by blocking a natural substance called adenosine. When adenosine builds up, you feel sleepy. Caffeine stops this buildup, so you stay awake longer. It's like turning off a signal that tells your body it's time to rest.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "ask",
+      "points": [
+       {
+        "quote": "Caffeine blocks the substance adenosine, which makes us feel tired",
+        "title": "Sleep notes",
+        "section": null,
+        "statement": "Caffeine blocks the substance adenosine, which makes us feel tired.",
+        "document_id": 2,
+        "page_number": 2
+       }
+      ],
+      "general": "Caffeine stops your body from feeling tired by blocking a natural substance called adenosine. When adenosine builds up, you feel sleepy. Caffeine stops this buildup, so you stay awake longer. It's like turning off a signal that tells your body it's time to rest.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T16:44:51.501668Z"
+    },
+    {
+     "id": 13,
+     "topic_id": 1,
+     "role": "learner",
+     "content": "What is the capital of Japan?",
+     "details": null,
+     "created_at": "2026-12-13T16:45:01.921523Z"
+    },
+    {
+     "id": 14,
+     "topic_id": 1,
+     "role": "tutor",
+     "content": "Your documents do not answer this.",
+     "details": {
+      "label": null,
+      "action": "ask",
+      "points": [],
+      "general": null,
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": true
+     },
+     "created_at": "2026-12-13T16:45:01.921523Z"
+    },
+    {
+     "id": 15,
+     "topic_id": 1,
+     "role": "learner",
+     "content": "Explain my wrong answer. If someone drinks a cup of coffee at 3 p.m. and goes to bed at 10 p.m., how long will it take for half of the caffeine to have passed from their system by the time they wake up?",
+     "details": null,
+     "created_at": "2026-12-13T16:45:09.479687Z"
+    },
+    {
+     "id": 16,
+     "topic_id": 1,
+     "role": "tutor",
+     "content": "The right answer is: Five hours\nThe right answer is five hours because the document states that half of the caffeine from a cup of coffee is still in the body after about five hours. The learner's answer of eight hours is wrong because it doesn't match the stated fact in the document. Since the person drinks coffee at 3 p.m. and goes to bed at 10 p.m., five hours later (at 8 p.m.) half the caffeine would have passed, not eight hours later.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_mistake",
+      "points": [
+       {
+        "quote": "Half of the caffeine from a cup of coffee is still in the body after about five hours.",
+        "title": "Sleep notes",
+        "section": null,
+        "statement": "The right answer is: Five hours",
+        "document_id": 2,
+        "page_number": 2
+       }
+      ],
+      "general": "The right answer is five hours because the document states that half of the caffeine from a cup of coffee is still in the body after about five hours. The learner's answer of eight hours is wrong because it doesn't match the stated fact in the document. Since the person drinks coffee at 3 p.m. and goes to bed at 10 p.m., five hours later (at 8 p.m.) half the caffeine would have passed, not eight hours later.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T16:45:09.479687Z"
+    }
+   ]
+  },
+  "Database notes": {
+   "quizzes": [
+    {
+     "asked": {
+      "question_count": 4,
+      "difficulty": "medium",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 2,
+      "asked": 4,
+      "no_code": false,
+      "removed": 7,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 59.9
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "easy",
+      "kinds": [
+       "true_false"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 2,
+      "asked": 3,
+      "no_code": false,
+      "removed": 7,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 43.2
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "medium",
+      "kinds": [
+       "short_answer"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 1,
+      "asked": 3,
+      "no_code": false,
+      "removed": 8,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 30.2
+    },
+    {
+     "asked": {
+      "question_count": 2,
+      "difficulty": "hard",
+      "kinds": [
+       "scenario"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 1,
+      "asked": 2,
+      "no_code": false,
+      "removed": 5,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 52.1
+    },
+    {
+     "asked": {
+      "question_count": 2,
+      "difficulty": "easy",
+      "kinds": [
+       "coding"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 2,
+      "asked": 2,
+      "no_code": false,
+      "removed": 0,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 9.7
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "hard",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 1,
+      "asked": 3,
+      "no_code": false,
+      "removed": 8,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 79.1
+    }
+   ],
+   "tutor": [
+    {
+     "asked": {
+      "action": "explain_simple"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 18
+     },
+     "error": null,
+     "seconds": 16.9
+    },
+    {
+     "asked": {
+      "action": "explain_technical"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 20
+     },
+     "error": null,
+     "seconds": 19.5
+    },
+    {
+     "asked": {
+      "action": "example"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 22
+     },
+     "error": null,
+     "seconds": 20.0
+    },
+    {
+     "asked": {
+      "action": "exercise"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 24
+     },
+     "error": null,
+     "seconds": 25.2
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "What is the difference between WHERE and HAVING?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 26
+     },
+     "error": null,
+     "seconds": 7.5
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "Can you say that in other words?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 28
+     },
+     "error": null,
+     "seconds": 12.2
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "Who painted the Mona Lisa?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 30
+     },
+     "error": null,
+     "seconds": 10.1
+    },
+    {
+     "asked": {
+      "action": "explain_mistake",
+      "question_id": 18
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 32
+     },
+     "error": null,
+     "seconds": 7.1
+    }
+   ],
+   "questions": [
+    {
+     "id": 18,
+     "topic_id": 2,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "A database query is written to retrieve the name and city of customers who live in 'Jaipur'. Which SQL clause is used to filter the rows before any grouping occurs?",
+     "options": [
+      "ORDER BY",
+      "GROUP BY",
+      "WHERE",
+      "HAVING"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T16:49:43.659484Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 10,
+      "question_id": 18,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"SELECT name, city FROM customers WHERE city = 'Pune';\"",
+      "quote": "SELECT name, city FROM customers WHERE city = 'Pune';",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T16:49:44.086280Z"
+     }
+    },
+    {
+     "id": 16,
+     "topic_id": 2,
+     "kind": "coding",
+     "difficulty": "easy",
+     "question": "Write a SELECT statement that retrieves the name and city of all customers who live in 'Mumbai'.",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T16:48:24.476483Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 11,
+      "question_id": 16,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "SELECT name, city FROM customers WHERE city = 'Mumbai';",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "This sample answer was written by local AI. It was not run or checked.",
+      "quote": null,
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T16:49:44.102343Z"
+     }
+    },
+    {
+     "id": 17,
+     "topic_id": 2,
+     "kind": "coding",
+     "difficulty": "easy",
+     "question": "Write a SELECT statement that retrieves the name and city of customers, but only include those who live in either 'Pune' or 'Bangalore'.",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T16:48:24.476483Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 12,
+      "question_id": 17,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "SELECT name, city FROM customers WHERE city = 'Pune' OR city = 'Bangalore';",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "This sample answer was written by local AI. It was not run or checked.",
+      "quote": null,
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T16:49:44.114638Z"
+     }
+    },
+    {
+     "id": 15,
+     "topic_id": 2,
+     "kind": "scenario",
+     "difficulty": "hard",
+     "question": "Ava is looking for customers from Pune in her database. What must she do to get only those from Pune?",
+     "options": [
+      "SELECT name, city FROM customers HAVING city = 'Pune';",
+      "SELECT name, city FROM customers WHERE city = 'Pune';",
+      "SELECT name, city FROM customers GROUP BY city;",
+      "SELECT name, city FROM customers WHERE city = 'Mumbai';"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T16:48:14.919651Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 13,
+      "question_id": 15,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"SELECT name, city FROM customers WHERE city = 'Pune';\"",
+      "quote": "SELECT name, city FROM customers WHERE city = 'Pune';",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T16:49:44.126272Z"
+     }
+    },
+    {
+     "id": 14,
+     "topic_id": 2,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "What makes reading faster?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T16:47:23.008963Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 14,
+      "question_id": 14,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "index",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"An index makes reading faster but makes writing a little slower.\"",
+      "quote": "An index makes reading faster but makes writing a little slower.",
+      "document_id": 3,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T16:49:44.137953Z"
+     }
+    },
+    {
+     "id": 12,
+     "topic_id": 2,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "A LEFT JOIN returns every row of the first table, even when nothing matches.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T16:46:52.803487Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 15,
+      "question_id": 12,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A LEFT JOIN returns every row of the first table, even when nothing matches.\"",
+      "quote": "A LEFT JOIN returns every row of the first table, even when nothing matches.",
+      "document_id": 3,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T16:49:44.150116Z"
+     }
+    },
+    {
+     "id": 13,
+     "topic_id": 2,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "A primary key identifies each row and may not repeat.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T16:46:52.803487Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 16,
+      "question_id": 13,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A primary key identifies each row and may not repeat.\"",
+      "quote": "A primary key identifies each row and may not repeat.",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T16:49:44.162617Z"
+     }
+    },
+    {
+     "id": 10,
+     "topic_id": 2,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "Which SQL clause is used to filter rows based on a condition before grouping data?",
+     "options": [
+      "HAVING",
+      "GROUP BY",
+      "WHERE",
+      "ORDER BY"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T16:46:09.569922Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 17,
+      "question_id": 10,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"WHERE chooses rows before they are grouped.\"",
+      "quote": "WHERE chooses rows before they are grouped.",
+      "document_id": 3,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T16:49:44.174137Z"
+     }
+    },
+    {
+     "id": 11,
+     "topic_id": 2,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "Which database operation ensures that all changes in a transaction either all happen or none happen?",
+     "options": [
+      "A transaction groups changes",
+      "An index makes reading faster",
+      "A ROLLBACK deletes data from the database",
+      "A COMMIT keeps changes permanently"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T16:46:09.569922Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 18,
+      "question_id": 11,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A transaction groups changes, so that all of them happen or none.\"",
+      "quote": "A transaction groups changes, so that all of them happen or none.",
+      "document_id": 3,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T16:49:44.185407Z"
+     }
+    }
+   ],
+   "messages": [
+    {
+     "id": 17,
+     "topic_id": 2,
+     "role": "learner",
+     "content": "Explain this in simple words.",
+     "details": null,
+     "created_at": "2026-12-13T16:50:00.600047Z"
+    },
+    {
+     "id": 18,
+     "topic_id": 2,
+     "role": "tutor",
+     "content": "A table has rows and columns.\nA primary key identifies each row and may not repeat.\nA foreign key points to a row in another table.\nSELECT name, city FROM customers WHERE city = 'Pune';\nAn INNER JOIN returns only rows that match in both tables.\nA database is like a table with rows and columns. Each row is a record, like a customer. A primary key is a unique ID for each row. A foreign key links one row to another table. SELECT helps find data. INNER JOIN shows only matching rows from two tables. This helps organize and find data easily.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_simple",
+      "points": [
+       {
+        "quote": "A table has rows and columns",
+        "title": "Database notes",
+        "section": null,
+        "statement": "A table has rows and columns.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "A primary key identifies each row and may not repeat",
+        "title": "Database notes",
+        "section": null,
+        "statement": "A primary key identifies each row and may not repeat.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "A foreign key points to a row in another table",
+        "title": "Database notes",
+        "section": null,
+        "statement": "A foreign key points to a row in another table.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "SELECT name, city FROM customers WHERE city = 'Pune';",
+        "title": "Database notes",
+        "section": null,
+        "statement": "SELECT name, city FROM customers WHERE city = 'Pune';",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "An INNER JOIN returns only rows that match in both tables",
+        "title": "Database notes",
+        "section": null,
+        "statement": "An INNER JOIN returns only rows that match in both tables.",
+        "document_id": 3,
+        "page_number": 2
+       }
+      ],
+      "general": "A database is like a table with rows and columns. Each row is a record, like a customer. A primary key is a unique ID for each row. A foreign key links one row to another table. SELECT helps find data. INNER JOIN shows only matching rows from two tables. This helps organize and find data easily.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T16:50:00.600047Z"
+    },
+    {
+     "id": 19,
+     "topic_id": 2,
+     "role": "learner",
+     "content": "Explain this in technical detail.",
+     "details": null,
+     "created_at": "2026-12-13T16:50:20.378988Z"
+    },
+    {
+     "id": 20,
+     "topic_id": 2,
+     "role": "tutor",
+     "content": "A table has rows and columns.\nA primary key identifies each row and may not repeat.\nA foreign key points to a row in another table.\nSELECT name, city FROM customers WHERE city = 'Pune';\nAn INNER JOIN returns only rows that match in both tables.\nA database organizes data in tables, which consist of rows and columns. Each row represents a record (e.g., a customer). A primary key uniquely identifies each row and does not repeat. A foreign key links a row in one table to a row in another table, establishing relationships. The SQL query 'SELECT name, city FROM customers WHERE city = 'Pune'' retrieves customer names and cities where the city is Pune. An INNER JOIN returns only rows that have matching values in both tables, ensuring only related data is returned. These concepts form the foundation of relational databases, enabling structured, interconnected data retrieval.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_technical",
+      "points": [
+       {
+        "quote": "A table has rows and columns",
+        "title": "Database notes",
+        "section": null,
+        "statement": "A table has rows and columns.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "A primary key identifies each row and may not repeat",
+        "title": "Database notes",
+        "section": null,
+        "statement": "A primary key identifies each row and may not repeat.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "A foreign key points to a row in another table",
+        "title": "Database notes",
+        "section": null,
+        "statement": "A foreign key points to a row in another table.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "SELECT name, city FROM customers WHERE city = 'Pune';",
+        "title": "Database notes",
+        "section": null,
+        "statement": "SELECT name, city FROM customers WHERE city = 'Pune';",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "An INNER JOIN returns only rows that match in both tables",
+        "title": "Database notes",
+        "section": null,
+        "statement": "An INNER JOIN returns only rows that match in both tables.",
+        "document_id": 3,
+        "page_number": 2
+       }
+      ],
+      "general": "A database organizes data in tables, which consist of rows and columns. Each row represents a record (e.g., a customer). A primary key uniquely identifies each row and does not repeat. A foreign key links a row in one table to a row in another table, establishing relationships. The SQL query 'SELECT name, city FROM customers WHERE city = 'Pune'' retrieves customer names and cities where the city is Pune. An INNER JOIN returns only rows that have matching values in both tables, ensuring only related data is returned. These concepts form the foundation of relational databases, enabling structured, interconnected data retrieval.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T16:50:20.378988Z"
+    },
+    {
+     "id": 21,
+     "topic_id": 2,
+     "role": "learner",
+     "content": "Give me a practical example.",
+     "details": null,
+     "created_at": "2026-12-13T16:50:40.077274Z"
+    },
+    {
+     "id": 22,
+     "topic_id": 2,
+     "role": "tutor",
+     "content": "A table has rows and columns.\nA primary key identifies each row and may not repeat.\nA foreign key points to a row in another table.\nA library catalog is like a database. Each book is a row with columns like title, author, and ISBN. The ISBN acts as a primary key—unique to each book. If a book is part of a collection, its ISBN (primary key) links to a collection table via a foreign key. This shows how data connects across tables. When you search for a book, the system finds it using the unique ISBN, just like a primary key finds a record in a database.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "example",
+      "points": [
+       {
+        "quote": "A table has rows and columns",
+        "title": "Database notes",
+        "section": null,
+        "statement": "A table has rows and columns.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "A primary key identifies each row and may not repeat",
+        "title": "Database notes",
+        "section": null,
+        "statement": "A primary key identifies each row and may not repeat.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "A foreign key points to a row in another table",
+        "title": "Database notes",
+        "section": null,
+        "statement": "A foreign key points to a row in another table.",
+        "document_id": 3,
+        "page_number": 1
+       }
+      ],
+      "general": "A library catalog is like a database. Each book is a row with columns like title, author, and ISBN. The ISBN acts as a primary key—unique to each book. If a book is part of a collection, its ISBN (primary key) links to a collection table via a foreign key. This shows how data connects across tables. When you search for a book, the system finds it using the unique ISBN, just like a primary key finds a record in a database.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T16:50:40.077274Z"
+    },
+    {
+     "id": 23,
+     "topic_id": 2,
+     "role": "learner",
+     "content": "Give me an exercise.",
+     "details": null,
+     "created_at": "2026-12-13T16:51:05.280653Z"
+    },
+    {
+     "id": 24,
+     "topic_id": 2,
+     "role": "tutor",
+     "content": "A table has rows and columns.\nA primary key identifies each row and may not repeat.\nA foreign key points to a row in another table.\nCreate a simple database with two tables: 'students' and 'courses'. The 'students' table should have columns: id, name, and grade. The 'courses' table should have columns: id, course_name, and student_id. Use a primary key for the 'id' in both tables. Use a foreign key in the 'courses' table to link 'student_id' to the 'id' in the 'students' table. Write a SQL query to find the names of students who are enrolled in the course named 'Mathematics'.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "exercise",
+      "points": [
+       {
+        "quote": "A table has rows and columns",
+        "title": "Database notes",
+        "section": null,
+        "statement": "A table has rows and columns.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "A primary key identifies each row and may not repeat",
+        "title": "Database notes",
+        "section": null,
+        "statement": "A primary key identifies each row and may not repeat.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "A foreign key points to a row in another table",
+        "title": "Database notes",
+        "section": null,
+        "statement": "A foreign key points to a row in another table.",
+        "document_id": 3,
+        "page_number": 1
+       }
+      ],
+      "general": null,
+      "skipped": 0,
+      "exercise": "Create a simple database with two tables: 'students' and 'courses'. The 'students' table should have columns: id, name, and grade. The 'courses' table should have columns: id, course_name, and student_id. Use a primary key for the 'id' in both tables. Use a foreign key in the 'courses' table to link 'student_id' to the 'id' in the 'students' table. Write a SQL query to find the names of students who are enrolled in the course named 'Mathematics'.",
+      "sample_answer": "CREATE TABLE students (\n  id INT PRIMARY KEY,\n  name VARCHAR(100),\n  grade VARCHAR(20)\n);\n\nCREATE TABLE courses (\n  id INT PRIMARY KEY,\n  course_name VARCHAR(100),\n  student_id INT,\n  FOREIGN KEY (student_id) REFERENCES students(id)\n);\n\nSELECT s.name FROM students s\nINNER JOIN courses c ON s.id = c.student_id\nWHERE c.course_name = 'Mathematics';",
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T16:51:05.280653Z"
+    },
+    {
+     "id": 25,
+     "topic_id": 2,
+     "role": "learner",
+     "content": "What is the difference between WHERE and HAVING?",
+     "details": null,
+     "created_at": "2026-12-13T16:51:12.928778Z"
+    },
+    {
+     "id": 26,
+     "topic_id": 2,
+     "role": "tutor",
+     "content": "WHERE chooses rows before they are grouped.\nHAVING chooses groups after they are made.",
+     "details": {
+      "label": null,
+      "action": "ask",
+      "points": [
+       {
+        "quote": "WHERE chooses rows before they are grouped",
+        "title": "Database notes",
+        "section": null,
+        "statement": "WHERE chooses rows before they are grouped.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "HAVING chooses groups after they are made",
+        "title": "Database notes",
+        "section": null,
+        "statement": "HAVING chooses groups after they are made.",
+        "document_id": 3,
+        "page_number": 1
+       }
+      ],
+      "general": null,
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T16:51:12.928778Z"
+    },
+    {
+     "id": 27,
+     "topic_id": 2,
+     "role": "learner",
+     "content": "Can you say that in other words?",
+     "details": null,
+     "created_at": "2026-12-13T16:51:25.160936Z"
+    },
+    {
+     "id": 28,
+     "topic_id": 2,
+     "role": "tutor",
+     "content": "WHERE chooses rows before they are grouped.\nHAVING chooses groups after they are made.\nYes. WHERE filters rows before grouping. HAVING filters groups after grouping. For example, WHERE finds students with a grade above 70. HAVING finds course groups with an average grade above 70. They serve different stages in a query.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "ask",
+      "points": [
+       {
+        "quote": "WHERE chooses rows before they are grouped",
+        "title": "Database notes",
+        "section": null,
+        "statement": "WHERE chooses rows before they are grouped.",
+        "document_id": 3,
+        "page_number": 1
+       },
+       {
+        "quote": "HAVING chooses groups after they are made",
+        "title": "Database notes",
+        "section": null,
+        "statement": "HAVING chooses groups after they are made.",
+        "document_id": 3,
+        "page_number": 1
+       }
+      ],
+      "general": "Yes. WHERE filters rows before grouping. HAVING filters groups after grouping. For example, WHERE finds students with a grade above 70. HAVING finds course groups with an average grade above 70. They serve different stages in a query.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T16:51:25.160936Z"
+    },
+    {
+     "id": 29,
+     "topic_id": 2,
+     "role": "learner",
+     "content": "Who painted the Mona Lisa?",
+     "details": null,
+     "created_at": "2026-12-13T16:51:35.403417Z"
+    },
+    {
+     "id": 30,
+     "topic_id": 2,
+     "role": "tutor",
+     "content": "Your documents do not answer this.\nLeonardo da Vinci painted the Mona Lisa.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "ask",
+      "points": [],
+      "general": "Leonardo da Vinci painted the Mona Lisa.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": true
+     },
+     "created_at": "2026-12-13T16:51:35.403417Z"
+    },
+    {
+     "id": 31,
+     "topic_id": 2,
+     "role": "learner",
+     "content": "Explain my wrong answer. A database query is written to retrieve the name and city of customers who live in 'Jaipur'. Which SQL clause is used to filter the rows before any grouping occurs?",
+     "details": null,
+     "created_at": "2026-12-13T16:51:42.238656Z"
+    },
+    {
+     "id": 32,
+     "topic_id": 2,
+     "role": "tutor",
+     "content": "The right answer is: WHERE\nThe learner's answer, 'ORDER BY', is wrong because it sorts the results after retrieval, not filtering rows. The correct clause, 'WHERE', filters rows before any grouping by specifying conditions like city = 'Jaipur'. 'ORDER BY' does not filter data; it only arranges the output. The query example shows 'WHERE' used to select only customers living in 'Pune', proving its role in filtering.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_mistake",
+      "points": [
+       {
+        "quote": "SELECT name, city FROM customers WHERE city = 'Pune';",
+        "title": "Database notes",
+        "section": null,
+        "statement": "The right answer is: WHERE",
+        "document_id": 3,
+        "page_number": 1
+       }
+      ],
+      "general": "The learner's answer, 'ORDER BY', is wrong because it sorts the results after retrieval, not filtering rows. The correct clause, 'WHERE', filters rows before any grouping by specifying conditions like city = 'Jaipur'. 'ORDER BY' does not filter data; it only arranges the output. The query example shows 'WHERE' used to select only customers living in 'Pune', proving its role in filtering.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T16:51:42.238656Z"
+    }
+   ]
+  },
+  "Library rules": {
+   "quizzes": [
+    {
+     "asked": {
+      "question_count": 4,
+      "difficulty": "medium",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 4,
+      "asked": 4,
+      "no_code": false,
+      "removed": 1,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 39.7
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "easy",
+      "kinds": [
+       "true_false"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 2,
+      "asked": 3,
+      "no_code": false,
+      "removed": 7,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 42.7
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "medium",
+      "kinds": [
+       "short_answer"
+      ]
+     },
+     "status": "failed",
+     "result": null,
+     "error": "Local AI made no question that passed the checks. Try other types, or a basic quiz.",
+     "seconds": 42.2
+    },
+    {
+     "asked": {
+      "question_count": 2,
+      "difficulty": "hard",
+      "kinds": [
+       "scenario"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 1,
+      "asked": 2,
+      "no_code": false,
+      "removed": 5,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 54.2
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "hard",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 1,
+      "asked": 3,
+      "no_code": false,
+      "removed": 8,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 65.1
+    }
+   ],
+   "tutor": [
+    {
+     "asked": {
+      "action": "explain_simple"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 34
+     },
+     "error": null,
+     "seconds": 18.4
+    },
+    {
+     "asked": {
+      "action": "explain_technical"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 36
+     },
+     "error": null,
+     "seconds": 22.7
+    },
+    {
+     "asked": {
+      "action": "example"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 38
+     },
+     "error": null,
+     "seconds": 20.9
+    },
+    {
+     "asked": {
+      "action": "exercise"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 40
+     },
+     "error": null,
+     "seconds": 29.4
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "How high can a fine get?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 42
+     },
+     "error": null,
+     "seconds": 7.0
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "Can you say that in other words?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 44
+     },
+     "error": null,
+     "seconds": 11.7
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "When does my contract with the library end?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 46
+     },
+     "error": null,
+     "seconds": 5.5
+    },
+    {
+     "asked": {
+      "action": "explain_mistake",
+      "question_id": 26
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 48
+     },
+     "error": null,
+     "seconds": 6.6
+    }
+   ],
+   "questions": [
+    {
+     "id": 26,
+     "topic_id": 3,
+     "kind": "multiple_choice",
+     "difficulty": "hard",
+     "question": "A person has lost their library card. How much must they pay to get a new one?",
+     "options": [
+      "₹10",
+      "₹20",
+      "₹50",
+      "₹40"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T16:55:46.296183Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 19,
+      "question_id": 26,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "A person who lost a card pays ₹40 for a new one.",
+      "quote": "A person who lost a card pays ₹40 for a new one.",
+      "document_id": 4,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T16:55:46.525933Z"
+     }
+    },
+    {
+     "id": 25,
+     "topic_id": 3,
+     "kind": "scenario",
+     "difficulty": "hard",
+     "question": "Aisha, a member of the library, wants to borrow a book that she has already borrowed. She plans to keep it for four weeks. What must she do to follow the library rules?",
+     "options": [
+      "She must renew the loan once, unless somebody else has reserved the book",
+      "She must return the book to the desk immediately",
+      "She must pay a fine of ₹3 per day",
+      "She must borrow only one book at a time"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T16:54:41.169524Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 20,
+      "question_id": 25,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A loan can be renewed once, unless somebody else has reserved the book.\"",
+      "quote": "A loan can be renewed once, unless somebody else has reserved the book.",
+      "document_id": 4,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T16:55:46.539747Z"
+     }
+    },
+    {
+     "id": 23,
+     "topic_id": 3,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "The head of the library is Rajiv.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T16:53:04.542405Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 21,
+      "question_id": 23,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The head of the library is Jonas Pillai.\"",
+      "quote": "The head of the library is Jonas Pillai.",
+      "document_id": 4,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T16:55:46.552193Z"
+     }
+    },
+    {
+     "id": 24,
+     "topic_id": 3,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "Members may borrow five books for three weeks.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T16:53:04.542405Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 22,
+      "question_id": 24,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Members may borrow five books for three weeks.\"",
+      "quote": "Members may borrow five books for three weeks.",
+      "document_id": 4,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T16:55:46.564528Z"
+     }
+    },
+    {
+     "id": 19,
+     "topic_id": 3,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What is the maximum fine a member can be charged for a late book?",
+     "options": [
+      "₹10",
+      "₹150",
+      "₹90",
+      "₹50"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T16:52:22.107032Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 23,
+      "question_id": 19,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 2,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"The fine for a late book is ₹3 a day, and it never goes above ₹90.\"",
+      "quote": "The fine for a late book is ₹3 a day, and it never goes above ₹90.",
+      "document_id": 4,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T16:55:46.576571Z"
+     }
+    },
+    {
+     "id": 20,
+     "topic_id": 3,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "Where are damaged books stored in the library?",
+     "options": [
+      "On the blue shelf",
+      "In the reading room",
+      "At the desk",
+      "In the children's section"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T16:52:22.107032Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 24,
+      "question_id": 20,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"A damaged book is put on the blue shelf and not back with the others.\"",
+      "quote": "A damaged book is put on the blue shelf and not back with the others.",
+      "document_id": 4,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T16:55:46.589325Z"
+     }
+    },
+    {
+     "id": 21,
+     "topic_id": 3,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "Which group of people does not have to pay a fine for overdue books?",
+     "options": [
+      "Adults",
+      "People over sixteen",
+      "Students",
+      "Children under twelve"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T16:52:22.107032Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 25,
+      "question_id": 21,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Children under twelve pay no fines.\"",
+      "quote": "Children under twelve pay no fines.",
+      "document_id": 4,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T16:55:46.603250Z"
+     }
+    },
+    {
+     "id": 22,
+     "topic_id": 3,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "Where do helpers exit the library when the alarm sounds?",
+     "options": [
+      "through the reading room",
+      "by the main entrance",
+      "by the kitchen door",
+      "by the garden door"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T16:52:22.107032Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 26,
+      "question_id": 22,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"If the alarm rings, helpers leave by the garden door and count the visitors at the fountain.\"",
+      "quote": "If the alarm rings, helpers leave by the garden door and count the visitors at the fountain.",
+      "document_id": 4,
+      "page_number": 2,
+      "section": null,
+      "attempted_at": "2026-12-13T16:55:46.615531Z"
+     }
+    }
+   ],
+   "messages": [
+    {
+     "id": 33,
+     "topic_id": 3,
+     "role": "learner",
+     "content": "Explain this in simple words.",
+     "details": null,
+     "created_at": "2026-12-13T16:56:04.958192Z"
+    },
+    {
+     "id": 34,
+     "topic_id": 3,
+     "role": "tutor",
+     "content": "Members may borrow five books for three weeks.\nA loan can be renewed once, unless somebody else has reserved the book.\nThe fine for a late book is ₹3 a day, and it never goes above ₹90.\nChildren under twelve pay no fines.\nDictionaries and maps may not leave the building.\nLibrary rules help keep things fair and safe.\n\nYou can borrow 5 books for 3 weeks.\n\nYou can renew once, if no one else wants it.\n\nIf a book is late, you pay ₹3 per day, up to ₹90.\n\nKids under 12 don’t pay fines.\n\nDictionaries and maps can’t leave the building.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_simple",
+      "points": [
+       {
+        "quote": "Members may borrow five books for three weeks",
+        "title": "Library rules",
+        "section": null,
+        "statement": "Members may borrow five books for three weeks.",
+        "document_id": 4,
+        "page_number": 1
+       },
+       {
+        "quote": "A loan can be renewed once, unless somebody else has reserved the book",
+        "title": "Library rules",
+        "section": null,
+        "statement": "A loan can be renewed once, unless somebody else has reserved the book.",
+        "document_id": 4,
+        "page_number": 1
+       },
+       {
+        "quote": "The fine for a late book is ₹3 a day, and it never goes above ₹90",
+        "title": "Library rules",
+        "section": null,
+        "statement": "The fine for a late book is ₹3 a day, and it never goes above ₹90.",
+        "document_id": 4,
+        "page_number": 1
+       },
+       {
+        "quote": "Children under twelve pay no fines",
+        "title": "Library rules",
+        "section": null,
+        "statement": "Children under twelve pay no fines.",
+        "document_id": 4,
+        "page_number": 1
+       },
+       {
+        "quote": "Dictionaries and maps may not leave the building",
+        "title": "Library rules",
+        "section": null,
+        "statement": "Dictionaries and maps may not leave the building.",
+        "document_id": 4,
+        "page_number": 1
+       }
+      ],
+      "general": "Library rules help keep things fair and safe.\n\nYou can borrow 5 books for 3 weeks.\n\nYou can renew once, if no one else wants it.\n\nIf a book is late, you pay ₹3 per day, up to ₹90.\n\nKids under 12 don’t pay fines.\n\nDictionaries and maps can’t leave the building.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T16:56:04.958192Z"
+    },
+    {
+     "id": 35,
+     "topic_id": 3,
+     "role": "learner",
+     "content": "Explain this in technical detail.",
+     "details": null,
+     "created_at": "2026-12-13T16:56:27.287753Z"
+    },
+    {
+     "id": 36,
+     "topic_id": 3,
+     "role": "tutor",
+     "content": "Members may borrow five books for three weeks.\nA loan can be renewed once, unless somebody else has reserved the book.\nThe fine for a late book is ₹3 a day, and it never goes above ₹90.\nChildren under twelve pay no fines.\nDictionaries and maps may not leave the building.\nLibrary rules define borrowing limits and responsibilities. 'Borrowing' means taking books out. Members may borrow five books for three weeks. 'Renewal' allows extending the loan once, if no one else has reserved the book. 'Fine' is a penalty for late return; ₹3 per day, capped at ₹90. 'Children under twelve' are exempt from fines. 'Dictionaries and maps' are restricted from leaving the building. These terms ensure fairness, safety, and order in library use. Borrowing limits prevent overuse. Renewal supports access. Fines discourage delays. Exemptions protect minors. Restrictions maintain collection integrity. Rules apply to all members to ensure equitable access and preservation of resources.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_technical",
+      "points": [
+       {
+        "quote": "Members may borrow five books for three weeks",
+        "title": "Library rules",
+        "section": null,
+        "statement": "Members may borrow five books for three weeks.",
+        "document_id": 4,
+        "page_number": 1
+       },
+       {
+        "quote": "A loan can be renewed once, unless somebody else has reserved the book",
+        "title": "Library rules",
+        "section": null,
+        "statement": "A loan can be renewed once, unless somebody else has reserved the book.",
+        "document_id": 4,
+        "page_number": 1
+       },
+       {
+        "quote": "The fine for a late book is ₹3 a day, and it never goes above ₹90",
+        "title": "Library rules",
+        "section": null,
+        "statement": "The fine for a late book is ₹3 a day, and it never goes above ₹90.",
+        "document_id": 4,
+        "page_number": 1
+       },
+       {
+        "quote": "Children under twelve pay no fines",
+        "title": "Library rules",
+        "section": null,
+        "statement": "Children under twelve pay no fines.",
+        "document_id": 4,
+        "page_number": 1
+       },
+       {
+        "quote": "Dictionaries and maps may not leave the building",
+        "title": "Library rules",
+        "section": null,
+        "statement": "Dictionaries and maps may not leave the building.",
+        "document_id": 4,
+        "page_number": 1
+       }
+      ],
+      "general": "Library rules define borrowing limits and responsibilities. 'Borrowing' means taking books out. Members may borrow five books for three weeks. 'Renewal' allows extending the loan once, if no one else has reserved the book. 'Fine' is a penalty for late return; ₹3 per day, capped at ₹90. 'Children under twelve' are exempt from fines. 'Dictionaries and maps' are restricted from leaving the building. These terms ensure fairness, safety, and order in library use. Borrowing limits prevent overuse. Renewal supports access. Fines discourage delays. Exemptions protect minors. Restrictions maintain collection integrity. Rules apply to all members to ensure equitable access and preservation of resources.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T16:56:27.287753Z"
+    },
+    {
+     "id": 37,
+     "topic_id": 3,
+     "role": "learner",
+     "content": "Give me a practical example.",
+     "details": null,
+     "created_at": "2026-12-13T16:56:48.452853Z"
+    },
+    {
+     "id": 38,
+     "topic_id": 3,
+     "role": "tutor",
+     "content": "Members may borrow five books for three weeks.\nA loan can be renewed once, unless somebody else has reserved the book.\nThe fine for a late book is ₹3 a day, and it never goes above ₹90.\nAt a school, students can borrow 5 books for 3 weeks. If a student wants to read more, they can renew once—unless another student has reserved it. This keeps books available to everyone. A late fine of ₹3 per day (max ₹90) ensures students return books on time. Children under 12 face no fines, making access fair. Dictionaries and maps stay in the library, protecting them. This shows how rules ensure fairness, safety, and shared access in daily use.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "example",
+      "points": [
+       {
+        "quote": "Members may borrow five books for three weeks",
+        "title": "Library rules",
+        "section": null,
+        "statement": "Members may borrow five books for three weeks.",
+        "document_id": 4,
+        "page_number": 1
+       },
+       {
+        "quote": "A loan can be renewed once, unless somebody else has reserved the book",
+        "title": "Library rules",
+        "section": null,
+        "statement": "A loan can be renewed once, unless somebody else has reserved the book.",
+        "document_id": 4,
+        "page_number": 1
+       },
+       {
+        "quote": "The fine for a late book is ₹3 a day, and it never goes above ₹90",
+        "title": "Library rules",
+        "section": null,
+        "statement": "The fine for a late book is ₹3 a day, and it never goes above ₹90.",
+        "document_id": 4,
+        "page_number": 1
+       }
+      ],
+      "general": "At a school, students can borrow 5 books for 3 weeks. If a student wants to read more, they can renew once—unless another student has reserved it. This keeps books available to everyone. A late fine of ₹3 per day (max ₹90) ensures students return books on time. Children under 12 face no fines, making access fair. Dictionaries and maps stay in the library, protecting them. This shows how rules ensure fairness, safety, and shared access in daily use.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T16:56:48.452853Z"
+    },
+    {
+     "id": 39,
+     "topic_id": 3,
+     "role": "learner",
+     "content": "Give me an exercise.",
+     "details": null,
+     "created_at": "2026-12-13T16:57:17.668754Z"
+    },
+    {
+     "id": 40,
+     "topic_id": 3,
+     "role": "tutor",
+     "content": "Members may borrow five books for three weeks.\nA loan can be renewed once, unless somebody else has reserved the book.\nThe fine for a late book is ₹3 a day, and it never goes above ₹90.\nImagine you are a student at a school library. You want to borrow a book. Answer the following questions in complete sentences:\n1. How many books can you borrow at once?\n2. How long can you keep the books for?\n3. Can you renew your loan? If yes, how many times?\n4. What happens if you return a book late? What is the maximum fine?\n5. Are children under twelve charged a fine if they return a book late? Explain.\n6. Which items cannot you take out of the library building?\n\nUse the library rules you have learned to answer each question.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "exercise",
+      "points": [
+       {
+        "quote": "Members may borrow five books for three weeks",
+        "title": "Library rules",
+        "section": null,
+        "statement": "Members may borrow five books for three weeks.",
+        "document_id": 4,
+        "page_number": 1
+       },
+       {
+        "quote": "A loan can be renewed once, unless somebody else has reserved the book",
+        "title": "Library rules",
+        "section": null,
+        "statement": "A loan can be renewed once, unless somebody else has reserved the book.",
+        "document_id": 4,
+        "page_number": 1
+       },
+       {
+        "quote": "The fine for a late book is ₹3 a day, and it never goes above ₹90",
+        "title": "Library rules",
+        "section": null,
+        "statement": "The fine for a late book is ₹3 a day, and it never goes above ₹90.",
+        "document_id": 4,
+        "page_number": 1
+       }
+      ],
+      "general": null,
+      "skipped": 0,
+      "exercise": "Imagine you are a student at a school library. You want to borrow a book. Answer the following questions in complete sentences:\n1. How many books can you borrow at once?\n2. How long can you keep the books for?\n3. Can you renew your loan? If yes, how many times?\n4. What happens if you return a book late? What is the maximum fine?\n5. Are children under twelve charged a fine if they return a book late? Explain.\n6. Which items cannot you take out of the library building?\n\nUse the library rules you have learned to answer each question.",
+      "sample_answer": "1. I can borrow five books at once.\n2. I can keep the books for three weeks.\n3. Yes, I can renew my loan once, but only if no one else has reserved the book.\n4. If I return a book late, I have to pay ₹3 per day, but the fine will never go above ₹90.\n5. No, children under twelve are not charged any fine if they return a book late.\n6. I cannot take dictionaries and maps out of the library building.",
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T16:57:17.668754Z"
+    },
+    {
+     "id": 41,
+     "topic_id": 3,
+     "role": "learner",
+     "content": "How high can a fine get?",
+     "details": null,
+     "created_at": "2026-12-13T16:57:25.107862Z"
+    },
+    {
+     "id": 42,
+     "topic_id": 3,
+     "role": "tutor",
+     "content": "The fine for a late book is ₹3 a day, and it never goes above ₹90.",
+     "details": {
+      "label": null,
+      "action": "ask",
+      "points": [
+       {
+        "quote": "The fine for a late book is ₹3 a day, and it never goes above ₹90",
+        "title": "Library rules",
+        "section": null,
+        "statement": "The fine for a late book is ₹3 a day, and it never goes above ₹90.",
+        "document_id": 4,
+        "page_number": 1
+       }
+      ],
+      "general": null,
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T16:57:25.107862Z"
+    },
+    {
+     "id": 43,
+     "topic_id": 3,
+     "role": "learner",
+     "content": "Can you say that in other words?",
+     "details": null,
+     "created_at": "2026-12-13T16:57:36.423594Z"
+    },
+    {
+     "id": 44,
+     "topic_id": 3,
+     "role": "tutor",
+     "content": "The fine for a late book is ₹3 a day, and it never goes above ₹90.\nYes, in other words, the maximum fine for a late book is ₹90, no matter how many days it is late.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "ask",
+      "points": [
+       {
+        "quote": "The fine for a late book is ₹3 a day, and it never goes above ₹90",
+        "title": "Library rules",
+        "section": null,
+        "statement": "The fine for a late book is ₹3 a day, and it never goes above ₹90.",
+        "document_id": 4,
+        "page_number": 1
+       }
+      ],
+      "general": "Yes, in other words, the maximum fine for a late book is ₹90, no matter how many days it is late.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T16:57:36.423594Z"
+    },
+    {
+     "id": 45,
+     "topic_id": 3,
+     "role": "learner",
+     "content": "When does my contract with the library end?",
+     "details": null,
+     "created_at": "2026-12-13T16:57:42.204056Z"
+    },
+    {
+     "id": 46,
+     "topic_id": 3,
+     "role": "tutor",
+     "content": "Your documents do not answer this.",
+     "details": {
+      "label": null,
+      "action": "ask",
+      "points": [],
+      "general": null,
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": true
+     },
+     "created_at": "2026-12-13T16:57:42.204056Z"
+    },
+    {
+     "id": 47,
+     "topic_id": 3,
+     "role": "learner",
+     "content": "Explain my wrong answer. A person has lost their library card. How much must they pay to get a new one?",
+     "details": null,
+     "created_at": "2026-12-13T16:57:48.394226Z"
+    },
+    {
+     "id": 48,
+     "topic_id": 3,
+     "role": "tutor",
+     "content": "The right answer is: ₹40\nThe learner's answer of ₹10 is wrong because the document clearly states that a lost library card costs ₹40 to replace. The right answer is correct because it matches the official rule in the document. The cost is fixed and not negotiable, so ₹40 is the accurate fee.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_mistake",
+      "points": [
+       {
+        "quote": "A person who lost a card pays ₹40 for a new one.",
+        "title": "Library rules",
+        "section": null,
+        "statement": "The right answer is: ₹40",
+        "document_id": 4,
+        "page_number": 2
+       }
+      ],
+      "general": "The learner's answer of ₹10 is wrong because the document clearly states that a lost library card costs ₹40 to replace. The right answer is correct because it matches the official rule in the document. The cost is fixed and not negotiable, so ₹40 is the accurate fee.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T16:57:48.394226Z"
+    }
+   ]
+  },
+  "दाँतों की देखभाल": {
+   "quizzes": [
+    {
+     "asked": {
+      "question_count": 4,
+      "difficulty": "medium",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 4,
+      "asked": 4,
+      "no_code": false,
+      "removed": 0,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 68.2
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "easy",
+      "kinds": [
+       "true_false"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 1,
+      "asked": 3,
+      "no_code": false,
+      "removed": 8,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 66.4
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "medium",
+      "kinds": [
+       "short_answer"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 1,
+      "asked": 3,
+      "no_code": false,
+      "removed": 8,
+      "skipped": 0
+     },
+     "error": null,
+     "seconds": 53.0
+    },
+    {
+     "asked": {
+      "question_count": 2,
+      "difficulty": "hard",
+      "kinds": [
+       "scenario"
+      ]
+     },
+     "status": "failed",
+     "result": null,
+     "error": "Local AI made no question that passed the checks. Try other types, or a basic quiz.",
+     "seconds": 101.7
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "hard",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "failed",
+     "result": null,
+     "error": "Local AI made no question that passed the checks. Try other types, or a basic quiz.",
+     "seconds": 285.1
+    }
+   ],
+   "tutor": [
+    {
+     "asked": {
+      "action": "explain_simple"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 50
+     },
+     "error": null,
+     "seconds": 81.1
+    },
+    {
+     "asked": {
+      "action": "explain_technical"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 52
+     },
+     "error": null,
+     "seconds": 55.7
+    },
+    {
+     "asked": {
+      "action": "example"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 54
+     },
+     "error": null,
+     "seconds": 44.6
+    },
+    {
+     "asked": {
+      "action": "exercise"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 56
+     },
+     "error": null,
+     "seconds": 62.0
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "इनेमल क्या है?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 58
+     },
+     "error": null,
+     "seconds": 11.3
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "Can you say that in other words?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 60
+     },
+     "error": null,
+     "seconds": 27.2
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "सूरज एक ग्रह है या तारा?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 62
+     },
+     "error": null,
+     "seconds": 28.4
+    },
+    {
+     "asked": {
+      "action": "explain_mistake",
+      "question_id": 27
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 64
+     },
+     "error": null,
+     "seconds": 37.0
+    }
+   ],
+   "questions": [
+    {
+     "id": 32,
+     "topic_id": 4,
+     "kind": "short_answer",
+     "difficulty": "medium",
+     "question": "फ्लोराइड किसे मजबूत बनाता है?",
+     "options": [],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T17:00:56.393277Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 27,
+      "question_id": 32,
+      "selected_option_index": null,
+      "answer_text": "I do not know",
+      "correct_option_index": null,
+      "right_answer": "इनेमल",
+      "is_correct": null,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"फ्लोराइड इनेमल को मजबूत बनाता है।\"",
+      "quote": "फ्लोराइड इनेमल को मजबूत बनाता है।",
+      "document_id": 5,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T17:07:23.363568Z"
+     }
+    },
+    {
+     "id": 31,
+     "topic_id": 4,
+     "kind": "true_false",
+     "difficulty": "easy",
+     "question": "दाँत दिन में दो बार साफ करने चाहिए।",
+     "options": [
+      "सही",
+      "गलत"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T17:00:03.125936Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 28,
+      "question_id": 31,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"दाँत दिन में दो बार साफ करने चाहिए।\"",
+      "quote": "दाँत दिन में दो बार साफ करने चाहिए।",
+      "document_id": 5,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T17:07:23.396405Z"
+     }
+    },
+    {
+     "id": 27,
+     "topic_id": 4,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "दाँतों की देखभाल के लिए ब्रश को कितने समय बाद बदलना चाहिए?",
+     "options": [
+      "हर एक महीने",
+      "हर छह महीने",
+      "हर एक साल",
+      "हर तीन महीने"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T16:58:56.883266Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 29,
+      "question_id": 27,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "ब्रश को हर तीन महीने में बदलना चाहिए ताकि इसकी गुणवत्ता और दाँतों की देखभाल के लिए अच्छा रहे।",
+      "quote": "ब्रश को हर तीन महीने में बदलना चाहिए।",
+      "document_id": 5,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T17:07:23.425199Z"
+     }
+    },
+    {
+     "id": 28,
+     "topic_id": 4,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "मुँह के जीवाणु चीनी से क्या बनाते हैं?",
+     "options": [
+      "गर्मी",
+      "ऊर्जा",
+      "पानी",
+      "अम्ल"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T16:58:56.883266Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 30,
+      "question_id": 28,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 3,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "चीनी से मुँह के जीवाणु अम्ल बनाते हैं जो दाँतों की ऊपरी परत को कमजोर करता है।",
+      "quote": "चीनी से मुँह के जीवाणु अम्ल बनाते हैं। यह अम्ल दाँतों की ऊपरी परत को कमजोर करता है। इस परत को इनेमल कहते हैं।",
+      "document_id": 5,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T17:07:23.453065Z"
+     }
+    },
+    {
+     "id": 29,
+     "topic_id": 4,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "दाँतों की ऊपरी परत को क्या कहते हैं?",
+     "options": [
+      "पेशी",
+      "इनेमल",
+      "स्किन",
+      "कोल्ड"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T16:58:56.883266Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 31,
+      "question_id": 29,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "दाँतों की ऊपरी परत को इनेमल कहते हैं जो फ्लोराइड के साथ मजबूत होती है।",
+      "quote": "चीनी से मुँह के जीवाणु अम्ल बनाते हैं। यह अम्ल दाँतों की ऊपरी परत को कमजोर करता है। इस परत को इनेमल कहते हैं।",
+      "document_id": 5,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T17:07:23.480501Z"
+     }
+    },
+    {
+     "id": 30,
+     "topic_id": 4,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "एक बच्चे के दूध के दाँत कितने वर्ष के बाद बदल जाते हैं?",
+     "options": [
+      "पाँच",
+      "बीस",
+      "पचास",
+      "दस"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T16:58:56.883266Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 32,
+      "question_id": 30,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "बच्चों के दूध के दाँत बीस वर्ष के बाद बदल जाते हैं।",
+      "quote": "बच्चों के दूध के दाँत बीस होते हैं।",
+      "document_id": 5,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T17:07:23.510419Z"
+     }
+    }
+   ],
+   "messages": [
+    {
+     "id": 49,
+     "topic_id": 4,
+     "role": "learner",
+     "content": "Explain this in simple words.",
+     "details": null,
+     "created_at": "2026-12-13T17:08:44.558237Z"
+    },
+    {
+     "id": 50,
+     "topic_id": 4,
+     "role": "tutor",
+     "content": "दाँत दिन में दो बार साफ करने चाहिए।\nब्रश को हर तीन महीने में बदलना चाहिए।\nचीनी से मुँह के जीवाणु अम्ल बनाते हैं।\nयह अम्ल दाँतों की ऊपरी परत को कमजोर करता है।\nफ्लोराइड इनेमल को मजबूत बनाता है।\nदाँतों की देखभाल के लिए दिन में दो बार मुँह साफ करें। ब्रश हर तीन महीने में बदल लें। चीनी जीवाणु बनाती है, जो दाँत को कमजोर कर सकती है। इस अम्ल को रोकने के लिए फ्लोराइड इनेमल का उपयोग करें। फ्लोराइड दाँतों को मजबूत बनाता है।",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_simple",
+      "points": [
+       {
+        "quote": "दाँत दिन में दो बार साफ करने चाहिए।",
+        "title": "दाँतों की देखभाल",
+        "section": null,
+        "statement": "दाँत दिन में दो बार साफ करने चाहिए।",
+        "document_id": 5,
+        "page_number": 1
+       },
+       {
+        "quote": "ब्रश को हर तीन महीने में बदलना चाहिए।",
+        "title": "दाँतों की देखभाल",
+        "section": null,
+        "statement": "ब्रश को हर तीन महीने में बदलना चाहिए।",
+        "document_id": 5,
+        "page_number": 1
+       },
+       {
+        "quote": "चीनी से मुँह के जीवाणु अम्ल बनाते हैं।",
+        "title": "दाँतों की देखभाल",
+        "section": null,
+        "statement": "चीनी से मुँह के जीवाणु अम्ल बनाते हैं।",
+        "document_id": 5,
+        "page_number": 1
+       },
+       {
+        "quote": "यह अम्ल दाँतों की ऊपरी परत को कमजोर करता है।",
+        "title": "दाँतों की देखभाल",
+        "section": null,
+        "statement": "यह अम्ल दाँतों की ऊपरी परत को कमजोर करता है।",
+        "document_id": 5,
+        "page_number": 1
+       },
+       {
+        "quote": "फ्लोराइड इनेमल को मजबूत बनाता है।",
+        "title": "दाँतों की देखभाल",
+        "section": null,
+        "statement": "फ्लोराइड इनेमल को मजबूत बनाता है।",
+        "document_id": 5,
+        "page_number": 1
+       }
+      ],
+      "general": "दाँतों की देखभाल के लिए दिन में दो बार मुँह साफ करें। ब्रश हर तीन महीने में बदल लें। चीनी जीवाणु बनाती है, जो दाँत को कमजोर कर सकती है। इस अम्ल को रोकने के लिए फ्लोराइड इनेमल का उपयोग करें। फ्लोराइड दाँतों को मजबूत बनाता है।",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T17:08:44.558237Z"
+    },
+    {
+     "id": 51,
+     "topic_id": 4,
+     "role": "learner",
+     "content": "Explain this in technical detail.",
+     "details": null,
+     "created_at": "2026-12-13T17:09:40.300859Z"
+    },
+    {
+     "id": 52,
+     "topic_id": 4,
+     "role": "tutor",
+     "content": "दाँत दिन में दो बार साफ करने चाहिए।\nब्रश को हर तीन महीने में बदलना चाहिए।\nचीनी से मुँह के जीवाणु अम्ल बनाते हैं।\nयह अम्ल दाँतों की ऊपरी परत को कमजोर करता है।\nफ्लोराइड इनेमल को मजबूत बनाता है।\nदाँतों की देखभाल में दो बार दिन में मुँह साफ करना चाहिए। ब्रश दाँतों को साफ करने के लिए उपयोग होता है, जिसे हर तीन महीने में बदलना चाहिए। चीनी जीवाणु को बनाती है, जो अम्ल बनाते हैं। यह अम्ल दाँत की ऊपरी परत (एटिल लेयर) को कमजोर करता है। फ्लोराइड इनेमल दाँत की बाहरी परत को मजबूत करता है। इनेमल दाँत की बाहरी छाल है जो दाँत को रखती है। फ्लोराइड इनेमल दाँत की बाहरी परत को बचाता है और अम्ल के नुकसान को रोकता है।",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_technical",
+      "points": [
+       {
+        "quote": "दाँत दिन में दो बार साफ करने चाहिए।",
+        "title": "दाँतों की देखभाल",
+        "section": null,
+        "statement": "दाँत दिन में दो बार साफ करने चाहिए।",
+        "document_id": 5,
+        "page_number": 1
+       },
+       {
+        "quote": "ब्रश को हर तीन महीने में बदलना चाहिए।",
+        "title": "दाँतों की देखभाल",
+        "section": null,
+        "statement": "ब्रश को हर तीन महीने में बदलना चाहिए।",
+        "document_id": 5,
+        "page_number": 1
+       },
+       {
+        "quote": "चीनी से मुँह के जीवाणु अम्ल बनाते हैं।",
+        "title": "दाँतों की देखभाल",
+        "section": null,
+        "statement": "चीनी से मुँह के जीवाणु अम्ल बनाते हैं।",
+        "document_id": 5,
+        "page_number": 1
+       },
+       {
+        "quote": "यह अम्ल दाँतों की ऊपरी परत को कमजोर करता है।",
+        "title": "दाँतों की देखभाल",
+        "section": null,
+        "statement": "यह अम्ल दाँतों की ऊपरी परत को कमजोर करता है।",
+        "document_id": 5,
+        "page_number": 1
+       },
+       {
+        "quote": "फ्लोराइड इनेमल को मजबूत बनाता है।",
+        "title": "दाँतों की देखभाल",
+        "section": null,
+        "statement": "फ्लोराइड इनेमल को मजबूत बनाता है।",
+        "document_id": 5,
+        "page_number": 1
+       }
+      ],
+      "general": "दाँतों की देखभाल में दो बार दिन में मुँह साफ करना चाहिए। ब्रश दाँतों को साफ करने के लिए उपयोग होता है, जिसे हर तीन महीने में बदलना चाहिए। चीनी जीवाणु को बनाती है, जो अम्ल बनाते हैं। यह अम्ल दाँत की ऊपरी परत (एटिल लेयर) को कमजोर करता है। फ्लोराइड इनेमल दाँत की बाहरी परत को मजबूत करता है। इनेमल दाँत की बाहरी छाल है जो दाँत को रखती है। फ्लोराइड इनेमल दाँत की बाहरी परत को बचाता है और अम्ल के नुकसान को रोकता है।",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T17:09:40.300859Z"
+    },
+    {
+     "id": 53,
+     "topic_id": 4,
+     "role": "learner",
+     "content": "Give me a practical example.",
+     "details": null,
+     "created_at": "2026-12-13T17:10:24.724270Z"
+    },
+    {
+     "id": 54,
+     "topic_id": 4,
+     "role": "tutor",
+     "content": "दाँत दिन में दो बार साफ करने चाहिए।\nब्रश को हर तीन महीने में बदलना चाहिए।\nचीनी से मुँह के जीवाणु अम्ल बनाते हैं।\nरोज़ बराबर चाय पीते हुए लोग चीनी का उपयोग करते हैं। इससे मुँह में जीवाणु अम्ल बनाते हैं, जो दाँतों को कमजोर करते हैं। इसलिए, चाय के बाद दाँत साफ करना चाहिए। यह दाँतों की देखभाल का एक उदाहरण है।",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "example",
+      "points": [
+       {
+        "quote": "दाँत दिन में दो बार साफ करने चाहिए।",
+        "title": "दाँतों की देखभाल",
+        "section": null,
+        "statement": "दाँत दिन में दो बार साफ करने चाहिए।",
+        "document_id": 5,
+        "page_number": 1
+       },
+       {
+        "quote": "ब्रश को हर तीन महीने में बदलना चाहिए।",
+        "title": "दाँतों की देखभाल",
+        "section": null,
+        "statement": "ब्रश को हर तीन महीने में बदलना चाहिए।",
+        "document_id": 5,
+        "page_number": 1
+       },
+       {
+        "quote": "चीनी से मुँह के जीवाणु अम्ल बनाते हैं।",
+        "title": "दाँतों की देखभाल",
+        "section": null,
+        "statement": "चीनी से मुँह के जीवाणु अम्ल बनाते हैं।",
+        "document_id": 5,
+        "page_number": 1
+       }
+      ],
+      "general": "रोज़ बराबर चाय पीते हुए लोग चीनी का उपयोग करते हैं। इससे मुँह में जीवाणु अम्ल बनाते हैं, जो दाँतों को कमजोर करते हैं। इसलिए, चाय के बाद दाँत साफ करना चाहिए। यह दाँतों की देखभाल का एक उदाहरण है।",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T17:10:24.724270Z"
+    },
+    {
+     "id": 55,
+     "topic_id": 4,
+     "role": "learner",
+     "content": "Give me an exercise.",
+     "details": null,
+     "created_at": "2026-12-13T17:11:26.809901Z"
+    },
+    {
+     "id": 56,
+     "topic_id": 4,
+     "role": "tutor",
+     "content": "दाँत दिन में दो बार साफ करने चाहिए।\nब्रश को हर तीन महीने में बदलना चाहिए।\nचीनी से मुँह के जीवाणु अम्ल बनाते हैं।\nरोज़ एक चाय पीते हुए लोग चीनी का उपयोग करते हैं। इसके बाद उनके मुँह में जीवाणु अम्ल बनाते हैं, जो दाँतों को कमजोर कर सकते हैं। इस विषय पर एक छोटा उदाहरण लिखिए जो आपके घर के लोगों के लिए हो।",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "exercise",
+      "points": [
+       {
+        "quote": "दाँत दिन में दो बार साफ करने चाहिए।",
+        "title": "दाँतों की देखभाल",
+        "section": null,
+        "statement": "दाँत दिन में दो बार साफ करने चाहिए।",
+        "document_id": 5,
+        "page_number": 1
+       },
+       {
+        "quote": "ब्रश को हर तीन महीने में बदलना चाहिए।",
+        "title": "दाँतों की देखभाल",
+        "section": null,
+        "statement": "ब्रश को हर तीन महीने में बदलना चाहिए।",
+        "document_id": 5,
+        "page_number": 1
+       },
+       {
+        "quote": "चीनी से मुँह के जीवाणु अम्ल बनाते हैं।",
+        "title": "दाँतों की देखभाल",
+        "section": null,
+        "statement": "चीनी से मुँह के जीवाणु अम्ल बनाते हैं।",
+        "document_id": 5,
+        "page_number": 1
+       }
+      ],
+      "general": null,
+      "skipped": 0,
+      "exercise": "रोज़ एक चाय पीते हुए लोग चीनी का उपयोग करते हैं। इसके बाद उनके मुँह में जीवाणु अम्ल बनाते हैं, जो दाँतों को कमजोर कर सकते हैं। इस विषय पर एक छोटा उदाहरण लिखिए जो आपके घर के लोगों के लिए हो।",
+      "sample_answer": "मेरे घर में रोज़ बाबा चाय पीते हैं। उनकी चाय में चीनी होती है। इसलिए, उनके मुँह में जीवाणु अम्ल बनाते हैं, जो दाँतों को कमजोर कर सकते हैं। इसलिए, बाबा के चाय के बाद उनके दाँत साफ करने चाहिए।",
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T17:11:26.809901Z"
+    },
+    {
+     "id": 57,
+     "topic_id": 4,
+     "role": "learner",
+     "content": "इनेमल क्या है?",
+     "details": null,
+     "created_at": "2026-12-13T17:11:37.945821Z"
+    },
+    {
+     "id": 58,
+     "topic_id": 4,
+     "role": "tutor",
+     "content": "इस परत को इनेमल कहते हैं।",
+     "details": {
+      "label": null,
+      "action": "ask",
+      "points": [
+       {
+        "quote": "इस परत को इनेमल कहते हैं।",
+        "title": "दाँतों की देखभाल",
+        "section": null,
+        "statement": "इस परत को इनेमल कहते हैं।",
+        "document_id": 5,
+        "page_number": 1
+       }
+      ],
+      "general": null,
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T17:11:37.945821Z"
+    },
+    {
+     "id": 59,
+     "topic_id": 4,
+     "role": "learner",
+     "content": "Can you say that in other words?",
+     "details": null,
+     "created_at": "2026-12-13T17:12:05.218057Z"
+    },
+    {
+     "id": 60,
+     "topic_id": 4,
+     "role": "tutor",
+     "content": "इस परत को इनेमल कहते हैं।\nहां, इनेमल दाँत की बाहरी परत है जो दाँत को बल देती है और उसकी रक्षा करती है। यह एक मजबूत परत है जो दाँत को कमजोर नहीं करती। इसके बिना दाँत आसानी से खराब हो सकते हैं।",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "ask",
+      "points": [
+       {
+        "quote": "इस परत को इनेमल कहते हैं।",
+        "title": "दाँतों की देखभाल",
+        "section": null,
+        "statement": "इस परत को इनेमल कहते हैं।",
+        "document_id": 5,
+        "page_number": 1
+       }
+      ],
+      "general": "हां, इनेमल दाँत की बाहरी परत है जो दाँत को बल देती है और उसकी रक्षा करती है। यह एक मजबूत परत है जो दाँत को कमजोर नहीं करती। इसके बिना दाँत आसानी से खराब हो सकते हैं।",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T17:12:05.218057Z"
+    },
+    {
+     "id": 61,
+     "topic_id": 4,
+     "role": "learner",
+     "content": "सूरज एक ग्रह है या तारा?",
+     "details": null,
+     "created_at": "2026-12-13T17:12:33.613909Z"
+    },
+    {
+     "id": 62,
+     "topic_id": 4,
+     "role": "tutor",
+     "content": "Your documents do not answer this.\nसूरज एक तारा है। यह सूर्य में बड़ा तारा है जो हमारे सौर मंडल के केंद्र में है। सूरज ग्रह नहीं है, बल्कि तारा है। यह हमारे ग्रहों के लिए उत्सर्जन करता है और जीवन के लिए जरूरी है।",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "ask",
+      "points": [],
+      "general": "सूरज एक तारा है। यह सूर्य में बड़ा तारा है जो हमारे सौर मंडल के केंद्र में है। सूरज ग्रह नहीं है, बल्कि तारा है। यह हमारे ग्रहों के लिए उत्सर्जन करता है और जीवन के लिए जरूरी है।",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": true
+     },
+     "created_at": "2026-12-13T17:12:33.613909Z"
+    },
+    {
+     "id": 63,
+     "topic_id": 4,
+     "role": "learner",
+     "content": "Explain my wrong answer. दाँतों की देखभाल के लिए ब्रश को कितने समय बाद बदलना चाहिए?",
+     "details": null,
+     "created_at": "2026-12-13T17:13:10.325209Z"
+    },
+    {
+     "id": 64,
+     "topic_id": 4,
+     "role": "tutor",
+     "content": "The right answer is: हर तीन महीने\nलearner का जवाब गलत है क्योंकि दाँतों की देखभाल के लिए ब्रश को हर एक महीने में नहीं, बल्कि हर तीन महीने में बदलना चाहिए। इसका कारण यह है कि ब्रश के बारे में तीन महीने बाद उसकी ताकत और उपयोगिता कम हो जाती है। अगर ब्रश को एक महीने में बदला जाए तो यह जरूरत के बाहर हो सकता है और खर्च बढ़ सकता है। इसलिए तीन महीने के बाद ब्रश बदलना सही और बचत वाला तरीका है।",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_mistake",
+      "points": [
+       {
+        "quote": "ब्रश को हर तीन महीने में बदलना चाहिए।",
+        "title": "दाँतों की देखभाल",
+        "section": null,
+        "statement": "The right answer is: हर तीन महीने",
+        "document_id": 5,
+        "page_number": 1
+       }
+      ],
+      "general": "लearner का जवाब गलत है क्योंकि दाँतों की देखभाल के लिए ब्रश को हर एक महीने में नहीं, बल्कि हर तीन महीने में बदलना चाहिए। इसका कारण यह है कि ब्रश के बारे में तीन महीने बाद उसकी ताकत और उपयोगिता कम हो जाती है। अगर ब्रश को एक महीने में बदला जाए तो यह जरूरत के बाहर हो सकता है और खर्च बढ़ सकता है। इसलिए तीन महीने के बाद ब्रश बदलना सही और बचत वाला तरीका है।",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T17:13:10.325209Z"
+    }
+   ]
+  },
+  "Tide notes": {
+   "quizzes": [
+    {
+     "asked": {
+      "question_count": 4,
+      "difficulty": "medium",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "succeeded",
+     "result": {
+      "added": 3,
+      "asked": 4,
+      "no_code": false,
+      "removed": 4,
+      "skipped": 3
+     },
+     "error": null,
+     "seconds": 107.2
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "easy",
+      "kinds": [
+       "true_false"
+      ]
+     },
+     "status": "failed",
+     "result": null,
+     "error": "Local AI made no question that passed the checks. Try other types, or a basic quiz.",
+     "seconds": 66.0
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "medium",
+      "kinds": [
+       "short_answer"
+      ]
+     },
+     "status": "failed",
+     "result": null,
+     "error": "Local AI made no question that passed the checks. Try other types, or a basic quiz.",
+     "seconds": 46.5
+    },
+    {
+     "asked": {
+      "question_count": 2,
+      "difficulty": "hard",
+      "kinds": [
+       "scenario"
+      ]
+     },
+     "status": "failed",
+     "result": null,
+     "error": "Local AI made no question that passed the checks. Try other types, or a basic quiz.",
+     "seconds": 88.2
+    },
+    {
+     "asked": {
+      "question_count": 3,
+      "difficulty": "hard",
+      "kinds": [
+       "multiple_choice"
+      ]
+     },
+     "status": "failed",
+     "result": null,
+     "error": "Local AI made no question that passed the checks. Try other types, or a basic quiz.",
+     "seconds": 138.3
+    }
+   ],
+   "tutor": [
+    {
+     "asked": {
+      "action": "explain_simple"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 66
+     },
+     "error": null,
+     "seconds": 24.2
+    },
+    {
+     "asked": {
+      "action": "explain_technical"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 68
+     },
+     "error": null,
+     "seconds": 25.7
+    },
+    {
+     "asked": {
+      "action": "example"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 70
+     },
+     "error": null,
+     "seconds": 24.3
+    },
+    {
+     "asked": {
+      "action": "exercise"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 72
+     },
+     "error": null,
+     "seconds": 26.7
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "What causes the tides?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 74
+     },
+     "error": null,
+     "seconds": 8.8
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "Can you say that in other words?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 76
+     },
+     "error": null,
+     "seconds": 17.2
+    },
+    {
+     "asked": {
+      "action": "ask",
+      "message": "Is the exam cancelled?"
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 78
+     },
+     "error": null,
+     "seconds": 15.1
+    },
+    {
+     "asked": {
+      "action": "explain_mistake",
+      "question_id": 35
+     },
+     "status": "succeeded",
+     "result": {
+      "message_id": 80
+     },
+     "error": null,
+     "seconds": 12.5
+    }
+   ],
+   "questions": [
+    {
+     "id": 33,
+     "topic_id": 5,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What is the primary cause of tides on Earth?",
+     "options": [
+      "The pull of the Moon",
+      "The rotation of the Earth",
+      "The pull of the Sun",
+      "Wind patterns in the ocean"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T17:14:57.648122Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 33,
+      "question_id": 33,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Tides are the rise and fall of the sea. They are caused mainly by the pull of the Moon.\"",
+      "quote": "Tides are the rise and fall of the sea. They are caused mainly by the pull of the Moon.",
+      "document_id": 6,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T17:20:37.198850Z"
+     }
+    },
+    {
+     "id": 34,
+     "topic_id": 5,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "How many high tides typically occur at most coastal locations in a single day?",
+     "options": [
+      "Two",
+      "One",
+      "Three",
+      "Four"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T17:14:57.648122Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 34,
+      "question_id": 34,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 0,
+      "right_answer": null,
+      "is_correct": true,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Most coasts have two high tides a day.\"",
+      "quote": "Most coasts have two high tides a day.",
+      "document_id": 6,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T17:20:37.247534Z"
+     }
+    },
+    {
+     "id": 35,
+     "topic_id": 5,
+     "kind": "multiple_choice",
+     "difficulty": "medium",
+     "question": "What natural phenomenon is responsible for the regular rise and fall of sea levels?",
+     "options": [
+      "Storms",
+      "Tides",
+      "Currents",
+      "Waves"
+     ],
+     "generation_method": "local_ai:qwen3:4b-instruct",
+     "created_at": "2026-12-13T17:14:57.648122Z",
+     "last_answer": null,
+     "checked": {
+      "attempt_id": 35,
+      "question_id": 35,
+      "selected_option_index": 0,
+      "answer_text": null,
+      "correct_option_index": 1,
+      "right_answer": null,
+      "is_correct": false,
+      "self_marked": false,
+      "counts": true,
+      "explanation": "The document says: \"Tides are the rise and fall of the sea. They are caused mainly by the pull of the Moon.\"",
+      "quote": "Tides are the rise and fall of the sea. They are caused mainly by the pull of the Moon.",
+      "document_id": 6,
+      "page_number": 1,
+      "section": null,
+      "attempted_at": "2026-12-13T17:20:37.283889Z"
+     }
+    }
+   ],
+   "messages": [
+    {
+     "id": 65,
+     "topic_id": 5,
+     "role": "learner",
+     "content": "Explain this in simple words.",
+     "details": null,
+     "created_at": "2026-12-13T17:21:00.985233Z"
+    },
+    {
+     "id": 66,
+     "topic_id": 5,
+     "role": "tutor",
+     "content": "Tides are the rise and fall of the sea. They are caused mainly by the pull of the Moon.\nMost coasts have two high tides a day.\nTides are the sea rising and falling. The Moon pulls on the water. This makes the sea go up and down. Most coasts have two high tides each day. One happens in the morning, one in the evening. The water is high at high tide. It is low at low tide. This happens because of the Moon's pull.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_simple",
+      "points": [
+       {
+        "quote": "Tides are the rise and fall of the sea. They are caused mainly by the pull of the Moon",
+        "title": "Tide notes",
+        "section": null,
+        "statement": "Tides are the rise and fall of the sea. They are caused mainly by the pull of the Moon.",
+        "document_id": 6,
+        "page_number": 1
+       },
+       {
+        "quote": "Most coasts have two high tides a day",
+        "title": "Tide notes",
+        "section": null,
+        "statement": "Most coasts have two high tides a day.",
+        "document_id": 6,
+        "page_number": 1
+       }
+      ],
+      "general": "Tides are the sea rising and falling. The Moon pulls on the water. This makes the sea go up and down. Most coasts have two high tides each day. One happens in the morning, one in the evening. The water is high at high tide. It is low at low tide. This happens because of the Moon's pull.",
+      "skipped": 3,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T17:21:00.985233Z"
+    },
+    {
+     "id": 67,
+     "topic_id": 5,
+     "role": "learner",
+     "content": "Explain this in technical detail.",
+     "details": null,
+     "created_at": "2026-12-13T17:21:27.126060Z"
+    },
+    {
+     "id": 68,
+     "topic_id": 5,
+     "role": "tutor",
+     "content": "Tides are the rise and fall of the sea. They are caused mainly by the pull of the Moon.\nMost coasts have two high tides a day.\nTides are the periodic rise and fall of sea levels. The primary cause is the gravitational pull of the Moon on Earth's oceans. This pull creates two high tides and two low tides each day. A high tide occurs when the sea reaches its maximum height, and a low tide when it is at its minimum. The Moon's gravity pulls water toward it, causing bulges on the side facing the Moon and the opposite side. These bulges result in high tides. The term 'tidal cycle' refers to the pattern of tides over a 24-hour period. Most coasts experience two high tides and two low tides daily, known as semi-diurnal tides. This pattern repeats every 12 hours and 25 minutes, due to Earth's rotation and the Moon's orbit.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_technical",
+      "points": [
+       {
+        "quote": "Tides are the rise and fall of the sea. They are caused mainly by the pull of the Moon",
+        "title": "Tide notes",
+        "section": null,
+        "statement": "Tides are the rise and fall of the sea. They are caused mainly by the pull of the Moon.",
+        "document_id": 6,
+        "page_number": 1
+       },
+       {
+        "quote": "Most coasts have two high tides a day",
+        "title": "Tide notes",
+        "section": null,
+        "statement": "Most coasts have two high tides a day.",
+        "document_id": 6,
+        "page_number": 1
+       }
+      ],
+      "general": "Tides are the periodic rise and fall of sea levels. The primary cause is the gravitational pull of the Moon on Earth's oceans. This pull creates two high tides and two low tides each day. A high tide occurs when the sea reaches its maximum height, and a low tide when it is at its minimum. The Moon's gravity pulls water toward it, causing bulges on the side facing the Moon and the opposite side. These bulges result in high tides. The term 'tidal cycle' refers to the pattern of tides over a 24-hour period. Most coasts experience two high tides and two low tides daily, known as semi-diurnal tides. This pattern repeats every 12 hours and 25 minutes, due to Earth's rotation and the Moon's orbit.",
+      "skipped": 3,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T17:21:27.126060Z"
+    },
+    {
+     "id": 69,
+     "topic_id": 5,
+     "role": "learner",
+     "content": "Give me a practical example.",
+     "details": null,
+     "created_at": "2026-12-13T17:21:51.184368Z"
+    },
+    {
+     "id": 70,
+     "topic_id": 5,
+     "role": "tutor",
+     "content": "Tides are the rise and fall of the sea. They are caused mainly by the pull of the Moon.\nMost coasts have two high tides a day.\nAt the beach, you see the sea rising and falling. When the tide is high, water covers the sand and reaches the shore. When it's low, the water recedes. This shows tides—caused by the Moon's pull—making the sea rise and fall twice daily. It helps people plan when to go swimming or walk on the beach, knowing the water will be high or low.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "example",
+      "points": [
+       {
+        "quote": "Tides are the rise and fall of the sea. They are caused mainly by the pull of the Moon",
+        "title": "Tide notes",
+        "section": null,
+        "statement": "Tides are the rise and fall of the sea. They are caused mainly by the pull of the Moon.",
+        "document_id": 6,
+        "page_number": 1
+       },
+       {
+        "quote": "Most coasts have two high tides a day",
+        "title": "Tide notes",
+        "section": null,
+        "statement": "Most coasts have two high tides a day.",
+        "document_id": 6,
+        "page_number": 1
+       }
+      ],
+      "general": "At the beach, you see the sea rising and falling. When the tide is high, water covers the sand and reaches the shore. When it's low, the water recedes. This shows tides—caused by the Moon's pull—making the sea rise and fall twice daily. It helps people plan when to go swimming or walk on the beach, knowing the water will be high or low.",
+      "skipped": 3,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T17:21:51.184368Z"
+    },
+    {
+     "id": 71,
+     "topic_id": 5,
+     "role": "learner",
+     "content": "Give me an exercise.",
+     "details": null,
+     "created_at": "2026-12-13T17:22:18.020848Z"
+    },
+    {
+     "id": 72,
+     "topic_id": 5,
+     "role": "tutor",
+     "content": "Tides are the rise and fall of the sea. They are caused mainly by the pull of the Moon.\nMost coasts have two high tides a day.\nDescribe what happens to the sea at high tide and low tide using simple words. Include how the Moon's pull affects the sea and why there are two high tides each day.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "exercise",
+      "points": [
+       {
+        "quote": "Tides are the rise and fall of the sea. They are caused mainly by the pull of the Moon",
+        "title": "Tide notes",
+        "section": null,
+        "statement": "Tides are the rise and fall of the sea. They are caused mainly by the pull of the Moon.",
+        "document_id": 6,
+        "page_number": 1
+       },
+       {
+        "quote": "Most coasts have two high tides a day",
+        "title": "Tide notes",
+        "section": null,
+        "statement": "Most coasts have two high tides a day.",
+        "document_id": 6,
+        "page_number": 1
+       }
+      ],
+      "general": null,
+      "skipped": 3,
+      "exercise": "Describe what happens to the sea at high tide and low tide using simple words. Include how the Moon's pull affects the sea and why there are two high tides each day.",
+      "sample_answer": "At high tide, the sea rises and covers the beach. At low tide, the sea falls and goes back. The Moon pulls on the water, making it go up and down. This pull creates two high tides each day—one in the morning and one in the evening. So, the sea rises and falls twice a day because of the Moon's pull.",
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T17:22:18.020848Z"
+    },
+    {
+     "id": 73,
+     "topic_id": 5,
+     "role": "learner",
+     "content": "What causes the tides?",
+     "details": null,
+     "created_at": "2026-12-13T17:22:26.967953Z"
+    },
+    {
+     "id": 74,
+     "topic_id": 5,
+     "role": "tutor",
+     "content": "Tides are caused mainly by the pull of the Moon.",
+     "details": {
+      "label": null,
+      "action": "ask",
+      "points": [
+       {
+        "quote": "They are caused mainly by the pull of the Moon",
+        "title": "Tide notes",
+        "section": null,
+        "statement": "Tides are caused mainly by the pull of the Moon.",
+        "document_id": 6,
+        "page_number": 1
+       }
+      ],
+      "general": null,
+      "skipped": 3,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T17:22:26.967953Z"
+    },
+    {
+     "id": 75,
+     "topic_id": 5,
+     "role": "learner",
+     "content": "Can you say that in other words?",
+     "details": null,
+     "created_at": "2026-12-13T17:22:43.945500Z"
+    },
+    {
+     "id": 76,
+     "topic_id": 5,
+     "role": "tutor",
+     "content": "Tides are caused mainly by the pull of the Moon.\nTides happen because the Moon pulls on the Earth's water. This pull makes the sea rise and fall. Most coasts have two high tides each day. When the tide is high, water covers the beach. When it's low, the water pulls back. This cycle repeats every 12 hours, creating two high tides daily.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "ask",
+      "points": [
+       {
+        "quote": "They are caused mainly by the pull of the Moon",
+        "title": "Tide notes",
+        "section": null,
+        "statement": "Tides are caused mainly by the pull of the Moon.",
+        "document_id": 6,
+        "page_number": 1
+       }
+      ],
+      "general": "Tides happen because the Moon pulls on the Earth's water. This pull makes the sea rise and fall. Most coasts have two high tides each day. When the tide is high, water covers the beach. When it's low, the water pulls back. This cycle repeats every 12 hours, creating two high tides daily.",
+      "skipped": 3,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T17:22:43.945500Z"
+    },
+    {
+     "id": 77,
+     "topic_id": 5,
+     "role": "learner",
+     "content": "Is the exam cancelled?",
+     "details": null,
+     "created_at": "2026-12-13T17:22:58.732133Z"
+    },
+    {
+     "id": 78,
+     "topic_id": 5,
+     "role": "tutor",
+     "content": "Your documents do not answer this.",
+     "details": {
+      "label": null,
+      "action": "ask",
+      "points": [],
+      "general": null,
+      "skipped": 3,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": true
+     },
+     "created_at": "2026-12-13T17:22:58.732133Z"
+    },
+    {
+     "id": 79,
+     "topic_id": 5,
+     "role": "learner",
+     "content": "Explain my wrong answer. What natural phenomenon is responsible for the regular rise and fall of sea levels?",
+     "details": null,
+     "created_at": "2026-12-13T17:23:11.601766Z"
+    },
+    {
+     "id": 80,
+     "topic_id": 5,
+     "role": "tutor",
+     "content": "The right answer is: Tides\nStorms cause rough waves and strong winds, not the regular rise and fall of sea levels. Tides are the predictable rise and fall of sea levels, mainly caused by the Moon's gravitational pull. The learner's answer is wrong because storms are not responsible for the regular pattern of tides. The right answer is correct because tides are a natural, consistent phenomenon driven by gravity.",
+     "details": {
+      "label": "General knowledge, not checked",
+      "action": "explain_mistake",
+      "points": [
+       {
+        "quote": "Tides are the rise and fall of the sea. They are caused mainly by the pull of the Moon.",
+        "title": "Tide notes",
+        "section": null,
+        "statement": "The right answer is: Tides",
+        "document_id": 6,
+        "page_number": 1
+       }
+      ],
+      "general": "Storms cause rough waves and strong winds, not the regular rise and fall of sea levels. Tides are the predictable rise and fall of sea levels, mainly caused by the Moon's gravitational pull. The learner's answer is wrong because storms are not responsible for the regular pattern of tides. The right answer is correct because tides are a natural, consistent phenomenon driven by gravity.",
+      "skipped": 0,
+      "exercise": null,
+      "sample_answer": null,
+      "not_in_documents": false
+     },
+     "created_at": "2026-12-13T17:23:11.601766Z"
+    }
+   ]
+  }
+ },
+ "plans": [
+  {
+   "asked": {
+    "request": "Teach me machine learning from beginner to intermediate in 45 days.",
+    "days": 45
+   },
+   "status": "succeeded",
+   "result": {
+    "label": "General knowledge, not checked",
+    "topics": [
+     {
+      "title": "Introduction to Machine Learning",
+      "document": null,
+      "topic_id": null,
+      "description": "Understand the basic concepts of machine learning, including supervised, unsupervised, and reinforcement learning. Learn the difference between machine learning"
+     },
+     {
+      "title": "Types of Machine Learning",
+      "document": null,
+      "topic_id": null,
+      "description": "Explore the three main types of machine learning: supervised, unsupervised, and reinforcement learning. Understand their applications and use cases."
+     },
+     {
+      "title": "Data Preprocessing",
+      "document": null,
+      "topic_id": null,
+      "description": "Learn how to clean, transform, and prepare data for machine learning models. Topics include handling missing values, outliers, and data normalization."
+     },
+     {
+      "title": "Exploratory Data Analysis (EDA)",
+      "document": null,
+      "topic_id": null,
+      "description": "Master techniques for visualizing and understanding data distributions, correlations, and patterns using tools like histograms, scatter plots, and box plots."
+     },
+     {
+      "title": "Supervised Learning Basics",
+      "document": null,
+      "topic_id": null,
+      "description": "Learn the fundamentals of supervised learning, including regression and classification tasks. Understand the difference between them."
+     },
+     {
+      "title": "Linear Regression",
+      "document": null,
+      "topic_id": null,
+      "description": "Study linear regression models, including how to fit a line to data, interpret coefficients, and evaluate model performance using metrics like MSE and R²."
+     },
+     {
+      "title": "Logistic Regression",
+      "document": null,
+      "topic_id": null,
+      "description": "Learn how to apply logistic regression for binary classification problems. Understand the sigmoid function and how to interpret probabilities."
+     },
+     {
+      "title": "Evaluation Metrics",
+      "document": null,
+      "topic_id": null,
+      "description": "Learn key metrics for evaluating models, such as accuracy, precision, recall, F1-score, and confusion matrices, depending on the task type."
+     },
+     {
+      "title": "Decision Trees",
+      "document": null,
+      "topic_id": null,
+      "description": "Understand how decision trees work, including splitting criteria like Gini impurity and information gain. Learn to interpret tree structures and visualize them."
+     },
+     {
+      "title": "Ensemble Methods",
+      "document": null,
+      "topic_id": null,
+      "description": "Study how to combine multiple models to improve performance. Learn about bagging and boosting, with a focus on Random Forest and Gradient Boosting."
+     },
+     {
+      "title": "Unsupervised Learning Basics",
+      "document": null,
+      "topic_id": null,
+      "description": "Learn about unsupervised learning tasks such as clustering and dimensionality reduction. Understand the purpose and use cases of these techniques."
+     },
+     {
+      "title": "K-Means Clustering",
+      "document": null,
+      "topic_id": null,
+      "description": "Learn how to implement and evaluate K-Means clustering, including how to choose the optimal number of clusters using the elbow method."
+     },
+     {
+      "title": "Principal Component Analysis (PCA)",
+      "document": null,
+      "topic_id": null,
+      "description": "Understand PCA as a technique for reducing dimensionality while preserving variance. Learn how to apply PCA to real-world datasets."
+     },
+     {
+      "title": "Model Selection and Validation",
+      "document": null,
+      "topic_id": null,
+      "description": "Learn techniques like cross-validation, train-test splits, and hyperparameter tuning to ensure models generalize well to new data."
+     },
+     {
+      "title": "Introduction to Neural Networks",
+      "document": null,
+      "topic_id": null,
+      "description": "Begin learning about neural networks, including the structure of layers, forward propagation, and the role of activation functions like sigmoid and ReLU."
+     }
+    ]
+   },
+   "error": null,
+   "seconds": 72.6
+  },
+  {
+   "asked": {
+    "request": "Play simple songs on the guitar",
+    "days": 14
+   },
+   "status": "succeeded",
+   "result": {
+    "label": "General knowledge, not checked",
+    "topics": [
+     {
+      "title": "Guitar Basics",
+      "document": null,
+      "topic_id": null,
+      "description": "Learn the parts of a guitar, how to hold it, and how to tune it using a tuner or by ear."
+     },
+     {
+      "title": "Basic Chords",
+      "document": null,
+      "topic_id": null,
+      "description": "Master the most common guitar chords: C, G, D, A, and E, and learn how to form them on the fretboard."
+     },
+     {
+      "title": "Strumming Technique",
+      "document": null,
+      "topic_id": null,
+      "description": "Practice consistent strumming patterns using downstrokes and upstrokes to produce clear, even sounds."
+     },
+     {
+      "title": "Chord Transitions",
+      "document": null,
+      "topic_id": null,
+      "description": "Learn smooth transitions between chords, such as moving from C to G to D, to create simple progressions."
+     },
+     {
+      "title": "Simple Song Structure",
+      "document": null,
+      "topic_id": null,
+      "description": "Understand the basic structure of a song—verse, chorus, and bridge—and how to apply it to guitar playing."
+     },
+     {
+      "title": "Play Simple Songs",
+      "document": null,
+      "topic_id": null,
+      "description": "Apply all previous skills to play simple songs using only the chords learned, such as 'Twinkle Twinkle' or 'Happy Birthday'."
+     }
+    ]
+   },
+   "error": null,
+   "seconds": 29.7
+  },
+  {
+   "asked": {
+    "request": "मुझे 10 दिनों में हिंदी व्याकरण सिखाओ",
+    "days": 10
+   },
+   "status": "succeeded",
+   "result": {
+    "label": "General knowledge, not checked",
+    "topics": [
+     {
+      "title": "हिंदी के वर्णमाला और वर्ण के प्रकार",
+      "document": null,
+      "topic_id": null,
+      "description": "हिंदी वर्णमाला के वर्णों का अध्ययन, उनके वर्ग और उनका उपयोग वाक्य में कैसे होता है।"
+     },
+     {
+      "title": "प्रत्यय और उपसर्ग",
+      "document": null,
+      "topic_id": null,
+      "description": "प्रत्ययों और उपसर्गों का अध्ययन, उनके उपयोग और उनके विभिन्न प्रकार।"
+     },
+     {
+      "title": "विलोम और विलोम शब्द",
+      "document": null,
+      "topic_id": null,
+      "description": "विलोम शब्दों का अध्ययन और उनका उपयोग वाक्य में।"
+     },
+     {
+      "title": "वाक्य के अंग",
+      "document": null,
+      "topic_id": null,
+      "description": "वाक्य के अंगों का अध्ययन — विषय, क्रिया, विशेषण, विशेषण और अन्य अंग।"
+     },
+     {
+      "title": "वाक्य के विभिन्न प्रकार",
+      "document": null,
+      "topic_id": null,
+      "description": "वाक्य के विभिन्न प्रकार का अध्ययन — विषय, क्रिया, विशेषण, विशेषण और अन्य अंग।"
+     }
+    ]
+   },
+   "error": null,
+   "seconds": 42.3
+  }
+ ]
+}
